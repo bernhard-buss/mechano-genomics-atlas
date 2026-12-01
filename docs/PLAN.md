@@ -164,33 +164,47 @@ dermal-rejuvenation/
     fields.yaml          the sector tree: id, label, colour, order, note
     papers.yaml          key → field; role (group | external); the centre paper
     claims/<key>.yaml    the claims of one paper (one file per paper: easy to review)
-    comparisons.yaml     claim pairs: new / shared / contradicts, by (hand | generated), checked
-    citations.tsv        generated: citing key, cited key (OpenAlex), inside the corpus only
-    schema.json
-  src/atlas/             python -m atlas check | citations | export
+    vocab.yaml           the modelled claim: levels of the chain, effects, kinds
+    comparisons.yaml     (later) claim pairs: new / shared / contradicts, by (hand | generated), checked
+    metadata.json        generated: month, PMID, OpenAlex id, citations inside the corpus
+  src/atlas/             python -m atlas check | fetch | missing | export
 ```
 
 A claim file:
+
+The format, the rules and the modelled claim are in `atlas/README.md` of the
+private repository. In short:
 
 ```yaml
 paper: roy2020rejuvenation
 claims:
   - n: 3
     text: >-
-      (our wording, as in docs/claims.md)
+      (our wording)
     where: Results, Fig. 6G–H
     status: full text        # full text | abstract | unchecked | placeholder
     checked: 2026-12-03
-    kind: finding            # finding | method | interpretation | review
-    topic: null              # optional sub-sector (section 7)
-    pre: [roy2018confined.1] # prerequisite claims; empty means a root claim
+    kind: finding            # finding | method | model | interpretation | review
+    model:                   # the claim on the mechano-genomic chain (vocab.yaml)
+      from: {level: environment, what: …}
+      to: {level: cell-state, what: …}
+      effect: induces
+    pre:                     # earlier claims it builds on, where the paper cites them
+      - {id: roy2018confined.1, where: Introduction, ¶2}
 ```
 
 - `pixi run export-atlas` writes `../mechano-genomics-atlas/data/atlas.js`
   and `atlas.json`. The output is deterministic (no timestamps), so a
   re-export without changes is a no-op. Bibliographic fields come from
-  `references.bib`; `doi2bib.py` also writes `month` and the PMID, so the export
-  does not depend on the git-ignored Crossref cache.
+  `references.bib`. The month (Crossref), the PubMed and OpenAlex ids and the
+  citations inside the corpus (OpenAlex) are kept in a generated, committed
+  `atlas/metadata.json` (`python -m atlas fetch`). They do not go into the
+  bibliography, where a month would change how the thesis prints its
+  references.
+- As built in M1 (2026-12-01): the corpus is the set sorted into
+  `literature/mechano-genomics/`; `python -m atlas check --pdfs` keeps
+  `papers.yaml` and that folder in step. `atlas/vocab.yaml` holds the words of
+  the modelled claim (levels of the chain, effects, kinds).
 - Only listed fields leave the private repository: bibliography, field
   assignments, checked claims, comparisons, citation pairs. No abstracts, no
   notes, no paths, no lab data.
@@ -266,7 +280,7 @@ its paper's for now (`topic` stays empty until a field asks for more).
 
 | | What | Where | Version |
 |---|---|---|---|
-| M1 | Keys for the missing group papers; `month`/PMID in the bib; `atlas/` with `fields.yaml` (draft for you to edit) and `papers.yaml`; `python -m atlas check / export` for papers and fields; tests on both sides | private | none (data) |
+| M1 | Keys for the missing group papers; `atlas/` with `fields.yaml` and `papers.yaml` (drafts for you to edit), `vocab.yaml` and the claim format; `python -m atlas check / fetch / missing / export`; a pilot of claims along one citation chain from the centre; tests on both sides | private | none (data) |
 | M2 | Map, sectors, rings, labels, pan/zoom/pinch, reset, paper panel, search and list, address, help with ⓘ, version chip, changelog, three layouts, dark mode, icons, smoke and layout tests | viewer | 0.1.0 |
 | M3 | Pilot claims: the papers behind G1–G27 and their predecessors, with prerequisites, chain highlight and root claims | both | 0.2.0 |
 | M4 | Re-centring with the animation, breadcrumbs, back / up / full atlas | viewer | 0.3.0 |

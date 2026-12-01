@@ -1,0 +1,6610 @@
+{
+ "schema": 1,
+ "centre": "shivashankar1997grafting",
+ "fields": [
+  {
+   "id": "physics",
+   "label": "Single-molecule and active-matter physics",
+   "parent": null,
+   "colour": "#56B4E9",
+   "order": 0
+  },
+  {
+   "id": "physics/molecules",
+   "label": "DNA, proteins and motors, one molecule at a time",
+   "parent": "physics",
+   "colour": "#56B4E9",
+   "order": 1
+  },
+  {
+   "id": "physics/active",
+   "label": "Active matter and fluctuations of the nucleus",
+   "parent": "physics",
+   "colour": "#56B4E9",
+   "order": 2
+  },
+  {
+   "id": "nucleus",
+   "label": "The prestressed nucleus and chromatin structure",
+   "parent": null,
+   "colour": "#0072B2",
+   "order": 3
+  },
+  {
+   "id": "nucleus/prestress",
+   "label": "The prestressed nucleus and chromatin assembly",
+   "parent": "nucleus",
+   "colour": "#0072B2",
+   "order": 4
+  },
+  {
+   "id": "nucleus/structure",
+   "label": "Chromatin structure and dynamics, measured in living cells",
+   "parent": "nucleus",
+   "colour": "#0072B2",
+   "order": 5
+  },
+  {
+   "id": "mechanotransduction",
+   "label": "Nuclear mechanotransduction",
+   "parent": null,
+   "colour": "#009E73",
+   "order": 6
+  },
+  {
+   "id": "mechanotransduction/cytoskeleton",
+   "label": "Coupling of the cytoskeleton and the nucleus",
+   "parent": "mechanotransduction",
+   "colour": "#009E73",
+   "order": 7
+  },
+  {
+   "id": "mechanotransduction/geometry",
+   "label": "Cell geometry, nuclear shape and gene expression",
+   "parent": "mechanotransduction",
+   "colour": "#009E73",
+   "order": 8
+  },
+  {
+   "id": "mechanotransduction/force",
+   "label": "Applied force, strain and matrix mechanics",
+   "parent": "mechanotransduction",
+   "colour": "#009E73",
+   "order": 9
+  },
+  {
+   "id": "genome",
+   "label": "The 3D genome and gene regulation",
+   "parent": null,
+   "colour": "#CC79A7",
+   "order": 10
+  },
+  {
+   "id": "genome/intermingling",
+   "label": "Chromosome positions and intermingling",
+   "parent": "genome",
+   "colour": "#CC79A7",
+   "order": 11
+  },
+  {
+   "id": "cell-state",
+   "label": "Cell-state transitions",
+   "parent": null,
+   "colour": "#E69F00",
+   "order": 12
+  },
+  {
+   "id": "cell-state/differentiation",
+   "label": "Differentiation",
+   "parent": "cell-state",
+   "colour": "#E69F00",
+   "order": 13
+  },
+  {
+   "id": "cell-state/reprogramming",
+   "label": "Reprogramming by confinement",
+   "parent": "cell-state",
+   "colour": "#E69F00",
+   "order": 14
+  },
+  {
+   "id": "cell-state/ageing",
+   "label": "Ageing and mechanical rejuvenation",
+   "parent": "cell-state",
+   "colour": "#E69F00",
+   "order": 15
+  },
+  {
+   "id": "disease",
+   "label": "Mechanopathology and chromatin biomarkers",
+   "parent": null,
+   "colour": "#D55E00",
+   "order": 16
+  },
+  {
+   "id": "disease/cancer",
+   "label": "Cancer cells and their microenvironment",
+   "parent": "disease",
+   "colour": "#D55E00",
+   "order": 17
+  },
+  {
+   "id": "disease/blood",
+   "label": "Blood cells and liquid biopsies",
+   "parent": "disease",
+   "colour": "#D55E00",
+   "order": 18
+  },
+  {
+   "id": "learning",
+   "label": "Machine learning on chromatin images and omics",
+   "parent": null,
+   "colour": "#8C6BB1",
+   "order": 19
+  }
+ ],
+ "papers": [
+  {
+   "key": "shivashankar1997grafting",
+   "first": "Shivashankar",
+   "authors": [
+    [
+     "Shivashankar",
+     "G. V."
+    ],
+    [
+     "Libchaber",
+     "A."
+    ]
+   ],
+   "year": 1997,
+   "month": 12,
+   "title": "Single DNA molecule grafting and manipulation using a combined atomic force microscope and an optical tweezer",
+   "venue": "Applied Physics Letters",
+   "doi": "10.1063/1.120495",
+   "openalex": "W2083876734",
+   "field": "physics/molecules",
+   "role": "group"
+  },
+  {
+   "key": "shivashankar1998backscattering",
+   "first": "Shivashankar",
+   "authors": [
+    [
+     "Shivashankar",
+     "G. V."
+    ],
+    [
+     "Stolovitzky",
+     "G."
+    ],
+    [
+     "Libchaber",
+     "A."
+    ]
+   ],
+   "year": 1998,
+   "month": 7,
+   "title": "Backscattering from a tethered bead as a probe of DNA flexibility",
+   "venue": "Applied Physics Letters",
+   "doi": "10.1063/1.121798",
+   "openalex": "W2064071893",
+   "field": "physics/molecules",
+   "role": "group"
+  },
+  {
+   "key": "shivashankar1999reca",
+   "first": "Shivashankar",
+   "authors": [
+    [
+     "Shivashankar",
+     "G. V."
+    ],
+    [
+     "Feingold",
+     "M."
+    ],
+    [
+     "Krichevsky",
+     "O."
+    ],
+    [
+     "Libchaber",
+     "A."
+    ]
+   ],
+   "year": 1999,
+   "month": 7,
+   "title": "RecA polymerization on double-stranded DNA by using single-molecule manipulation: The role of ATP hydrolysis",
+   "venue": "Proceedings of the National Academy of Sciences",
+   "doi": "10.1073/pnas.96.14.7916",
+   "pmid": "10393922",
+   "openalex": "W2084856116",
+   "field": "physics/molecules",
+   "role": "group"
+  },
+  {
+   "key": "soni2002tweezer",
+   "first": "Soni",
+   "authors": [
+    [
+     "Soni",
+     "G. V."
+    ],
+    [
+     "Hameed",
+     "Feroz Meeran"
+    ],
+    [
+     "Roopa",
+     "T."
+    ],
+    [
+     "Shivashankar",
+     "G. V."
+    ]
+   ],
+   "year": 2002,
+   "title": "Development of an optical tweezer combined with micromanipulation for DNA and protein nanobioscience",
+   "venue": "Current Science",
+   "field": "physics/molecules",
+   "role": "group"
+  },
+  {
+   "key": "shivashankar2002mesoscopic",
+   "first": "Shivashankar",
+   "authors": [
+    [
+     "Shivashankar",
+     "G V"
+    ]
+   ],
+   "year": 2002,
+   "month": 2,
+   "title": "Mesoscopic biology",
+   "venue": "Pramana",
+   "doi": "10.1007/s12043-002-0027-8",
+   "openalex": "W3193125529",
+   "field": "physics",
+   "role": "group"
+  },
+  {
+   "key": "roopa2003nanomechanics",
+   "first": "Roopa",
+   "authors": [
+    [
+     "Roopa",
+     "T."
+    ],
+    [
+     "Shivashankar",
+     "G. V."
+    ]
+   ],
+   "year": 2003,
+   "month": 3,
+   "title": "Nanomechanics of membrane tubulation and DNA assembly",
+   "venue": "Applied Physics Letters",
+   "doi": "10.1063/1.1559632",
+   "openalex": "W1977024426",
+   "field": "physics/molecules",
+   "role": "group"
+  },
+  {
+   "key": "roopa2004nanotubulation",
+   "first": "Roopa",
+   "authors": [
+    [
+     "Roopa",
+     "T."
+    ],
+    [
+     "Kumar",
+     "N."
+    ],
+    [
+     "Bhattacharya",
+     "S."
+    ],
+    [
+     "Shivashankar",
+     "G.V."
+    ]
+   ],
+   "year": 2004,
+   "month": 8,
+   "title": "Dynamics of Membrane Nanotubulation and DNA Self-Assembly",
+   "venue": "Biophysical Journal",
+   "doi": "10.1529/biophysj.103.039297",
+   "pmid": "15298903",
+   "openalex": "W2092485538",
+   "field": "physics/molecules",
+   "role": "group"
+  },
+  {
+   "key": "soni2004collective",
+   "first": "Soni",
+   "authors": [
+    [
+     "Soni",
+     "G. V."
+    ],
+    [
+     "Ananthakrishna",
+     "G."
+    ],
+    [
+     "Shivashankar",
+     "G. V."
+    ]
+   ],
+   "year": 2004,
+   "month": 9,
+   "title": "Probing collective dynamics of active particles using modulation force spectroscopy",
+   "venue": "Applied Physics Letters",
+   "doi": "10.1063/1.1791325",
+   "openalex": "W1970351923",
+   "field": "physics/active",
+   "role": "group"
+  },
+  {
+   "key": "sinha2004ribosome",
+   "first": "Sinha",
+   "authors": [
+    [
+     "Sinha",
+     "Deepak Kumar"
+    ],
+    [
+     "Bhalla",
+     "U. S."
+    ],
+    [
+     "Shivashankar",
+     "G. V."
+    ]
+   ],
+   "year": 2004,
+   "month": 11,
+   "title": "Kinetic measurement of ribosome motor stalling force",
+   "venue": "Applied Physics Letters",
+   "doi": "10.1063/1.1821647",
+   "openalex": "W2089164693",
+   "field": "physics/molecules",
+   "role": "group"
+  },
+  {
+   "key": "roopa2006fluidity",
+   "first": "Roopa",
+   "authors": [
+    [
+     "Roopa",
+     "T."
+    ],
+    [
+     "Shivashankar",
+     "G.V."
+    ]
+   ],
+   "year": 2006,
+   "month": 12,
+   "title": "Direct Measurement of Local Chromatin Fluidity Using Optical Trap Modulation Force Spectroscopy",
+   "venue": "Biophysical Journal",
+   "doi": "10.1529/biophysj.106.086827",
+   "pmid": "17012315",
+   "openalex": "W2082359849",
+   "field": "nucleus/structure",
+   "role": "group"
+  },
+  {
+   "key": "soni2007unfolding",
+   "first": "Soni",
+   "authors": [
+    [
+     "Soni",
+     "G. V."
+    ],
+    [
+     "Brar",
+     "Loveleen"
+    ],
+    [
+     "Hameed",
+     "Feroz M."
+    ],
+    [
+     "Raychaudhuri",
+     "A. K."
+    ],
+    [
+     "Shivashankar",
+     "G. V."
+    ]
+   ],
+   "year": 2007,
+   "month": 4,
+   "title": "Distinct levels in the nanoscale organization of DNA-histone complex revealed by its mechanical unfolding",
+   "venue": "Applied Physics Letters",
+   "doi": "10.1063/1.2728031",
+   "openalex": "W2078892366",
+   "field": "physics/molecules",
+   "role": "group"
+  },
+  {
+   "key": "mazumder2007perturbation",
+   "first": "Mazumder",
+   "authors": [
+    [
+     "Mazumder",
+     "Aprotim"
+    ],
+    [
+     "Shivashankar",
+     "G.V."
+    ]
+   ],
+   "year": 2007,
+   "month": 9,
+   "title": "Gold-Nanoparticle-Assisted Laser Perturbation of Chromatin Assembly Reveals Unusual Aspects of Nuclear Architecture within Living Cells",
+   "venue": "Biophysical Journal",
+   "doi": "10.1529/biophysj.106.102202",
+   "pmid": "17496030",
+   "openalex": "W1974670138",
+   "field": "nucleus/prestress",
+   "role": "group"
+  },
+  {
+   "key": "mazumder2008decondensation",
+   "first": "Mazumder",
+   "authors": [
+    [
+     "Mazumder",
+     "Aprotim"
+    ],
+    [
+     "Roopa",
+     "T."
+    ],
+    [
+     "Basu",
+     "Aakash"
+    ],
+    [
+     "Mahadevan",
+     "L."
+    ],
+    [
+     "Shivashankar",
+     "G.V."
+    ]
+   ],
+   "year": 2008,
+   "month": 9,
+   "title": "Dynamics of Chromatin Decondensation Reveals the Structural Integrity of a Mechanically Prestressed Nucleus",
+   "venue": "Biophysical Journal",
+   "doi": "10.1529/biophysj.108.132274",
+   "pmid": "18556763",
+   "openalex": "W2050455213",
+   "field": "nucleus/prestress",
+   "role": "group"
+  },
+  {
+   "key": "hameed2009stability",
+   "first": "Hameed",
+   "authors": [
+    [
+     "Hameed",
+     "Feroz M."
+    ],
+    [
+     "Soni",
+     "G.V."
+    ],
+    [
+     "Krishnamurthy",
+     "H."
+    ],
+    [
+     "Shivashankar",
+     "G.V."
+    ]
+   ],
+   "year": 2009,
+   "month": 8,
+   "title": "Probing structural stability of chromatin assembly sorted from living cells",
+   "venue": "Biochemical and Biophysical Research Communications",
+   "doi": "10.1016/j.bbrc.2009.05.086",
+   "pmid": "19470378",
+   "openalex": "W2093651431",
+   "field": "nucleus/structure",
+   "role": "group"
+  },
+  {
+   "key": "mazumder2010organization",
+   "first": "Mazumder",
+   "authors": [
+    [
+     "Mazumder",
+     "Aprotim"
+    ],
+    [
+     "Roopa",
+     "T."
+    ],
+    [
+     "Kumar",
+     "Abhishek"
+    ],
+    [
+     "Iyer",
+     "K. Venkatesan"
+    ],
+    [
+     "Ramdas",
+     "Nisha M."
+    ],
+    [
+     "Shivashankar",
+     "G.V."
+    ]
+   ],
+   "year": 2010,
+   "title": "Prestressed Nuclear Organization in Living Cells",
+   "venue": "Methods in Cell Biology",
+   "doi": "10.1016/s0091-679x(10)98010-2",
+   "pmid": "20816237",
+   "openalex": "W142782341",
+   "field": "nucleus/prestress",
+   "role": "group"
+  },
+  {
+   "key": "mazumder2010prestressed",
+   "first": "Mazumder",
+   "authors": [
+    [
+     "Mazumder",
+     "Aprotim"
+    ],
+    [
+     "Shivashankar",
+     "G. V."
+    ]
+   ],
+   "year": 2010,
+   "month": 6,
+   "title": "Emergence of a prestressed eukaryotic nucleus during cellular differentiation and development",
+   "venue": "Journal of The Royal Society Interface",
+   "doi": "10.1098/rsif.2010.0039.focus",
+   "pmid": "20356876",
+   "openalex": "W2155003718",
+   "field": "nucleus/prestress",
+   "role": "group"
+  },
+  {
+   "key": "shivashankar2011mechanosignaling",
+   "first": "Shivashankar",
+   "authors": [
+    [
+     "Shivashankar",
+     "G.V."
+    ]
+   ],
+   "year": 2011,
+   "month": 6,
+   "title": "Mechanosignaling to the Cell Nucleus and Gene Regulation",
+   "venue": "Annual Review of Biophysics",
+   "doi": "10.1146/annurev-biophys-042910-155319",
+   "pmid": "21391812",
+   "openalex": "W2152241964",
+   "field": "mechanotransduction",
+   "role": "group"
+  },
+  {
+   "key": "kumar2012morphogenetic",
+   "first": "Kumar",
+   "authors": [
+    [
+     "Kumar",
+     "Abhishek"
+    ],
+    [
+     "Shivashankar",
+     "G. V."
+    ]
+   ],
+   "year": 2012,
+   "month": 3,
+   "title": "Mechanical Force Alters Morphogenetic Movements and Segmental Gene Expression Patterns during Drosophila Embryogenesis",
+   "venue": "PLoS ONE",
+   "doi": "10.1371/journal.pone.0033089",
+   "pmid": "22470437",
+   "openalex": "W1981233981",
+   "field": "mechanotransduction/force",
+   "role": "group"
+  },
+  {
+   "key": "hameed2012particles",
+   "first": "Hameed",
+   "authors": [
+    [
+     "Hameed",
+     "Feroz M."
+    ],
+    [
+     "Rao",
+     "Madan"
+    ],
+    [
+     "Shivashankar",
+     "G. V."
+    ]
+   ],
+   "year": 2012,
+   "month": 10,
+   "title": "Dynamics of Passive and Active Particles in the Cell Nucleus",
+   "venue": "PLoS ONE",
+   "doi": "10.1371/journal.pone.0045843",
+   "pmid": "23077497",
+   "openalex": "W2118093752",
+   "field": "physics/active",
+   "role": "group"
+  },
+  {
+   "key": "iyer2012mkl",
+   "first": "Iyer",
+   "authors": [
+    [
+     "Iyer",
+     "K. Venkatesan"
+    ],
+    [
+     "Pulford",
+     "S."
+    ],
+    [
+     "Mogilner",
+     "A."
+    ],
+    [
+     "Shivashankar",
+     "G.V."
+    ]
+   ],
+   "year": 2012,
+   "month": 10,
+   "title": "Mechanical Activation of Cells Induces Chromatin Remodeling Preceding MKL Nuclear Transport",
+   "venue": "Biophysical Journal",
+   "doi": "10.1016/j.bpj.2012.08.041",
+   "pmid": "23062334",
+   "openalex": "W2089751642",
+   "field": "mechanotransduction/force",
+   "role": "group"
+  },
+  {
+   "key": "gupta2012deformation",
+   "first": "Gupta",
+   "authors": [
+    [
+     "Gupta",
+     "Soumya"
+    ],
+    [
+     "Marcel",
+     "Nimi"
+    ],
+    [
+     "Sarin",
+     "Apurva"
+    ],
+    [
+     "Shivashankar",
+     "G. V."
+    ]
+   ],
+   "year": 2012,
+   "month": 12,
+   "title": "Role of Actin Dependent Nuclear Deformation in Regulating Early Gene Expression",
+   "venue": "PLoS ONE",
+   "doi": "10.1371/journal.pone.0053031",
+   "pmid": "23285252",
+   "openalex": "W2047172586",
+   "field": "mechanotransduction/cytoskeleton",
+   "role": "group"
+  },
+  {
+   "key": "jain2013modular",
+   "first": "Jain",
+   "authors": [
+    [
+     "Jain",
+     "Nikhil"
+    ],
+    [
+     "Iyer",
+     "K. Venkatesan"
+    ],
+    [
+     "Kumar",
+     "Abhishek"
+    ],
+    [
+     "Shivashankar",
+     "G. V."
+    ]
+   ],
+   "year": 2013,
+   "month": 7,
+   "title": "Cell geometric constraints induce modular gene-expression patterns via redistribution of HDAC3 regulated by actomyosin contractility",
+   "venue": "Proceedings of the National Academy of Sciences",
+   "doi": "10.1073/pnas.1300801110",
+   "pmid": "23798429",
+   "openalex": "W2073511180",
+   "field": "mechanotransduction/geometry",
+   "role": "group"
+  },
+  {
+   "key": "fabrikant2013tcell",
+   "first": "Fabrikant",
+   "authors": [
+    [
+     "Fabrikant",
+     "Gur"
+    ],
+    [
+     "Gupta",
+     "Soumya"
+    ],
+    [
+     "Shivashankar",
+     "G.V."
+    ],
+    [
+     "Kozlov",
+     "Michael M."
+    ]
+   ],
+   "year": 2013,
+   "month": 9,
+   "title": "Model of T-Cell Nuclear Deformation by the Cortical Actin Layer",
+   "venue": "Biophysical Journal",
+   "doi": "10.1016/j.bpj.2013.07.024",
+   "pmid": "24047982",
+   "openalex": "W2028461883",
+   "field": "mechanotransduction/cytoskeleton",
+   "role": "group"
+  },
+  {
+   "key": "kumar2014rotation",
+   "first": "Kumar",
+   "authors": [
+    [
+     "Kumar",
+     "Abhishek"
+    ],
+    [
+     "Maitra",
+     "Ananyo"
+    ],
+    [
+     "Sumit",
+     "Madhuresh"
+    ],
+    [
+     "Ramaswamy",
+     "Sriram"
+    ],
+    [
+     "Shivashankar",
+     "G. V."
+    ]
+   ],
+   "year": 2014,
+   "month": 1,
+   "title": "Actomyosin contractility rotates the cell nucleus",
+   "venue": "Scientific Reports",
+   "doi": "10.1038/srep03781",
+   "pmid": "24445418",
+   "openalex": "W4239165577",
+   "field": "mechanotransduction/cytoskeleton",
+   "role": "group"
+  },
+  {
+   "key": "li2014coupling",
+   "first": "Li",
+   "authors": [
+    [
+     "Li",
+     "Qingsen"
+    ],
+    [
+     "Kumar",
+     "Abhishek"
+    ],
+    [
+     "Makhija",
+     "Ekta"
+    ],
+    [
+     "Shivashankar",
+     "G.V."
+    ]
+   ],
+   "year": 2014,
+   "month": 1,
+   "title": "The regulation of dynamic mechanical coupling between actin cytoskeleton and nucleus by matrix geometry",
+   "venue": "Biomaterials",
+   "doi": "10.1016/j.biomaterials.2013.10.037",
+   "pmid": "24183171",
+   "openalex": "W1972480801",
+   "field": "mechanotransduction/cytoskeleton",
+   "role": "group"
+  },
+  {
+   "key": "talwar2014heterogeneity",
+   "first": "Talwar",
+   "authors": [
+    [
+     "Talwar",
+     "Shefali"
+    ],
+    [
+     "Jain",
+     "Nikhil"
+    ],
+    [
+     "Shivashankar",
+     "G.V."
+    ]
+   ],
+   "year": 2014,
+   "month": 3,
+   "title": "The regulation of gene expression during onset of differentiation by nuclear mechanical heterogeneity",
+   "venue": "Biomaterials",
+   "doi": "10.1016/j.biomaterials.2013.12.010",
+   "pmid": "24388387",
+   "openalex": "W1991626416",
+   "field": "cell-state/differentiation",
+   "role": "group"
+  },
+  {
+   "key": "wang2014superresolution",
+   "first": "Wang",
+   "authors": [
+    [
+     "Wang",
+     "Yejun"
+    ],
+    [
+     "Maharana",
+     "Shovamayee"
+    ],
+    [
+     "Wang",
+     "Michelle D."
+    ],
+    [
+     "Shivashankar",
+     "G. V."
+    ]
+   ],
+   "year": 2014,
+   "month": 3,
+   "title": "Super-resolution microscopy reveals decondensed chromatin structure at transcription sites",
+   "venue": "Scientific Reports",
+   "doi": "10.1038/srep04477",
+   "pmid": "24667378",
+   "openalex": "W2052747992",
+   "field": "nucleus/structure",
+   "role": "group"
+  },
+  {
+   "key": "kumar2014atr",
+   "first": "Kumar",
+   "authors": [
+    [
+     "Kumar",
+     "Amit"
+    ],
+    [
+     "Mazzanti",
+     "Michele"
+    ],
+    [
+     "Mistrik",
+     "Martin"
+    ],
+    [
+     "Kosar",
+     "Martin"
+    ],
+    [
+     "Beznoussenko",
+     "Galina V."
+    ],
+    [
+     "Mironov",
+     "Alexandre A."
+    ],
+    [
+     "Garrè",
+     "Massimiliano"
+    ],
+    [
+     "Parazzoli",
+     "Dario"
+    ],
+    [
+     "Shivashankar",
+     "G.V."
+    ],
+    [
+     "Scita",
+     "Giorgio"
+    ],
+    [
+     "Bartek",
+     "Jiri"
+    ],
+    [
+     "Foiani",
+     "Marco"
+    ]
+   ],
+   "year": 2014,
+   "month": 7,
+   "title": "ATR Mediates a Checkpoint at the Nuclear Envelope in Response to Mechanical Stress",
+   "venue": "Cell",
+   "doi": "10.1016/j.cell.2014.05.046",
+   "pmid": "25083873",
+   "openalex": "W2062165702",
+   "field": "mechanotransduction/force",
+   "role": "group"
+  },
+  {
+   "key": "low2014yaptaz",
+   "first": "Low",
+   "authors": [
+    [
+     "Low",
+     "Boon Chuan"
+    ],
+    [
+     "Pan",
+     "Catherine Qiurong"
+    ],
+    [
+     "Shivashankar",
+     "G.V."
+    ],
+    [
+     "Bershadsky",
+     "Alexander"
+    ],
+    [
+     "Sudol",
+     "Marius"
+    ],
+    [
+     "Sheetz",
+     "Michael"
+    ]
+   ],
+   "year": 2014,
+   "month": 8,
+   "title": "YAP/TAZ as mechanosensors and mechanotransducers in regulating organ size and tumor growth",
+   "venue": "FEBS Letters",
+   "doi": "10.1016/j.febslet.2014.04.012",
+   "pmid": "24747426",
+   "openalex": "W2161491446",
+   "field": "mechanotransduction",
+   "role": "group"
+  },
+  {
+   "key": "makhija2014anisotropy",
+   "first": "Makhija",
+   "authors": [
+    [
+     "Makhija",
+     "Ekta"
+    ],
+    [
+     "Iyer",
+     "K. Venkatesan"
+    ],
+    [
+     "Talwar",
+     "Shefali"
+    ],
+    [
+     "Shivashankar",
+     "G.V."
+    ]
+   ],
+   "year": 2014,
+   "month": 10,
+   "title": "Probing Chromatin Structure and Dynamics Using Fluorescence Anisotropy Imaging",
+   "venue": "Handbook of Imaging in Biological Mechanics",
+   "doi": "10.1201/b17566-35",
+   "openalex": "W3165446615",
+   "field": "nucleus/structure",
+   "role": "group"
+  },
+  {
+   "key": "shivashankar2015mechanobiology",
+   "first": "Shivashankar",
+   "authors": [
+    [
+     "Shivashankar",
+     "G. V."
+    ],
+    [
+     "Sheetz",
+     "Michael"
+    ],
+    [
+     "Matsudaira",
+     "Paul"
+    ]
+   ],
+   "year": 2015,
+   "title": "Mechanobiology",
+   "venue": "Integrative Biology",
+   "doi": "10.1039/c5ib90040a",
+   "pmid": "26404492",
+   "openalex": "W4241502910",
+   "field": "mechanotransduction",
+   "role": "group"
+  },
+  {
+   "key": "toh2015lamin",
+   "first": "Toh",
+   "authors": [
+    [
+     "Toh",
+     "Kee Chua"
+    ],
+    [
+     "Ramdas",
+     "Nisha M."
+    ],
+    [
+     "Shivashankar",
+     "G. V."
+    ]
+   ],
+   "year": 2015,
+   "title": "Actin cytoskeleton differentially alters the dynamics of lamin A, HP1α and H2B core histone proteins to remodel chromatin condensation state in living cells",
+   "venue": "Integrative Biology",
+   "doi": "10.1039/c5ib00027k",
+   "pmid": "26359759",
+   "openalex": "W2149575268",
+   "field": "mechanotransduction/cytoskeleton",
+   "role": "group"
+  },
+  {
+   "key": "ramdas2015cytoskeletal",
+   "first": "Ramdas",
+   "authors": [
+    [
+     "Ramdas",
+     "Nisha M."
+    ],
+    [
+     "Shivashankar",
+     "G.V."
+    ]
+   ],
+   "year": 2015,
+   "month": 2,
+   "title": "Cytoskeletal Control of Nuclear Morphology and Chromatin Organization",
+   "venue": "Journal of Molecular Biology",
+   "doi": "10.1016/j.jmb.2014.09.008",
+   "pmid": "25281900",
+   "openalex": "W2090037368",
+   "field": "mechanotransduction/cytoskeleton",
+   "role": "group"
+  },
+  {
+   "key": "li2015micropillar",
+   "first": "Li",
+   "authors": [
+    [
+     "Li",
+     "Qingsen"
+    ],
+    [
+     "Makhija",
+     "Ekta"
+    ],
+    [
+     "Hameed",
+     "F.M."
+    ],
+    [
+     "Shivashankar",
+     "G.V."
+    ]
+   ],
+   "year": 2015,
+   "month": 5,
+   "title": "Micropillar displacements by cell traction forces are mechanically correlated with nuclear dynamics",
+   "venue": "Biochemical and Biophysical Research Communications",
+   "doi": "10.1016/j.bbrc.2015.04.041",
+   "pmid": "25911321",
+   "openalex": "W2071554792",
+   "field": "mechanotransduction/cytoskeleton",
+   "role": "group"
+  },
+  {
+   "key": "shao2015formin",
+   "first": "Shao",
+   "authors": [
+    [
+     "Shao",
+     "Xiaowei"
+    ],
+    [
+     "Li",
+     "Qingsen"
+    ],
+    [
+     "Mogilner",
+     "Alex"
+    ],
+    [
+     "Bershadsky",
+     "Alexander D."
+    ],
+    [
+     "Shivashankar",
+     "G. V."
+    ]
+   ],
+   "year": 2015,
+   "month": 5,
+   "title": "Mechanical stimulation induces formin-dependent assembly of a perinuclear actin rim",
+   "venue": "Proceedings of the National Academy of Sciences",
+   "doi": "10.1073/pnas.1504837112",
+   "pmid": "25941386",
+   "openalex": "W1547861484",
+   "field": "mechanotransduction/force",
+   "role": "group"
+  },
+  {
+   "key": "ramdas2015morphology",
+   "first": "Ramdas",
+   "authors": [
+    [
+     "Ramdas",
+     "Nisha M."
+    ],
+    [
+     "Qingsen Li",
+     ""
+    ],
+    [
+     "Shivashankar",
+     "G. V."
+    ]
+   ],
+   "year": 2015,
+   "month": 8,
+   "title": "Regulation of nuclear morphology by actomyosin components and cell geometry",
+   "venue": "2015 37th Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC)",
+   "doi": "10.1109/embc.2015.7318369",
+   "pmid": "26736269",
+   "openalex": "W2296421613",
+   "field": "mechanotransduction/cytoskeleton",
+   "role": "group"
+  },
+  {
+   "key": "wang2016geometry",
+   "first": "Wang",
+   "authors": [
+    [
+     "Wang",
+     "Yejun"
+    ],
+    [
+     "Makhija",
+     "Ekta"
+    ],
+    [
+     "Damodaran",
+     "Karthik"
+    ],
+    [
+     "Shivashankar",
+     "G. V."
+    ]
+   ],
+   "year": 2016,
+   "title": "Role of Cell Geometry on Nuclear Mechanics, Chromosome Reorganization, and Gene Expression",
+   "venue": "Molecular and Cellular Mechanobiology",
+   "doi": "10.1007/978-1-4939-5617-3_10",
+   "openalex": "W2489730805",
+   "field": "mechanotransduction/geometry",
+   "role": "group"
+  },
+  {
+   "key": "makhija2016telomere",
+   "first": "Makhija",
+   "authors": [
+    [
+     "Makhija",
+     "Ekta"
+    ],
+    [
+     "Jokhun",
+     "D. S."
+    ],
+    [
+     "Shivashankar",
+     "G. V."
+    ]
+   ],
+   "year": 2016,
+   "month": 1,
+   "title": "Nuclear deformability and telomere dynamics are regulated by cell geometric constraints",
+   "venue": "Proceedings of the National Academy of Sciences",
+   "doi": "10.1073/pnas.1513189113",
+   "pmid": "26699462",
+   "openalex": "W2230606086",
+   "field": "mechanotransduction/geometry",
+   "role": "group"
+  },
+  {
+   "key": "ruprecht2016substrates",
+   "first": "Ruprecht",
+   "authors": [
+    [
+     "Ruprecht",
+     "Verena"
+    ],
+    [
+     "Monzo",
+     "Pascale"
+    ],
+    [
+     "Ravasio",
+     "Andrea"
+    ],
+    [
+     "Yue",
+     "Zhang"
+    ],
+    [
+     "Makhija",
+     "Ekta"
+    ],
+    [
+     "Strale",
+     "Pierre Olivier"
+    ],
+    [
+     "Gauthier",
+     "Nils"
+    ],
+    [
+     "Shivashankar",
+     "G. V."
+    ],
+    [
+     "Studer",
+     "Vincent"
+    ],
+    [
+     "Albiges-Rizo",
+     "Corinne"
+    ],
+    [
+     "Viasnoff",
+     "Virgile"
+    ]
+   ],
+   "year": 2016,
+   "month": 1,
+   "title": "How cells respond to environmental cues – insights from bio-functionalized substrates",
+   "venue": "Journal of Cell Science",
+   "doi": "10.1242/jcs.196162",
+   "pmid": "27856508",
+   "openalex": "W2551448018",
+   "field": "mechanotransduction",
+   "role": "group"
+  },
+  {
+   "key": "sathe2016paxillin",
+   "first": "Sathe",
+   "authors": [
+    [
+     "Sathe",
+     "Aneesh R."
+    ],
+    [
+     "Shivashankar",
+     "G. V."
+    ],
+    [
+     "Sheetz",
+     "Michael P."
+    ]
+   ],
+   "year": 2016,
+   "month": 5,
+   "title": "Nuclear transport of paxillin depends on focal adhesion dynamics and FAT domains",
+   "venue": "Journal of Cell Science",
+   "doi": "10.1242/jcs.172643",
+   "pmid": "27068537",
+   "openalex": "W2319356944",
+   "field": "mechanotransduction/cytoskeleton",
+   "role": "group"
+  },
+  {
+   "key": "maharana2016intermingling",
+   "first": "Maharana",
+   "authors": [
+    [
+     "Maharana",
+     "Shovamayee"
+    ],
+    [
+     "Iyer",
+     "K. Venkatesan"
+    ],
+    [
+     "Jain",
+     "Nikhil"
+    ],
+    [
+     "Nagarajan",
+     "Mallika"
+    ],
+    [
+     "Wang",
+     "Yejun"
+    ],
+    [
+     "Shivashankar",
+     "G. V."
+    ]
+   ],
+   "year": 2016,
+   "month": 6,
+   "title": "Chromosome intermingling—the physical basis of chromosome organization in differentiated cells",
+   "venue": "Nucleic Acids Research",
+   "doi": "10.1093/nar/gkw131",
+   "pmid": "26939888",
+   "openalex": "W2292009309",
+   "field": "genome/intermingling",
+   "role": "group"
+  },
+  {
+   "key": "uhler2016reprogramming",
+   "first": "Uhler",
+   "authors": [
+    [
+     "Uhler",
+     "Caroline"
+    ],
+    [
+     "Shivashankar",
+     "G.V."
+    ]
+   ],
+   "year": 2016,
+   "month": 7,
+   "title": "Geometric control and modeling of genome reprogramming",
+   "venue": "BioArchitecture",
+   "doi": "10.1080/19490992.2016.1201620",
+   "pmid": "27434579",
+   "openalex": "W2486614834",
+   "field": "cell-state/reprogramming",
+   "role": "group"
+  },
+  {
+   "key": "nakazawa2016fhl2",
+   "first": "Nakazawa",
+   "authors": [
+    [
+     "Nakazawa",
+     "Naotaka"
+    ],
+    [
+     "Sathe",
+     "Aneesh R."
+    ],
+    [
+     "Shivashankar",
+     "G. V."
+    ],
+    [
+     "Sheetz",
+     "Michael P."
+    ]
+   ],
+   "year": 2016,
+   "month": 11,
+   "title": "Matrix mechanics controls FHL2 movement to the nucleus to activate p21 expression",
+   "venue": "Proceedings of the National Academy of Sciences",
+   "doi": "10.1073/pnas.1608210113",
+   "pmid": "27742790",
+   "openalex": "W2531812293",
+   "field": "mechanotransduction/force",
+   "role": "group"
+  },
+  {
+   "key": "kumar2016nesprin",
+   "first": "Kumar",
+   "authors": [
+    [
+     "Kumar",
+     "Abhishek"
+    ],
+    [
+     "Shivashankar",
+     "G V"
+    ]
+   ],
+   "year": 2016,
+   "month": 12,
+   "title": "Dynamic interaction between actin and nesprin2 maintain the cell nucleus in a prestressed state",
+   "venue": "Methods and Applications in Fluorescence",
+   "doi": "10.1088/2050-6120/4/4/044008",
+   "pmid": "28192301",
+   "openalex": "W2553017410",
+   "field": "nucleus/prestress",
+   "role": "group"
+  },
+  {
+   "key": "wang2017contacts",
+   "first": "Wang",
+   "authors": [
+    [
+     "Wang",
+     "Yejun"
+    ],
+    [
+     "Ratna",
+     "Prasuna"
+    ],
+    [
+     "Shivashankar",
+     "G. V."
+    ]
+   ],
+   "year": 2017,
+   "month": 2,
+   "title": "Superresolution imaging of nanoscale chromosome contacts",
+   "venue": "Scientific Reports",
+   "doi": "10.1038/srep42422",
+   "pmid": "28186153",
+   "openalex": "W2586800057",
+   "field": "genome/intermingling",
+   "role": "group"
+  },
+  {
+   "key": "jagielska2017oligodendrocyte",
+   "first": "Jagielska",
+   "authors": [
+    [
+     "Jagielska",
+     "Anna"
+    ],
+    [
+     "Lowe",
+     "Alexis L."
+    ],
+    [
+     "Makhija",
+     "Ekta"
+    ],
+    [
+     "Wroblewska",
+     "Liliana"
+    ],
+    [
+     "Guck",
+     "Jochen"
+    ],
+    [
+     "Franklin",
+     "Robin J. M."
+    ],
+    [
+     "Shivashankar",
+     "G. V."
+    ],
+    [
+     "Van Vliet",
+     "Krystyn J."
+    ]
+   ],
+   "year": 2017,
+   "month": 4,
+   "title": "Mechanical Strain Promotes Oligodendrocyte Differentiation by Global Changes of Gene Expression",
+   "venue": "Frontiers in Cellular Neuroscience",
+   "doi": "10.3389/fncel.2017.00093",
+   "pmid": "28473753",
+   "openalex": "W2607757979",
+   "field": "cell-state/differentiation",
+   "role": "group"
+  },
+  {
+   "key": "mitra2017tnfa",
+   "first": "Mitra",
+   "authors": [
+    [
+     "Mitra",
+     "Aninda"
+    ],
+    [
+     "Venkatachalapathy",
+     "Saradha"
+    ],
+    [
+     "Ratna",
+     "Prasuna"
+    ],
+    [
+     "Wang",
+     "Yejun"
+    ],
+    [
+     "Jokhun",
+     "Doorgesh Sharma"
+    ],
+    [
+     "Shivashankar",
+     "G. V."
+    ]
+   ],
+   "year": 2017,
+   "month": 5,
+   "title": "Cell geometry dictates TNFα-induced genome response",
+   "venue": "Proceedings of the National Academy of Sciences",
+   "doi": "10.1073/pnas.1618007114",
+   "pmid": "28461498",
+   "openalex": "W2611306826",
+   "field": "mechanotransduction/geometry",
+   "role": "group"
+  },
+  {
+   "key": "radhakrishnan2017positioning",
+   "first": "Radhakrishnan",
+   "authors": [
+    [
+     "Radhakrishnan",
+     "A.V."
+    ],
+    [
+     "Jokhun",
+     "Doorgesh S."
+    ],
+    [
+     "Venkatachalapathy",
+     "Saradha"
+    ],
+    [
+     "Shivashankar",
+     "G.V."
+    ]
+   ],
+   "year": 2017,
+   "month": 5,
+   "title": "Nuclear Positioning and Its Translational Dynamics Are Regulated by Cell Geometry",
+   "venue": "Biophysical Journal",
+   "doi": "10.1016/j.bpj.2017.03.025",
+   "pmid": "28494962",
+   "openalex": "W2613940971",
+   "field": "mechanotransduction/geometry",
+   "role": "group"
+  },
+  {
+   "key": "wang2017differentiation",
+   "first": "Wang",
+   "authors": [
+    [
+     "Wang",
+     "Yejun"
+    ],
+    [
+     "Jain",
+     "Nikhil"
+    ],
+    [
+     "Nagarajan",
+     "Mallika"
+    ],
+    [
+     "Maharana",
+     "Shovamayee"
+    ],
+    [
+     "Iyer",
+     "K. Venkatesan"
+    ],
+    [
+     "Talwar",
+     "Shefali"
+    ],
+    [
+     "Shivashankar",
+     "G.V."
+    ]
+   ],
+   "year": 2017,
+   "month": 7,
+   "title": "Coupling between chromosome intermingling and gene regulation during cellular differentiation",
+   "venue": "Methods",
+   "doi": "10.1016/j.ymeth.2017.05.022",
+   "pmid": "28554525",
+   "openalex": "W2618866472",
+   "field": "genome/intermingling",
+   "role": "group"
+  },
+  {
+   "key": "wang2017orientation",
+   "first": "Wang",
+   "authors": [
+    [
+     "Wang",
+     "Yejun"
+    ],
+    [
+     "Nagarajan",
+     "Mallika"
+    ],
+    [
+     "Uhler",
+     "Caroline"
+    ],
+    [
+     "Shivashankar",
+     "G. V."
+    ]
+   ],
+   "year": 2017,
+   "month": 7,
+   "title": "Orientation and repositioning of chromosomes correlate with cell geometry–dependent gene expression",
+   "venue": "Molecular Biology of the Cell",
+   "doi": "10.1091/mbc.e16-12-0825",
+   "pmid": "28615317",
+   "openalex": "W2732130203",
+   "field": "genome/intermingling",
+   "role": "group"
+  },
+  {
+   "key": "belyaeva2017network",
+   "first": "Belyaeva",
+   "authors": [
+    [
+     "Belyaeva",
+     "Anastasiya"
+    ],
+    [
+     "Venkatachalapathy",
+     "Saradha"
+    ],
+    [
+     "Nagarajan",
+     "Mallika"
+    ],
+    [
+     "Shivashankar",
+     "G.V."
+    ],
+    [
+     "Uhler",
+     "Caroline"
+    ]
+   ],
+   "year": 2017,
+   "month": 8,
+   "title": "Network Analysis Identifies Regulatory Hotspots in Regions of Chromosome Interactions",
+   "venue": "Proceedings of the 8th ACM International Conference on Bioinformatics, Computational Biology,and Health Informatics",
+   "doi": "10.1145/3107411.3108216",
+   "openalex": "W2745454214",
+   "field": "genome/intermingling",
+   "role": "group"
+  },
+  {
+   "key": "uhler2017intermingling",
+   "first": "Uhler",
+   "authors": [
+    [
+     "Uhler",
+     "Caroline"
+    ],
+    [
+     "Shivashankar",
+     "G.V."
+    ]
+   ],
+   "year": 2017,
+   "month": 11,
+   "title": "Chromosome Intermingling: Mechanical Hotspots for Genome Regulation",
+   "venue": "Trends in Cell Biology",
+   "doi": "10.1016/j.tcb.2017.06.005",
+   "pmid": "28728836",
+   "openalex": "W2735642371",
+   "field": "genome/intermingling",
+   "role": "group"
+  },
+  {
+   "key": "belyaeva2017hotspots",
+   "first": "Belyaeva",
+   "authors": [
+    [
+     "Belyaeva",
+     "Anastasiya"
+    ],
+    [
+     "Venkatachalapathy",
+     "Saradha"
+    ],
+    [
+     "Nagarajan",
+     "Mallika"
+    ],
+    [
+     "Shivashankar",
+     "G. V."
+    ],
+    [
+     "Uhler",
+     "Caroline"
+    ]
+   ],
+   "year": 2017,
+   "month": 12,
+   "title": "Network analysis identifies chromosome intermingling regions as regulatory hotspots for transcription",
+   "venue": "Proceedings of the National Academy of Sciences",
+   "doi": "10.1073/pnas.1708028115",
+   "pmid": "29229825",
+   "openalex": "W2775063014",
+   "field": "genome/intermingling",
+   "role": "group"
+  },
+  {
+   "key": "radhakrishnan2017machinelearning",
+   "first": "Radhakrishnan",
+   "authors": [
+    [
+     "Radhakrishnan",
+     "Adityanarayanan"
+    ],
+    [
+     "Damodaran",
+     "Karthik"
+    ],
+    [
+     "Soylemezoglu",
+     "Ali C."
+    ],
+    [
+     "Uhler",
+     "Caroline"
+    ],
+    [
+     "Shivashankar",
+     "G. V."
+    ]
+   ],
+   "year": 2017,
+   "month": 12,
+   "title": "Machine Learning for Nuclear Mechano-Morphometric Biomarkers in Cancer Diagnosis",
+   "venue": "Scientific Reports",
+   "doi": "10.1038/s41598-017-17858-1",
+   "pmid": "29263424",
+   "openalex": "W2775341659",
+   "field": "disease/cancer",
+   "role": "group"
+  },
+  {
+   "key": "uhler2017mechanotransduction",
+   "first": "Uhler",
+   "authors": [
+    [
+     "Uhler",
+     "Caroline"
+    ],
+    [
+     "Shivashankar",
+     "G. V."
+    ]
+   ],
+   "year": 2017,
+   "month": 12,
+   "title": "Regulation of genome organization and gene expression by nuclear mechanotransduction",
+   "venue": "Nature Reviews Molecular Cell Biology",
+   "doi": "10.1038/nrm.2017.101",
+   "pmid": "29044247",
+   "openalex": "W2766856423",
+   "field": "genome",
+   "role": "group"
+  },
+  {
+   "key": "kumar2018nuclear",
+   "first": "Kumar",
+   "authors": [
+    [
+     "Kumar",
+     "Abhishek"
+    ],
+    [
+     "Makhija",
+     "Ekta"
+    ],
+    [
+     "Radhakrishnan",
+     "A.V."
+    ],
+    [
+     "Jokhun",
+     "Doorgesh Sharma"
+    ],
+    [
+     "Shivashankar",
+     "G.V."
+    ]
+   ],
+   "year": 2018,
+   "title": "Cell geometric control of nuclear dynamics and its implications",
+   "venue": "Mechanobiology in Health and Disease",
+   "doi": "10.1016/b978-0-12-812952-4.00002-7",
+   "openalex": "W2886368301",
+   "field": "mechanotransduction/geometry",
+   "role": "group"
+  },
+  {
+   "key": "monticelli2018stimulation",
+   "first": "Monticelli",
+   "authors": [
+    [
+     "Monticelli",
+     "M."
+    ],
+    [
+     "Jokhun",
+     "D. S."
+    ],
+    [
+     "Petti",
+     "D."
+    ],
+    [
+     "Shivashankar",
+     "G. V."
+    ],
+    [
+     "Bertacco",
+     "R."
+    ]
+   ],
+   "year": 2018,
+   "title": "Localized mechanical stimulation of single cells with engineered spatio-temporal profile",
+   "venue": "Lab on a Chip",
+   "doi": "10.1039/c8lc00393a",
+   "pmid": "30129955",
+   "openalex": "W2885153189",
+   "field": "mechanotransduction/force",
+   "role": "group"
+  },
+  {
+   "key": "makhija2018strain",
+   "first": "Makhija",
+   "authors": [
+    [
+     "Makhija",
+     "Ekta"
+    ],
+    [
+     "Jagielska",
+     "Anna"
+    ],
+    [
+     "Zhu",
+     "Lena"
+    ],
+    [
+     "Bost",
+     "Alexander C."
+    ],
+    [
+     "Ong",
+     "William"
+    ],
+    [
+     "Chew",
+     "Sing Y."
+    ],
+    [
+     "Shivashankar",
+     "G. V."
+    ],
+    [
+     "Van Vliet",
+     "Krystyn J."
+    ]
+   ],
+   "year": 2018,
+   "month": 3,
+   "title": "Mechanical Strain Alters Cellular and Nuclear Dynamics at Early Stages of Oligodendrocyte Differentiation",
+   "venue": "Frontiers in Cellular Neuroscience",
+   "doi": "10.3389/fncel.2018.00059",
+   "pmid": "29559894",
+   "openalex": "W2792044101",
+   "field": "cell-state/differentiation",
+   "role": "group"
+  },
+  {
+   "key": "rupprecht2018fluctuations",
+   "first": "Rupprecht",
+   "authors": [
+    [
+     "Rupprecht",
+     "J.-F."
+    ],
+    [
+     "Singh Vishen",
+     "A."
+    ],
+    [
+     "Shivashankar",
+     "G. V."
+    ],
+    [
+     "Rao",
+     "M."
+    ],
+    [
+     "Prost",
+     "J."
+    ]
+   ],
+   "year": 2018,
+   "month": 3,
+   "title": "Maximal Fluctuations of Confined Actomyosin Gels: Dynamics of the Cell Nucleus",
+   "venue": "Physical Review Letters",
+   "doi": "10.1103/physrevlett.120.098001",
+   "pmid": "29547335",
+   "openalex": "W2782017376",
+   "field": "physics/active",
+   "role": "group"
+  },
+  {
+   "key": "vishen2018inclusion",
+   "first": "Singh Vishen",
+   "authors": [
+    [
+     "Singh Vishen",
+     "Amit"
+    ],
+    [
+     "Rupprecht",
+     "J.-F."
+    ],
+    [
+     "Shivashankar",
+     "G. V."
+    ],
+    [
+     "Prost",
+     "J."
+    ],
+    [
+     "Rao",
+     "Madan"
+    ]
+   ],
+   "year": 2018,
+   "month": 3,
+   "title": "Soft inclusion in a confined fluctuating active gel",
+   "venue": "Physical Review E",
+   "doi": "10.1103/physreve.97.032602",
+   "pmid": "29776019",
+   "openalex": "W2596921958",
+   "field": "physics/active",
+   "role": "group"
+  },
+  {
+   "key": "uhler2018mechanopathology",
+   "first": "Uhler",
+   "authors": [
+    [
+     "Uhler",
+     "Caroline"
+    ],
+    [
+     "Shivashankar",
+     "G.V."
+    ]
+   ],
+   "year": 2018,
+   "month": 4,
+   "title": "Nuclear Mechanopathology and Cancer Diagnosis",
+   "venue": "Trends in Cancer",
+   "doi": "10.1016/j.trecan.2018.02.009",
+   "pmid": "29606315",
+   "openalex": "W2791711748",
+   "field": "disease",
+   "role": "group"
+  },
+  {
+   "key": "roy2018confined",
+   "first": "Roy",
+   "authors": [
+    [
+     "Roy",
+     "Bibhas"
+    ],
+    [
+     "Venkatachalapathy",
+     "Saradha"
+    ],
+    [
+     "Ratna",
+     "Prasuna"
+    ],
+    [
+     "Wang",
+     "Yejun"
+    ],
+    [
+     "Jokhun",
+     "Doorgesh Sharma"
+    ],
+    [
+     "Nagarajan",
+     "Mallika"
+    ],
+    [
+     "Shivashankar",
+     "G. V."
+    ]
+   ],
+   "year": 2018,
+   "month": 5,
+   "title": "Laterally confined growth of cells induces nuclear reprogramming in the absence of exogenous biochemical factors",
+   "venue": "Proceedings of the National Academy of Sciences",
+   "doi": "10.1073/pnas.1714770115",
+   "pmid": "29735717",
+   "openalex": "W2800578401",
+   "field": "cell-state/reprogramming",
+   "role": "group"
+  },
+  {
+   "key": "jokhun2018telomeres",
+   "first": "Jokhun",
+   "authors": [
+    [
+     "Jokhun",
+     "Doorgesh Sharma"
+    ],
+    [
+     "Shang",
+     "Yuqing"
+    ],
+    [
+     "Shivashankar",
+     "G.V."
+    ]
+   ],
+   "year": 2018,
+   "month": 10,
+   "title": "Actin Dynamics Couples Extracellular Signals to the Mobility and Molecular Stability of Telomeres",
+   "venue": "Biophysical Journal",
+   "doi": "10.1016/j.bpj.2018.08.029",
+   "pmid": "30224051",
+   "openalex": "W2889246498",
+   "field": "mechanotransduction/cytoskeleton",
+   "role": "group"
+  },
+  {
+   "key": "damodaran2018condensation",
+   "first": "Damodaran",
+   "authors": [
+    [
+     "Damodaran",
+     "Karthik"
+    ],
+    [
+     "Venkatachalapathy",
+     "Saradha"
+    ],
+    [
+     "Alisafaei",
+     "Farid"
+    ],
+    [
+     "Radhakrishnan",
+     "A. V."
+    ],
+    [
+     "Sharma Jokhun",
+     "Doorgesh"
+    ],
+    [
+     "Shenoy",
+     "Vivek B."
+    ],
+    [
+     "Shivashankar",
+     "G. V."
+    ]
+   ],
+   "year": 2018,
+   "month": 12,
+   "title": "Compressive force induces reversible chromatin condensation and cell geometry–dependent transcriptional response",
+   "venue": "Molecular Biology of the Cell",
+   "doi": "10.1091/mbc.e18-04-0256",
+   "pmid": "30256731",
+   "openalex": "W2893938837",
+   "field": "mechanotransduction/force",
+   "role": "group"
+  },
+  {
+   "key": "shivashankar2019fatedecisions",
+   "first": "Shivashankar",
+   "authors": [
+    [
+     "Shivashankar",
+     "G.V."
+    ]
+   ],
+   "year": 2019,
+   "month": 2,
+   "title": "Mechanical regulation of genome architecture and cell-fate decisions",
+   "venue": "Current Opinion in Cell Biology",
+   "doi": "10.1016/j.ceb.2018.12.001",
+   "pmid": "30554028",
+   "openalex": "W2904523408",
+   "field": "genome",
+   "role": "group"
+  },
+  {
+   "key": "alisafaei2019shuttling",
+   "first": "Alisafaei",
+   "authors": [
+    [
+     "Alisafaei",
+     "Farid"
+    ],
+    [
+     "Jokhun",
+     "Doorgesh Sharma"
+    ],
+    [
+     "Shivashankar",
+     "G. V."
+    ],
+    [
+     "Shenoy",
+     "Vivek B."
+    ]
+   ],
+   "year": 2019,
+   "month": 7,
+   "title": "Regulation of nuclear architecture, mechanics, and nucleocytoplasmic shuttling of epigenetic factors by cell geometric constraints",
+   "venue": "Proceedings of the National Academy of Sciences",
+   "doi": "10.1073/pnas.1902035116",
+   "pmid": "31209017",
+   "openalex": "W2950733781",
+   "field": "mechanotransduction/geometry",
+   "role": "group"
+  },
+  {
+   "key": "damodaran2019morphometrics",
+   "first": "Damodaran",
+   "authors": [
+    [
+     "Damodaran",
+     "Karthik"
+    ],
+    [
+     "Crestani",
+     "Michele"
+    ],
+    [
+     "Jokhun",
+     "Doorgesh Sharma"
+    ],
+    [
+     "Shivashankar",
+     "G. V."
+    ]
+   ],
+   "year": 2019,
+   "month": 7,
+   "title": "Nuclear morphometrics and chromatin condensation patterns as disease biomarkers using a mobile microscope",
+   "venue": "PLOS ONE",
+   "doi": "10.1371/journal.pone.0218757",
+   "pmid": "31314779",
+   "openalex": "W2962137862",
+   "field": "disease",
+   "role": "group"
+  },
+  {
+   "key": "venkatachalapathy2020primed",
+   "first": "Venkatachalapathy",
+   "authors": [
+    [
+     "Venkatachalapathy",
+     "Saradha"
+    ],
+    [
+     "Jokhun",
+     "Doorgesh Sharma"
+    ],
+    [
+     "Shivashankar",
+     "G. V."
+    ]
+   ],
+   "year": 2020,
+   "month": 4,
+   "title": "Multivariate analysis reveals activation-primed fibroblast geometric states in engineered 3D tumor microenvironments",
+   "venue": "Molecular Biology of the Cell",
+   "doi": "10.1091/mbc.e19-08-0420",
+   "pmid": "32023167",
+   "openalex": "W3005380728",
+   "field": "disease/cancer",
+   "role": "group"
+  },
+  {
+   "key": "yang2020lineages",
+   "first": "Yang",
+   "authors": [
+    [
+     "Yang",
+     "Karren Dai"
+    ],
+    [
+     "Damodaran",
+     "Karthik"
+    ],
+    [
+     "Venkatachalapathy",
+     "Saradha"
+    ],
+    [
+     "Soylemezoglu",
+     "Ali C."
+    ],
+    [
+     "Shivashankar",
+     "G. V."
+    ],
+    [
+     "Uhler",
+     "Caroline"
+    ]
+   ],
+   "year": 2020,
+   "month": 4,
+   "title": "Predicting cell lineages using autoencoders and optimal transport",
+   "venue": "PLOS Computational Biology",
+   "doi": "10.1371/journal.pcbi.1007828",
+   "pmid": "32343706",
+   "openalex": "W3017662469",
+   "field": "learning",
+   "role": "group"
+  },
+  {
+   "key": "roy2020rejuvenation",
+   "first": "Roy",
+   "authors": [
+    [
+     "Roy",
+     "Bibhas"
+    ],
+    [
+     "Yuan",
+     "Luezhen"
+    ],
+    [
+     "Lee",
+     "Yaelim"
+    ],
+    [
+     "Bharti",
+     "Aradhana"
+    ],
+    [
+     "Mitra",
+     "Aninda"
+    ],
+    [
+     "Shivashankar",
+     "G. V."
+    ]
+   ],
+   "year": 2020,
+   "month": 5,
+   "title": "Fibroblast rejuvenation by mechanical reprogramming and redifferentiation",
+   "venue": "Proceedings of the National Academy of Sciences",
+   "doi": "10.1073/pnas.1911497117",
+   "pmid": "32350144",
+   "openalex": "W3022615893",
+   "field": "cell-state/ageing",
+   "role": "group"
+  },
+  {
+   "key": "uhler2020coronavirus",
+   "first": "Uhler",
+   "authors": [
+    [
+     "Uhler",
+     "Caroline"
+    ],
+    [
+     "Shivashankar",
+     "G. V."
+    ]
+   ],
+   "year": 2020,
+   "month": 5,
+   "title": "Mechano-genomic regulation of coronaviruses and its interplay with ageing",
+   "venue": "Nature Reviews Molecular Cell Biology",
+   "doi": "10.1038/s41580-020-0242-z",
+   "pmid": "32242128",
+   "openalex": "W3014361958",
+   "field": "disease",
+   "role": "group"
+  },
+  {
+   "key": "lee2020modules",
+   "first": "Lee",
+   "authors": [
+    [
+     "Lee",
+     "Yaelim"
+    ],
+    [
+     "Shivashankar",
+     "G. V."
+    ]
+   ],
+   "year": 2020,
+   "month": 11,
+   "title": "Analysis of transcriptional modules during human fibroblast ageing",
+   "venue": "Scientific Reports",
+   "doi": "10.1038/s41598-020-76117-y",
+   "pmid": "33154459",
+   "openalex": "W3094832146",
+   "field": "cell-state/ageing",
+   "role": "group"
+  },
+  {
+   "key": "yang2021translation",
+   "first": "Yang",
+   "authors": [
+    [
+     "Yang",
+     "Karren Dai"
+    ],
+    [
+     "Belyaeva",
+     "Anastasiya"
+    ],
+    [
+     "Venkatachalapathy",
+     "Saradha"
+    ],
+    [
+     "Damodaran",
+     "Karthik"
+    ],
+    [
+     "Katcoff",
+     "Abigail"
+    ],
+    [
+     "Radhakrishnan",
+     "Adityanarayanan"
+    ],
+    [
+     "Shivashankar",
+     "G. V."
+    ],
+    [
+     "Uhler",
+     "Caroline"
+    ]
+   ],
+   "year": 2021,
+   "month": 1,
+   "title": "Multi-domain translation between single-cell imaging and sequencing data using autoencoders",
+   "venue": "Nature Communications",
+   "doi": "10.1038/s41467-020-20249-2",
+   "pmid": "33397893",
+   "openalex": "W3120224790",
+   "field": "learning",
+   "role": "group"
+  },
+  {
+   "key": "uhler2021lung",
+   "first": "Uhler",
+   "authors": [
+    [
+     "Uhler",
+     "Caroline"
+    ],
+    [
+     "Shivashankar",
+     "G.V."
+    ]
+   ],
+   "year": 2021,
+   "month": 2,
+   "title": "Mechanogenomic coupling of lung tissue stiffness, EMT and coronavirus pathogenicity",
+   "venue": "Current Opinion in Solid State and Materials Science",
+   "doi": "10.1016/j.cossms.2020.100874",
+   "pmid": "33519291",
+   "openalex": "W3094811096",
+   "field": "disease",
+   "role": "group"
+  },
+  {
+   "key": "ghanbarzadehnodehi2021membrane",
+   "first": "Ghanbarzadeh Nodehi",
+   "authors": [
+    [
+     "Ghanbarzadeh Nodehi",
+     "Sedigheh"
+    ],
+    [
+     "Shivashankar",
+     "G. V."
+    ],
+    [
+     "Prost",
+     "Jacques"
+    ],
+    [
+     "Mohammad-Rafiee",
+     "Farshid"
+    ]
+   ],
+   "year": 2021,
+   "month": 3,
+   "title": "The characteristics of nuclear membrane fluctuations in stem cells",
+   "venue": "Journal of The Royal Society Interface",
+   "doi": "10.1098/rsif.2020.1010",
+   "pmid": "33715401",
+   "openalex": "W3134425539",
+   "field": "physics/active",
+   "role": "group"
+  },
+  {
+   "key": "venkatachalapathy2021biomarkers",
+   "first": "Venkatachalapathy",
+   "authors": [
+    [
+     "Venkatachalapathy",
+     "Saradha"
+    ],
+    [
+     "Jokhun",
+     "Doorgesh S."
+    ],
+    [
+     "Andhari",
+     "Madhavi"
+    ],
+    [
+     "Shivashankar",
+     "G. V."
+    ]
+   ],
+   "year": 2021,
+   "month": 11,
+   "title": "Single cell imaging-based chromatin biomarkers for tumor progression",
+   "venue": "Scientific Reports",
+   "doi": "10.1038/s41598-021-02441-6",
+   "pmid": "34845273",
+   "openalex": "W3215914090",
+   "field": "disease/cancer",
+   "role": "group"
+  },
+  {
+   "key": "venkatachalapathy2022checkpoint",
+   "first": "Venkatachalapathy",
+   "authors": [
+    [
+     "Venkatachalapathy",
+     "Saradha"
+    ],
+    [
+     "Sreekumar",
+     "Dyuthi"
+    ],
+    [
+     "Ratna",
+     "Prasuna"
+    ],
+    [
+     "Shivashankar",
+     "G. V."
+    ]
+   ],
+   "year": 2022,
+   "month": 9,
+   "title": "Actomyosin contractility as a mechanical checkpoint for cell state transitions",
+   "venue": "Scientific Reports",
+   "doi": "10.1038/s41598-022-20089-8",
+   "pmid": "36163393",
+   "openalex": "W4297092986",
+   "field": "cell-state/reprogramming",
+   "role": "group"
+  },
+  {
+   "key": "zeng2022nanopillar",
+   "first": "Zeng",
+   "authors": [
+    [
+     "Zeng",
+     "Yongpeng"
+    ],
+    [
+     "Zhuang",
+     "Yinyin"
+    ],
+    [
+     "Vinod",
+     "Benjamin"
+    ],
+    [
+     "Guo",
+     "Xiangfu"
+    ],
+    [
+     "Mitra",
+     "Aninda"
+    ],
+    [
+     "Chen",
+     "Peng"
+    ],
+    [
+     "Saggio",
+     "Isabella"
+    ],
+    [
+     "Shivashankar",
+     "G. V."
+    ],
+    [
+     "Gao",
+     "Weibo"
+    ],
+    [
+     "Zhao",
+     "Wenting"
+    ]
+   ],
+   "year": 2022,
+   "month": 9,
+   "title": "Guiding Irregular Nuclear Morphology on Nanopillar Arrays for Malignancy Differentiation in Tumor Cells",
+   "venue": "Nano Letters",
+   "doi": "10.1021/acs.nanolett.2c01849",
+   "pmid": "35969027",
+   "openalex": "W4291736477",
+   "field": "disease/cancer",
+   "role": "group"
+  },
+  {
+   "key": "yuan2022lef1",
+   "first": "Yuan",
+   "authors": [
+    [
+     "Yuan",
+     "Luezhen"
+    ],
+    [
+     "Roy",
+     "Bibhas"
+    ],
+    [
+     "Ratna",
+     "Prasuna"
+    ],
+    [
+     "Uhler",
+     "Caroline"
+    ],
+    [
+     "Shivashankar",
+     "G. V."
+    ]
+   ],
+   "year": 2022,
+   "month": 10,
+   "title": "Lateral confined growth of cells activates Lef1 dependent pathways to regulate cell-state transitions",
+   "venue": "Scientific Reports",
+   "doi": "10.1038/s41598-022-21596-4",
+   "pmid": "36243826",
+   "openalex": "W4306291665",
+   "field": "cell-state/reprogramming",
+   "role": "group"
+  },
+  {
+   "key": "zhang2022graph",
+   "first": "Zhang",
+   "authors": [
+    [
+     "Zhang",
+     "Xinyi"
+    ],
+    [
+     "Wang",
+     "Xiao"
+    ],
+    [
+     "Shivashankar",
+     "G. V."
+    ],
+    [
+     "Uhler",
+     "Caroline"
+    ]
+   ],
+   "year": 2022,
+   "month": 12,
+   "title": "Graph-based autoencoder integrates spatial transcriptomics with chromatin images and identifies joint biomarkers for Alzheimer’s disease",
+   "venue": "Nature Communications",
+   "doi": "10.1038/s41467-022-35233-1",
+   "pmid": "36463283",
+   "openalex": "W4310937776",
+   "field": "learning",
+   "role": "group"
+  },
+  {
+   "key": "jiang2023mechanoresilient",
+   "first": "Jiang",
+   "authors": [
+    [
+     "Jiang",
+     "Kuan"
+    ],
+    [
+     "Lim",
+     "Su Bin"
+    ],
+    [
+     "Xiao",
+     "Jingwei"
+    ],
+    [
+     "Jokhun",
+     "Doorgesh Sharma"
+    ],
+    [
+     "Shang",
+     "Menglin"
+    ],
+    [
+     "Song",
+     "Xiao"
+    ],
+    [
+     "Zhang",
+     "Pan"
+    ],
+    [
+     "Liang",
+     "Lanfeng"
+    ],
+    [
+     "Low",
+     "Boon Chuan"
+    ],
+    [
+     "Shivashankar",
+     "G.V."
+    ],
+    [
+     "Lim",
+     "Chwee Teck"
+    ]
+   ],
+   "year": 2023,
+   "month": 8,
+   "title": "Deleterious Mechanical Deformation Selects Mechanoresilient Cancer Cells with Enhanced Proliferation and Chemoresistance",
+   "venue": "Advanced Science",
+   "doi": "10.1002/advs.202201663",
+   "pmid": "37218524",
+   "openalex": "W4377564719",
+   "field": "disease/cancer",
+   "role": "group"
+  },
+  {
+   "key": "pekec2023biomarkers",
+   "first": "Pekeč",
+   "authors": [
+    [
+     "Pekeč",
+     "Tina"
+    ],
+    [
+     "Venkatachalapathy",
+     "Saradha"
+    ],
+    [
+     "Shim",
+     "Anne R."
+    ],
+    [
+     "Paysan",
+     "Daniel"
+    ],
+    [
+     "Grzmil",
+     "Michal"
+    ],
+    [
+     "Schibli",
+     "Roger"
+    ],
+    [
+     "Béhé",
+     "Martin"
+    ],
+    [
+     "Shivashankar",
+     "G. V."
+    ]
+   ],
+   "year": 2023,
+   "month": 11,
+   "title": "Detecting radio- and chemoresistant cells in 3D cancer co-cultures using chromatin biomarkers",
+   "venue": "Scientific Reports",
+   "doi": "10.1038/s41598-023-47287-2",
+   "pmid": "38001169",
+   "openalex": "W4388972604",
+   "field": "disease/cancer",
+   "role": "group"
+  },
+  {
+   "key": "challa2023liquidbiopsy",
+   "first": "Challa",
+   "authors": [
+    [
+     "Challa",
+     "Kiran"
+    ],
+    [
+     "Paysan",
+     "Daniel"
+    ],
+    [
+     "Leiser",
+     "Dominic"
+    ],
+    [
+     "Sauder",
+     "Nadia"
+    ],
+    [
+     "Weber",
+     "Damien C."
+    ],
+    [
+     "Shivashankar",
+     "G. V."
+    ]
+   ],
+   "year": 2023,
+   "month": 12,
+   "title": "Imaging and AI based chromatin biomarkers for diagnosis and therapy evaluation from liquid biopsies",
+   "venue": "npj Precision Oncology",
+   "doi": "10.1038/s41698-023-00484-8",
+   "pmid": "38092866",
+   "openalex": "W4389702685",
+   "field": "disease/blood",
+   "role": "group"
+  },
+  {
+   "key": "shivashankar2023mechanical",
+   "first": "Shivashankar",
+   "authors": [
+    [
+     "Shivashankar",
+     "G.V."
+    ]
+   ],
+   "year": 2023,
+   "month": 12,
+   "title": "Mechanical forces and the 3D genome",
+   "venue": "Current Opinion in Structural Biology",
+   "doi": "10.1016/j.sbi.2023.102728",
+   "pmid": "37948897",
+   "openalex": "W4388509741",
+   "field": "genome",
+   "role": "group"
+  },
+  {
+   "key": "roy2024implanting",
+   "first": "Roy",
+   "authors": [
+    [
+     "Roy",
+     "Bibhas"
+    ],
+    [
+     "Pekec",
+     "Tina"
+    ],
+    [
+     "Yuan",
+     "Luezhen"
+    ],
+    [
+     "Shivashankar",
+     "G. V."
+    ]
+   ],
+   "year": 2024,
+   "month": 2,
+   "title": "Implanting mechanically reprogrammed fibroblasts for aged tissue regeneration and wound healing",
+   "venue": "Aging Cell",
+   "doi": "10.1111/acel.14032",
+   "pmid": "38010905",
+   "openalex": "W4389070713",
+   "field": "cell-state/ageing",
+   "role": "group"
+  },
+  {
+   "key": "braunger2024aging",
+   "first": "Braunger",
+   "authors": [
+    [
+     "Braunger",
+     "Jana M."
+    ],
+    [
+     "Cammarata",
+     "Louis V."
+    ],
+    [
+     "Sornapudi",
+     "Trinadha Rao"
+    ],
+    [
+     "Uhler",
+     "Caroline"
+    ],
+    [
+     "Shivashankar",
+     "G. V."
+    ]
+   ],
+   "year": 2024,
+   "month": 3,
+   "title": "Transcriptional changes are tightly coupled to chromatin reorganization during cellular aging",
+   "venue": "Aging Cell",
+   "doi": "10.1111/acel.14056",
+   "pmid": "38062919",
+   "openalex": "W4389483151",
+   "field": "cell-state/ageing",
+   "role": "group"
+  },
+  {
+   "key": "zhang2024representation",
+   "first": "Zhang",
+   "authors": [
+    [
+     "Zhang",
+     "Xinyi"
+    ],
+    [
+     "Venkatachalapathy",
+     "Saradha"
+    ],
+    [
+     "Paysan",
+     "Daniel"
+    ],
+    [
+     "Schaerer",
+     "Paulina"
+    ],
+    [
+     "Tripodo",
+     "Claudio"
+    ],
+    [
+     "Uhler",
+     "Caroline"
+    ],
+    [
+     "Shivashankar",
+     "G. V."
+    ]
+   ],
+   "year": 2024,
+   "month": 7,
+   "title": "Unsupervised representation learning of chromatin images identifies changes in cell state and tissue organization in DCIS",
+   "venue": "Nature Communications",
+   "doi": "10.1038/s41467-024-50285-1",
+   "pmid": "39030176",
+   "openalex": "W4400859411",
+   "field": "learning",
+   "role": "group"
+  },
+  {
+   "key": "gupta2024xray",
+   "first": "Gupta",
+   "authors": [
+    [
+     "Gupta",
+     "Rajshikhar"
+    ],
+    [
+     "Goswami",
+     "Yagyik"
+    ],
+    [
+     "Yuan",
+     "Luezhen"
+    ],
+    [
+     "Roy",
+     "Bibhas"
+    ],
+    [
+     "Pereiro",
+     "Eva"
+    ],
+    [
+     "Shivashankar",
+     "GV"
+    ]
+   ],
+   "year": 2024,
+   "month": 11,
+   "title": "Correlative light and soft X-ray tomography of in situ mesoscale heterochromatin structure in intact cells",
+   "venue": "Scientific Reports",
+   "doi": "10.1038/s41598-024-77361-2",
+   "pmid": "39532928",
+   "openalex": "W4404262344",
+   "field": "nucleus/structure",
+   "role": "group"
+  },
+  {
+   "key": "sornapudi2025rejuvenation",
+   "first": "Sornapudi",
+   "authors": [
+    [
+     "Sornapudi",
+     "Trinadha Rao"
+    ],
+    [
+     "Yuan",
+     "Luezhen"
+    ],
+    [
+     "Braunger",
+     "Jana M."
+    ],
+    [
+     "Uhler",
+     "Caroline"
+    ],
+    [
+     "Shivashankar",
+     "G.V."
+    ]
+   ],
+   "year": 2025,
+   "month": 1,
+   "title": "Remodeling of cytoskeleton, chromatin, and gene expression during mechanical rejuvenation of aged human dermal fibroblasts",
+   "venue": "Molecular Biology of the Cell",
+   "doi": "10.1091/mbc.e24-09-0430",
+   "pmid": "39630645",
+   "openalex": "W4405024008",
+   "field": "cell-state/ageing",
+   "role": "group"
+  },
+  {
+   "key": "gupta2025p65",
+   "first": "Gupta",
+   "authors": [
+    [
+     "Gupta",
+     "Rajshikhar"
+    ],
+    [
+     "Schärer",
+     "Paulina"
+    ],
+    [
+     "Liao",
+     "Yawen"
+    ],
+    [
+     "Roy",
+     "Bibhas"
+    ],
+    [
+     "Benoit",
+     "Roger M."
+    ],
+    [
+     "Shivashankar",
+     "G. V."
+    ]
+   ],
+   "year": 2025,
+   "month": 4,
+   "title": "Regulation of p65 nuclear localization and chromatin states by compressive force",
+   "venue": "Molecular Biology of the Cell",
+   "doi": "10.1091/mbc.e23-11-0431",
+   "pmid": "39908115",
+   "openalex": "W4407172232",
+   "field": "mechanotransduction/force",
+   "role": "group"
+  },
+  {
+   "key": "mitra2025decompaction",
+   "first": "Mitra",
+   "authors": [
+    [
+     "Mitra",
+     "Aninda"
+    ],
+    [
+     "Cutiongco",
+     "Marie F. A."
+    ],
+    [
+     "Burla",
+     "Romina"
+    ],
+    [
+     "Zeng",
+     "Yongpeng"
+    ],
+    [
+     "Na",
+     "Qin"
+    ],
+    [
+     "Kong",
+     "Mengya"
+    ],
+    [
+     "Vinod",
+     "Benjamin"
+    ],
+    [
+     "Nai",
+     "Mui Hoon"
+    ],
+    [
+     "Hübner",
+     "Barbara"
+    ],
+    [
+     "Ludwig",
+     "Alexander"
+    ],
+    [
+     "Lim",
+     "Chwee Teck"
+    ],
+    [
+     "Shivashankar",
+     "G. V."
+    ],
+    [
+     "Saggio",
+     "Isabella"
+    ],
+    [
+     "Zhao",
+     "Wenting"
+    ]
+   ],
+   "year": 2025,
+   "month": 5,
+   "title": "Acute chromatin decompaction stiffens the nucleus as revealed by nanopillar-induced nuclear deformation in cells",
+   "venue": "Proceedings of the National Academy of Sciences",
+   "doi": "10.1073/pnas.2416659122",
+   "pmid": "40343993",
+   "openalex": "W4410229877",
+   "field": "nucleus/structure",
+   "role": "group"
+  },
+  {
+   "key": "liu2025compressive",
+   "first": "Liu",
+   "authors": [
+    [
+     "Liu",
+     "Hui"
+    ],
+    [
+     "Yuan",
+     "Luezhen"
+    ],
+    [
+     "Baldi",
+     "Lucrezia"
+    ],
+    [
+     "Sornapudi",
+     "Trinadha Rao"
+    ],
+    [
+     "Shivashankar",
+     "G. V."
+    ]
+   ],
+   "year": 2025,
+   "month": 6,
+   "title": "Compressive Forces Induce Epigenetic Activation of Aged Human Dermal Fibroblasts Through ERK Signaling Pathway",
+   "venue": "Aging Cell",
+   "doi": "10.1111/acel.70035",
+   "pmid": "40080399",
+   "openalex": "W4408403748",
+   "field": "cell-state/ageing",
+   "role": "group"
+  },
+  {
+   "key": "paysan2025image2reg",
+   "first": "Paysan",
+   "authors": [
+    [
+     "Paysan",
+     "Daniel"
+    ],
+    [
+     "Radhakrishnan",
+     "Adityanarayanan"
+    ],
+    [
+     "Zhang",
+     "Xinyi"
+    ],
+    [
+     "Shivashankar",
+     "G.V."
+    ],
+    [
+     "Uhler",
+     "Caroline"
+    ]
+   ],
+   "year": 2025,
+   "month": 6,
+   "title": "Image2Reg: Linking chromatin images to gene regulation using genetic and chemical perturbation screens",
+   "venue": "Cell Systems",
+   "doi": "10.1016/j.cels.2025.101293",
+   "pmid": "40359941",
+   "openalex": "W4410301875",
+   "field": "learning",
+   "role": "group"
+  },
+  {
+   "key": "liu2025regulators",
+   "first": "Liu",
+   "authors": [
+    [
+     "Liu",
+     "Hui"
+    ],
+    [
+     "Yuan",
+     "Luezhen"
+    ],
+    [
+     "Shivashankar",
+     "G. V."
+    ]
+   ],
+   "year": 2025,
+   "month": 11,
+   "title": "Identifying regulators of aged fibroblast activation in 3D tissue models",
+   "venue": "Scientific Reports",
+   "doi": "10.1038/s41598-025-25997-z",
+   "pmid": "41298573",
+   "openalex": "W4416719218",
+   "field": "cell-state/ageing",
+   "role": "group"
+  },
+  {
+   "key": "afarani2026pbmc",
+   "first": "Afarani",
+   "authors": [
+    [
+     "Afarani",
+     "Maryam Moazeni"
+    ],
+    [
+     "Gupta",
+     "Rajshikhar"
+    ],
+    [
+     "Uhler",
+     "Caroline"
+    ],
+    [
+     "Fetian",
+     "Issa"
+    ],
+    [
+     "Shivashankar",
+     "GV"
+    ]
+   ],
+   "year": 2026,
+   "month": 3,
+   "title": "Detecting chromatin state alterations in PBMCs associated with Type 2 Diabetes Mellitus",
+   "venue": "Communications Medicine",
+   "doi": "10.1038/s43856-026-01513-w",
+   "pmid": "41844789",
+   "openalex": "W7138074356",
+   "field": "disease/blood",
+   "role": "group"
+  },
+  {
+   "key": "liao2026chromatin",
+   "first": "Liao",
+   "authors": [
+    [
+     "Liao",
+     "Yawen"
+    ],
+    [
+     "Yuan",
+     "Luezhen"
+    ],
+    [
+     "Sornapudi",
+     "Trinadha Rao"
+    ],
+    [
+     "Land",
+     "Max"
+    ],
+    [
+     "Gupta",
+     "Rajshikhar"
+    ],
+    [
+     "Shivashankar",
+     "G. V."
+    ]
+   ],
+   "year": 2026,
+   "month": 3,
+   "title": "Chromatin accessibility regulates age-dependent nuclear mechanotransduction",
+   "venue": "Proceedings of the National Academy of Sciences",
+   "doi": "10.1073/pnas.2522217123",
+   "pmid": "41886372",
+   "openalex": "W7140393546",
+   "field": "cell-state/ageing",
+   "role": "group"
+  },
+  {
+   "key": "karavelioglu2026secretomes",
+   "first": "Karavelioglu",
+   "authors": [
+    [
+     "Karavelioglu",
+     "Zeynep"
+    ],
+    [
+     "Piroska",
+     "Leonard"
+    ],
+    [
+     "Padeste",
+     "Celestino"
+    ],
+    [
+     "Shivashankar",
+     "G. V."
+    ]
+   ],
+   "year": 2026,
+   "month": 6,
+   "title": "Chromatin biomarkers reveal the fingerprints of cancer-associated secretomes isolated by a micropillar-guided platform",
+   "venue": "Scientific Reports",
+   "doi": "10.1038/s41598-026-58794-3",
+   "pmid": "42374060",
+   "openalex": "W7166548542",
+   "field": "disease/cancer",
+   "role": "group"
+  },
+  {
+   "key": "cammarata2026adhesome",
+   "first": "Cammarata",
+   "authors": [
+    [
+     "Cammarata",
+     "Louis Vincent"
+    ],
+    [
+     "Sengupta",
+     "Duhita"
+    ],
+    [
+     "Gupta",
+     "Rajshikhar"
+    ],
+    [
+     "Uhler",
+     "Caroline"
+    ],
+    [
+     "Shivashankar",
+     "G. V."
+    ]
+   ],
+   "year": 2026,
+   "month": 10,
+   "title": "Coupling between adhesome assembly and 3D chromatin organization",
+   "venue": "PLOS One",
+   "doi": "10.1371/journal.pone.0361202",
+   "pmid": "42956062",
+   "openalex": "W4389488365",
+   "field": "mechanotransduction/cytoskeleton",
+   "role": "group"
+  },
+  {
+   "key": "schluter2026trajectories",
+   "first": "Schlüter",
+   "authors": [
+    [
+     "Schlüter",
+     "Hannah M."
+    ],
+    [
+     "Sornapudi",
+     "Trinadha Rao"
+    ],
+    [
+     "Leiser",
+     "Dominic"
+    ],
+    [
+     "Koller",
+     "Sandra"
+    ],
+    [
+     "Karavelioglu",
+     "Zeynep"
+    ],
+    [
+     "Uhler",
+     "Caroline"
+    ],
+    [
+     "Shivashankar",
+     "G. V."
+    ]
+   ],
+   "year": 2026,
+   "month": 10,
+   "title": "Deep learning-based analysis reveals patient-level cancer therapy trajectories using single-cell PBMC chromatin images",
+   "venue": "Scientific Reports",
+   "doi": "10.1038/s41598-026-74792-x",
+   "openalex": "W7221677342",
+   "field": "disease/blood",
+   "role": "group"
+  }
+ ],
+ "cites": [
+  [
+   "afarani2026pbmc",
+   "challa2023liquidbiopsy"
+  ],
+  [
+   "afarani2026pbmc",
+   "venkatachalapathy2020primed"
+  ],
+  [
+   "afarani2026pbmc",
+   "yang2021translation"
+  ],
+  [
+   "afarani2026pbmc",
+   "zhang2022graph"
+  ],
+  [
+   "afarani2026pbmc",
+   "zhang2024representation"
+  ],
+  [
+   "alisafaei2019shuttling",
+   "damodaran2018condensation"
+  ],
+  [
+   "alisafaei2019shuttling",
+   "jain2013modular"
+  ],
+  [
+   "alisafaei2019shuttling",
+   "makhija2016telomere"
+  ],
+  [
+   "alisafaei2019shuttling",
+   "mazumder2008decondensation"
+  ],
+  [
+   "alisafaei2019shuttling",
+   "mitra2017tnfa"
+  ],
+  [
+   "alisafaei2019shuttling",
+   "ramdas2015cytoskeletal"
+  ],
+  [
+   "belyaeva2017hotspots",
+   "maharana2016intermingling"
+  ],
+  [
+   "belyaeva2017hotspots",
+   "uhler2017intermingling"
+  ],
+  [
+   "braunger2024aging",
+   "belyaeva2017hotspots"
+  ],
+  [
+   "braunger2024aging",
+   "lee2020modules"
+  ],
+  [
+   "braunger2024aging",
+   "mitra2017tnfa"
+  ],
+  [
+   "braunger2024aging",
+   "uhler2017intermingling"
+  ],
+  [
+   "braunger2024aging",
+   "uhler2020coronavirus"
+  ],
+  [
+   "braunger2024aging",
+   "yuan2022lef1"
+  ],
+  [
+   "cammarata2026adhesome",
+   "belyaeva2017hotspots"
+  ],
+  [
+   "cammarata2026adhesome",
+   "mitra2017tnfa"
+  ],
+  [
+   "cammarata2026adhesome",
+   "roy2018confined"
+  ],
+  [
+   "cammarata2026adhesome",
+   "uhler2017mechanotransduction"
+  ],
+  [
+   "cammarata2026adhesome",
+   "wang2017orientation"
+  ],
+  [
+   "challa2023liquidbiopsy",
+   "damodaran2019morphometrics"
+  ],
+  [
+   "challa2023liquidbiopsy",
+   "fabrikant2013tcell"
+  ],
+  [
+   "challa2023liquidbiopsy",
+   "gupta2012deformation"
+  ],
+  [
+   "challa2023liquidbiopsy",
+   "radhakrishnan2017machinelearning"
+  ],
+  [
+   "challa2023liquidbiopsy",
+   "uhler2018mechanopathology"
+  ],
+  [
+   "challa2023liquidbiopsy",
+   "venkatachalapathy2020primed"
+  ],
+  [
+   "challa2023liquidbiopsy",
+   "venkatachalapathy2021biomarkers"
+  ],
+  [
+   "challa2023liquidbiopsy",
+   "yang2021translation"
+  ],
+  [
+   "damodaran2018condensation",
+   "jain2013modular"
+  ],
+  [
+   "damodaran2018condensation",
+   "kumar2014atr"
+  ],
+  [
+   "damodaran2018condensation",
+   "li2014coupling"
+  ],
+  [
+   "damodaran2018condensation",
+   "makhija2016telomere"
+  ],
+  [
+   "damodaran2018condensation",
+   "mazumder2008decondensation"
+  ],
+  [
+   "damodaran2018condensation",
+   "mazumder2010prestressed"
+  ],
+  [
+   "damodaran2018condensation",
+   "mitra2017tnfa"
+  ],
+  [
+   "damodaran2018condensation",
+   "ramdas2015cytoskeletal"
+  ],
+  [
+   "damodaran2018condensation",
+   "wang2017orientation"
+  ],
+  [
+   "damodaran2019morphometrics",
+   "damodaran2018condensation"
+  ],
+  [
+   "damodaran2019morphometrics",
+   "radhakrishnan2017machinelearning"
+  ],
+  [
+   "damodaran2019morphometrics",
+   "uhler2018mechanopathology"
+  ],
+  [
+   "fabrikant2013tcell",
+   "gupta2012deformation"
+  ],
+  [
+   "fabrikant2013tcell",
+   "kumar2012morphogenetic"
+  ],
+  [
+   "fabrikant2013tcell",
+   "mazumder2010prestressed"
+  ],
+  [
+   "fabrikant2013tcell",
+   "shivashankar2011mechanosignaling"
+  ],
+  [
+   "ghanbarzadehnodehi2021membrane",
+   "uhler2018mechanopathology"
+  ],
+  [
+   "gupta2012deformation",
+   "mazumder2010prestressed"
+  ],
+  [
+   "gupta2012deformation",
+   "shivashankar2011mechanosignaling"
+  ],
+  [
+   "gupta2024xray",
+   "damodaran2018condensation"
+  ],
+  [
+   "gupta2024xray",
+   "jain2013modular"
+  ],
+  [
+   "gupta2024xray",
+   "venkatachalapathy2022checkpoint"
+  ],
+  [
+   "gupta2025p65",
+   "damodaran2018condensation"
+  ],
+  [
+   "gupta2025p65",
+   "damodaran2019morphometrics"
+  ],
+  [
+   "gupta2025p65",
+   "iyer2012mkl"
+  ],
+  [
+   "gupta2025p65",
+   "mitra2017tnfa"
+  ],
+  [
+   "gupta2025p65",
+   "venkatachalapathy2020primed"
+  ],
+  [
+   "gupta2025p65",
+   "venkatachalapathy2021biomarkers"
+  ],
+  [
+   "gupta2025p65",
+   "yang2021translation"
+  ],
+  [
+   "hameed2012particles",
+   "hameed2009stability"
+  ],
+  [
+   "hameed2012particles",
+   "mazumder2008decondensation"
+  ],
+  [
+   "iyer2012mkl",
+   "roopa2006fluidity"
+  ],
+  [
+   "iyer2012mkl",
+   "shivashankar2011mechanosignaling"
+  ],
+  [
+   "jagielska2017oligodendrocyte",
+   "makhija2016telomere"
+  ],
+  [
+   "jagielska2017oligodendrocyte",
+   "shivashankar2011mechanosignaling"
+  ],
+  [
+   "jain2013modular",
+   "mazumder2010prestressed"
+  ],
+  [
+   "jain2013modular",
+   "shivashankar2011mechanosignaling"
+  ],
+  [
+   "jiang2023mechanoresilient",
+   "damodaran2019morphometrics"
+  ],
+  [
+   "jiang2023mechanoresilient",
+   "li2014coupling"
+  ],
+  [
+   "jokhun2018telomeres",
+   "jain2013modular"
+  ],
+  [
+   "jokhun2018telomeres",
+   "li2014coupling"
+  ],
+  [
+   "jokhun2018telomeres",
+   "makhija2016telomere"
+  ],
+  [
+   "jokhun2018telomeres",
+   "mitra2017tnfa"
+  ],
+  [
+   "jokhun2018telomeres",
+   "radhakrishnan2017positioning"
+  ],
+  [
+   "jokhun2018telomeres",
+   "ramdas2015cytoskeletal"
+  ],
+  [
+   "jokhun2018telomeres",
+   "shivashankar2011mechanosignaling"
+  ],
+  [
+   "jokhun2018telomeres",
+   "toh2015lamin"
+  ],
+  [
+   "jokhun2018telomeres",
+   "wang2017orientation"
+  ],
+  [
+   "karavelioglu2026secretomes",
+   "afarani2026pbmc"
+  ],
+  [
+   "karavelioglu2026secretomes",
+   "challa2023liquidbiopsy"
+  ],
+  [
+   "karavelioglu2026secretomes",
+   "uhler2017mechanotransduction"
+  ],
+  [
+   "karavelioglu2026secretomes",
+   "venkatachalapathy2021biomarkers"
+  ],
+  [
+   "kumar2014atr",
+   "mazumder2008decondensation"
+  ],
+  [
+   "kumar2014atr",
+   "shivashankar2011mechanosignaling"
+  ],
+  [
+   "kumar2014rotation",
+   "li2014coupling"
+  ],
+  [
+   "kumar2014rotation",
+   "mazumder2007perturbation"
+  ],
+  [
+   "kumar2014rotation",
+   "mazumder2010prestressed"
+  ],
+  [
+   "kumar2016nesprin",
+   "iyer2012mkl"
+  ],
+  [
+   "kumar2016nesprin",
+   "jain2013modular"
+  ],
+  [
+   "kumar2016nesprin",
+   "kumar2012morphogenetic"
+  ],
+  [
+   "kumar2016nesprin",
+   "kumar2014atr"
+  ],
+  [
+   "kumar2016nesprin",
+   "kumar2014rotation"
+  ],
+  [
+   "kumar2016nesprin",
+   "li2014coupling"
+  ],
+  [
+   "kumar2016nesprin",
+   "mazumder2010prestressed"
+  ],
+  [
+   "kumar2016nesprin",
+   "shivashankar2011mechanosignaling"
+  ],
+  [
+   "kumar2018nuclear",
+   "jain2013modular"
+  ],
+  [
+   "kumar2018nuclear",
+   "kumar2012morphogenetic"
+  ],
+  [
+   "kumar2018nuclear",
+   "kumar2014rotation"
+  ],
+  [
+   "kumar2018nuclear",
+   "kumar2016nesprin"
+  ],
+  [
+   "kumar2018nuclear",
+   "li2014coupling"
+  ],
+  [
+   "kumar2018nuclear",
+   "makhija2016telomere"
+  ],
+  [
+   "kumar2018nuclear",
+   "mazumder2007perturbation"
+  ],
+  [
+   "kumar2018nuclear",
+   "mazumder2008decondensation"
+  ],
+  [
+   "kumar2018nuclear",
+   "mazumder2010organization"
+  ],
+  [
+   "kumar2018nuclear",
+   "mazumder2010prestressed"
+  ],
+  [
+   "kumar2018nuclear",
+   "radhakrishnan2017machinelearning"
+  ],
+  [
+   "kumar2018nuclear",
+   "radhakrishnan2017positioning"
+  ],
+  [
+   "kumar2018nuclear",
+   "ramdas2015cytoskeletal"
+  ],
+  [
+   "kumar2018nuclear",
+   "shivashankar2011mechanosignaling"
+  ],
+  [
+   "kumar2018nuclear",
+   "toh2015lamin"
+  ],
+  [
+   "lee2020modules",
+   "roy2020rejuvenation"
+  ],
+  [
+   "li2014coupling",
+   "mazumder2007perturbation"
+  ],
+  [
+   "li2014coupling",
+   "mazumder2008decondensation"
+  ],
+  [
+   "li2014coupling",
+   "mazumder2010prestressed"
+  ],
+  [
+   "li2014coupling",
+   "shivashankar2011mechanosignaling"
+  ],
+  [
+   "li2015micropillar",
+   "iyer2012mkl"
+  ],
+  [
+   "li2015micropillar",
+   "jain2013modular"
+  ],
+  [
+   "li2015micropillar",
+   "li2014coupling"
+  ],
+  [
+   "li2015micropillar",
+   "shivashankar2011mechanosignaling"
+  ],
+  [
+   "liao2026chromatin",
+   "braunger2024aging"
+  ],
+  [
+   "liao2026chromatin",
+   "gupta2025p65"
+  ],
+  [
+   "liao2026chromatin",
+   "jain2013modular"
+  ],
+  [
+   "liao2026chromatin",
+   "mitra2017tnfa"
+  ],
+  [
+   "liao2026chromatin",
+   "pekec2023biomarkers"
+  ],
+  [
+   "liao2026chromatin",
+   "roy2020rejuvenation"
+  ],
+  [
+   "liao2026chromatin",
+   "venkatachalapathy2020primed"
+  ],
+  [
+   "liu2025compressive",
+   "damodaran2018condensation"
+  ],
+  [
+   "liu2025compressive",
+   "roy2018confined"
+  ],
+  [
+   "liu2025compressive",
+   "roy2024implanting"
+  ],
+  [
+   "liu2025compressive",
+   "shivashankar2023mechanical"
+  ],
+  [
+   "liu2025compressive",
+   "uhler2017mechanotransduction"
+  ],
+  [
+   "liu2025compressive",
+   "venkatachalapathy2021biomarkers"
+  ],
+  [
+   "liu2025regulators",
+   "jain2013modular"
+  ],
+  [
+   "liu2025regulators",
+   "liu2025compressive"
+  ],
+  [
+   "liu2025regulators",
+   "roy2018confined"
+  ],
+  [
+   "liu2025regulators",
+   "shivashankar2023mechanical"
+  ],
+  [
+   "liu2025regulators",
+   "venkatachalapathy2020primed"
+  ],
+  [
+   "liu2025regulators",
+   "venkatachalapathy2021biomarkers"
+  ],
+  [
+   "liu2025regulators",
+   "yuan2022lef1"
+  ],
+  [
+   "low2014yaptaz",
+   "jain2013modular"
+  ],
+  [
+   "low2014yaptaz",
+   "shivashankar2011mechanosignaling"
+  ],
+  [
+   "maharana2016intermingling",
+   "talwar2014heterogeneity"
+  ],
+  [
+   "makhija2016telomere",
+   "hameed2012particles"
+  ],
+  [
+   "makhija2016telomere",
+   "iyer2012mkl"
+  ],
+  [
+   "makhija2016telomere",
+   "jain2013modular"
+  ],
+  [
+   "makhija2016telomere",
+   "kumar2012morphogenetic"
+  ],
+  [
+   "makhija2016telomere",
+   "li2014coupling"
+  ],
+  [
+   "makhija2016telomere",
+   "mazumder2007perturbation"
+  ],
+  [
+   "makhija2016telomere",
+   "mazumder2010prestressed"
+  ],
+  [
+   "makhija2016telomere",
+   "ramdas2015cytoskeletal"
+  ],
+  [
+   "makhija2016telomere",
+   "shivashankar2011mechanosignaling"
+  ],
+  [
+   "makhija2016telomere",
+   "talwar2014heterogeneity"
+  ],
+  [
+   "makhija2018strain",
+   "jagielska2017oligodendrocyte"
+  ],
+  [
+   "makhija2018strain",
+   "makhija2016telomere"
+  ],
+  [
+   "makhija2018strain",
+   "shivashankar2011mechanosignaling"
+  ],
+  [
+   "mazumder2008decondensation",
+   "mazumder2007perturbation"
+  ],
+  [
+   "mazumder2008decondensation",
+   "roopa2003nanomechanics"
+  ],
+  [
+   "mazumder2008decondensation",
+   "roopa2006fluidity"
+  ],
+  [
+   "mazumder2008decondensation",
+   "soni2007unfolding"
+  ],
+  [
+   "mazumder2010organization",
+   "mazumder2007perturbation"
+  ],
+  [
+   "mazumder2010organization",
+   "mazumder2008decondensation"
+  ],
+  [
+   "mazumder2010organization",
+   "roopa2006fluidity"
+  ],
+  [
+   "mazumder2010prestressed",
+   "mazumder2007perturbation"
+  ],
+  [
+   "mazumder2010prestressed",
+   "mazumder2008decondensation"
+  ],
+  [
+   "mitra2017tnfa",
+   "iyer2012mkl"
+  ],
+  [
+   "mitra2017tnfa",
+   "jain2013modular"
+  ],
+  [
+   "mitra2017tnfa",
+   "li2014coupling"
+  ],
+  [
+   "mitra2017tnfa",
+   "maharana2016intermingling"
+  ],
+  [
+   "mitra2017tnfa",
+   "makhija2016telomere"
+  ],
+  [
+   "mitra2017tnfa",
+   "toh2015lamin"
+  ],
+  [
+   "mitra2025decompaction",
+   "mazumder2008decondensation"
+  ],
+  [
+   "mitra2025decompaction",
+   "zeng2022nanopillar"
+  ],
+  [
+   "monticelli2018stimulation",
+   "iyer2012mkl"
+  ],
+  [
+   "monticelli2018stimulation",
+   "jain2013modular"
+  ],
+  [
+   "monticelli2018stimulation",
+   "li2014coupling"
+  ],
+  [
+   "monticelli2018stimulation",
+   "makhija2016telomere"
+  ],
+  [
+   "monticelli2018stimulation",
+   "shivashankar2011mechanosignaling"
+  ],
+  [
+   "nakazawa2016fhl2",
+   "shivashankar2011mechanosignaling"
+  ],
+  [
+   "nakazawa2016fhl2",
+   "wang2014superresolution"
+  ],
+  [
+   "paysan2025image2reg",
+   "belyaeva2017hotspots"
+  ],
+  [
+   "paysan2025image2reg",
+   "radhakrishnan2017machinelearning"
+  ],
+  [
+   "paysan2025image2reg",
+   "ramdas2015cytoskeletal"
+  ],
+  [
+   "paysan2025image2reg",
+   "uhler2017intermingling"
+  ],
+  [
+   "paysan2025image2reg",
+   "uhler2017mechanotransduction"
+  ],
+  [
+   "paysan2025image2reg",
+   "uhler2018mechanopathology"
+  ],
+  [
+   "paysan2025image2reg",
+   "venkatachalapathy2021biomarkers"
+  ],
+  [
+   "paysan2025image2reg",
+   "yang2021translation"
+  ],
+  [
+   "pekec2023biomarkers",
+   "damodaran2019morphometrics"
+  ],
+  [
+   "pekec2023biomarkers",
+   "radhakrishnan2017machinelearning"
+  ],
+  [
+   "pekec2023biomarkers",
+   "shivashankar2019fatedecisions"
+  ],
+  [
+   "pekec2023biomarkers",
+   "venkatachalapathy2020primed"
+  ],
+  [
+   "pekec2023biomarkers",
+   "venkatachalapathy2021biomarkers"
+  ],
+  [
+   "pekec2023biomarkers",
+   "yang2021translation"
+  ],
+  [
+   "pekec2023biomarkers",
+   "zeng2022nanopillar"
+  ],
+  [
+   "radhakrishnan2017machinelearning",
+   "shivashankar2011mechanosignaling"
+  ],
+  [
+   "radhakrishnan2017machinelearning",
+   "uhler2017intermingling"
+  ],
+  [
+   "radhakrishnan2017positioning",
+   "hameed2012particles"
+  ],
+  [
+   "radhakrishnan2017positioning",
+   "jain2013modular"
+  ],
+  [
+   "radhakrishnan2017positioning",
+   "kumar2014rotation"
+  ],
+  [
+   "radhakrishnan2017positioning",
+   "li2014coupling"
+  ],
+  [
+   "radhakrishnan2017positioning",
+   "makhija2016telomere"
+  ],
+  [
+   "ramdas2015cytoskeletal",
+   "iyer2012mkl"
+  ],
+  [
+   "ramdas2015cytoskeletal",
+   "jain2013modular"
+  ],
+  [
+   "ramdas2015cytoskeletal",
+   "li2014coupling"
+  ],
+  [
+   "ramdas2015cytoskeletal",
+   "mazumder2007perturbation"
+  ],
+  [
+   "ramdas2015cytoskeletal",
+   "mazumder2010prestressed"
+  ],
+  [
+   "ramdas2015cytoskeletal",
+   "shivashankar2011mechanosignaling"
+  ],
+  [
+   "ramdas2015morphology",
+   "jain2013modular"
+  ],
+  [
+   "ramdas2015morphology",
+   "li2014coupling"
+  ],
+  [
+   "ramdas2015morphology",
+   "mazumder2010prestressed"
+  ],
+  [
+   "ramdas2015morphology",
+   "ramdas2015cytoskeletal"
+  ],
+  [
+   "ramdas2015morphology",
+   "shivashankar2011mechanosignaling"
+  ],
+  [
+   "roopa2003nanomechanics",
+   "shivashankar1998backscattering"
+  ],
+  [
+   "roopa2004nanotubulation",
+   "roopa2003nanomechanics"
+  ],
+  [
+   "roopa2006fluidity",
+   "roopa2004nanotubulation"
+  ],
+  [
+   "roopa2006fluidity",
+   "soni2004collective"
+  ],
+  [
+   "roy2018confined",
+   "jain2013modular"
+  ],
+  [
+   "roy2018confined",
+   "kumar2012morphogenetic"
+  ],
+  [
+   "roy2018confined",
+   "li2014coupling"
+  ],
+  [
+   "roy2018confined",
+   "makhija2016telomere"
+  ],
+  [
+   "roy2018confined",
+   "mitra2017tnfa"
+  ],
+  [
+   "roy2018confined",
+   "uhler2017intermingling"
+  ],
+  [
+   "roy2018confined",
+   "wang2017contacts"
+  ],
+  [
+   "roy2018confined",
+   "wang2017orientation"
+  ],
+  [
+   "roy2020rejuvenation",
+   "makhija2014anisotropy"
+  ],
+  [
+   "roy2020rejuvenation",
+   "roy2018confined"
+  ],
+  [
+   "roy2020rejuvenation",
+   "shivashankar2019fatedecisions"
+  ],
+  [
+   "roy2024implanting",
+   "roy2018confined"
+  ],
+  [
+   "roy2024implanting",
+   "roy2020rejuvenation"
+  ],
+  [
+   "roy2024implanting",
+   "venkatachalapathy2021biomarkers"
+  ],
+  [
+   "rupprecht2018fluctuations",
+   "hameed2012particles"
+  ],
+  [
+   "rupprecht2018fluctuations",
+   "li2014coupling"
+  ],
+  [
+   "rupprecht2018fluctuations",
+   "makhija2016telomere"
+  ],
+  [
+   "rupprecht2018fluctuations",
+   "radhakrishnan2017positioning"
+  ],
+  [
+   "rupprecht2018fluctuations",
+   "ramdas2015cytoskeletal"
+  ],
+  [
+   "rupprecht2018fluctuations",
+   "vishen2018inclusion"
+  ],
+  [
+   "ruprecht2016substrates",
+   "li2014coupling"
+  ],
+  [
+   "ruprecht2016substrates",
+   "makhija2016telomere"
+  ],
+  [
+   "schluter2026trajectories",
+   "challa2023liquidbiopsy"
+  ],
+  [
+   "schluter2026trajectories",
+   "paysan2025image2reg"
+  ],
+  [
+   "schluter2026trajectories",
+   "venkatachalapathy2020primed"
+  ],
+  [
+   "schluter2026trajectories",
+   "yang2021translation"
+  ],
+  [
+   "shao2015formin",
+   "iyer2012mkl"
+  ],
+  [
+   "shao2015formin",
+   "shivashankar2011mechanosignaling"
+  ],
+  [
+   "shivashankar1998backscattering",
+   "shivashankar1997grafting"
+  ],
+  [
+   "shivashankar1999reca",
+   "shivashankar1998backscattering"
+  ],
+  [
+   "shivashankar2011mechanosignaling",
+   "mazumder2007perturbation"
+  ],
+  [
+   "shivashankar2011mechanosignaling",
+   "mazumder2008decondensation"
+  ],
+  [
+   "shivashankar2011mechanosignaling",
+   "mazumder2010prestressed"
+  ],
+  [
+   "shivashankar2011mechanosignaling",
+   "roopa2006fluidity"
+  ],
+  [
+   "shivashankar2019fatedecisions",
+   "belyaeva2017hotspots"
+  ],
+  [
+   "shivashankar2019fatedecisions",
+   "jain2013modular"
+  ],
+  [
+   "shivashankar2019fatedecisions",
+   "maharana2016intermingling"
+  ],
+  [
+   "shivashankar2019fatedecisions",
+   "makhija2016telomere"
+  ],
+  [
+   "shivashankar2019fatedecisions",
+   "mitra2017tnfa"
+  ],
+  [
+   "shivashankar2019fatedecisions",
+   "roy2018confined"
+  ],
+  [
+   "shivashankar2019fatedecisions",
+   "uhler2017intermingling"
+  ],
+  [
+   "shivashankar2019fatedecisions",
+   "uhler2017mechanotransduction"
+  ],
+  [
+   "shivashankar2019fatedecisions",
+   "uhler2018mechanopathology"
+  ],
+  [
+   "shivashankar2019fatedecisions",
+   "wang2017orientation"
+  ],
+  [
+   "shivashankar2023mechanical",
+   "belyaeva2017hotspots"
+  ],
+  [
+   "shivashankar2023mechanical",
+   "damodaran2018condensation"
+  ],
+  [
+   "shivashankar2023mechanical",
+   "jain2013modular"
+  ],
+  [
+   "shivashankar2023mechanical",
+   "maharana2016intermingling"
+  ],
+  [
+   "shivashankar2023mechanical",
+   "mazumder2008decondensation"
+  ],
+  [
+   "shivashankar2023mechanical",
+   "ramdas2015cytoskeletal"
+  ],
+  [
+   "shivashankar2023mechanical",
+   "roy2020rejuvenation"
+  ],
+  [
+   "shivashankar2023mechanical",
+   "uhler2017mechanotransduction"
+  ],
+  [
+   "shivashankar2023mechanical",
+   "uhler2018mechanopathology"
+  ],
+  [
+   "shivashankar2023mechanical",
+   "wang2017orientation"
+  ],
+  [
+   "shivashankar2023mechanical",
+   "yang2021translation"
+  ],
+  [
+   "soni2004collective",
+   "roopa2004nanotubulation"
+  ],
+  [
+   "sornapudi2025rejuvenation",
+   "belyaeva2017hotspots"
+  ],
+  [
+   "sornapudi2025rejuvenation",
+   "lee2020modules"
+  ],
+  [
+   "sornapudi2025rejuvenation",
+   "maharana2016intermingling"
+  ],
+  [
+   "sornapudi2025rejuvenation",
+   "roy2018confined"
+  ],
+  [
+   "sornapudi2025rejuvenation",
+   "roy2020rejuvenation"
+  ],
+  [
+   "sornapudi2025rejuvenation",
+   "venkatachalapathy2020primed"
+  ],
+  [
+   "sornapudi2025rejuvenation",
+   "yuan2022lef1"
+  ],
+  [
+   "talwar2014heterogeneity",
+   "iyer2012mkl"
+  ],
+  [
+   "talwar2014heterogeneity",
+   "shivashankar2011mechanosignaling"
+  ],
+  [
+   "toh2015lamin",
+   "iyer2012mkl"
+  ],
+  [
+   "toh2015lamin",
+   "jain2013modular"
+  ],
+  [
+   "toh2015lamin",
+   "li2014coupling"
+  ],
+  [
+   "toh2015lamin",
+   "ramdas2015cytoskeletal"
+  ],
+  [
+   "toh2015lamin",
+   "shivashankar2011mechanosignaling"
+  ],
+  [
+   "toh2015lamin",
+   "wang2014superresolution"
+  ],
+  [
+   "uhler2016reprogramming",
+   "iyer2012mkl"
+  ],
+  [
+   "uhler2016reprogramming",
+   "jain2013modular"
+  ],
+  [
+   "uhler2016reprogramming",
+   "li2014coupling"
+  ],
+  [
+   "uhler2016reprogramming",
+   "maharana2016intermingling"
+  ],
+  [
+   "uhler2016reprogramming",
+   "makhija2016telomere"
+  ],
+  [
+   "uhler2016reprogramming",
+   "mazumder2008decondensation"
+  ],
+  [
+   "uhler2016reprogramming",
+   "ramdas2015cytoskeletal"
+  ],
+  [
+   "uhler2016reprogramming",
+   "shivashankar2011mechanosignaling"
+  ],
+  [
+   "uhler2016reprogramming",
+   "talwar2014heterogeneity"
+  ],
+  [
+   "uhler2016reprogramming",
+   "toh2015lamin"
+  ],
+  [
+   "uhler2017intermingling",
+   "iyer2012mkl"
+  ],
+  [
+   "uhler2017intermingling",
+   "li2014coupling"
+  ],
+  [
+   "uhler2017intermingling",
+   "maharana2016intermingling"
+  ],
+  [
+   "uhler2017intermingling",
+   "mazumder2007perturbation"
+  ],
+  [
+   "uhler2017intermingling",
+   "mazumder2008decondensation"
+  ],
+  [
+   "uhler2017intermingling",
+   "mazumder2010prestressed"
+  ],
+  [
+   "uhler2017intermingling",
+   "nakazawa2016fhl2"
+  ],
+  [
+   "uhler2017intermingling",
+   "ramdas2015cytoskeletal"
+  ],
+  [
+   "uhler2017intermingling",
+   "shao2015formin"
+  ],
+  [
+   "uhler2017intermingling",
+   "shivashankar2011mechanosignaling"
+  ],
+  [
+   "uhler2017intermingling",
+   "uhler2016reprogramming"
+  ],
+  [
+   "uhler2017intermingling",
+   "wang2017contacts"
+  ],
+  [
+   "uhler2017intermingling",
+   "wang2017orientation"
+  ],
+  [
+   "uhler2017mechanotransduction",
+   "iyer2012mkl"
+  ],
+  [
+   "uhler2017mechanotransduction",
+   "jain2013modular"
+  ],
+  [
+   "uhler2017mechanotransduction",
+   "kumar2014atr"
+  ],
+  [
+   "uhler2017mechanotransduction",
+   "kumar2014rotation"
+  ],
+  [
+   "uhler2017mechanotransduction",
+   "li2014coupling"
+  ],
+  [
+   "uhler2017mechanotransduction",
+   "li2015micropillar"
+  ],
+  [
+   "uhler2017mechanotransduction",
+   "maharana2016intermingling"
+  ],
+  [
+   "uhler2017mechanotransduction",
+   "makhija2016telomere"
+  ],
+  [
+   "uhler2017mechanotransduction",
+   "mazumder2007perturbation"
+  ],
+  [
+   "uhler2017mechanotransduction",
+   "mazumder2008decondensation"
+  ],
+  [
+   "uhler2017mechanotransduction",
+   "mazumder2010prestressed"
+  ],
+  [
+   "uhler2017mechanotransduction",
+   "mitra2017tnfa"
+  ],
+  [
+   "uhler2017mechanotransduction",
+   "nakazawa2016fhl2"
+  ],
+  [
+   "uhler2017mechanotransduction",
+   "radhakrishnan2017positioning"
+  ],
+  [
+   "uhler2017mechanotransduction",
+   "ramdas2015cytoskeletal"
+  ],
+  [
+   "uhler2017mechanotransduction",
+   "shao2015formin"
+  ],
+  [
+   "uhler2017mechanotransduction",
+   "shivashankar2011mechanosignaling"
+  ],
+  [
+   "uhler2017mechanotransduction",
+   "toh2015lamin"
+  ],
+  [
+   "uhler2017mechanotransduction",
+   "wang2017contacts"
+  ],
+  [
+   "uhler2017mechanotransduction",
+   "wang2017orientation"
+  ],
+  [
+   "uhler2018mechanopathology",
+   "belyaeva2017hotspots"
+  ],
+  [
+   "uhler2018mechanopathology",
+   "iyer2012mkl"
+  ],
+  [
+   "uhler2018mechanopathology",
+   "jain2013modular"
+  ],
+  [
+   "uhler2018mechanopathology",
+   "kumar2014atr"
+  ],
+  [
+   "uhler2018mechanopathology",
+   "li2014coupling"
+  ],
+  [
+   "uhler2018mechanopathology",
+   "maharana2016intermingling"
+  ],
+  [
+   "uhler2018mechanopathology",
+   "makhija2016telomere"
+  ],
+  [
+   "uhler2018mechanopathology",
+   "mazumder2007perturbation"
+  ],
+  [
+   "uhler2018mechanopathology",
+   "mazumder2008decondensation"
+  ],
+  [
+   "uhler2018mechanopathology",
+   "mazumder2010prestressed"
+  ],
+  [
+   "uhler2018mechanopathology",
+   "mitra2017tnfa"
+  ],
+  [
+   "uhler2018mechanopathology",
+   "radhakrishnan2017machinelearning"
+  ],
+  [
+   "uhler2018mechanopathology",
+   "ramdas2015cytoskeletal"
+  ],
+  [
+   "uhler2018mechanopathology",
+   "shivashankar2011mechanosignaling"
+  ],
+  [
+   "uhler2018mechanopathology",
+   "uhler2017intermingling"
+  ],
+  [
+   "uhler2018mechanopathology",
+   "uhler2017mechanotransduction"
+  ],
+  [
+   "uhler2018mechanopathology",
+   "wang2017orientation"
+  ],
+  [
+   "uhler2020coronavirus",
+   "damodaran2018condensation"
+  ],
+  [
+   "uhler2020coronavirus",
+   "jain2013modular"
+  ],
+  [
+   "uhler2020coronavirus",
+   "mitra2017tnfa"
+  ],
+  [
+   "uhler2020coronavirus",
+   "uhler2017mechanotransduction"
+  ],
+  [
+   "uhler2020coronavirus",
+   "uhler2018mechanopathology"
+  ],
+  [
+   "uhler2020coronavirus",
+   "wang2017orientation"
+  ],
+  [
+   "uhler2021lung",
+   "damodaran2018condensation"
+  ],
+  [
+   "uhler2021lung",
+   "jain2013modular"
+  ],
+  [
+   "uhler2021lung",
+   "mitra2017tnfa"
+  ],
+  [
+   "uhler2021lung",
+   "uhler2017intermingling"
+  ],
+  [
+   "uhler2021lung",
+   "uhler2017mechanotransduction"
+  ],
+  [
+   "uhler2021lung",
+   "uhler2020coronavirus"
+  ],
+  [
+   "uhler2021lung",
+   "wang2017orientation"
+  ],
+  [
+   "venkatachalapathy2020primed",
+   "belyaeva2017hotspots"
+  ],
+  [
+   "venkatachalapathy2020primed",
+   "damodaran2018condensation"
+  ],
+  [
+   "venkatachalapathy2020primed",
+   "jain2013modular"
+  ],
+  [
+   "venkatachalapathy2020primed",
+   "li2014coupling"
+  ],
+  [
+   "venkatachalapathy2020primed",
+   "li2015micropillar"
+  ],
+  [
+   "venkatachalapathy2020primed",
+   "makhija2016telomere"
+  ],
+  [
+   "venkatachalapathy2020primed",
+   "mitra2017tnfa"
+  ],
+  [
+   "venkatachalapathy2020primed",
+   "roy2018confined"
+  ],
+  [
+   "venkatachalapathy2020primed",
+   "uhler2017mechanotransduction"
+  ],
+  [
+   "venkatachalapathy2020primed",
+   "wang2017orientation"
+  ],
+  [
+   "venkatachalapathy2021biomarkers",
+   "alisafaei2019shuttling"
+  ],
+  [
+   "venkatachalapathy2021biomarkers",
+   "damodaran2019morphometrics"
+  ],
+  [
+   "venkatachalapathy2021biomarkers",
+   "radhakrishnan2017machinelearning"
+  ],
+  [
+   "venkatachalapathy2021biomarkers",
+   "uhler2017mechanotransduction"
+  ],
+  [
+   "venkatachalapathy2021biomarkers",
+   "uhler2018mechanopathology"
+  ],
+  [
+   "venkatachalapathy2021biomarkers",
+   "venkatachalapathy2020primed"
+  ],
+  [
+   "venkatachalapathy2021biomarkers",
+   "wang2017orientation"
+  ],
+  [
+   "venkatachalapathy2022checkpoint",
+   "roy2018confined"
+  ],
+  [
+   "venkatachalapathy2022checkpoint",
+   "roy2020rejuvenation"
+  ],
+  [
+   "venkatachalapathy2022checkpoint",
+   "venkatachalapathy2020primed"
+  ],
+  [
+   "vishen2018inclusion",
+   "hameed2012particles"
+  ],
+  [
+   "vishen2018inclusion",
+   "li2014coupling"
+  ],
+  [
+   "vishen2018inclusion",
+   "makhija2016telomere"
+  ],
+  [
+   "vishen2018inclusion",
+   "ramdas2015cytoskeletal"
+  ],
+  [
+   "vishen2018inclusion",
+   "rupprecht2018fluctuations"
+  ],
+  [
+   "vishen2018inclusion",
+   "uhler2017intermingling"
+  ],
+  [
+   "vishen2018inclusion",
+   "wang2017orientation"
+  ],
+  [
+   "wang2014superresolution",
+   "hameed2009stability"
+  ],
+  [
+   "wang2016geometry",
+   "iyer2012mkl"
+  ],
+  [
+   "wang2016geometry",
+   "jain2013modular"
+  ],
+  [
+   "wang2016geometry",
+   "kumar2014rotation"
+  ],
+  [
+   "wang2016geometry",
+   "li2014coupling"
+  ],
+  [
+   "wang2016geometry",
+   "low2014yaptaz"
+  ],
+  [
+   "wang2016geometry",
+   "mazumder2007perturbation"
+  ],
+  [
+   "wang2016geometry",
+   "mazumder2008decondensation"
+  ],
+  [
+   "wang2016geometry",
+   "mazumder2010prestressed"
+  ],
+  [
+   "wang2016geometry",
+   "ramdas2015cytoskeletal"
+  ],
+  [
+   "wang2016geometry",
+   "shivashankar2011mechanosignaling"
+  ],
+  [
+   "wang2017contacts",
+   "jain2013modular"
+  ],
+  [
+   "wang2017contacts",
+   "maharana2016intermingling"
+  ],
+  [
+   "wang2017contacts",
+   "wang2014superresolution"
+  ],
+  [
+   "wang2017differentiation",
+   "jain2013modular"
+  ],
+  [
+   "wang2017differentiation",
+   "kumar2012morphogenetic"
+  ],
+  [
+   "wang2017differentiation",
+   "li2014coupling"
+  ],
+  [
+   "wang2017differentiation",
+   "maharana2016intermingling"
+  ],
+  [
+   "wang2017differentiation",
+   "makhija2014anisotropy"
+  ],
+  [
+   "wang2017differentiation",
+   "mazumder2010prestressed"
+  ],
+  [
+   "wang2017differentiation",
+   "shivashankar2011mechanosignaling"
+  ],
+  [
+   "wang2017differentiation",
+   "wang2014superresolution"
+  ],
+  [
+   "wang2017differentiation",
+   "wang2017contacts"
+  ],
+  [
+   "wang2017orientation",
+   "jain2013modular"
+  ],
+  [
+   "wang2017orientation",
+   "li2014coupling"
+  ],
+  [
+   "wang2017orientation",
+   "maharana2016intermingling"
+  ],
+  [
+   "wang2017orientation",
+   "makhija2016telomere"
+  ],
+  [
+   "wang2017orientation",
+   "ramdas2015cytoskeletal"
+  ],
+  [
+   "wang2017orientation",
+   "sathe2016paxillin"
+  ],
+  [
+   "wang2017orientation",
+   "wang2014superresolution"
+  ],
+  [
+   "yang2020lineages",
+   "belyaeva2017hotspots"
+  ],
+  [
+   "yang2020lineages",
+   "makhija2016telomere"
+  ],
+  [
+   "yang2020lineages",
+   "uhler2017mechanotransduction"
+  ],
+  [
+   "yang2020lineages",
+   "uhler2018mechanopathology"
+  ],
+  [
+   "yang2020lineages",
+   "venkatachalapathy2020primed"
+  ],
+  [
+   "yang2021translation",
+   "uhler2017intermingling"
+  ],
+  [
+   "yang2021translation",
+   "uhler2017mechanotransduction"
+  ],
+  [
+   "yuan2022lef1",
+   "jain2013modular"
+  ],
+  [
+   "yuan2022lef1",
+   "roy2018confined"
+  ],
+  [
+   "zeng2022nanopillar",
+   "radhakrishnan2017machinelearning"
+  ],
+  [
+   "zeng2022nanopillar",
+   "uhler2018mechanopathology"
+  ],
+  [
+   "zhang2022graph",
+   "uhler2017mechanotransduction"
+  ],
+  [
+   "zhang2022graph",
+   "uhler2018mechanopathology"
+  ],
+  [
+   "zhang2022graph",
+   "venkatachalapathy2020primed"
+  ],
+  [
+   "zhang2022graph",
+   "yang2020lineages"
+  ],
+  [
+   "zhang2022graph",
+   "yang2021translation"
+  ],
+  [
+   "zhang2024representation",
+   "gupta2012deformation"
+  ],
+  [
+   "zhang2024representation",
+   "uhler2018mechanopathology"
+  ],
+  [
+   "zhang2024representation",
+   "venkatachalapathy2020primed"
+  ],
+  [
+   "zhang2024representation",
+   "venkatachalapathy2021biomarkers"
+  ],
+  [
+   "zhang2024representation",
+   "zhang2022graph"
+  ]
+ ],
+ "claims": [
+  {
+   "id": "shivashankar1997grafting.1",
+   "paper": "shivashankar1997grafting",
+   "n": 1,
+   "text": "Stretched with the AFM, a single λ DNA molecule first responds entropically (about 10 picoN at a relative extension of 0.9), then elastically, the force reaching ~55 picoN between relative extensions of 0.9 and 1.1; the curve agrees with the worm-like chain model up to a relative extension of 0.95. From such curves the longitudinal Young's modulus of DNA is of the order of 10⁸ P.",
+   "where": "p. 3729; Fig. 3 and inset (p. 3728)",
+   "status": "full text",
+   "checked": "2026-12-01",
+   "kind": "finding",
+   "model": {
+    "from": {
+     "level": "environment",
+     "what": "applied stretching force"
+    },
+    "to": {
+     "level": "molecule",
+     "what": "extension of a single λ DNA molecule (entropic, then elastic response)"
+    },
+    "effect": "increases",
+    "system": "λ DNA tethered between a coverslip and a bead grafted to an AFM cantilever, in vitro",
+    "readout": "AFM force–extension curve, worm-like chain fit"
+   },
+   "pre": []
+  },
+  {
+   "id": "shivashankar1997grafting.2",
+   "paper": "shivashankar1997grafting",
+   "n": 2,
+   "text": "Pulled beyond its contour length at ~55 picoN, the molecule lengthens abruptly from about 16 to 23 µm (relative extension up to 1.4) at the same force, an overstretching transition that the authors suggest may be unwinding of the double helix; further extension, up to 1.8, raises the force again, possibly by shearing of the double strand. The transition force is 10% to 20% below the values reported for λ DNA, but within the error of the cantilever-stiffness estimate.",
+   "where": "p. 3729; Fig. 3 (p. 3728); ref. 14 (note, p. 3729)",
+   "status": "full text",
+   "checked": "2026-12-01",
+   "kind": "finding",
+   "model": {
+    "from": {
+     "level": "environment",
+     "what": "stretching force of ~55 picoN"
+    },
+    "to": {
+     "level": "molecule",
+     "what": "overstretching transition of double-stranded λ DNA beyond its contour length"
+    },
+    "effect": "induces",
+    "system": "λ DNA tethered between a coverslip and a bead grafted to an AFM cantilever, in vitro",
+    "readout": "AFM force–extension curve"
+   },
+   "pre": []
+  },
+  {
+   "id": "shivashankar1997grafting.3",
+   "paper": "shivashankar1997grafting",
+   "n": 3,
+   "text": "In a setup combining an AFM, an optical tweezer and a microscope, the cantilever tip is brought into contact with a DNA-tethered bead held in the trap; the trap's infrared light heats the tip and the bead sticks to it within seconds (presumably by polymer wetting; in most cases the attachment can be undone). The AFM then records the grafted molecule's force–extension curve, with a force sensitivity of ~6 picoN.",
+   "where": "p. 3727, Fig. 1; p. 3728, Fig. 2",
+   "status": "full text",
+   "checked": "2026-12-01",
+   "kind": "method",
+   "model": {
+    "measures": {
+     "level": "molecule",
+     "what": "force versus extension of a single DNA molecule grafted to an AFM cantilever"
+    },
+    "system": "λ DNA-tethered 3.2 µm latex bead, in vitro",
+    "readout": "cantilever deflection (optical deflection, quadrant detector)"
+   },
+   "pre": []
+  },
+  {
+   "id": "shivashankar1997grafting.4",
+   "paper": "shivashankar1997grafting",
+   "n": 4,
+   "text": "λ DNA (48.5 Kb, 16.5 µm) is tethered at one end to a coverslip and at the other to a 3.2 µm latex bead through biotin–streptavidin links, and beads held by a single molecule are picked out with the optical tweezer: about 15 picoN extends one λ DNA to ~95% of its contour length, and a singly tethered bead moves further before it escapes the trap.",
+   "where": "p. 3727 to p. 3728 (bead selection); ref. 8 (note, p. 3729)",
+   "status": "full text",
+   "checked": "2026-12-01",
+   "kind": "method",
+   "model": {
+    "measures": {
+     "level": "molecule",
+     "what": "extension of a single tethered λ DNA molecule by the optical tweezer (selection of single tethers)"
+    },
+    "system": "λ DNA between a coverslip and a 3.2 µm latex bead, 0.1 M PBS, pH 7.4, in vitro",
+    "readout": "bead displacement in the trap, by microscopy"
+   },
+   "pre": []
+  },
+  {
+   "id": "shivashankar1998backscattering.1",
+   "paper": "shivashankar1998backscattering",
+   "n": 1,
+   "text": "As a tethered λ DNA molecule is extended, the fluctuations of its bead in the optical trap shrink (their width falls by ~50% at 14 µm of extension) and turn from isotropic to anisotropic, smaller along the direction of extension than across it.",
+   "where": "p. 292, Fig. 2(b) and 2(c)",
+   "status": "full text",
+   "checked": "2026-12-01",
+   "kind": "finding",
+   "model": {
+    "from": {
+     "level": "molecule",
+     "what": "extension of a tethered λ DNA molecule"
+    },
+    "to": {
+     "level": "molecule",
+     "what": "width of the tethered bead's fluctuations in the trap"
+    },
+    "effect": "decreases",
+    "system": "λ DNA tethered between a coverslip and a 3 µm bead in an optical trap, in vitro",
+    "readout": "backscattered red laser light on a quadrant detector"
+   },
+   "pre": [
+    {
+     "id": "shivashankar1997grafting.4",
+     "where": "p. 291, right column, Fig. 2(a) paragraph: the tethered beads are prepared as described in ref. 10 (note 14, p. 293)"
+    }
+   ]
+  },
+  {
+   "id": "shivashankar1998backscattering.2",
+   "paper": "shivashankar1998backscattering",
+   "n": 2,
+   "text": "At the same applied force, a single λ DNA molecule extends further once RecA protein polymerizes on it, beyond its 16.5 µm contour length, and more so after complete polymerization (60 min) than at 20 min; the authors attribute this overextension to unwinding of the DNA by RecA.",
+   "where": "p. 292 to p. 293, Fig. 4",
+   "status": "full text",
+   "checked": "2026-12-01",
+   "kind": "finding",
+   "model": {
+    "from": {
+     "level": "molecule",
+     "what": "polymerization of RecA protein on DNA"
+    },
+    "to": {
+     "level": "molecule",
+     "what": "extension of a single DNA molecule beyond its contour length"
+    },
+    "effect": "increases",
+    "system": "single λ DNA-tethered bead with RecA and ATP, 37 °C, in vitro",
+    "readout": "force versus extension (optical tweezer, backscattering)"
+   },
+   "pre": []
+  },
+  {
+   "id": "shivashankar1998backscattering.3",
+   "paper": "shivashankar1998backscattering",
+   "n": 3,
+   "text": "In a note, the authors give typical times for RecA polymerization on a single DNA molecule under the same conditions: 60 min with the DNA in a random coil, 20 min with the molecule under an applied force of 5 pN.",
+   "where": "p. 293, ref. 18 (note)",
+   "status": "full text",
+   "checked": "2026-12-01",
+   "kind": "finding",
+   "model": {
+    "from": {
+     "level": "environment",
+     "what": "applied external force (5 pN) on the DNA molecule"
+    },
+    "to": {
+     "level": "molecule",
+     "what": "time scale of RecA polymerization on a single DNA molecule"
+    },
+    "effect": "decreases",
+    "system": "single λ DNA molecule with RecA, 37 °C, in vitro",
+    "readout": "single-molecule polymerization time"
+   },
+   "pre": []
+  },
+  {
+   "id": "shivashankar1998backscattering.4",
+   "paper": "shivashankar1998backscattering",
+   "n": 4,
+   "text": "The trapped tethered bead is modelled in the sum of two potentials, an optical trap with a harmonic core that vanishes at a finite range and the DNA stretching potential of Marko and Siggia's theory, all parameters set from the experiments; the model fits the bead displacement, the fluctuation histograms and their anisotropy. As the DNA is extended the barrier is lowered and narrowed, and the bead escapes when its depth is of the order of kBT.",
+   "where": "p. 292, Eqs. (1)–(3) and Figs. 2(a)–(c); p. 293, Fig. 3",
+   "status": "full text",
+   "checked": "2026-12-01",
+   "kind": "model",
+   "model": {
+    "from": {
+     "level": "molecule",
+     "what": "DNA extension"
+    },
+    "to": {
+     "level": "molecule",
+     "what": "height of the potential barrier confining the tethered bead"
+    },
+    "effect": "decreases",
+    "system": "λ DNA-tethered bead in an optical trap, theory fitted to experiment",
+    "readout": "bead displacement and fluctuation histograms (backscattering)"
+   },
+   "pre": []
+  },
+  {
+   "id": "shivashankar1998backscattering.5",
+   "paper": "shivashankar1998backscattering",
+   "n": 5,
+   "text": "A red laser beam collinear with the infrared optical tweezer is backscattered by the DNA-tethered bead onto a quadrant detector, whose differential signal gives the bead's displacement in x and y; the rms fluctuations as a function of DNA extension give an estimate of DNA flexibility and can be used to probe how proteins interact with DNA.",
+   "where": "p. 291, Fig. 1; ref. 13 (note, p. 293)",
+   "status": "full text",
+   "checked": "2026-12-01",
+   "kind": "method",
+   "model": {
+    "measures": {
+     "level": "molecule",
+     "what": "flexibility of a single DNA molecule, from the fluctuations of its tethered bead"
+    },
+    "system": "λ DNA-tethered 3 µm polystyrene bead in an optical trap, in vitro",
+    "readout": "backscattered 633 nm light on a quadrant detector"
+   },
+   "pre": [
+    {
+     "id": "shivashankar1997grafting.4",
+     "where": "p. 291, right column, Fig. 2(a) paragraph: the tethered beads are prepared as described in ref. 10 (note 14, p. 293)"
+    }
+   ]
+  },
+  {
+   "id": "roopa2003nanomechanics.1",
+   "paper": "roopa2003nanomechanics",
+   "n": 1,
+   "text": "When an optically trapped bead pulls a membrane tubule from a multilamellar cationic (DDAB) vesicle, the force rises sharply until the tubule is about 5 µm long and then saturates: beyond a threshold of 0.6 ± 0.2 pN (0.4 to 0.8 pN between vesicles) the tubule grows from 5 µm to more than 80 µm for less than 0.2 pN of extra force. The curves are reproducible, show no hysteresis and do not depend on the pulling rate (up to 5 µm/s).",
+   "where": "p. 1631; Fig. 1(b) (p. 1632)",
+   "status": "full text",
+   "checked": "2026-12-01",
+   "kind": "finding",
+   "model": {
+    "from": {
+     "level": "environment",
+     "what": "localized sub-picoNewton force from an optically trapped bead"
+    },
+    "to": {
+     "level": "molecule",
+     "what": "formation of a membrane tubule from a multilamellar cationic vesicle"
+    },
+    "effect": "induces",
+    "system": "DDAB multilamellar vesicles on a coverslip, 2 µm bead, in vitro",
+    "readout": "force–extension curves (optical trap)"
+   },
+   "pre": []
+  },
+  {
+   "id": "roopa2003nanomechanics.2",
+   "paper": "roopa2003nanomechanics",
+   "n": 2,
+   "text": "From the tubule's recoil when the trap is switched off (terminal velocity 8.8 µm/s, giving an extension force of 0.17 pN) and from the fluctuations of a vesicle-bound bead (membrane tension 2.6×10⁻⁶ N/m), the authors estimate a tubule radius of 80 nm, a bending rigidity of ~8×10⁻²¹ N m and a Young's modulus of the tubule of ~0.5 Pa.",
+   "where": "p. 1632, Fig. 2 and inset",
+   "status": "full text",
+   "checked": "2026-12-01",
+   "kind": "finding",
+   "model": {
+    "measures": {
+     "level": "molecule",
+     "what": "membrane tension, tubule radius, bending rigidity and Young's modulus of a membrane tubule"
+    },
+    "system": "DDAB multilamellar vesicles, 2 µm bead, in vitro",
+    "readout": "tubule recoil (video) and bead fluctuations (optical trap)"
+   },
+   "pre": []
+  },
+  {
+   "id": "roopa2003nanomechanics.3",
+   "paper": "roopa2003nanomechanics",
+   "n": 3,
+   "text": "Added λ DNA integrates onto the cationic tubule and changes its mechanics within minutes: the sharp initial rise and the saturation of the force–extension curve give way to a random-coil-like, entropic response with long recoil times, and the tubule becomes optically visible, which the authors attribute to surfactant molecules recruited as counterions. At high enough DNA concentration on the membrane, tubule and vesicle rupture and form DNA–lipid complexes.",
+   "where": "p. 1633, Fig. 3 and inset",
+   "status": "full text",
+   "checked": "2026-12-01",
+   "kind": "finding",
+   "model": {
+    "from": {
+     "level": "molecule",
+     "what": "integration of DNA onto a cationic membrane tubule"
+    },
+    "to": {
+     "level": "molecule",
+     "what": "force–extension and recoil response of the membrane tubule"
+    },
+    "effect": "alters",
+    "system": "DDAB membrane tubule held by a 2 µm trapped bead, λ DNA HindIII fragments, in vitro",
+    "readout": "force–extension curves over time, tubule recoil, microscopy"
+   },
+   "pre": []
+  },
+  {
+   "id": "roopa2003nanomechanics.4",
+   "paper": "roopa2003nanomechanics",
+   "n": 4,
+   "text": "A 2 µm bead in an infrared optical trap, adhered to a vesicle on a piezo-driven coverslip, pulls membrane tubules while backscattered red laser light on a quadrant photodiode measures the force on the bead; the tubule then serves as a sensor that follows the integration of DNA on a cationic membrane in real time.",
+   "where": "p. 1631; Fig. 1(a) (p. 1632); ref. 9 (note, p. 1633); p. 1633, Fig. 3",
+   "status": "full text",
+   "checked": "2026-12-01",
+   "kind": "method",
+   "model": {
+    "measures": {
+     "level": "molecule",
+     "what": "force–extension of membrane tubules and the integration of DNA on them"
+    },
+    "system": "DDAB multilamellar vesicles, 2 µm bead, in vitro",
+    "readout": "backscattered 635 nm light on a quadrant photodiode"
+   },
+   "pre": [
+    {
+     "id": "shivashankar1998backscattering.5",
+     "where": "p. 1631, right column, paragraph on Fig. 1(a): the backscattering detection of ref. 10"
+    }
+   ]
+  },
+  {
+   "id": "roopa2003nanomechanics.5",
+   "paper": "roopa2003nanomechanics",
+   "n": 5,
+   "text": "The authors leave open how such long tubules emerge from micron-sized vesicles under sub-picoNewton forces; an estimate of the tubule's volume fraction suggests that inner layers of the multilamellar vesicle contribute, possibly through a flow of material from the inner layers to the outer one at defects nucleated by the localized force.",
+   "where": "p. 1633, last paragraph but one (conclusion)",
+   "status": "full text",
+   "checked": "2026-12-01",
+   "kind": "interpretation",
+   "model": {
+    "from": {
+     "level": "environment",
+     "what": "applied localized force"
+    },
+    "to": {
+     "level": "molecule",
+     "what": "flow of material from the inner layers to the outer layer of a multilamellar vesicle"
+    },
+    "effect": "induces",
+    "system": "DDAB multilamellar vesicles, in vitro",
+    "readout": "estimate of the tubule's volume fraction"
+   },
+   "pre": []
+  },
+  {
+   "id": "mazumder2008decondensation.1",
+   "paper": "mazumder2008decondensation",
+   "n": 1,
+   "text": "Cleaving histone tails with clostripain or trypsin made the chromatin of isolated HeLa nuclei swell (about 4-fold in area within about 15 min with trypsin), stretching and then rupturing the nuclear membrane and lamin scaffold. Digesting nucleic acids with DNase 1 or RNase, or adding trypsin to glutaraldehyde-fixed nuclei, caused no swelling.",
+   "where": "Results, \"Nuclear swelling and rupture upon enzymatic decondensation of chromatin\", Figs. 1 A–D and 2 A–E",
+   "status": "full text",
+   "checked": "2026-12-01",
+   "kind": "finding",
+   "model": {
+    "from": {
+     "level": "chromatin",
+     "what": "protease cleavage of histone tails (chromatin decondensation)"
+    },
+    "to": {
+     "level": "nucleus",
+     "what": "nuclear swelling and rupture of nuclear membrane and lamin scaffold"
+    },
+    "effect": "induces",
+    "system": "nuclei isolated from HeLa cells (H2B-EGFP), in vitro",
+    "readout": "confocal time-lapse of nuclear area (H2B-EGFP, FM4-64, EGFP-laminB1)"
+   },
+   "pre": []
+  },
+  {
+   "id": "mazumder2008decondensation.2",
+   "paper": "mazumder2008decondensation",
+   "n": 2,
+   "text": "A soft AFM cantilever (0.02 N/m) resting on a nucleus during trypsin digestion recorded a force of about 300 nN, a pressure of about 3 kPa, before the nucleus ruptured and the cantilever fell back, indicating that the nuclear scaffold withstands a pressure of a few kilopascals from the swelling chromatin before it breaks.",
+   "where": "Results, \"Pressure generated on the nuclear membrane due to chromatin decompaction\", Fig. 4; Discussion ¶2",
+   "status": "full text",
+   "checked": "2026-12-01",
+   "kind": "finding",
+   "model": {
+    "from": {
+     "level": "chromatin",
+     "what": "swelling of decondensed chromatin"
+    },
+    "to": {
+     "level": "envelope",
+     "what": "pressure on the nuclear membrane and lamin scaffold"
+    },
+    "effect": "increases",
+    "system": "nuclei isolated from HeLa cells, in vitro",
+    "readout": "AFM cantilever deflection"
+   },
+   "pre": []
+  },
+  {
+   "id": "mazumder2008decondensation.3",
+   "paper": "mazumder2008decondensation",
+   "n": 3,
+   "text": "An optically trapped bead stuck to the nucleus fluctuated more as trypsin digested it (the standard deviation of its position rose from about 10 nm to about 30 nm, against about 50 nm for a free bead), which the authors read as softening of the nucleus as chromatin decondenses; in glutaraldehyde-fixed nuclei the fluctuations stayed unchanged.",
+   "where": "Results, \"Measurement of nuclear stiffness during chromatin decondensation\", Fig. 5",
+   "status": "full text",
+   "checked": "2026-12-01",
+   "kind": "finding",
+   "model": {
+    "from": {
+     "level": "chromatin",
+     "what": "chromatin decondensation by trypsin digestion"
+    },
+    "to": {
+     "level": "nucleus",
+     "what": "nuclear stiffness"
+    },
+    "effect": "decreases",
+    "system": "nuclei isolated from HeLa cells, in vitro",
+    "readout": "position fluctuations of an optically trapped bead adhered to the nucleus"
+   },
+   "pre": [
+    {
+     "id": "roopa2003nanomechanics.4",
+     "where": "Results, \"Measurement of nuclear stiffness during chromatin decondensation\", ¶1: the optical-tweezer method \"as described previously (23)\""
+    }
+   ]
+  },
+  {
+   "id": "mazumder2008decondensation.4",
+   "paper": "mazumder2008decondensation",
+   "n": 4,
+   "text": "Low divalent salt swelled isolated nuclei reversibly, whereas 1 M MgCl2 removed H2B-EGFP and gave a partial swelling that did not reverse in normal buffer, which the authors attribute to chromatin swelling resisted by the lamin scaffold; clostripain then swelled such nuclei far more, up to rupture.",
+   "where": "Results, \"Nuclear swelling and rupture upon enzymatic decondensation of chromatin\", last ¶; Supplementary Material Figs. 5–6",
+   "status": "full text",
+   "checked": "2026-12-01",
+   "kind": "finding",
+   "model": {
+    "from": {
+     "level": "chromatin",
+     "what": "partial loss of histones in 1 M MgCl2"
+    },
+    "to": {
+     "level": "nucleus",
+     "what": "irreversible partial swelling of the nucleus"
+    },
+    "effect": "induces",
+    "system": "nuclei isolated from HeLa cells (H2B-EGFP), in vitro",
+    "readout": "nuclear size by fluorescence imaging, before and after return to normal buffer"
+   },
+   "pre": []
+  },
+  {
+   "id": "mazumder2008decondensation.5",
+   "paper": "mazumder2008decondensation",
+   "n": 5,
+   "text": "A force balance for a swelling porous gel, in which prestressed chromatin expands while water flows viscously through its pores, makes the swelling diffusive, with a time of about 1000 s for typical parameters, qualitatively consistent with the swelling observed with trypsin and clostripain.",
+   "where": "Results, \"Diffusive dynamics of swelling\", Eqs. 1–2; Conclusions",
+   "status": "full text",
+   "checked": "2026-12-01",
+   "kind": "model",
+   "model": {
+    "from": {
+     "level": "chromatin",
+     "what": "prestress of the chromatin network against viscous flow through its pores"
+    },
+    "to": {
+     "level": "nucleus",
+     "what": "diffusive time scale of nuclear swelling"
+    },
+    "effect": "predicts",
+    "system": "theory, compared with isolated HeLa nuclei",
+    "readout": "estimated swelling time against observed swelling kinetics"
+   },
+   "pre": []
+  },
+  {
+   "id": "mazumder2008decondensation.6",
+   "paper": "mazumder2008decondensation",
+   "n": 6,
+   "text": "The authors read the isolated nucleus as balanced between the outward entropic force of the DNA polymer and the inward, condensing pull of histone tail-tail interactions plus further nuclear proteins, so that chromatin compaction is a key factor in keeping the nucleus structurally intact and stable.",
+   "where": "Discussion ¶1, Fig. 6; Conclusions",
+   "status": "full text",
+   "checked": "2026-12-01",
+   "kind": "interpretation",
+   "model": {
+    "from": {
+     "level": "chromatin",
+     "what": "chromatin compaction by histone tail-tail interactions and other nuclear proteins"
+    },
+    "to": {
+     "level": "nucleus",
+     "what": "structural integrity and stability of the nucleus"
+    },
+    "effect": "increases",
+    "system": "nuclei isolated from HeLa cells",
+    "readout": "swelling, rupture and softening upon enzymatic decondensation"
+   },
+   "pre": []
+  },
+  {
+   "id": "mazumder2010prestressed.1",
+   "paper": "mazumder2010prestressed",
+   "n": 1,
+   "text": "In primary mouse embryonic fibroblasts (PMEF), depolymerizing actin with cytochalasin D shrank the nucleus drastically, toward the size of an isolated nucleus, and inhibiting myosin II with blebbistatin also reduced it, whereas depolymerizing microtubules with nocodazole enlarged it. The authors take this to indicate that actomyosin pulls the nucleus outward while microtubules push on it.",
+   "where": "Results, 3.1, Fig. 1a,b",
+   "status": "full text",
+   "checked": "2026-12-01",
+   "kind": "finding",
+   "model": {
+    "from": {
+     "level": "cytoskeleton",
+     "what": "actin depolymerization (cytochalasin D) or myosin II inhibition (blebbistatin)"
+    },
+    "to": {
+     "level": "nucleus",
+     "what": "nuclear size"
+    },
+    "effect": "decreases",
+    "system": "PMEF cells, fixed after drug treatment",
+    "readout": "largest cross-sectional nuclear area (Hoechst, confocal)"
+   },
+   "pre": [
+    {
+     "id": "mazumder2008decondensation.6",
+     "where": "Introduction, last ¶: the nucleus's own balance of the DNA polymer's entropy against histones and other nuclear proteins (Mazumder et al. 2008)"
+    }
+   ]
+  },
+  {
+   "id": "mazumder2010prestressed.2",
+   "paper": "mazumder2010prestressed",
+   "n": 2,
+   "text": "Laser ablation of heterochromatin nodes in live PMEF cells shrank the nucleus (about 33 per cent in volume) while cell shape changed less. The shrinkage was significantly smaller after actin depolymerization or myosin II inhibition and hardly affected by microtubule depolymerization, indicating that the actomyosin system holds the nucleus under outward tension.",
+   "where": "Results, 3.2, Fig. 2a–d",
+   "status": "full text",
+   "checked": "2026-12-01",
+   "kind": "finding",
+   "model": {
+    "from": {
+     "level": "chromatin",
+     "what": "laser ablation of heterochromatin nodes"
+    },
+    "to": {
+     "level": "nucleus",
+     "what": "nuclear volume"
+    },
+    "effect": "decreases",
+    "system": "live PMEF cells expressing H1e-EGFP or H2B-EGFP",
+    "readout": "nuclear area and volume after femtosecond laser ablation (confocal time-lapse)"
+   },
+   "pre": []
+  },
+  {
+   "id": "mazumder2010prestressed.3",
+   "paper": "mazumder2010prestressed",
+   "n": 3,
+   "text": "Nuclear prestress was largely absent in mouse R1 ES cells and emerged with their differentiation: PMEF nuclei, unlike ES nuclei, lost volume when isolated, and heterochromatin ablation collapsed ES nuclei only marginally, while nuclei of differentiated ES cells responded much like PMEF nuclei.",
+   "where": "Results, 3.5, Fig. 5a–c",
+   "status": "full text",
+   "checked": "2026-12-01",
+   "kind": "finding",
+   "model": {
+    "from": {
+     "level": "cell-state",
+     "what": "differentiation of mouse ES cells"
+    },
+    "to": {
+     "level": "nucleus",
+     "what": "nuclear prestress (collapse upon heterochromatin ablation)"
+    },
+    "effect": "correlates",
+    "system": "mouse R1 ES cells, differentiated R1 ES cells and PMEF cells",
+    "readout": "nuclear volume in cells, isolated and in water; area change after heterochromatin ablation"
+   },
+   "pre": [
+    {
+     "id": "mazumder2008decondensation.4",
+     "where": "Results 3.5, ¶2: reversible swelling of isolated nuclei in low salt (Mazumder et al. 2008)"
+    }
+   ]
+  },
+  {
+   "id": "mazumder2010prestressed.4",
+   "paper": "mazumder2010prestressed",
+   "n": 4,
+   "text": "In Drosophila embryos, nuclei were spherical before cellularization and became less circular with it; laser ablation just before cellularization showed no nuclear prestress, whereas cytoplasmic or heterochromatin ablation in the elongated nuclei of germ band and amnioserosa cells made the nucleus collapse.",
+   "where": "Results, 3.6, Fig. 6a–c",
+   "status": "full text",
+   "checked": "2026-12-01",
+   "kind": "finding",
+   "model": {
+    "from": {
+     "level": "tissue",
+     "what": "cellularization of the early Drosophila embryo"
+    },
+    "to": {
+     "level": "nucleus",
+     "what": "nuclear prestress (collapse upon laser ablation)"
+    },
+    "effect": "correlates",
+    "system": "Drosophila embryos expressing H2B-EGFP, in vivo",
+    "readout": "nuclear circularity; nuclear volume before and after laser ablation"
+   },
+   "pre": []
+  },
+  {
+   "id": "mazumder2010prestressed.5",
+   "paper": "mazumder2010prestressed",
+   "n": 5,
+   "text": "Heterochromatin ablation often shrank the elliptical PMEF nucleus mainly along its short axis, lowering its circularity, whereas cytoplasmic ablation at the ends of the nucleus shrank it without making it more anisotropic. The authors infer that nucleo-cytoplasmic contacts are likely concentrated at the ends of the nucleus, whose long axis lies along the actin stress fibres.",
+   "where": "Results, 3.3, Fig. 3a–c",
+   "status": "full text",
+   "checked": "2026-12-01",
+   "kind": "finding",
+   "model": {
+    "from": {
+     "level": "chromatin",
+     "what": "laser ablation of heterochromatin"
+    },
+    "to": {
+     "level": "nucleus",
+     "what": "nuclear circularity"
+    },
+    "effect": "decreases",
+    "system": "live PMEF cells",
+    "readout": "circularity (4π·area/perimeter²) over time after ablation"
+   },
+   "pre": []
+  },
+  {
+   "id": "mazumder2010prestressed.6",
+   "paper": "mazumder2010prestressed",
+   "n": 6,
+   "text": "Severing cytoplasmic filaments by laser in PMEF cells also shrank the nucleus, more so when actin stress fibres were cut than when microtubules were cut.",
+   "where": "Results, 3.4, Fig. 4a,b",
+   "status": "full text",
+   "checked": "2026-12-01",
+   "kind": "finding",
+   "model": {
+    "from": {
+     "level": "cytoskeleton",
+     "what": "laser severing of actin stress fibres"
+    },
+    "to": {
+     "level": "nucleus",
+     "what": "nuclear size"
+    },
+    "effect": "decreases",
+    "system": "live PMEF cells expressing H1e-mRFP with actin-EGFP or Tau-EGFP",
+    "readout": "ratio of largest nuclear cross-sectional area after and before ablation"
+   },
+   "pre": []
+  },
+  {
+   "id": "jain2013modular.1",
+   "paper": "jain2013modular",
+   "n": 1,
+   "text": "In NIH 3T3 fibroblasts on fibronectin micropatterns, cells of different size differed in more genes (>250) than cells of equal area but different shape or aspect ratio (about 70–150), and the size-dependent genes were largely actin-related, including targets of MRTF-A and SRF. Larger cells up-regulated matrix- and adhesion-related genes, while reduced cell-substrate contact up-regulated genes of cellular homeostasis.",
+   "where": "Results, \"Cell Geometry Imposes Modular Changes in Gene Expression\", Figs. 1B–D and 2A–E",
+   "status": "full text",
+   "checked": "2026-12-01",
+   "kind": "finding",
+   "model": {
+    "from": {
+     "level": "environment",
+     "what": "cell geometry (size, shape, aspect ratio) on micropatterns"
+    },
+    "to": {
+     "level": "transcription",
+     "what": "genome-wide gene expression"
+    },
+    "effect": "alters",
+    "system": "NIH 3T3 fibroblasts on fibronectin micropatterns, in vitro",
+    "readout": "microarray transcriptome, GO and promoter analysis"
+   },
+   "pre": []
+  },
+  {
+   "id": "jain2013modular.2",
+   "paper": "jain2013modular",
+   "n": 2,
+   "text": "Cells on larger micropatterns had a larger nuclear volume and higher acetylation of histone H3 at lysine 9 (AcH3K9), whereas at equal area neither changed with cell shape or aspect ratio; cytochalasin D lowered both nuclear volume and AcH3K9, and the two were correlated.",
+   "where": "Results, \"Correlation Between Cell and Nuclear Size with Global Histone Acetylation\", Fig. 3A–F",
+   "status": "full text",
+   "checked": "2026-12-01",
+   "kind": "finding",
+   "model": {
+    "from": {
+     "level": "environment",
+     "what": "cell area on micropatterns"
+    },
+    "to": {
+     "level": "chromatin",
+     "what": "histone acetylation (AcH3K9)"
+    },
+    "effect": "increases",
+    "system": "NIH 3T3 fibroblasts on fibronectin micropatterns, in vitro",
+    "readout": "AcH3K9 immunofluorescence and nuclear volume (confocal)"
+   },
+   "pre": [
+    {
+     "id": "mazumder2010prestressed.1",
+     "where": "Results, \"Correlation Between Cell and Nuclear Size with Global Histone Acetylation\", ¶2: cytochalasin D shown to depolymerize actin and reduce nuclear size (ref. 26)"
+    }
+   ]
+  },
+  {
+   "id": "jain2013modular.3",
+   "paper": "jain2013modular",
+   "n": 3,
+   "text": "Inhibiting actomyosin contractility moved HDAC3 from the cytoplasm into the nucleus (with blebbistatin, cytochalasin D or latrunculin A, but not with nocodazole) and lowered AcH3K9 (by 17 ± 3% with the ROCK inhibitor Y-27632); nuclear HDAC3 and AcH3K9 were negatively correlated (r = −0.98).",
+   "where": "Results, \"Actomyosin Contractility Governs Histone Acetylation by Regulating Spatial Redistribution of HDAC3\", Fig. 4A–G",
+   "status": "full text",
+   "checked": "2026-12-01",
+   "kind": "finding",
+   "model": {
+    "from": {
+     "level": "cytoskeleton",
+     "what": "inhibition of actomyosin contractility"
+    },
+    "to": {
+     "level": "chromatin",
+     "what": "histone acetylation (AcH3K9), via nuclear accumulation of HDAC3"
+    },
+    "effect": "decreases",
+    "system": "NIH 3T3 fibroblasts, in vitro",
+    "readout": "HDAC3-EGFP translocation imaging; HDAC3 and AcH3K9 immunofluorescence"
+   },
+   "pre": []
+  },
+  {
+   "id": "jain2013modular.4",
+   "paper": "jain2013modular",
+   "n": 4,
+   "text": "Cells of larger area had more than twofold the F-actin and the phosphorylated myosin light chain (p-MLC) of smaller cells, and less HDAC3 in the nucleus; at equal area, triangular cells had more F-actin and p-MLC than circular cells.",
+   "where": "Results, \"Modulation of Actomyosin Contractility and HDAC3 Levels by Cell Geometry\", Fig. 5A–F",
+   "status": "full text",
+   "checked": "2026-12-01",
+   "kind": "finding",
+   "model": {
+    "from": {
+     "level": "environment",
+     "what": "cell spreading area on micropatterns"
+    },
+    "to": {
+     "level": "cytoskeleton",
+     "what": "actomyosin contractility (F-actin and p-MLC levels)"
+    },
+    "effect": "increases",
+    "system": "NIH 3T3 fibroblasts (and PMEF) on fibronectin micropatterns, in vitro",
+    "readout": "F-actin, p-MLC and HDAC3 immunofluorescence"
+   },
+   "pre": []
+  },
+  {
+   "id": "jain2013modular.5",
+   "paper": "jain2013modular",
+   "n": 5,
+   "text": "MRTF-A moved more slowly in the nuclei of larger triangular cells (mean FCS correlation time 816 ± 23 against 402 ± 12 μs), which the authors take as possibly more interaction with chromatin, and an SRE reporter of MRTF-A activity was more active in triangular than circular cells, at aspect ratio 1:5 than 1:1, and in larger than smaller cells.",
+   "where": "Results, \"Modulation of Actomyosin Contractility and HDAC3 Levels by Cell Geometry\", Fig. 5G; \"Reporter Assays Reveal Geometry-Dependent Transcriptional Activity\", Fig. 6A–B",
+   "status": "full text",
+   "checked": "2026-12-01",
+   "kind": "finding",
+   "model": {
+    "from": {
+     "level": "environment",
+     "what": "cell geometry (larger area, triangular shape, aspect ratio 1:5)"
+    },
+    "to": {
+     "level": "transcription",
+     "what": "MRTF-A transcriptional activity (SRE reporter)"
+    },
+    "effect": "increases",
+    "system": "NIH 3T3 fibroblasts on fibronectin micropatterns, in vitro",
+    "readout": "FCS of MRTF-A-EGFP in the nucleus; SRE-EGFP reporter intensity"
+   },
+   "pre": []
+  },
+  {
+   "id": "jain2013modular.6",
+   "paper": "jain2013modular",
+   "n": 6,
+   "text": "The nuclear-to-cytoplasmic ratio of the NF-κB subunit p65 was higher in circular than triangular cells and at aspect ratio 1:1 than 1:5, and latrunculin A or blebbistatin lowered SRE reporter activity while raising NF-κB reporter activity, consistent with antagonism between MRTF-A and NF-κB.",
+   "where": "Results, \"Reporter Assays Reveal Geometry-Dependent Transcriptional Activity\", Fig. 6F–J",
+   "status": "full text",
+   "checked": "2026-12-01",
+   "kind": "finding",
+   "model": {
+    "from": {
+     "level": "cytoskeleton",
+     "what": "actin depolymerization (latrunculin A) or myosin II inhibition (blebbistatin)"
+    },
+    "to": {
+     "level": "transcription",
+     "what": "NF-κB reporter activity"
+    },
+    "effect": "increases",
+    "system": "NIH 3T3 fibroblasts, in vitro",
+    "readout": "SRE-EGFP and NF-κB-EGFP reporter intensity; p65 immunofluorescence"
+   },
+   "pre": []
+  },
+  {
+   "id": "roy2018confined.1",
+   "paper": "roy2018confined",
+   "n": 1,
+   "text": "NIH 3T3 mouse fibroblasts grown for 10 days under lateral confinement on rectangular fibronectin micropatterns (1,800 μm², aspect ratio 1:5) without exogenous reprogramming factors formed multicellular spheroids (~20% efficiency) of which ~60% stained positive for alkaline phosphatase, unlike cells grown for 10 days on unpatterned surfaces. As spheroids formed, nuclei grew more circular and aligned along the vertical growth axis, Lamin A decreased, and projected nuclear area fluctuations rose, which the authors read as nuclear softening.",
+   "where": "Results, \"Laterally Confined Growth of Cell Facilitates Induction of Embryonic Stem-Like Cells\", Fig. 1A–F and SI Appendix, Figs. S1–S5",
+   "status": "full text",
+   "checked": "2026-12-01",
+   "kind": "finding",
+   "model": {
+    "from": {
+     "level": "environment",
+     "what": "10 days of laterally confined growth on rectangular fibronectin micropatterns (1,800 μm², aspect ratio 1:5)"
+    },
+    "to": {
+     "level": "cell-state",
+     "what": "alkaline-phosphatase-positive reprogrammed multicellular spheroids with softer, low-Lamin-A nuclei"
+    },
+    "effect": "induces",
+    "system": "NIH 3T3 mouse fibroblasts, in vitro",
+    "readout": "spheroid formation, alkaline phosphatase staining, Lamin A immunofluorescence, nuclear area fluctuations"
+   },
+   "pre": [
+    {
+     "id": "jain2013modular.1",
+     "where": "Introduction, ¶3, p. E4741: well-polarized cells of large spreading area express more cell–matrix and actin cytoskeletal genes than small isotropic cells (ref. 23)"
+    }
+   ]
+  },
+  {
+   "id": "roy2018confined.2",
+   "paper": "roy2018confined",
+   "n": 2,
+   "text": "Over 3 hours to 10 days of laterally confined growth, ChIP-qPCR across 84 candidate promoters showed falling H3K9Ac occupancy at mesenchymal promoters (including Snai2/3, Twist1, Vim) and rising H3K9Ac occupancy at proliferative, epithelial and reprogramming promoters (including Cdh1, Dsp, Nodal, Wnt5a, Tgfb3), alongside higher global H3K4me3, lower H3K27me3 and altered chromosome intermingling degrees. Nuclear Nanog protein in 10-day spheroids reached levels comparable to mouse embryonic stem cells, increasing toward the upper layers of the spheroid where F-actin was lower.",
+   "where": "Results, \"Time Course Transitions in Epigenetic Landscape Facilitating Nuclear Reprogramming\", Fig. 2A–J and SI Appendix, Figs. S6–S9",
+   "status": "full text",
+   "checked": "2026-12-01",
+   "kind": "finding",
+   "model": {
+    "from": {
+     "level": "environment",
+     "what": "laterally confined growth over 3 hours to 10 days"
+    },
+    "to": {
+     "level": "chromatin",
+     "what": "promoter H3K9Ac occupancy, global H3K4me3/H3K27me3 levels, chromosome intermingling and nuclear Nanog"
+    },
+    "effect": "alters",
+    "system": "NIH 3T3 mouse fibroblasts (and mouse ES cells for comparison), in vitro",
+    "readout": "ChIP-qPCR (84 promoters), H3K4me3/H3K27me3/Nanog/F-actin immunostaining, chromosome FISH"
+   },
+   "pre": [
+    {
+     "id": "jain2013modular.2",
+     "where": "Introduction, ¶3, p. E4741: cell geometry on micropatterns modulates epigenetic profiles including H3K9 acetylation and transcription (ref. 23)"
+    }
+   ]
+  },
+  {
+   "id": "roy2018confined.3",
+   "paper": "roy2018confined",
+   "n": 3,
+   "text": "Time-course RNA-seq from 3 hours to 10 days showed a monotonic decline in mesenchymal gene expression (prominent from day 6) and a biphasic rise in ESC and iPSC marker transcripts (median fold change of 8, peaking at day 10) without changes in chromosomal copy number. Actin-contractility genes fell from day 1 to day 6, SMAD3 target activity decreased while OCT4 and SOX2 target activity rose, and genes of the Wnt/pluripotency (including Wnt3a, Tcf3) and BMP–SMAD (Acvr1, BMP4, Smad4, Nodal) pathways were transcriptionally up-regulated.",
+   "where": "Results, \"Temporal Changes in the Transcriptome During the Nuclear Reprogramming\", Fig. 3A–D, and \"Transcriptome Analysis Reveals Altered Biological Pathways Leading to Nuclear Reprogrammming\", Fig. 4A–D; SI Appendix, Figs. S9, S11–S17",
+   "status": "full text",
+   "checked": "2026-12-01",
+   "kind": "finding",
+   "model": {
+    "from": {
+     "level": "environment",
+     "what": "laterally confined growth over 3 hours to 10 days"
+    },
+    "to": {
+     "level": "transcription",
+     "what": "down-regulation of mesenchymal and contractility genes and biphasic induction of ESC/iPSC, Wnt and BMP–SMAD pathways"
+    },
+    "effect": "induces",
+    "system": "NIH 3T3 mouse fibroblasts, in vitro",
+    "readout": "time-course RNA-seq, chromosomal copy-number and TF/pathway analysis"
+   },
+   "pre": []
+  },
+  {
+   "id": "roy2018confined.4",
+   "paper": "roy2018confined",
+   "n": 4,
+   "text": "Isolated 10-day spheroids retained ES-like colony morphology for several days on gelatin with LIF, whereas on fibronectin without LIF they spread back into fibroblasts expressing more Twist1, Acta2 (αSMA), Snai1, Lamin A and Actb than parental NIH 3T3 cells. Under lineage-specific differentiation conditions over 20 days, the spheroids up-regulated the definitive endoderm marker Sox17 (11-fold; Foxa2 1.5-fold) or the neuroectoderm marker Nestin and formed β-III-tubulin- and tyrosine-hydroxylase-positive neuron-like cells with long axons.",
+   "where": "Results, \"Maintenance of Stem-Cell Like State and Differentiation Potential of the Reprogrammed Spheroids\", Fig. 5A–F; Materials and Methods, p. E4749; SI Appendix, Figs. S18–S21",
+   "status": "full text",
+   "checked": "2026-12-01",
+   "kind": "finding",
+   "model": {
+    "from": {
+     "level": "environment",
+     "what": "lineage-specific differentiation or LIF maintenance of 10-day reprogrammed spheroids"
+    },
+    "to": {
+     "level": "cell-state",
+     "what": "ES-like colony maintenance (with LIF), fibroblastic return (on fibronectin) or endoderm and neuroectoderm lineage differentiation"
+    },
+    "effect": "induces",
+    "system": "isolated 10-day NIH 3T3 reprogrammed spheroids, in vitro",
+    "readout": "colony morphology, qPCR (Sox17, Foxa2, Twist1, Acta2, Snai1, Lamin A, Actb) and immunostaining (Nestin, β-III-tubulin, tyrosine hydroxylase)"
+   },
+   "pre": []
+  },
+  {
+   "id": "roy2018confined.5",
+   "paper": "roy2018confined",
+   "n": 5,
+   "text": "Human MCF-7 breast cancer cells grown under the same 10-day lateral confinement formed spheroids positive for alkaline phosphatase and aldehyde dehydrogenase (ALDH1, from day 6 onward), up-regulated ALDH1A3 and OCT4 like serum-free mammospheres, and showed higher CD44, CD24 and SNAI expression and a higher CD44+/CD24low ratio than mammospheres.",
+   "where": "Results, \"Laterally Confined Growth of Human Breast Cancer Cell Facilitates Induction of Cancer Stemness\", Fig. 6A–D",
+   "status": "full text",
+   "checked": "2026-12-01",
+   "kind": "finding",
+   "model": {
+    "from": {
+     "level": "environment",
+     "what": "10-day laterally confined growth on fibronectin micropatterns"
+    },
+    "to": {
+     "level": "cell-state",
+     "what": "cancer stemness markers (alkaline phosphatase, ALDH1, OCT4 and elevated CD44+/CD24low ratio)"
+    },
+    "effect": "induces",
+    "system": "human MCF-7 breast cancer cells, in vitro",
+    "readout": "alkaline phosphatase and ALDH1 assays, qPCR and flow cytometry (CD44/CD24)"
+   },
+   "pre": []
+  },
+  {
+   "id": "roy2018confined.6",
+   "paper": "roy2018confined",
+   "n": 6,
+   "text": "Single somatic cells seeded onto pluronic-passivated, microcontact-printed rectangular fibronectin islands (1,800 μm², aspect ratio 1:5) divide under sustained lateral confinement for 6 days in standard medium and from day 6 to day 10 in ESC medium with LIF to yield intact reprogrammed spheroids that can be transferred onto coverslips or isolated by brief (30 s to 1 min) trypsinization for subculture and lineage differentiation.",
+   "where": "Results, Fig. 1A–B; Materials and Methods, \"Microcontact Printing\", \"Culturing NIH 3T3 Cells to Form Spheroids\", \"Transfer Assay\" and \"Subculture and Differentiation Assay of Transformed Spheroids\", p. E4749",
+   "status": "full text",
+   "checked": "2026-12-01",
+   "kind": "method",
+   "model": {
+    "from": {
+     "level": "environment",
+     "what": "pluronic-passivated rectangular fibronectin micropatterns (1,800 μm², aspect ratio 1:5) with 6 days standard medium and days 6–10 ESC medium + LIF"
+    },
+    "to": {
+     "level": "cell-state",
+     "what": "intact, transferable and isolatable reprogrammed multicellular spheroids"
+    },
+    "effect": "induces",
+    "system": "single NIH 3T3 fibroblasts or MCF-7 cells on PDMS-stamped fibronectin islands, in vitro",
+    "readout": "phase-contrast imaging, transfer assay and brief-trypsinization spheroid isolation"
+   },
+   "pre": [
+    {
+     "id": "jain2013modular.1",
+     "where": "Materials and Methods, \"Microcontact Printing\", p. E4749: fibronectin micropatterning performed as described previously (ref. 23)"
+    }
+   ]
+  },
+  {
+   "id": "roy2018confined.7",
+   "paper": "roy2018confined",
+   "n": 7,
+   "text": "The authors propose that repeated cell division under sustained lateral confinement progressively lowers Lamin A, softens the nucleus, alters chromosome intermingling and resets histone marks to erase mesenchymal identity and activate Wnt and BMP–SMAD pathways, and suggest that local interstitial confinement in wounded or diseased tissues could similarly trigger rare somatic reprogramming toward regeneration or cancer stemness.",
+   "where": "Discussion, pp. E4747–E4749; Fig. 4D",
+   "status": "full text",
+   "checked": "2026-12-01",
+   "kind": "interpretation",
+   "model": {
+    "from": {
+     "level": "nucleus",
+     "what": "progressive Lamin A loss, nuclear softening, altered chromosome intermingling and histone-mark resetting across confined divisions"
+    },
+    "to": {
+     "level": "cell-state",
+     "what": "erasure of mesenchymal identity and somatic reprogramming toward regeneration or cancer stemness"
+    },
+    "effect": "induces",
+    "system": "dividing somatic or cancer cells under lateral or interstitial confinement",
+    "readout": "integrative time-course epigenetic, transcriptomic and mechanical analysis"
+   },
+   "pre": []
+  },
+  {
+   "id": "roy2020rejuvenation.1",
+   "paper": "roy2020rejuvenation",
+   "n": 1,
+   "text": "When 6-day partially reprogrammed NIH 3T3 spheroids (from 1,800 μm², 1:5 rectangular fibronectin micropatterns) were embedded in 3D collagen-I gels of 0.5, 1 and 2 mg/mL, cells sprouted into the matrix with a biphasic dependence of sprouting length, F-actin intensity and EdU proliferation on collagen concentration, peaking at 1 mg/mL and exceeding control fibroblast clumps in sprouting length at all three densities; cytochalasin D or blebbistatin curtailed sprouting and collagen stiffening.",
+   "where": "Results, \"Redifferentiation of Fibroblasts from Partially Reprogrammed Spheroids Depends on 3D Collagen Matrix Density\", Fig. 1A–G and SI Appendix, Figs. S1–S2",
+   "status": "full text",
+   "checked": "2026-12-01",
+   "kind": "finding",
+   "model": {
+    "from": {
+     "level": "environment",
+     "what": "3D collagen-I matrix density (0.5, 1 and 2 mg/mL, peaking at 1 mg/mL)"
+    },
+    "to": {
+     "level": "cytoskeleton",
+     "what": "biphasic sprouting length, F-actin intensity and proliferation during redifferentiation of 6-day partially reprogrammed spheroids"
+    },
+    "effect": "alters",
+    "system": "6-day partially reprogrammed NIH 3T3 spheroids and control fibroblast clumps in 3D collagen-I, in vitro",
+    "readout": "sprouting length, phalloidin F-actin, EdU incorporation, cytochalasin D and blebbistatin perturbations"
+   },
+   "pre": [
+    {
+     "id": "roy2018confined.1",
+     "where": "Results, ¶1, p. 10132: fibroblasts grown under lateral confinement on micropatterns for 6 days form spheroids before full stem-cell reprogramming (ref. 11)"
+    },
+    {
+     "id": "roy2018confined.3",
+     "where": "Results, ¶1, p. 10132: 6-day laterally confined cells start acquiring stem-cell-like gene expression (ref. 11)"
+    }
+   ]
+  },
+  {
+   "id": "roy2020rejuvenation.2",
+   "paper": "roy2020rejuvenation",
+   "n": 2,
+   "text": "RNA-seq across four conditions showed that 6-day lateral confinement shifted NIH 3T3 cells from a fibroblastic to a stem-like transcriptome (up-regulating Nanog, Sox2, Nodal, Bmp4 and Sall4), whereas 48 hours in 1 mg/mL 3D collagen returned redifferentiated fibroblasts (RFs) to a fibroblastic state with 23 genes selectively overexpressed and 53 down-regulated relative to all controls: contractility and migration genes increased, while the aging marker Follistatin (Fst) fell in both mRNA and protein.",
+   "where": "Results, \"A Shift in Transcription Profiles Is Accompanied by Enhanced Cytoskeletal Gene Expression: RNA-Seq\", Fig. 2A–G and SI Appendix, Figs. S3, S6",
+   "status": "full text",
+   "checked": "2026-12-01",
+   "kind": "finding",
+   "model": {
+    "from": {
+     "level": "environment",
+     "what": "48 hours of 3D collagen-I (1 mg/mL) redifferentiation after 6-day lateral confinement"
+    },
+    "to": {
+     "level": "transcription",
+     "what": "return from stem-like to fibroblastic transcriptome with up-regulated contractility/migration genes and reduced Follistatin (Fst)"
+    },
+    "effect": "induces",
+    "system": "NIH 3T3 fibroblasts (parental, clump, 6-day partially reprogrammed and redifferentiated), in vitro",
+    "readout": "bulk RNA-seq, qPCR and Follistatin immunostaining"
+   },
+   "pre": [
+    {
+     "id": "roy2018confined.3",
+     "where": "Results, \"A Shift in Transcription Profiles Is Accompanied by Enhanced Cytoskeletal Gene Expression: RNA-Seq\", ¶1, p. 10132: PR cells shifted from parental fibroblast-like state to stem-like state under lateral confinement (ref. 11)"
+    }
+   ]
+  },
+  {
+   "id": "roy2020rejuvenation.3",
+   "paper": "roy2020rejuvenation",
+   "n": 3,
+   "text": "Redifferentiated NIH 3T3 fibroblasts contracted 3D collagen gels more strongly than control fibroblast clumps, had higher F-actin and pMLC levels, exerted higher 2D and 3D traction forces during sprouting (peak strain energy up to 450 pJ vs 220 pJ), bundled collagen fibrils more thickly (blocked by 25 μM Y-27632 or 4 μM cytochalasin D), deposited more fibronectin along migration tracks and expressed more Lama1, Fn1, Col4a1, Col1a1 and Lox mRNA.",
+   "where": "Results, \"RFs Are Characterized by Enhanced Contractility and Matrix Remodeling\", Fig. 3A–J and SI Appendix, Figs. S1, S4–S7",
+   "status": "full text",
+   "checked": "2026-12-01",
+   "kind": "finding",
+   "model": {
+    "from": {
+     "level": "cell-state",
+     "what": "redifferentiated fibroblasts (RFs) derived from partially reprogrammed spheroids"
+    },
+    "to": {
+     "level": "environment",
+     "what": "3D collagen gel contraction, 2D/3D traction forces, collagen fibril bundling and fibronectin/ECM deposition"
+    },
+    "effect": "increases",
+    "system": "redifferentiated vs control NIH 3T3 fibroblasts on 2D hydrogels and in 3D collagen-I, in vitro",
+    "readout": "gel contraction, 2D/3D traction force microscopy, SHG/confocal collagen bundling, fibronectin immunostaining and ECM qPCR"
+   },
+   "pre": []
+  },
+  {
+   "id": "roy2020rejuvenation.4",
+   "paper": "roy2020rejuvenation",
+   "n": 4,
+   "text": "Partially reprogrammed and redifferentiated NIH 3T3 fibroblasts carried significantly fewer γH2AX DNA-damage foci per nucleus than control fibroblasts; redifferentiation raised Lmna mRNA and nuclear Lamin A protein above control levels, whereas Lmna−/− redifferentiated fibroblasts accumulated more γH2AX foci and failed to raise F-actin above controls (though pMLC still rose partially), indicating that elevated Lamin A protects migrating rejuvenated nuclei from pore-induced DNA damage and supports actin recovery.",
+   "where": "Results, \"Rejuvenation through Redifferentiation of Partially Reprogrammed Fibroblasts Ameliorates Age-Associated Phenotypes\", Fig. 4A–H and SI Appendix, Fig. S8",
+   "status": "full text",
+   "checked": "2026-12-01",
+   "kind": "finding",
+   "model": {
+    "from": {
+     "level": "envelope",
+     "what": "Lamin A (Lmna) up-regulated upon redifferentiation"
+    },
+    "to": {
+     "level": "chromatin",
+     "what": "suppression of γH2AX DNA-damage foci (and F-actin recovery) in redifferentiated fibroblasts"
+    },
+    "effect": "necessary",
+    "system": "wild-type and Lmna−/− mouse fibroblasts in 3D collagen-I, in vitro",
+    "readout": "γH2AX foci, Lamin A, F-actin and pMLC immunostaining; Lmna qPCR"
+   },
+   "pre": []
+  },
+  {
+   "id": "roy2020rejuvenation.5",
+   "paper": "roy2020rejuvenation",
+   "n": 5,
+   "text": "Partially reprogrammed spheroids showed faster time-lapse nuclear morphology decorrelation and higher nuclear H3K9ac intensity per volume than control fibroblast clumps, similar to clumps treated with the HDAC inhibitor Trichostatin A (TSA); when embedded in 3D collagen, TSA-treated clumps sprouted with higher pMLC than untreated clumps and RFs, supporting the idea that open, H3K9ac-enriched chromatin primes cells to become more contractile in response to 3D matrix cues.",
+   "where": "Results, \"Chromatin Poised States in PRs\", Fig. 5A–F and SI Appendix, Figs. S9–S10",
+   "status": "full text",
+   "checked": "2026-12-01",
+   "kind": "finding",
+   "model": {
+    "from": {
+     "level": "chromatin",
+     "what": "open, H3K9ac-enriched chromatin state (in partially reprogrammed spheroids or TSA-treated clumps)"
+    },
+    "to": {
+     "level": "cytoskeleton",
+     "what": "actomyosin contractility (pMLC) upon sprouting in 3D collagen"
+    },
+    "effect": "increases",
+    "system": "NIH 3T3 partially reprogrammed spheroids and TSA-treated fibroblast clumps in 3D collagen-I, in vitro",
+    "readout": "time-lapse nuclear image decorrelation, H3K9ac and pMLC immunofluorescence"
+   },
+   "pre": []
+  },
+  {
+   "id": "roy2020rejuvenation.6",
+   "paper": "roy2020rejuvenation",
+   "n": 6,
+   "text": "Primary human dermal fibroblasts from a 75-year-old donor (GM08401), grown for 11 days under lateral confinement on 9,000 μm² (aspect ratio 1:4) fibronectin micropatterns to form Oct4-positive spheroids and redifferentiated for 3 days in 1 mg/mL 3D collagen-I, regained an elongated morphology and cell area comparable to 11-year-old donor fibroblasts (GM01652), showed higher F-actin and pMLC than parental aged cells, and contracted collagen gels by 44% vs 27% after 5 days; human newborn foreskin fibroblasts (BJ) likewise showed higher pMLC and Lamin A and lower γH2AX.",
+   "where": "Results, \"Validation of Fibroblast Rejuvenation in Human Fibroblasts\", Fig. 6A–I; Methods, p. 10139; SI Appendix, Figs. S11–S12",
+   "status": "full text",
+   "checked": "2026-12-01",
+   "kind": "finding",
+   "model": {
+    "from": {
+     "level": "environment",
+     "what": "11-day lateral confinement on 9,000 μm² (1:4) fibronectin micropatterns followed by 3-day redifferentiation in 1 mg/mL 3D collagen-I"
+    },
+    "to": {
+     "level": "cell-state",
+     "what": "rejuvenated morphology, F-actin, pMLC and 3D collagen gel contraction (44% vs 27%) in 75-year-old human dermal fibroblasts"
+    },
+    "effect": "induces",
+    "system": "primary human dermal fibroblasts (75-year-old GM08401 vs 11-year-old GM01652) and BJ foreskin fibroblasts, in vitro",
+    "readout": "Oct4, F-actin, pMLC, Lamin A and γH2AX immunostaining; 5-day 3D collagen gel contraction"
+   },
+   "pre": [
+    {
+     "id": "roy2018confined.6",
+     "where": "Methods, \"Partial Reprogramming of Fibroblasts and Redifferentiation\", p. 10139: laterally confined growth on fibronectin micropatterns performed as described previously (ref. 11)"
+    }
+   ]
+  },
+  {
+   "id": "roy2020rejuvenation.7",
+   "paper": "roy2020rejuvenation",
+   "n": 7,
+   "text": "The authors propose that stopping mechanical dedifferentiation at a partially reprogrammed, open-chromatin state and redifferentiating the cells in a tissue-mimicking 3D collagen-I matrix decouples functional fibroblast rejuvenation from complete pluripotency, avoiding exogenous genetic factors while restoring Lamin A, genomic integrity and contractile matrix remodelling.",
+   "where": "Introduction, pp. 10131–10132; Discussion, p. 10139, Fig. 6I",
+   "status": "full text",
+   "checked": "2026-12-01",
+   "kind": "interpretation",
+   "model": {
+    "from": {
+     "level": "chromatin",
+     "what": "poised open-chromatin state reached by partial mechanical reprogramming without full pluripotency"
+    },
+    "to": {
+     "level": "cell-state",
+     "what": "non-genetic fibroblast rejuvenation upon 3D collagen redifferentiation"
+    },
+    "effect": "induces",
+    "system": "mouse and aged primary human dermal fibroblasts, in vitro",
+    "readout": "transcriptomic, epigenetic, nuclear-lamina and 3D matrix-remodelling assays"
+   },
+   "pre": [
+    {
+     "id": "roy2018confined.7",
+     "where": "Discussion, ¶2, p. 10139: laterally confined growth confers ES-like characteristics and opens avenues for mechanical rejuvenation (ref. 11)"
+    }
+   ]
+  },
+  {
+   "id": "roy2024implanting.1",
+   "paper": "roy2024implanting",
+   "n": 1,
+   "text": "Partially reprogrammed spheroids derived from 75-year-old human dermal fibroblasts (GM08401; 8 days on 9000 μm², 1:4 fibronectin micropatterns), injected at 40,000 cells per site into the dermis of reconstructed full-thickness aged human skin models (Phenion FT AGED) and cultured for 10 days, synthesized collagen I at levels comparable to implanted 11-year-old donor fibroblasts (GM09503) and significantly more collagen I, elastin and fibronectin than implanted aged fibroblasts (where implanted young cells raised collagen I but not elastin or fibronectin).",
+   "where": "Methods 2.1–2.2; Results 3.1, Fig. 1a–f and Figs. S1–S5",
+   "status": "full text",
+   "checked": "2026-12-01",
+   "kind": "finding",
+   "model": {
+    "from": {
+     "level": "cell-state",
+     "what": "implanted partially reprogrammed spheroids from 75-year-old human dermal fibroblasts (GM08401)"
+    },
+    "to": {
+     "level": "tissue",
+     "what": "dermal collagen I, elastin and fibronectin deposition in aged full-thickness skin equivalents"
+    },
+    "effect": "increases",
+    "system": "Phenion FT AGED reconstructed full-thickness human skin models implanted with 40,000 cells/site for 10 days, in vitro",
+    "readout": "immunofluorescence and histological quantification of collagen I, elastin and fibronectin"
+   },
+   "pre": [
+    {
+     "id": "roy2018confined.6",
+     "where": "Methods 2.1, p. 2: PR cells derived under laterally confined conditions on fibronectin micropatterns as described before (Roy et al., 2018)"
+    },
+    {
+     "id": "roy2020rejuvenation.6",
+     "where": "Introduction, ¶2, p. 2 & Results 3.1, pp. 4–5: aged primary human skin fibroblasts mechanically rejuvenated via laterally confined partial reprogramming (Roy et al., 2020)"
+    }
+   ]
+  },
+  {
+   "id": "roy2024implanting.2",
+   "paper": "roy2024implanting",
+   "n": 2,
+   "text": "In intact FT AGED skin models after 10 days, implanted partially reprogrammed cells expressed higher vimentin protein and Vim mRNA than implanted old fibroblasts without up-regulating αSMA, and spread more uniformly across a larger dermal area (higher internuclear pairwise distances and a higher standard deviation of those distances than implanted old cells).",
+   "where": "Methods 2.4.2; Results 3.2, Fig. 2a–g; Results 3.3, p. 9 and Fig. S11; Fig. S6",
+   "status": "full text",
+   "checked": "2026-12-01",
+   "kind": "finding",
+   "model": {
+    "from": {
+     "level": "cell-state",
+     "what": "implanted partially reprogrammed aged human dermal fibroblasts"
+    },
+    "to": {
+     "level": "tissue",
+     "what": "vimentin expression (without αSMA up-regulation) and dermal cell dispersion (internuclear pairwise distances)"
+    },
+    "effect": "increases",
+    "system": "intact Phenion FT AGED human skin equivalents, 10 days post-implantation, in vitro",
+    "readout": "vimentin and αSMA immunostaining and qPCR; internuclear pairwise distance (IPD) distribution"
+   },
+   "pre": []
+  },
+  {
+   "id": "roy2024implanting.3",
+   "paper": "roy2024implanting",
+   "n": 3,
+   "text": "Implanted at the wall and tip of 1.5-mm, 2-mm-deep V-shaped excisional wounds in FT AGED skin models, partially reprogrammed aged fibroblasts improved macroscopic wound closure at day 10 compared with implanted old cells or unimplanted wounds, deposited more collagen I, elastin and fibronectin, up-regulated αSMA specifically at wound sites, and produced more coherently aligned collagen I fibres (narrower orientation distribution).",
+   "where": "Methods 2.2, 2.4.3; Results 3.3, Fig. 3a–f and Figs. S7–S12",
+   "status": "full text",
+   "checked": "2026-12-01",
+   "kind": "finding",
+   "model": {
+    "from": {
+     "level": "cell-state",
+     "what": "partially reprogrammed aged human dermal fibroblasts implanted at excisional wound walls and tips"
+    },
+    "to": {
+     "level": "tissue",
+     "what": "macroscopic wound closure, collagen I/elastin/fibronectin deposition, wound-site αSMA and collagen fibre alignment"
+    },
+    "effect": "increases",
+    "system": "V-shaped excisional wounds (1.5 mm wide, 2 mm deep) in Phenion FT AGED human skin models, day 10, in vitro",
+    "readout": "macroscopic wound imaging, ECM and αSMA immunostaining, collagen I fibre orientation distribution"
+   },
+   "pre": []
+  },
+  {
+   "id": "roy2024implanting.4",
+   "paper": "roy2024implanting",
+   "n": 4,
+   "text": "A linear discriminant classifier trained on single-cell Hoechst nuclear morphology and chromatin texture features distinguished implanted partially reprogrammed cells from implanted old cells with ~63%–67% test accuracy in both intact and wounded FT AGED skin; spatial DBSCAN clusters of implanted PR nuclei had higher mean LDA scores in both models and smaller pairwise nuclear-angle differences in the wound model, indicating local co-alignment at wounds.",
+   "where": "Methods 2.4.4; Results 3.4, Fig. 4a–p",
+   "status": "full text",
+   "checked": "2026-12-01",
+   "kind": "finding",
+   "model": {
+    "from": {
+     "level": "chromatin",
+     "what": "single-cell Hoechst nuclear morphology and chromatin texture features"
+    },
+    "to": {
+     "level": "cell-state",
+     "what": "implanted partially reprogrammed versus old fibroblast state (with local nuclear co-alignment in wound clusters)"
+    },
+    "effect": "predicts",
+    "system": "intact and wounded Phenion FT AGED human skin models, day 10, in vitro",
+    "readout": "linear discriminant analysis (LDA) on single-cell nuclear/chromatin features, DBSCAN spatial clustering and pairwise nuclear angle differences"
+   },
+   "pre": []
+  },
+  {
+   "id": "roy2024implanting.5",
+   "paper": "roy2024implanting",
+   "n": 5,
+   "text": "RNA-seq of dissected day-10 wound tissue identified 210 significantly up-regulated and 8 down-regulated genes (fold change >2, FDR <0.1) in PR-implanted versus old-cell-implanted wounds, enriched for extracellular matrix (including Acan, Col4a1, Loxl2, MMP16, Tgfb1), cytoskeleton/contractility (including Acta1/2, Cdh2, Ermn), wound-healing and TGF-β signalling pathways, and a cluster of 20 growth-factor genes (including VEGFA, TGFBI, IGFBP3/6/7), matching in vivo wound-healing trajectories by PCA.",
+   "where": "Methods 2.5–2.6; Results 3.5, Fig. 5a–k; Discussion, p. 12; Figs. S13–S14",
+   "status": "full text",
+   "checked": "2026-12-01",
+   "kind": "finding",
+   "model": {
+    "from": {
+     "level": "cell-state",
+     "what": "implanted partially reprogrammed versus old dermal fibroblasts in excisional wounds"
+    },
+    "to": {
+     "level": "transcription",
+     "what": "up-regulation of 210 wound-healing, ECM, contractility, TGF-β and growth-factor genes"
+    },
+    "effect": "increases",
+    "system": "dissected day-10 wound tissue from Phenion FT AGED human skin models, in vitro",
+    "readout": "bulk RNA-seq, differential expression (FC >2, FDR <0.1), pathway enrichment and PCA against in vivo wound-healing datasets"
+   },
+   "pre": [
+    {
+     "id": "roy2020rejuvenation.2",
+     "where": "Methods 2.5, p. 4: RNA analysis performed as described previously (Roy et al., 2020)"
+    }
+   ]
+  },
+  {
+   "id": "roy2024implanting.6",
+   "paper": "roy2024implanting",
+   "n": 6,
+   "text": "Comparing direct implantation of partially reprogrammed spheroids with implantation of fibroblasts already redifferentiated in 3D collagen showed higher ECM regeneration and remodelling upon direct PR implantation; matrix deposition by PR cells declined after 2–3 cell division cycles, and αSMA rose noticeably only at wound sites rather than in unwounded aged skin.",
+   "where": "Discussion, p. 12, ¶1 and ¶6; Results 3.3, Fig. S11",
+   "status": "full text",
+   "checked": "2026-12-01",
+   "kind": "finding",
+   "model": {
+    "from": {
+     "level": "cell-state",
+     "what": "direct implantation of partially reprogrammed spheroids (versus 3D-collagen-redifferentiated fibroblasts or >2–3 divisions)"
+    },
+    "to": {
+     "level": "tissue",
+     "what": "higher ECM regeneration and context-dependent αSMA induction restricted to wound sites"
+    },
+    "effect": "increases",
+    "system": "intact and wounded Phenion FT AGED human skin models, in vitro",
+    "readout": "comparative ECM and αSMA immunostaining across direct PR vs redifferentiated implants and division cycles"
+   },
+   "pre": [
+    {
+     "id": "roy2020rejuvenation.6",
+     "where": "Discussion, ¶1, p. 12: comparison of fibroblasts redifferentiated in 3D collagen matrices from Roy et al. (2020) with direct implantation of partially reprogrammed spheroids"
+    }
+   ]
+  },
+  {
+   "id": "roy2024implanting.7",
+   "paper": "roy2024implanting",
+   "n": 7,
+   "text": "The authors conclude that patient-derived aged dermal fibroblasts can be non-genetically partially reprogrammed under lateral confinement and re-implanted for autologous skin rejuvenation and wound repair—sensing whether the host microenvironment is intact or wounded—while noting that efficient regeneration requires implanted cells to distribute across the target region to maintain proper local cell density and that in vitro skin equivalents lack immune and other native cell types.",
+   "where": "Results 3.2, p. 5; Discussion, pp. 12–13",
+   "status": "full text",
+   "checked": "2026-12-01",
+   "kind": "interpretation",
+   "model": {
+    "from": {
+     "level": "cell-state",
+     "what": "non-genetically partially reprogrammed autologous aged dermal fibroblasts distributed at adequate local density"
+    },
+    "to": {
+     "level": "tissue",
+     "what": "microenvironment-responsive aged skin rejuvenation and scarless-like wound repair"
+    },
+    "effect": "induces",
+    "system": "reconstructed aged human skin equivalents (noting absence of immune and other native cell types)",
+    "readout": "synthesis of ECM regeneration, spatial dispersion, chromatin state and transcriptomic wound-healing data"
+   },
+   "pre": [
+    {
+     "id": "roy2018confined.1",
+     "where": "Introduction, ¶2, p. 2: non-genetic partial reprogramming of fibroblasts under laterally confined growth (Roy et al., 2018)"
+    },
+    {
+     "id": "roy2020rejuvenation.7",
+     "where": "Introduction, ¶2, p. 2: mechanical partial reprogramming and 3D collagen redifferentiation for fibroblast rejuvenation (Roy et al., 2020)"
+    }
+   ]
+  }
+ ],
+ "vocab": {
+  "levels": [
+   {
+    "id": "molecule",
+    "label": "Single molecules (DNA, proteins, motors)"
+   },
+   {
+    "id": "environment",
+    "label": "Environment (matrix, cell geometry, applied force)"
+   },
+   {
+    "id": "cytoskeleton",
+    "label": "Cytoskeleton and adhesions (actin, myosin, focal adhesions)"
+   },
+   {
+    "id": "envelope",
+    "label": "Nuclear envelope (LINC complex, lamina)"
+   },
+   {
+    "id": "nucleus",
+    "label": "Nucleus (shape, mechanics, position)"
+   },
+   {
+    "id": "chromatin",
+    "label": "Chromatin (compaction, histones, dynamics)"
+   },
+   {
+    "id": "genome",
+    "label": "3D genome (chromosome positions, contacts)"
+   },
+   {
+    "id": "transcription",
+    "label": "Transcription (gene expression, transcription factors)"
+   },
+   {
+    "id": "cell-state",
+    "label": "Cell state (differentiation, reprogramming, ageing, disease)"
+   },
+   {
+    "id": "tissue",
+    "label": "Tissue and organism"
+   }
+  ],
+  "effects": [
+   {
+    "id": "increases",
+    "label": "increases",
+    "opposite": "decreases"
+   },
+   {
+    "id": "decreases",
+    "label": "decreases",
+    "opposite": "increases"
+   },
+   {
+    "id": "induces",
+    "label": "induces (a change of state)"
+   },
+   {
+    "id": "necessary",
+    "label": "is necessary for (without it, no effect)"
+   },
+   {
+    "id": "alters",
+    "label": "alters (changes, no direction stated)"
+   },
+   {
+    "id": "correlates",
+    "label": "correlates with (no causal claim)"
+   },
+   {
+    "id": "predicts",
+    "label": "predicts or classifies (a read-out of a state)"
+   }
+  ],
+  "kinds": [
+   {
+    "id": "finding",
+    "label": "Finding (from the paper's own experiments or analysis)"
+   },
+   {
+    "id": "method",
+    "label": "Method (a technique or tool the paper introduces)"
+   },
+   {
+    "id": "model",
+    "label": "Model (a theoretical or computational result)"
+   },
+   {
+    "id": "interpretation",
+    "label": "Interpretation (the authors' reading, beyond what was measured)"
+   },
+   {
+    "id": "review",
+    "label": "Review (a summary of earlier work)"
+   }
+  ]
+ }
+}

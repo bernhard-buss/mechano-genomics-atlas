@@ -10,8 +10,8 @@ Paul Scherrer Institute).
 - The whole tool is `index.html` (HTML + CSS + JS, no build step, no
   dependencies, no CDN) plus the generated `data/`. GitHub Pages is deployed
   by the workflow `.github/workflows/ci.yml` (Pages source "GitHub Actions"):
-  every push to `main` runs `tests/page.mjs` and deploys only if it passes,
-  about a minute later. Keep `main` working.
+  every push to `main` runs `tests/page.mjs` and `tests/data.mjs` and deploys
+  only if both pass, about a minute later. Keep `main` working.
 - **Work on `main` directly**; do not open pull requests. Use semantic commit
   messages. Show the diff and wait for explicit approval before committing.
   Push only when asked (an explicit "push").
@@ -34,9 +34,11 @@ Paul Scherrer Institute).
   unverified. A comparison (what is new, shared or contradicting) must come
   from the claim texts themselves; if a model writes it, mark it as generated
   and show it next to the texts it compares.
-- **`data/` is generated, never edited.** See `data/README.md`. Change
-  bibliographic records and claims in the export source, not by hand in this
-  repository.
+- **`data/` is generated, never edited.** See `data/README.md`.
+  `data/atlas.js` (`window.MGA`) and `data/atlas.json` come from the `atlas/`
+  folder of the private repository `dermal-rejuvenation`
+  (`pixi run export-atlas`; its `atlas/README.md` has the claim format and
+  the rules). Change fields, papers and claims there, never here.
 - **Numbers in prose are computed, not typed.** Do not type a value that
   should come from `data/` into the page or the README: it goes stale the
   next time the data change.
@@ -50,7 +52,7 @@ Paul Scherrer Institute).
   release. Changelog entries (newest first, `## Unreleased` or
   `## x.y.z — YYYY-MM-DD`) say what the user can do or see differently, not
   how it was built.
-- Check after changes: `node tests/page.mjs`.
+- Check after changes: `node tests/page.mjs && node tests/data.mjs`.
 
 ## What the viewer is for (specification summary)
 

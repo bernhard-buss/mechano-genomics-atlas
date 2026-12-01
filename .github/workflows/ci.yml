@@ -2,8 +2,9 @@ name: CI and Pages
 
 # On every push and pull request:
 #   - the page script compiles, every HTML page keeps its noindex tag,
-#     and data/papers.json parses (tests/page.mjs)
-# On main, only if that passes: deploy the site to GitHub Pages.
+#     and data/atlas.json parses (tests/page.mjs)
+#   - the generated data keep the rules the viewer relies on (tests/data.mjs)
+# On main, only if both pass: deploy the site to GitHub Pages.
 
 on:
   push:
@@ -30,6 +31,8 @@ jobs:
           node-version: 22
       - name: Page checks
         run: node tests/page.mjs
+      - name: Data checks
+        run: node tests/data.mjs
 
   deploy:
     if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'

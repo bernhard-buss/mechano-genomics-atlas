@@ -1,5 +1,6 @@
 // Page checks without a browser: every HTML page keeps its noindex tag
-// inside <head>, inline scripts compile, and data/papers.json parses.
+// inside <head>, inline scripts compile, and data/atlas.json parses
+// (its contents: tests/data.mjs).
 // Run: node tests/page.mjs
 import { readdirSync, readFileSync, statSync } from "node:fs";
 import { join, relative } from "node:path";
@@ -44,9 +45,9 @@ for (const file of htmlFiles) {
 }
 
 try {
-  JSON.parse(readFileSync(join(root, "data", "papers.json"), "utf8"));
+  JSON.parse(readFileSync(join(root, "data", "atlas.json"), "utf8"));
 } catch (e) {
-  fail("data/papers.json does not parse: " + e.message);
+  fail("data/atlas.json does not parse: " + e.message);
 }
 
-if (!process.exitCode) console.log(`page OK: ${htmlFiles.length} html file(s), data/papers.json parsed`);
+if (!process.exitCode) console.log(`page OK: ${htmlFiles.length} html file(s), data/atlas.json parsed`);
