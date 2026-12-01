@@ -177,7 +177,17 @@ Paul Scherrer Institute).
   serif face): *Mechano-Genomics* for the whole atlas, else the full label of
   the open field (for a centred paper the layout's `base`); `fit()` places it
   and moves the disc down by its height; left out below 420 px of map height.
-  The zoom buttons at the lower right, the hover card at the lower left.
+  The zoom buttons at the lower right (+ and − only on large screens: below
+  700 px wide or 500 px high, pinch), the hover card at the lower left.
+  Dot sizes (px): a paper `dotSize` = 3.5 + 1.15·√(papers citing it), a claim
+  `claimSize` = 5.5 + 1.6·√(claims built on it), both × `discScale` (0.7–1, by
+  the disc's radius against 320 px); a name sits clear of its dot,
+  and a dot of 6 px or more also tries above and below (`placeLabels`).
+  Names stay inside the disc (`inside`: all four corners within the rim),
+  clear of the field names; only the selection, the cursor and the centre
+  may go outside where nothing inside is free. Their background is the token
+  `--label` (a little see-through). Where dots overlap, the larger lies on
+  top, claims above papers, the selection above all (`stackDots`).
   The page never scrolls; panes scroll on
   their own. Light and dark are the colour tokens on `:root` and
   `:root[data-theme="dark"]`; `data-theme` on `<html>` follows
@@ -197,10 +207,21 @@ Paul Scherrer Institute).
   `pointerup` event: the map captures the pointer, so the browser aims
   `pointerup` at the map itself (the bug of 0.1.0; `tests/smoke.mjs` presses a
   dot that way).
+- **A picture of the map** (`#picbtn`, the camera above the zoom buttons,
+  `copyPicture`): copied to the clipboard as a PNG (`ClipboardItem` given the
+  promise of `pictureBlob` inside the click, as Safari asks), saved as a file
+  (`savePictureFile`) where the clipboard takes no images; the map's SVG with the page's styles and the current colour
+  tokens written into it (`pictureSvg`), drawn on a canvas at 2–3× the
+  screen's pixels, the title (`#vtitle`) drawn where it stands, and a foot
+  line (`pictureCaption`: atlas and version, centre or field, selection;
+  address and date on the right); saved as a PNG named by `pictureName`. The
+  overlays (path, Links, zoom buttons, hover card) are left out.
 - **Test hook** `window.__mga`: `version`, `data`, `layout(view, mode)`,
   `state()`, `frame()`, `select`, `focus`, `drill`, `up`, `fullAtlas`,
-  `setMode`, `setList`, `setLevel`, `moveCursor`, `search`, `openHelp`, `closeHelp`,
-  `helpTargets`, `stateQuery`, `readUrl`, `labels()`.
+  `setMode`, `setList`, `setLevel`, `setHover`, `setDepth`, `setSort`,
+  `moveCursor`, `search`, `openHelp`, `closeHelp`, `helpTargets`,
+  `stateQuery`, `readUrl`, `pictureSvg`, `pictureName`, `pictureCaption`,
+  `labels()`.
 
 ## What the viewer is for (specification summary)
 

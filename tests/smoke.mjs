@@ -46,7 +46,7 @@ function run(screen) {
     getAttribute(k) { return k === "class" ? this.classList.toString() : this.attrs.has(k) ? this.attrs.get(k) : (k in this.dataset ? null : null); }
     hasAttribute(k) { return this.attrs.has(k); }
     removeAttribute(k) { this.attrs.delete(k); if (k === "open") this.open = false; }
-    appendChild(c) { c.parentNode = this; this.children.push(c); return c; }
+    appendChild(c) { if (c.parentNode) c.parentNode.removeChild(c); c.parentNode = this; this.children.push(c); return c; }   // moves it, as the DOM does
     append(...cs) { cs.forEach(c => this.appendChild(c)); }
     removeChild(c) { this.children = this.children.filter(x => x !== c); c.parentNode = null; return c; }
     remove() { if (this.parentNode) this.parentNode.removeChild(this); }
@@ -178,6 +178,33 @@ function run(screen) {
     const vt = byId.get("vtitle");
     if (vt.textContent !== "Mechano-Genomics") fail(`${screen}: the title of the whole atlas is ${vt.textContent}`);
     if (!!vt.hidden !== (screen === "sideways")) fail(`${screen}: the title is ${vt.hidden ? "hidden" : "shown"}`);
+    // a paper's dot grows with the papers citing it: the most cited is larger than an uncited one
+    {
+      const n = k => D.cites.filter(([, b]) => b === k).length;
+      const byCites = [...D.papers].sort((x, y) => n(y.key) - n(x.key));
+      const most = byCites[0].key, none = byCites[byCites.length - 1].key;
+      const r = k => +byId.get("g-dots").children.find(g => g.attrs.get("data-id") === k).children[0].attrs.get("r");
+      if (!(n(none) === 0 && r(most) > 2 * r(none))) fail(`${screen}: the dot of the most cited paper (${most}, r ${r(most)}) is not clearly larger than an uncited one (${none}, r ${r(none)})`);
+    }
+    // names stay inside the disc, clear of the field names on the rim (the selection and the centre may not)
+    {
+      const dsc = M.disc();
+      const out = byId.get("g-chips").children.filter(g => g.attrs.get("display") !== "none" && !g.classList.contains("sel") && !g.classList.contains("ctr")).filter(g => {
+        const [x, y] = (g.attrs.get("transform").match(/-?[\d.]+/g) || []).map(Number), w = +g.children[0].attrs.get("width");
+        return [[x, y], [x + w, y], [x, y + 19], [x + w, y + 19]].some(([cx, cy]) => Math.hypot(cx - dsc.x, cy - dsc.y) > dsc.r);
+      }).length;
+      if (out) fail(`${screen}: ${out} names reach out of the disc`);
+      // where dots overlap, the larger lies on top: the most cited paper is drawn after an uncited one
+      const order = byId.get("g-dots").children.map(g => g.attrs.get("data-id"));
+      const n = k => D.cites.filter(([, b]) => b === k).length, byN = [...D.papers].sort((x, y) => n(y.key) - n(x.key));
+      if (!(order.indexOf(byN[0].key) > order.indexOf(byN[byN.length - 1].key))) fail(`${screen}: the most cited paper's dot lies under an uncited one`);
+    }
+    // small screens zoom by pinching: + and − are hidden there
+    if (!/@media \(max-width:700px\),\(max-height:500px\)\{#zin,#zout\{display:none\}\}/.test(html)) fail(`${screen}: + and − are not hidden on small screens`);
+    // a picture of the map: a camera button; the file named after the view, the foot line saying what it shows
+    if (!byId.get("picbtn")) fail(`${screen}: no button to save a picture`);
+    if (!/^mechano-genomics-atlas-\d{4}-\d{2}-\d{2}\.png$/.test(M.pictureName())) fail(`${screen}: the picture of the whole atlas is named ${M.pictureName()}`);
+    if (M.pictureCaption() !== `Mechano-Genomics Atlas v${M.version}`) fail(`${screen}: the foot line of the whole atlas says ${M.pictureCaption()}`);
 
     // one click on a dot selects its paper, a second unselects it, a double click centres it: it and all
     // later work that builds on it, older only its references. One click on the background unselects; a
@@ -219,6 +246,7 @@ function run(screen) {
     now += 1000;
     press(dotOf(key)); press(dotOf(key)); await drain();
     if (st().view.focus !== key || st().sel !== key || M.frame().centre !== key) fail(`${screen}: a double click on a dot does not centre its paper (${JSON.stringify(st().view)})`);
+    if (!M.pictureName().includes(key) || !/centred on Mazumder 2010/.test(M.pictureCaption())) fail(`${screen}: the picture of a centred paper: ${M.pictureName()}, ${M.pictureCaption()}`);
     // the × in the path is only beside a selection that is not centred: beside the centre it would read as "leave"
     if (byId.get("path").innerHTML.includes('data-act="unselect"')) fail(`${screen}: an × beside the centred paper in the path`);
     const builds = buildsOn(key), refs = refsOf(key);

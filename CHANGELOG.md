@@ -2,6 +2,13 @@
 
 Newest version first. Each entry says what you can do or see differently.
 
+## 0.5.0 — 2026-12-01
+
+- **Copy a picture of the map.** The camera button above the zoom buttons copies the map as you see it to the clipboard as a PNG image, ready to paste into slides, a document or a chat: zoomed and centred as on screen, in light or dark, with the name above the disc and a line at the foot naming the atlas, the view, its address and the date. The buttons over the map are left out. Where the clipboard takes no images, it is saved as a file instead.
+- **Much-cited papers stand out.** A paper's dot grows with the number of papers of the atlas that cite it, and a claim's diamond with the claims that build on it; the larger a dot, the likelier its name shows, beside, above or below it.
+- On a phone or a short window, the **+** and **−** buttons are gone: zoom by pinching there.
+- **Names stay inside the disc.** A paper's name no longer reaches over the field names on the rim: where it does not fit on one side of its dot, it goes to the other. The names' backgrounds are a little more see-through, and where dots or claims overlap, the larger lies on top.
+
 ## 0.4.1 — 2026-12-01
 
 - **The list starts newest first.** Sorted by date, the list now shows the newest papers at the top. An arrow beside *Date*, *Author* and *Field* (or a second click on the same one) turns the order round. Your order is kept like your other settings, and a link to the list carries it.

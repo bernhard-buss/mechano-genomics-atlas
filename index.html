@@ -26,7 +26,7 @@
 :root{
   --bg:#F6F3EE;--ink:#1B2A33;--soft:#56636A;--faint:#87929A;--rule:#DED6CA;--card:#FFFFFF;--panel:#FBF9F6;
   --accent:#2A6F75;--accent-ink:#FFFFFF;--accent-2:#E2EFEF;--hl:#B7472A;--hl-2:#F5E2DA;--warn:#7A5200;--warn-bg:#FFF2D2;
-  --map:#FDFBF8;--ring:#EEE7DC;--ring5:#D3C8B8;--chip:rgba(255,255,255,.92);--shadow:0 1px 2px rgba(0,0,0,.06),0 6px 20px rgba(0,0,0,.08);
+  --map:#FDFBF8;--ring:#EEE7DC;--ring5:#D3C8B8;--chip:rgba(255,255,255,.92);--label:rgba(255,255,255,.8);--shadow:0 1px 2px rgba(0,0,0,.06),0 6px 20px rgba(0,0,0,.08);
   --panel-w:420px;--peek:124px;--header:52px;color-scheme:light;
   --drawer:min(420px,92vw);            /* the details as a drawer from the right (tablets, short windows) */
 }
@@ -35,7 +35,7 @@
 :root[data-theme="dark"]{
   --bg:#0F1518;--ink:#E3E9EC;--soft:#A1AEB5;--faint:#74828A;--rule:#28333A;--card:#172024;--panel:#131A1E;
   --accent:#6CC0C6;--accent-ink:#0D1417;--accent-2:#16302F;--hl:#F28C63;--hl-2:#3B2219;--warn:#F2C46B;--warn-bg:#32280F;
-  --map:#0C1114;--ring:#1A2328;--ring5:#2E3A41;--chip:rgba(23,32,36,.92);--shadow:0 1px 2px rgba(0,0,0,.4),0 6px 20px rgba(0,0,0,.5);
+  --map:#0C1114;--ring:#1A2328;--ring5:#2E3A41;--chip:rgba(23,32,36,.92);--label:rgba(23,32,36,.78);--shadow:0 1px 2px rgba(0,0,0,.4),0 6px 20px rgba(0,0,0,.5);
   color-scheme:dark;
 }
 *{box-sizing:border-box}
@@ -127,7 +127,7 @@ a{color:var(--accent)}
 .edge.post2{stroke:var(--hl);stroke-dasharray:3 3;stroke-width:1.2px}
 .edge.pre2{stroke:var(--hl);stroke-width:1.2px}
 .chip{cursor:pointer}
-.chip rect{fill:var(--chip);stroke:var(--rule);stroke-width:1px}
+.chip rect{fill:var(--label);stroke:var(--rule);stroke-width:1px}     /* names: a little see-through */
 .chip text{font-size:12px;fill:var(--ink);font-weight:600}
 .chip .yr{font-weight:450;fill:var(--soft);font-size:11px}
 .chip.sel rect{stroke:var(--ink);stroke-width:1.6px}
@@ -183,6 +183,8 @@ a{color:var(--accent)}
 #hovercard .hc-m{color:var(--soft)}
 #hovercard .hc-k{color:var(--faint);font-size:11.5px;margin-top:4px}
 #zoombar .ib{background:var(--chip);box-shadow:var(--shadow)}
+/* small screens zoom by pinching: no + and − there */
+@media (max-width:700px),(max-height:500px){#zin,#zout{display:none}}
 #databad{position:absolute;inset:20% 10% auto;z-index:50;background:#B3261E;color:#fff;padding:14px 16px;border-radius:10px}
 
 /* list */
@@ -426,6 +428,7 @@ kbd{font:11.5px ui-monospace,Menlo,monospace;border:1px solid var(--rule);border
     </nav>
     <h2 id="vtitle" class="overlay" aria-live="polite">Mechano-Genomics</h2>
     <div id="zoombar" class="overlay">
+      <button type="button" class="ib" id="picbtn" title="Copy a picture of the map" aria-label="Copy a picture of the map"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"><path d="M2.2 5.4h2.4l1.3-1.9h4.2l1.3 1.9h2.4v7.3H2.2z"/><circle cx="8" cy="8.9" r="2.4"/></svg></button>
       <button type="button" class="ib" id="zin" title="Zoom in (+)" aria-label="Zoom in"><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M7 2v10M2 7h10" stroke="currentColor" stroke-width="1.8"/></svg></button>
       <button type="button" class="ib" id="zout" title="Zoom out (−)" aria-label="Zoom out"><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M2 7h10" stroke="currentColor" stroke-width="1.8"/></svg></button>
       <button type="button" class="ib" id="zreset" title="Reset the view (0)" aria-label="Reset the view"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="5.5" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="8" cy="8" r="1.6" fill="currentColor"/></svg></button>
@@ -457,7 +460,7 @@ kbd{font:11.5px ui-monospace,Menlo,monospace;border:1px solid var(--rule);border
 <script src="data/atlas.js"></script>
 <script>
 "use strict";
-const VERSION = "0.4.1";
+const VERSION = "0.5.0";
 
 // >>> layout
 // Pure functions: the same data and view give the same picture (tests/layout.mjs runs this block).
@@ -927,32 +930,47 @@ function draw() {
   } else ear.setAttribute("display", "none");
   // nodes
   const claimsMode = Fr.claims.size > 0 || S.mode === "claims";
-  const dotPx = claimsMode ? 3.2 : 5;
+  // a paper's dot grows with the papers of the atlas citing it, a claim's diamond with the claims building on it
+  // (by the square root, so a much-cited paper stands out without covering its neighbours)
   for (const [key, el] of pool.dot) if (!Fr.nodes.has(key)) el.g.setAttribute("display", "none");
   for (const [key, n] of Fr.nodes) {
     const el = dotEl(key);
     const [x, y] = pt(n.r, n.theta);
     el.g.removeAttribute("display");
     el.g.setAttribute("opacity", f2(n.op));
-    const big = key === S.sel ? 1.5 : n.centre ? 1.35 : 1;
+    const big = key === S.sel ? 1.35 : n.centre ? 1.25 : 1, rpx = claimsMode ? 3.2 : dotSize(key);
     for (const c of [el.dot, el.hit]) { c.setAttribute("cx", f2(x)); c.setAttribute("cy", f2(y)); }
-    el.dot.setAttribute("r", f2(dotPx * big / s));
-    el.hit.setAttribute("r", f2((S.mode === "claims" ? 0 : COARSE.matches ? 13 : 8) / s));
+    el.dot.setAttribute("r", f2(rpx * big / s));
+    el.hit.setAttribute("r", f2((S.mode === "claims" ? 0 : Math.max(COARSE.matches ? 13 : 8, rpx * big + 2)) / s));
   }
   for (const [id, el] of pool.cdot) if (!Fr.claims.has(id)) el.g.setAttribute("display", "none");
   for (const [id, n] of Fr.claims) {
     const el = cdotEl(id);
     const [x, y] = pt(n.r, n.theta);
-    const h = (id === S.sel ? 8.5 : 6.5) / s;
+    const h = claimSize(id) * (id === S.sel ? 1.3 : 1) / s;
     el.g.removeAttribute("display");
     el.g.setAttribute("opacity", f2(n.op));
     el.dot.setAttribute("x", f2(x - h / 2)); el.dot.setAttribute("y", f2(y - h / 2));
     el.dot.setAttribute("width", f2(h)); el.dot.setAttribute("height", f2(h));
     el.dot.setAttribute("transform", `rotate(45 ${f2(x)} ${f2(y)})`);
-    el.hit.setAttribute("cx", f2(x)); el.hit.setAttribute("cy", f2(y)); el.hit.setAttribute("r", f2((COARSE.matches ? 12 : 7) / s));
+    el.hit.setAttribute("cx", f2(x)); el.hit.setAttribute("cy", f2(y)); el.hit.setAttribute("r", f2(Math.max(COARSE.matches ? 12 : 7, h * s * 0.75 + 2) / s));
   }
   drawEdges();
   placeLabels();
+}
+
+// Where dots (or claims) overlap, the larger lies on top: the most cited paper, the claim most built on; the
+// claims above the papers (faint context in the claims view), the selection above all. Redone only when dots
+// come in or the selection changes.
+let stacked = "";
+function stackDots() {
+  const sig = `${S.sel}|${pool.dot.size}|${pool.cdot.size}`;
+  if (sig === stacked) return;
+  stacked = sig;
+  const weight = (id, n) => id === S.sel ? Infinity : n;
+  const order = [...[...pool.dot].map(([k, el]) => [weight(k, (citesIn.get(k) || []).length), el.g]),
+    ...[...pool.cdot].map(([id, el]) => [weight(id, 1e6 + (builtOnBy.get(id) || []).length), el.g])];
+  for (const [, g] of order.sort((a, b) => a[0] - b[0])) G.dots.appendChild(g);
 }
 
 // ---------- selection, chains, edges ----------
@@ -1097,6 +1115,7 @@ function drawEdges() {
     el.dot.classList.toggle("cur", id === S.cur);
     el.dot.classList.toggle("hov", id === S.hover);
   }
+  stackDots();
   // the names follow too, so unselecting (or the end of a hover) clears their outlines at once
   for (const [id, el] of pool.chip) {
     el.g.classList.toggle("sel", id === S.sel);
@@ -1116,11 +1135,20 @@ function chipEl(id) {
   }
   return pool.chip.get(id);
 }
+// sizes on screen (px): a paper's dot radius by the papers citing it, a claim's diamond side by the claims built on it
+// (smaller on a small disc, such as a phone's: down to 0.7 where the disc's radius is under 320 px)
+const discScale = () => Math.max(0.7, Math.min(1, S.s0 * R / 320));
+const dotSize = key => (3.5 + 1.15 * Math.sqrt((citesIn.get(key) || []).length)) * discScale();
+const claimSize = id => (5.5 + 1.6 * Math.sqrt((builtOnBy.get(id) || []).length)) * discScale();
 function placeLabels() {
   const Fr = S.frame, k = S.z.k, s = sc();
   const boxes = [];
   const fits = b => b.x >= 2 && b.y >= 2 && b.x + b.w <= S.W - 2 && b.y + b.h <= S.H - 2 &&
     !boxes.some(o => b.x < o.x + o.w && o.x < b.x + b.w && b.y < o.y + o.h && o.y < b.y + b.h);
+  // names stay inside the disc, clear of the field names on the rim; a name that does not fit on one side
+  // tries the other, above and below; only the selection, the cursor and the centre may go outside it
+  const ox = S.cx + S.z.px, oy = S.cy + S.z.py, rim = R * s - 3;
+  const inside = b => [[b.x, b.y], [b.x + b.w, b.y], [b.x, b.y + b.h], [b.x + b.w, b.y + b.h]].every(([x, y]) => Math.hypot(x - ox, y - oy) <= rim);
   const cited = key => (citesIn.get(key) || []).length;
   const items = [];
   const claimsMode = S.mode === "claims" && Fr.claims.size > 0;
@@ -1147,13 +1175,16 @@ function placeLabels() {
     const [sx, sy] = toScreen(it.n.r, it.n.theta);
     if (sx < -40 || sy < -20 || sx > S.W + 40 || sy > S.H + 20) continue;
     const nw = textWidth(it.name, 12, 600), yw = textWidth(it.yr, 11, 450);
+    // the name sits clear of its dot; a larger dot (more cited) also tries above and below, so its name shows more often
+    const rpx = claimsMode ? claimSize(it.id) * 0.75 : isClaim(it.id) ? 4 : dotSize(it.id) * (it.id === S.sel ? 1.35 : 1);
+    const gap = rpx + 3, ys = rpx >= 6 ? [0, -(rpx + 10), rpx + 10] : [0];
     const tries = [];
     for (const yy of withYear || it.pri <= 1 ? [true, false] : [false])
-      for (const side of [1, -1]) {
+      for (const dy of ys) for (const side of [1, -1]) {
         const w = nw + 12 + (yy ? yw + 5 : 0);
-        tries.push({ x: side > 0 ? sx + 8 : sx - 8 - w, y: sy - 9.5, w, h: 19, yy });
+        tries.push({ x: dy ? sx - (side > 0 ? 6 : w - 6) : side > 0 ? sx + gap : sx - gap - w, y: sy - 9.5 + dy, w, h: 19, yy });
       }
-    const b = tries.find(fits);
+    const b = tries.find(t => fits(t) && inside(t)) || (it.pri <= 1 ? tries.find(fits) : null);
     if (!b) continue;
     boxes.push(b);
     used.add(it.id);
@@ -1711,6 +1742,90 @@ $("ovbtn").addEventListener("click", () => openPanel("open"));
 for (const b of document.querySelectorAll("[data-mode]")) if (b.closest(".seg")) b.addEventListener("click", () => setMode(b.getAttribute("data-mode")));
 for (const b of document.querySelectorAll("[data-show]")) b.addEventListener("click", () => setList(b.getAttribute("data-show") === "list"));
 $("themebtn").addEventListener("click", toggleTheme);
+// ---------- a picture of the map ----------
+// The map as it is now, as a PNG copied to the clipboard (saved as a file where the clipboard takes no
+// images): the SVG with the page's styles and the current colours written into it (so light or dark as on
+// screen), the title above the disc where it shows, and a line saying what and where it is from; at twice the
+// screen's pixels or more. The controls over the map are left out.
+const TOKENS = ["--bg", "--ink", "--soft", "--faint", "--rule", "--card", "--panel", "--accent", "--accent-ink", "--accent-2",
+  "--hl", "--hl-2", "--warn", "--warn-bg", "--map", "--ring", "--ring5", "--chip", "--label", "--shadow"];
+const SERIF = `ui-serif,"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif`;
+const SANS = `system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif`;
+function pictureSvg() {
+  const svg = $("map"), r = svg.getBoundingClientRect(), cs = getComputedStyle(document.documentElement);
+  const clone = svg.cloneNode(true);
+  clone.setAttribute("xmlns", SVGNS);
+  clone.setAttribute("width", Math.round(r.width));
+  clone.setAttribute("height", Math.round(r.height));
+  clone.setAttribute("viewBox", `0 0 ${Math.round(r.width)} ${Math.round(r.height)}`);
+  const st = document.createElementNS(SVGNS, "style");
+  st.textContent = [...document.querySelectorAll("style")].map(x => x.textContent).join("\n") +
+    `\n:root{${TOKENS.map(t => `${t}:${cs.getPropertyValue(t).trim()}`).join(";")}}`;
+  clone.insertBefore(st, clone.firstChild);
+  return { text: new XMLSerializer().serializeToString(clone), w: Math.round(r.width), h: Math.round(r.height) };
+}
+const pictureName = () => {
+  const what = S.view.focus || S.view.root;
+  return `mechano-genomics-atlas${what ? "-" + what.replace(/[^\w.-]+/g, "-") : ""}${S.mode === "claims" ? "-claims" : ""}-${new Date().toISOString().slice(0, 10)}.png`;
+};
+// what the foot line of a picture says about the view, beyond the title: the centre, the field, the selection
+function pictureCaption() {
+  const f = S.view.focus, name = id => isClaim(id) ? `claim ${clabel(id)}` : plabel(id);
+  const parts = [`Mechano-Genomics Atlas v${VERSION}`];
+  if (f) parts.push(`centred on ${name(f)}`);
+  else if (S.view.root) parts.push(F.get(S.view.root).label);
+  if (S.sel && S.sel !== f) parts.push(`${name(S.sel)} selected`);
+  if (S.mode === "claims") parts.push("claims");
+  return parts.join(" · ");
+}
+async function pictureBlob() {
+  const { text, w, h } = pictureSvg(), cs = getComputedStyle(document.documentElement), tok = t => cs.getPropertyValue(t).trim();
+  const k = Math.min(3, Math.max(2, window.devicePixelRatio || 1)), foot = 26;
+  const url = URL.createObjectURL(new Blob([text], { type: "image/svg+xml;charset=utf-8" }));
+  const img = new Image();
+  await new Promise((ok, no) => { img.onload = ok; img.onerror = no; img.src = url; });
+  const cv = document.createElement("canvas");
+  cv.width = Math.round(w * k); cv.height = Math.round((h + foot) * k);
+  const c = cv.getContext("2d");
+  c.scale(k, k);
+  c.fillStyle = tok("--map"); c.fillRect(0, 0, w, h + foot);
+  c.drawImage(img, 0, 0, w, h);
+  URL.revokeObjectURL(url);
+  const t = $("vtitle");
+  if (!t.hidden) {     // the title where it stands on screen, on one line, smaller if need be
+    const tr = t.getBoundingClientRect(), mr = $("map").getBoundingClientRect();
+    let px = parseFloat(getComputedStyle(t).fontSize) || 21;
+    c.font = `600 ${px}px ${SERIF}`;
+    while (px > 11 && c.measureText(t.textContent).width > w - 24) { px -= 1; c.font = `600 ${px}px ${SERIF}`; }
+    c.fillStyle = tok("--ink"); c.textAlign = "center"; c.textBaseline = "top";
+    c.fillText(t.textContent, tr.left - mr.left + tr.width / 2, tr.top - mr.top);
+  }
+  c.fillStyle = tok("--rule"); c.fillRect(0, h, w, 1);
+  c.font = `12px ${SANS}`; c.fillStyle = tok("--soft"); c.textBaseline = "middle";
+  const right = `${location.host}${location.pathname} · ${new Date().toISOString().slice(0, 10)}`, rw = c.measureText(right).width;
+  let left = pictureCaption();
+  while (left.length > 12 && c.measureText(left).width > w - rw - 34) left = left.slice(0, -2).trimEnd() + "…";
+  c.textAlign = "left"; c.fillText(left, 10, h + foot / 2);
+  c.textAlign = "right"; c.fillText(right, w - 10, h + foot / 2);
+  return await new Promise((ok, no) => cv.toBlob(b => b ? ok(b) : no(new Error("no image")), "image/png"));
+}
+function savePictureFile(blob) {
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(blob);
+  a.download = pictureName();
+  document.body.appendChild(a); a.click(); a.remove();
+  setTimeout(() => URL.revokeObjectURL(a.href), 4000);
+}
+// The clipboard write starts at once, inside the click (Safari asks for that), with the picture still being drawn.
+function copyPicture() {
+  const btn = $("picbtn"), blob = pictureBlob();
+  const asFile = () => blob.then(b => { savePictureFile(b); flash(btn, "Picture saved as a file (the clipboard takes no images here)"); },
+    () => flash(btn, "The picture could not be made"));
+  if (navigator.clipboard && navigator.clipboard.write && window.ClipboardItem)
+    navigator.clipboard.write([new ClipboardItem({ "image/png": blob })]).then(() => flash(btn, "Picture copied: paste it where you like"), asFile);
+  else asFile();
+}
+$("picbtn").addEventListener("click", copyPicture);
 $("linkbtn").addEventListener("click", () => {
   // every setting, light or dark too, so the link opens the same for anyone, whatever their browser keeps
   const url = location.href.split(/[?#]/)[0] + stateQuery(true) + (location.hash.startsWith("#help") ? location.hash : "");
@@ -1933,9 +2048,9 @@ const HELP = [
     ["what", "What the atlas shows", () => `<p>Every paper of the corpus (${n("papers")} papers of the Shivashankar group, ${n("span")}) sits on a disc.
       The oldest, ${n("oldest")}, lies nearest the centre; the later ones lie further out by their publication date, with a ring for each year.
       The disc is cut into sectors by research field, with sub-fields further out (${hl("map/sectors", "fields")}).
-      A dot's colour is its main field.</p>
+      A dot's colour is its main field, and its size grows with the number of papers of the atlas that cite it (a claim's, with the claims that build on it).</p>
       <p>There are two kinds of view. A <b>field</b> (or the whole atlas) shows all its papers. A click on a paper selects it; a double click puts it at the centre, with all later work that builds on it in every field around it (${hl("start/recentre", "fields and papers")}). The panel shows its details and its claims: short statements of what it found, each checked against the paper (${hl("claims/what", "claims")}).</p>`],
-    ["navigate", "Move and zoom", () => `<p>Drag the map to move it; zoom with the mouse wheel, a two-finger pinch on a trackpad or a touch screen, or the <b>+</b> and <b>−</b> buttons.
+    ["navigate", "Move and zoom", () => `<p>Drag the map to move it; zoom with the mouse wheel, a two-finger pinch on a trackpad or a touch screen, or the <b>+</b> and <b>−</b> buttons (on a large screen; on a phone or a short window, pinch).
       The round button under them (or the key <kbd>0</kbd>) puts the whole disc back in view; it is always there.</p>
       <p>The further you zoom in, the more names appear, then the year beside each name, then a label on every year ring and the names of the sub-fields (${hl("map/labels", "labels")}).</p>`],
     ["select", "Select a paper", () => `<p>Click or tap a dot or a name to select the paper: it is highlighted with its lines, and the panel (beside the map on a large screen, over it on a tablet, a sheet from the bottom on a phone) shows the title, the authors, the journal, the date and links to the DOI, PubMed and OpenAlex, the field, its claims, the later papers of the atlas that build on it and the papers it builds on. These lists, like those of claims, run outward in time from it: what it builds on newest first, what builds on it oldest first. Every paper in them can be selected too.</p>
@@ -1967,6 +2082,8 @@ const HELP = [
       <tr><td><code>t=dark</code>, <code>t=light</code></td><td>dark or light</td></tr>
       <tr><td><code>#help/topic/entry</code></td><td>this help, open at an entry</td></tr></table>
       <p>Papers or claims, map or list, the list's order, the link depth and light or dark are settings. Each is kept in this browser as you last set it, and the address overrides it: a link with <code>d=3</code> opens with three steps of lines, one without uses what you set last. The address always carries the first three, and light or dark once you have chosen; the link button in the header copies it with all four, so the link opens the same view for anyone.</p>`],
+    ["picture", "Copy a picture", () => `<p>The camera button above the zoom buttons copies a picture of the map as you see it, so you can paste it into slides, a document or a chat: a PNG image at twice the sharpness of the screen or more, with the papers or claims, their names and lines, zoomed and centred as they are, in light or dark as you have it. The name above the disc stays; the buttons over the map are left out. A line at the foot names the atlas and its version, the view, the address and the date, so the picture says where it comes from.</p>
+      <p>Where the browser's clipboard takes no images, the picture is saved as a file instead, named after the view and the day: <code>mechano-genomics-atlas-</code><i>view</i><code>-</code><i>date</i><code>.png</code>.</p>`],
     ["keys", "Keyboard", () => `<table>
       <tr><td><kbd>/</kbd></td><td>search</td></tr><tr><td><kbd>?</kbd></td><td>help</td></tr>
       <tr><td><kbd>←</kbd> <kbd>→</kbd></td><td>move the cursor to the previous or next paper (or claim) by date, on the map</td></tr>
@@ -1985,7 +2102,7 @@ const HELP = [
       <p>Click a field's name on the rim of the disc (or in the panel, or in the path at the top), or double-click in its sector, to show that field, its oldest paper nearest the centre; a double click outside the disc goes back up one level. The tree of fields is a first draft (${hl("papers/fields", "how it was made")}).</p>`],
     ["placement", "Where in its sector", () => `<p>Inside its sector, the papers of one field are spread by a fixed rule (steps of the golden ratio, in date order), so that papers of the same year do not pile up and the picture is the same each time.
       Where a paper lies across its sector means nothing; only its distance (date) and its sector (field) do.</p>`],
-    ["labels", "Names and labels", () => `<p>A name is shown only where it fits without covering another. The centre and the selected paper come first, then the papers of a highlighted chain, then those cited most often by other papers of the atlas.
+    ["labels", "Names and labels", () => `<p>A name is shown only where it fits without covering another. The centre and the selected paper come first, then the papers of a highlighted chain, then those cited most often by other papers of the atlas: the larger the dot, the likelier its name shows, also above or below it where the side is taken. Names stay inside the disc, clear of the field names on its rim: one that does not fit on one side of its dot goes to the other. Where dots overlap, the larger lies on top.
       Zoom in and more names appear; from a closer zoom each name carries its year (with <i>a</i>, <i>b</i> where one author has several papers in a year), and every year ring is labelled.</p>
       <p>Every field and sub-field is named along the rim: in full where it fits, else by its short name, a little smaller if need be. Where even that does not fit, zoom in. Above the disc, the name of what it shows: <i>Mechano-Genomics</i> for the whole atlas, else the field in full (for a centred paper, the field that holds all it shows). On a short screen, such as a phone on its side, that name is left out to give the map its height; the path at the top still says where you are.</p>`],
     ["earlier", "The band marked earlier", () => `<p>With a paper at the centre, the rings start at its date. Older than it, the map shows only what it depends on directly: the papers of the atlas it cites (in the claims view, the claims it builds on). They lie in a thin band around the centre marked <i>earlier</i>, by date within the band, and the panel lists them. Older papers that it does not cite are not shown.</p>
@@ -2224,7 +2341,7 @@ DARK.addEventListener && DARK.addEventListener("change", applyTheme);     // fol
 window.__mga = {
   version: VERSION, data: D, layout: (v, m) => LAYOUT.layout(D, v, m || S.mode),
   state: () => ({ view: { ...S.view }, mode: S.mode, sel: S.sel, level: S.level, list: S.list, order: `${S.sort}-${S.sortDir}`, depth: S.depth, depthMax: DEPTH_MAX, z: { ...S.z }, query: stateQuery() }),
-  frame: () => S.frame, select, focus, drill, up, fullAtlas, setMode, setList, setLevel, moveCursor, setHover, setDepth, setSort, search: searchAll,
+  frame: () => S.frame, select, focus, drill, up, fullAtlas, setMode, setList, setLevel, moveCursor, setHover, setDepth, setSort, pictureSvg, pictureName, pictureCaption, disc: () => ({ x: S.cx + S.z.px, y: S.cy + S.z.py, r: R * sc() }), search: searchAll,
   openHelp, closeHelp, helpTargets, stateQuery, readUrl, labels: () => [...pool.chip].filter(([, e]) => e.g.getAttribute("display") !== "none").map(([id]) => id),
 };
 </script>
