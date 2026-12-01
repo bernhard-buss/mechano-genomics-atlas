@@ -171,6 +171,9 @@ a{color:var(--accent)}
 .lvchip{display:inline-flex;align-items:center;gap:4px;background:var(--hl-2);color:var(--ink);border-radius:999px;padding:3px 4px 3px 10px;font-size:12.5px;box-shadow:var(--shadow)}
 .lvchip button{border:0;background:none;cursor:pointer;padding:0 6px;font-size:15px;line-height:1}
 #zoombar{right:10px;bottom:10px;display:flex;flex-direction:column;gap:6px}
+/* the name of what the map shows, centred above the disc (placed by fit) */
+#vtitle{left:50%;top:46px;transform:translateX(-50%);margin:0;width:max-content;max-width:calc(100% - 24px);text-align:center;pointer-events:none;
+  font:600 21px/1.18 ui-serif,"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif;letter-spacing:.01em;color:var(--ink);text-wrap:balance}
 #hovercard{left:10px;bottom:10px;max-width:min(380px,calc(100% - 70px));background:var(--card);border:1px solid var(--rule);border-radius:10px;
   padding:8px 11px 9px;box-shadow:var(--shadow);font-size:12.5px;line-height:1.4;pointer-events:none}
 #hovercard .hc-h{display:flex;align-items:center;gap:6px;color:var(--soft)}
@@ -300,6 +303,7 @@ a{color:var(--accent)}
   body[data-sheet=peek] #pbody>:not(.peekline){display:none}
   #zoombar,#hovercard{bottom:calc(var(--peek) + 10px)}
   #crumbs{top:6px;left:6px;right:6px}
+  #vtitle{font-size:18px}
   #crumbs .path{flex-wrap:nowrap;white-space:nowrap;overflow:hidden;flex:1}
   #crumbs .path .ctrw{display:none}
   #list{padding-bottom:calc(var(--peek) + 20px)}
@@ -419,6 +423,7 @@ kbd{font:11.5px ui-monospace,Menlo,monospace;border:1px solid var(--rule);border
         <a class="hl" href="#help/map/edges" data-help="map/edges">ⓘ</a>
       </div>
     </nav>
+    <h2 id="vtitle" class="overlay" aria-live="polite">Mechano-Genomics</h2>
     <div id="zoombar" class="overlay">
       <button type="button" class="ib" id="zin" title="Zoom in (+)" aria-label="Zoom in"><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M7 2v10M2 7h10" stroke="currentColor" stroke-width="1.8"/></svg></button>
       <button type="button" class="ib" id="zout" title="Zoom out (−)" aria-label="Zoom out"><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M2 7h10" stroke="currentColor" stroke-width="1.8"/></svg></button>
@@ -451,7 +456,7 @@ kbd{font:11.5px ui-monospace,Menlo,monospace;border:1px solid var(--rule);border
 <script src="data/atlas.js"></script>
 <script>
 "use strict";
-const VERSION = "0.3.1";
+const VERSION = "0.4.0";
 
 // >>> layout
 // Pure functions: the same data and view give the same picture (tests/layout.mjs runs this block).
@@ -721,7 +726,7 @@ const clabel = id => { const c = C.get(id); return `${plabel(c.paper)} · ${c.n}
 const pdate = p => (p.month ? MONTHS[p.month - 1] + " " : "") + p.year;
 const fieldPath = fid => { const out = []; for (let f = fid; f; f = F.get(f).parent) out.unshift(f); return out; };
 const colour = fid => F.get(fid).colour;
-const shortLabel = l => l.split(/,| and /)[0];
+const shortOf = fid => F.get(fid).short || F.get(fid).label;     // the field's short name (fields.yaml), for the rim and the path
 const oldestIn = fid => ORDER.find(k => within(P.get(k).field, fid));
 const isClaim = id => C.has(id);
 const paperOf = id => isClaim(id) ? C.get(id).paper : id;
@@ -834,10 +839,34 @@ function fit() {
   const sheet = document.body.classList.contains("phone") ? peekPx() : 0;
   const drawer = !DESK.matches && !PHONE.matches && document.body.classList.contains("popen") ? $("panel").getBoundingClientRect().width || Math.min(420, S.W * 0.92) : 0;
   const avW = Math.max(Math.min(240, S.W), S.W - drawer);      // the disc fits the part the drawer leaves free
-  const top = 46, avH = S.H - sheet - top - 8;
+  // the title (#vtitle) under the path and Links, centred over the disc; left out where height is short
+  const t = $("vtitle"), withTitle = !S.list && S.H >= 420;
+  t.hidden = !withTitle;
+  let top = 46;
+  if (withTitle) {
+    let y = $("crumbs").getBoundingClientRect().bottom - st.getBoundingClientRect().top;
+    if (!(y > 20 && y < 160)) y = DESK.matches ? 40 : 76;
+    let h = t.offsetHeight;
+    if (!(h > 10 && h < 120)) h = 26;
+    t.style.top = f2(y + 4) + "px";
+    t.style.left = f2(avW / 2) + "px";
+    t.style.maxWidth = f2(avW - 24) + "px";
+    top = y + 6 + h;
+  }
+  const avH = S.H - sheet - top - 8;
   S.s0 = Math.max(0.05, (Math.min(avW - 16, avH) / 2 - 40) / R);   // room outside the rim for the field names
   S.cx = avW / 2;
   S.cy = top + avH / 2 + 4;
+}
+// the title: the open field, for a centred paper the lowest field that holds all it shows, else the atlas
+function renderTitle() {
+  const L = S.layout, fid = !L ? null : S.view.focus ? L.base : S.view.root;
+  const title = fid ? F.get(fid).label : "Mechano-Genomics";
+  const t = $("vtitle");
+  if (t.textContent === title) return;
+  const h = t.offsetHeight;
+  t.textContent = title;
+  if (t.offsetHeight !== h) { fit(); if (S.frame) draw(); }   // a title of another height moves the disc
 }
 const sc = () => S.s0 * S.z.k;
 const toScreen = (r, a) => { const [x, y] = pt(r, a); const s = sc(); return [S.cx + S.z.px + x * s, S.cy + S.z.py + y * s]; };
@@ -849,7 +878,6 @@ function draw() {
   G.world.setAttribute("transform", `translate(${f2(S.cx + S.z.px)} ${f2(S.cy + S.z.py)}) scale(${s})`);
   // sectors
   for (const [id, el] of pool.sector) if (!Fr.sectors.has(id)) { el.g.setAttribute("display", "none"); el.text.setAttribute("display", "none"); }
-  const k = S.z.k;
   for (const [id, x] of Fr.sectors) {
     const el = sectorEl(id);
     el.g.removeAttribute("display");
@@ -865,13 +893,15 @@ function draw() {
       ln.setAttribute("x1", f2(x0)); ln.setAttribute("y1", f2(y0)); ln.setAttribute("x2", f2(x1)); ln.setAttribute("y2", f2(y1));
       ln.setAttribute("class", "sline" + (top ? "" : " sub"));
     }
-    // the field's name along the rim, where it fits; sub-fields only when zoomed in
-    const px = top ? 12.5 : 11, fs = px / s, mid = (x.a0 + x.a1) / 2, bottom = mid > Math.PI / 2 && mid < 1.5 * Math.PI;
-    const rl = (top ? R + 22 / s : R + 6 / s) + (bottom ? fs * 0.8 : 0);
-    const room = (x.a1 - x.a0) * rl * s * 0.9;
-    let label = F.get(id).label;
-    if (textWidth(label, px, top ? 600 : 500) > room) label = shortLabel(label);
-    const show = (top || k >= 2.2) && textWidth(label, px, top ? 600 : 500) <= room && x.op > 0.05;
+    // the field's name along the rim: its label where it fits, else its short name, a little smaller if need
+    // be; only where even that does not fit is it left out (zooming in makes room)
+    const px = top ? 12.5 : 11, wt = top ? 600 : 500, mid = (x.a0 + x.a1) / 2, bottom = mid > Math.PI / 2 && mid < 1.5 * Math.PI;
+    const room = (x.a1 - x.a0) * (top ? R + 22 / s : R + 6 / s) * s * 0.9;
+    const fit = t => [1, 0.88, 0.78].map(f => px * f).find(q => textWidth(t, q, wt) <= room) || 0;
+    let label = F.get(id).label, size = textWidth(label, px, wt) <= room ? px : 0;
+    if (!size) { label = shortOf(id); size = fit(label); }
+    const fs = (size || px) / s, rl = (top ? R + 22 / s : R + 6 / s) + (bottom ? fs * 0.8 : 0);
+    const show = size > 0 && x.op > 0.05;
     el.path.setAttribute("d", arc(rl, x.a0, x.a1, bottom));
     el.text.setAttribute("class", "flab" + (top ? "" : " sub"));
     el.text.setAttribute("font-size", f2(fs));
@@ -1417,7 +1447,7 @@ function setSheet(st) {
   $("hlab").textContent = st === "full" ? "▾ Back to the map" : "▴ Details";
   $("handle").setAttribute("aria-label", st === "full" ? "Back to the map" : "Show the details");
 }
-const fieldCrumb = fid => fieldPath(fid).map(f => `<button type="button" data-act="drill" data-field="${esc(f)}">${esc(shortLabel(F.get(f).label))}</button>`).join(" › ");
+const fieldCrumb = fid => fieldPath(fid).map(f => `<button type="button" data-act="drill" data-field="${esc(f)}">${esc(shortOf(f))}</button>`).join(" › ");
 const statusBadge = c => {
   const cls = c.status === "abstract" ? " ab" : c.status === "placeholder" ? " ph" : "";
   return `<a class="badge${cls}" href="#help/claims/status" data-help="claims/status" title="How this claim was checked">${esc(c.status)}</a>`;
@@ -1570,7 +1600,7 @@ function overviewPanel() {
   const oldest = inView[0];
   const where = root ? `<b>${esc(F.get(root).label)}</b>` : "the whole atlas";
   return `<div class="ph"><span class="fpath">${root ? fieldCrumb(root) : "All fields"}</span><button type="button" class="ib xclose ov" data-act="close" aria-label="Close">×</button></div>
-    <div class="peekline"><div class="pt"><b>${inView.length} papers</b>${nClaims ? `, ${nClaims} claims` : ""} · ${root ? esc(shortLabel(F.get(root).label)) : "the whole atlas"}. Tap a paper to select it, double-tap to centre it.</div>
+    <div class="peekline"><div class="pt"><b>${inView.length} papers</b>${nClaims ? `, ${nClaims} claims` : ""} · ${root ? esc(shortOf(root)) : "the whole atlas"}. Tap a paper to select it, double-tap to centre it.</div>
       <div class="pa"><button type="button" class="btn" data-act="expand">About this view ▴</button></div></div>
     <h2>${root ? esc(F.get(root).label) : "The atlas"}</h2>
     <p class="lead">This view shows ${where}: ${inView.length} paper${inView.length === 1 ? "" : "s"} by date, the oldest
@@ -1637,7 +1667,7 @@ function renderCrumbs() {
   const f = S.view.focus, key = f ? paperOf(f) : null;
   const fid = key ? P.get(key).field : S.view.root;
   const parts = [`<button type="button" data-crumb="">Atlas</button>`];
-  if (fid) for (const x of fieldPath(fid)) parts.push(`<span class="sep">›</span><button type="button" data-crumb="${esc(x)}">${esc(shortLabel(F.get(x).label))}</button>`);
+  if (fid) for (const x of fieldPath(fid)) parts.push(`<span class="sep">›</span><button type="button" data-crumb="${esc(x)}" title="${esc(F.get(x).label)}">${esc(shortOf(x))}</button>`);
   // the × unselects; only beside a selection that is not the centre, where it cannot be read as "leave this view"
   const unsel = `<button type="button" class="unsel" data-act="unselect" aria-label="Unselect" title="Unselect">×</button>`;
   if (key) parts.push(`<span class="sep">›</span><button type="button" data-focus="${esc(key)}"${isClaim(f) ? "" : ' class="here"'}>⊙ ${esc(plabel(key))}</button>`);
@@ -1683,6 +1713,7 @@ function flash(btn, text) {
   setTimeout(() => { btn.setAttribute("title", t); btn.style.borderColor = ""; }, 1600);
 }
 function refreshUi() {
+  renderTitle();
   for (const b of document.querySelectorAll(".seg [data-mode]")) b.setAttribute("aria-pressed", String(b.getAttribute("data-mode") === S.mode));
   for (const b of document.querySelectorAll("[data-show]")) b.setAttribute("aria-pressed", String((b.getAttribute("data-show") === "list") === S.list));
   renderCrumbs();
@@ -1696,6 +1727,8 @@ function setList(on) {
   store.set("mga_list", S.list ? "list" : "map");
   $("list").hidden = !S.list;
   $("zoombar").hidden = $("depthbar").hidden = S.list;
+  fit();
+  if (!S.list && S.frame) draw();
   syncUrl();
   refreshUi();
   if (S.list) renderList();
@@ -1916,7 +1949,8 @@ const HELP = [
     ["placement", "Where in its sector", () => `<p>Inside its sector, the papers of one field are spread by a fixed rule (steps of the golden ratio, in date order), so that papers of the same year do not pile up and the picture is the same each time.
       Where a paper lies across its sector means nothing; only its distance (date) and its sector (field) do.</p>`],
     ["labels", "Names and labels", () => `<p>A name is shown only where it fits without covering another. The centre and the selected paper come first, then the papers of a highlighted chain, then those cited most often by other papers of the atlas.
-      Zoom in and more names appear; from a closer zoom each name carries its year (with <i>a</i>, <i>b</i> where one author has several papers in a year), and every year ring and sub-field is labelled.</p>`],
+      Zoom in and more names appear; from a closer zoom each name carries its year (with <i>a</i>, <i>b</i> where one author has several papers in a year), and every year ring is labelled.</p>
+      <p>Every field and sub-field is named along the rim: in full where it fits, else by its short name, a little smaller if need be. Where even that does not fit, zoom in. Above the disc, the name of what it shows: <i>Mechano-Genomics</i> for the whole atlas, else the field in full (for a centred paper, the field that holds all it shows). On a short screen, such as a phone on its side, that name is left out to give the map its height; the path at the top still says where you are.</p>`],
     ["earlier", "The band marked earlier", () => `<p>With a paper at the centre, the rings start at its date. Older than it, the map shows only what it depends on directly: the papers of the atlas it cites (in the claims view, the claims it builds on). They lie in a thin band around the centre marked <i>earlier</i>, by date within the band, and the panel lists them. Older papers that it does not cite are not shown.</p>
       <p>In a field, the same band holds a paper still selected from before that does not belong to the field, marked <i>outside the field</i>, placed toward the papers of the field it is linked with.</p>
       <p>They are papers like any other: click to select, double-click to centre them. A double click on the band itself, beside its papers, goes to the field of the centred paper.</p>`],

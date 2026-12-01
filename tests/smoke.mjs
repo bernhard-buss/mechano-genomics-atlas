@@ -174,6 +174,10 @@ function run(screen) {
     // the atlas opens as a field view: every paper, nothing at the centre, the oldest nearest it
     if (st().view.focus || st().view.root || M.frame().centre) fail(`${screen}: the atlas opens with ${JSON.stringify(st().view)}`);
     if (M.frame().nodes.size !== D.papers.length || M.frame().earlier) fail(`${screen}: the whole atlas does not show every paper on rings`);
+    // the title above the disc: Mechano-Genomics for the whole atlas; left out where height is short (on its side)
+    const vt = byId.get("vtitle");
+    if (vt.textContent !== "Mechano-Genomics") fail(`${screen}: the title of the whole atlas is ${vt.textContent}`);
+    if (!!vt.hidden !== (screen === "sideways")) fail(`${screen}: the title is ${vt.hidden ? "hidden" : "shown"}`);
 
     // one click on a dot selects its paper, a second unselects it, a double click centres it: it and all
     // later work that builds on it, older only its references. One click on the background unselects; a
@@ -300,6 +304,7 @@ function run(screen) {
     if (M.frame().nodes.get(key)?.outside) fail(`${screen}: a paper of the field is put outside it`);
     // a field it does not belong to: it stays selected, in the band marked outside the field
     M.drill("mechanotransduction"); await drain();
+    if (byId.get("vtitle").textContent !== D.fields.find(f => f.id === "mechanotransduction").label) fail(`${screen}: the title of a field is not its full name (${byId.get("vtitle").textContent})`);
     if (st().sel !== key || !M.frame().nodes.get(key)?.outside || !M.frame().earlier) fail(`${screen}: a selected paper of another field is not in the band: ${JSON.stringify(st())}`);
     // a double click on it there centres it again
     now += 1000;

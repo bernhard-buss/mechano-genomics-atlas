@@ -2,6 +2,11 @@
 
 Newest version first. Each entry says what you can do or see differently.
 
+## 0.4.0 — 2026-12-01
+
+- **The name of what you see, above the disc.** *Mechano-Genomics* for the whole atlas, the field's full name when you open a field, and for a centred paper the field that holds all it shows. On a phone held on its side it is left out, to keep the map's height.
+- **Every field is named on the map.** Each field and sub-field has a short name, used along the rim where the full name does not fit, a little smaller if need be, so the names of small sectors such as *Machine learning* and of all sub-fields show without zooming in, where there is room. The path at the top uses the short names too.
+
 ## 0.3.1 — 2026-12-01
 
 - **No more prototype note.** The atlas now covers the group's papers in mechano-genomics, each with its claims, so the note at the top is gone, and the overview and the help no longer speak of a pilot: they count the claims on the papers shown.

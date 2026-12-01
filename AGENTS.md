@@ -91,8 +91,10 @@ Paul Scherrer Institute).
   rings and lines keep their pixel size (`vector-effect`, radii divided by the
   scale). Names (`placeLabels()`) are placed in screen space, greedily by
   priority (centre, selection, chain, then most cited inside the atlas), only
-  where they fit; the year chip from zoom 1.6, every ring and sub-field label
-  from about 2.2–2.6.
+  where they fit; the year chip from zoom 1.6, every ring label from about
+  2.2–2.6. Field names on the rim: the full label where it fits, else the
+  field's `short` name (`shortOf`, from `fields.yaml`), down to 0.78 of its
+  size, else left out; sub-fields too, at any zoom.
 - **Lines** (`drawEdges`, `edgePath`): every entry of `EDGES` reads "a depends
   on b". A line leaves b (the earlier work, the cause) outward along b's radius
   and enters a (the later work, the dependent) from the inside along a's
@@ -168,6 +170,10 @@ Paul Scherrer Institute).
   back, up, the path on one line, its steps shrinking with an ellipsis, ☰)
   and **Links** (`#depthbar`): on a desktop, where there is no ☰, one row
   with **Links** at its right end; elsewhere two rows, **Links** under ☰.
+  Under them, centred over the disc, the title (`#vtitle`, `renderTitle`, a
+  serif face): *Mechano-Genomics* for the whole atlas, else the full label of
+  the open field (for a centred paper the layout's `base`); `fit()` places it
+  and moves the disc down by its height; left out below 420 px of map height.
   The zoom buttons at the lower right, the hover card at the lower left.
   The page never scrolls; panes scroll on
   their own. Light and dark are the colour tokens on `:root` and

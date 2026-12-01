@@ -20,12 +20,13 @@ if (JSON.stringify(ctx.window.MGA) !== JSON.stringify(D)) fail("data/atlas.js an
 if (D.schema !== 1) fail(`schema ${D.schema}, the viewer reads 1`);
 for (const k of ["centre", "fields", "papers", "cites", "claims", "vocab"]) if (!(k in D)) fail(`no ${k}`);
 
-// fields: a tree, depth first, every field coloured
+// fields: a tree, depth first, every field coloured and with a short name
 const fields = new Map(D.fields.map(f => [f.id, f]));
 if (fields.size !== D.fields.length) fail("duplicate field ids");
 D.fields.forEach((f, i) => {
   if (f.order !== i) fail(`field ${f.id}: order ${f.order}, expected ${i}`);
   if (!/^#[0-9A-Fa-f]{6}$/.test(f.colour || "")) fail(`field ${f.id}: colour ${f.colour}`);
+  if (!f.short || f.short.length > 20) fail(`field ${f.id}: a short name of a word or two for the rim of the map (${f.short})`);
   if (f.parent && (!fields.has(f.parent) || !f.id.startsWith(f.parent + "/"))) fail(`field ${f.id}: parent ${f.parent}`);
 });
 

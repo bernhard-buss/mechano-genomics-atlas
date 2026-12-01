@@ -6,6 +6,7 @@ window.MGA = {
   {
    "id": "physics",
    "label": "Single-molecule and active-matter physics",
+   "short": "Single molecules",
    "parent": null,
    "colour": "#56B4E9",
    "order": 0
@@ -13,6 +14,7 @@ window.MGA = {
   {
    "id": "physics/molecules",
    "label": "DNA, proteins and motors, one molecule at a time",
+   "short": "Molecules",
    "parent": "physics",
    "colour": "#56B4E9",
    "order": 1
@@ -20,6 +22,7 @@ window.MGA = {
   {
    "id": "physics/active",
    "label": "Active matter and fluctuations of the nucleus",
+   "short": "Active matter",
    "parent": "physics",
    "colour": "#56B4E9",
    "order": 2
@@ -27,6 +30,7 @@ window.MGA = {
   {
    "id": "nucleus",
    "label": "The prestressed nucleus and chromatin structure",
+   "short": "Prestressed nucleus",
    "parent": null,
    "colour": "#0072B2",
    "order": 3
@@ -34,6 +38,7 @@ window.MGA = {
   {
    "id": "nucleus/prestress",
    "label": "Prestress and chromatin assembly",
+   "short": "Prestress",
    "parent": "nucleus",
    "colour": "#0072B2",
    "order": 4
@@ -41,6 +46,7 @@ window.MGA = {
   {
    "id": "nucleus/structure",
    "label": "Chromatin structure and dynamics, measured in living cells",
+   "short": "Chromatin dynamics",
    "parent": "nucleus",
    "colour": "#0072B2",
    "order": 5
@@ -48,6 +54,7 @@ window.MGA = {
   {
    "id": "mechanotransduction",
    "label": "Nuclear mechanotransduction",
+   "short": "Mechanotransduction",
    "parent": null,
    "colour": "#009E73",
    "order": 6
@@ -55,6 +62,7 @@ window.MGA = {
   {
    "id": "mechanotransduction/cytoskeleton",
    "label": "Coupling of the cytoskeleton and the nucleus",
+   "short": "Cytoskeleton",
    "parent": "mechanotransduction",
    "colour": "#009E73",
    "order": 7
@@ -62,6 +70,7 @@ window.MGA = {
   {
    "id": "mechanotransduction/geometry",
    "label": "Cell geometry, nuclear shape and gene expression",
+   "short": "Cell geometry",
    "parent": "mechanotransduction",
    "colour": "#009E73",
    "order": 8
@@ -69,6 +78,7 @@ window.MGA = {
   {
    "id": "mechanotransduction/force",
    "label": "Applied force, strain and matrix mechanics",
+   "short": "Force and strain",
    "parent": "mechanotransduction",
    "colour": "#009E73",
    "order": 9
@@ -76,6 +86,7 @@ window.MGA = {
   {
    "id": "genome",
    "label": "The 3D genome and gene regulation",
+   "short": "3D genome",
    "parent": null,
    "colour": "#CC79A7",
    "order": 10
@@ -83,6 +94,7 @@ window.MGA = {
   {
    "id": "genome/intermingling",
    "label": "Chromosome positions and intermingling",
+   "short": "Intermingling",
    "parent": "genome",
    "colour": "#CC79A7",
    "order": 11
@@ -90,6 +102,7 @@ window.MGA = {
   {
    "id": "cell-state",
    "label": "Cell-state transitions",
+   "short": "Cell states",
    "parent": null,
    "colour": "#E69F00",
    "order": 12
@@ -97,6 +110,7 @@ window.MGA = {
   {
    "id": "cell-state/differentiation",
    "label": "Differentiation",
+   "short": "Cell fate",
    "parent": "cell-state",
    "colour": "#E69F00",
    "order": 13
@@ -104,6 +118,7 @@ window.MGA = {
   {
    "id": "cell-state/reprogramming",
    "label": "Reprogramming by confinement",
+   "short": "Reprogramming",
    "parent": "cell-state",
    "colour": "#E69F00",
    "order": 14
@@ -111,6 +126,7 @@ window.MGA = {
   {
    "id": "cell-state/ageing",
    "label": "Ageing and mechanical rejuvenation",
+   "short": "Ageing",
    "parent": "cell-state",
    "colour": "#E69F00",
    "order": 15
@@ -118,6 +134,7 @@ window.MGA = {
   {
    "id": "disease",
    "label": "Mechanopathology and chromatin biomarkers",
+   "short": "Mechanopathology",
    "parent": null,
    "colour": "#D55E00",
    "order": 16
@@ -125,6 +142,7 @@ window.MGA = {
   {
    "id": "disease/cancer",
    "label": "Cancer cells and their microenvironment",
+   "short": "Cancer",
    "parent": "disease",
    "colour": "#D55E00",
    "order": 17
@@ -132,6 +150,7 @@ window.MGA = {
   {
    "id": "disease/blood",
    "label": "Blood cells and liquid biopsies",
+   "short": "Blood cells",
    "parent": "disease",
    "colour": "#D55E00",
    "order": 18
@@ -139,6 +158,7 @@ window.MGA = {
   {
    "id": "learning",
    "label": "Machine learning on chromatin images and omics",
+   "short": "Machine learning",
    "parent": null,
    "colour": "#8C6BB1",
    "order": 19
