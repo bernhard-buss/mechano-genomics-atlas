@@ -70,6 +70,8 @@ a{color:var(--accent)}
 #stage{flex:1;min-width:0;position:relative;background:var(--map);overflow:hidden}
 #map{position:absolute;inset:0;width:100%;height:100%;touch-action:none;user-select:none;-webkit-user-select:none;cursor:grab;display:block}
 #map.dragging{cursor:grabbing}
+#map:focus{outline:none}
+#map:focus-visible{outline:2px solid var(--accent);outline-offset:-3px}
 #map text{font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
 .rim{fill:none;stroke:var(--ring5);stroke-width:1.2px;vector-effect:non-scaling-stroke}
 .ring{fill:none;stroke:var(--ring);stroke-width:1px;vector-effect:non-scaling-stroke}
@@ -78,8 +80,11 @@ a{color:var(--accent)}
 .wedge{stroke:none}
 .sline{stroke:var(--ring5);stroke-width:1px;vector-effect:non-scaling-stroke}
 .sline.sub{stroke-dasharray:3 4;opacity:.8}
-.flab{fill:var(--soft);font-weight:600;letter-spacing:.02em}
+.flab{fill:var(--soft);font-weight:600;letter-spacing:.02em;cursor:pointer}
 .flab.sub{font-weight:500;fill:var(--faint)}
+.flab:hover{fill:var(--accent);text-decoration:underline}
+.earlier{cursor:pointer}
+.earlier:hover{stroke:var(--hl);stroke-opacity:.35}
 .dot{stroke:var(--map);stroke-width:1.5px;vector-effect:non-scaling-stroke;cursor:pointer}
 .dot.ctx{opacity:.28;cursor:default}
 .dot.cl{stroke-width:1.2px}
@@ -103,7 +108,8 @@ a{color:var(--accent)}
 .chip.ctr rect{fill:var(--ink);stroke:var(--ink)}
 .chip.ctr text,.chip.ctr .yr{fill:var(--map)}
 .ylab{font-size:10.5px;fill:var(--soft);paint-order:stroke;stroke:var(--map);stroke-width:3px;stroke-linejoin:round}
-.elab{font-size:10px;fill:var(--hl);font-style:italic;paint-order:stroke;stroke:var(--map);stroke-width:3px}
+.elab{font-size:10px;fill:var(--hl);font-style:italic;paint-order:stroke;stroke:var(--map);stroke-width:3px;cursor:pointer}
+.elab:hover{text-decoration:underline}
 
 /* overlays on the map */
 .overlay{position:absolute;z-index:5}
@@ -314,7 +320,7 @@ kbd{font:11.5px ui-monospace,Menlo,monospace;border:1px solid var(--rule);border
       <g id="world">
         <g id="g-sectors"></g>
         <circle id="rim" class="rim" r="1000"></circle>
-        <circle id="earlier" class="earlier" r="0" hidden></circle>
+        <circle id="earlier" class="earlier" r="0" display="none" data-earlier=""><title>Earlier papers of this field: click to put them on the rings</title></circle>
         <g id="g-rings"></g>
         <g id="g-flabels"></g>
         <g id="g-edges"></g>
@@ -367,7 +373,7 @@ kbd{font:11.5px ui-monospace,Menlo,monospace;border:1px solid var(--rule);border
 <script src="data/atlas.js"></script>
 <script>
 "use strict";
-const VERSION = "0.1.0";
+const VERSION = "0.2.0";
 
 // >>> layout
 // Pure functions: the same data and view give the same picture (tests/layout.mjs runs this block).
@@ -495,6 +501,7 @@ const mq = q => window.matchMedia(q);
 const REDUCED = mq("(prefers-reduced-motion: reduce)");
 const DESK = mq("(min-width: 1100px) and (min-height: 620px)");
 const PHONE = mq("(max-width: 700px)");
+const COARSE = mq("(pointer: coarse)");    // a finger needs a larger target than a mouse
 const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
 const TAU = LAYOUT.TAU, R = LAYOUT.R;
 const within = LAYOUT.within, ptime = LAYOUT.time;
@@ -610,8 +617,9 @@ function sectorEl(id) {
     g, fill: svgEl("path", { class: "wedge" }, g),
     l0: svgEl("line", { class: "sline" }, g), l1: svgEl("line", { class: "sline" }, g),
     path: svgEl("path", { id: "arc-" + id.replace(/\//g, "_"), fill: "none" }, G.flabels),
-    text: svgEl("text", { class: "flab" }, G.flabels),
+    text: svgEl("text", { class: "flab", "data-field": id }, G.flabels),
   };
+  svgEl("title", {}, el.text).textContent = `${F.get(id).label}: click to open it as the whole circle`;
   el.tp = svgEl("textPath", { href: "#arc-" + id.replace(/\//g, "_"), startOffset: "50%", "text-anchor": "middle" }, el.text);
   pool.sector.set(id, el);
   return el;
@@ -699,13 +707,13 @@ function draw() {
     el.setAttribute("r", f2(g.r));
     el.setAttribute("opacity", f2(g.op));
   }
-  const ear = $("earlier");
+  const ear = $("earlier");    // an SVG element: `hidden` does not hide it, `display` does
   if (Fr.earlier && Fr.eop > 0.01) {
-    ear.hidden = false;
+    ear.removeAttribute("display");
     ear.setAttribute("r", f2((Fr.earlier[0] + Fr.earlier[1]) / 2));
     ear.setAttribute("stroke-width", f2(Fr.earlier[1] - Fr.earlier[0] + 14));
     ear.setAttribute("opacity", f2(Fr.eop));
-  } else ear.hidden = true;
+  } else ear.setAttribute("display", "none");
   // nodes
   const claimsMode = Fr.claims.size > 0 || S.mode === "claims";
   const dotPx = claimsMode ? 3.2 : 5;
@@ -718,7 +726,7 @@ function draw() {
     const big = key === S.sel ? 1.5 : n.centre ? 1.35 : 1;
     for (const c of [el.dot, el.hit]) { c.setAttribute("cx", f2(x)); c.setAttribute("cy", f2(y)); }
     el.dot.setAttribute("r", f2(dotPx * big / s));
-    el.hit.setAttribute("r", f2((S.mode === "claims" ? 0 : 13) / s));
+    el.hit.setAttribute("r", f2((S.mode === "claims" ? 0 : COARSE.matches ? 13 : 8) / s));
   }
   for (const [id, el] of pool.cdot) if (!Fr.claims.has(id)) el.g.setAttribute("display", "none");
   for (const [id, n] of Fr.claims) {
@@ -730,7 +738,7 @@ function draw() {
     el.dot.setAttribute("x", f2(x - h / 2)); el.dot.setAttribute("y", f2(y - h / 2));
     el.dot.setAttribute("width", f2(h)); el.dot.setAttribute("height", f2(h));
     el.dot.setAttribute("transform", `rotate(45 ${f2(x)} ${f2(y)})`);
-    el.hit.setAttribute("cx", f2(x)); el.hit.setAttribute("cy", f2(y)); el.hit.setAttribute("r", f2(12 / s));
+    el.hit.setAttribute("cx", f2(x)); el.hit.setAttribute("cy", f2(y)); el.hit.setAttribute("r", f2((COARSE.matches ? 12 : 7) / s));
   }
   drawEdges();
   placeLabels();
@@ -881,7 +889,7 @@ function placeLabels() {
   for (const [y, t] of pool.ylab) if (!yUsed.has(y)) t.setAttribute("display", "none");
   let el = pool.ylab.get("earlier");
   if (Fr.earlier && Fr.eop > 0.3) {
-    if (!el) { el = svgEl("text", { class: "elab", "text-anchor": "middle" }, G.ylabels); pool.ylab.set("earlier", el); }
+    if (!el) { el = svgEl("text", { class: "elab", "text-anchor": "middle", "data-earlier": "" }, G.ylabels); pool.ylab.set("earlier", el); }
     const [sx, sy] = toScreen(Fr.earlier[1] + 10, 0);
     el.removeAttribute("display"); el.setAttribute("x", f2(sx)); el.setAttribute("y", f2(sy - 2)); el.textContent = "earlier";
     yUsed.add("earlier");
@@ -949,6 +957,12 @@ function up() {
   go({ root: parent, centre: parent ? oldestIn(parent) : D.centre }, { push: true, say: parent ? `Up to ${F.get(parent).label}.` : "The whole atlas." });
 }
 function fullAtlas() { go({ root: null, centre: D.centre }, { push: true, say: "The whole atlas." }); }
+// the band marked earlier: keep the field, centre it on its oldest paper, so the earlier papers move onto rings
+function showEarlier() {
+  const root = S.view.root;
+  if (!root || !S.layout.earlier) return;
+  go({ root, centre: oldestIn(root) }, { push: true, say: `${F.get(root).label} from its oldest paper, ${plabel(oldestIn(root))}.` });
+}
 function setMode(m) {
   if (m === S.mode || !["papers", "claims"].includes(m)) return;
   if (m === "papers") S.level = null;
@@ -965,7 +979,18 @@ function select(id, o = {}) {
   if (id) {
     say(isClaim(id) ? `Claim ${clabel(id)}.` : `${plabel(id)}: ${P.get(id).title}`);
     if (!DESK.matches) openPanel(PHONE.matches ? "half" : "open");
+    if (PHONE.matches && !o.reveal) keepAboveSheet(id);
   }
+}
+// on a phone, slide the map up so that the chosen paper is not hidden under the sheet
+function keepAboveSheet(id) {
+  const n = (isClaim(id) && S.layout.claims.get(id)) || S.layout.nodes.get(paperOf(id));
+  if (!n || S.list) return;
+  const [, sy] = toScreen(n.r, n.theta);
+  const bottom = S.H - SHEET.half() - 16, top = 52;
+  if (sy <= bottom && sy >= top) return;
+  const z1 = clampZ({ ...S.z, py: S.z.py + ((top + bottom) / 2 - sy) });
+  if (REDUCED.matches) { S.z = z1; redraw(); } else animateTo(S.layout, z1);
 }
 // bring a paper or claim into the view (re-centring when it lies outside the shown sector)
 function reveal(id) {
@@ -997,10 +1022,22 @@ function zoomButton(f) {
   if (REDUCED.matches) { S.z = z1; redraw(); } else animateTo(S.layout, z1);
 }
 const pointers = new Map();
-let drag = null, pinch = null, moved = false, downAt = null, lastTap = { t: 0, id: null };
+let drag = null, pinch = null, moved = false, downAt = null, downId = null, lastTap = { t: 0, id: null };
 const map = G.map;
 const localXY = e => { const b = map.getBoundingClientRect(); return [e.clientX - b.left, e.clientY - b.top]; };
+// what lies under the pointer is read at pointerdown: once the map captures the pointer,
+// pointerup is aimed at the map itself, not at the dot or name that was pressed
+// a paper or claim (data-id), a field's name (data-field), or the band of earlier papers (data-earlier)
+const hitAt = e => {
+  const c = sel => e.target && e.target.closest ? e.target.closest(sel) : null;
+  let t;
+  if ((t = c("[data-id]"))) return { id: t.getAttribute("data-id") };
+  if ((t = c("[data-field]"))) return { field: t.getAttribute("data-field") };
+  if (c("[data-earlier]")) return { earlier: true };
+  return null;
+};
 map.addEventListener("pointerdown", e => {
+  downId = pointers.size ? null : hitAt(e);
   map.setPointerCapture && map.setPointerCapture(e.pointerId);
   pointers.set(e.pointerId, localXY(e));
   moved = false;
@@ -1038,8 +1075,11 @@ map.addEventListener("pointerup", e => {
   const wasMoved = moved;
   endPointer(e);
   if (wasMoved || pointers.size) return;
-  const target = e.target.closest ? e.target.closest("[data-id]") : null;
-  const id = target ? target.getAttribute("data-id") : null;
+  const hit = downId;
+  downId = null;
+  if (hit && hit.field) return drill(hit.field);
+  if (hit && hit.earlier) return showEarlier();
+  const id = hit ? hit.id : null;
   const now = performance.now();
   if (id && lastTap.id === id && now - lastTap.t < 350) { lastTap = { t: 0, id: null }; recentre(id); return; }
   lastTap = { t: now, id };
@@ -1500,12 +1540,12 @@ const HELP = [
     ["sectors", "Sectors: fields", () => `<p>The disc is cut by research field: ${n("mainFields")} main fields around the centre, split into ${n("subFields")} sub-fields further out, like a tree.
       A sector's angle is in proportion to its number of papers, and a sub-field's border starts at the date of its first paper, so a line of work visibly branches off when it began.
       The order of the fields is fixed, so the same data always give the same picture. Each paper belongs to one field, its main one.</p>
-      <p>The tree of fields is a first draft (${hl("papers/fields", "how it was made")}). In the panel, a field's name opens it as the whole circle.</p>`],
+      <p>Click a field's name on the rim of the disc (or in the panel, or in the path at the top) to open that field as the whole circle, centred on its oldest paper. The tree of fields is a first draft (${hl("papers/fields", "how it was made")}).</p>`],
     ["placement", "Where in its sector", () => `<p>Inside its sector, the papers of one field are spread by a fixed rule (steps of the golden ratio, in date order), so that papers of the same year do not pile up and the picture is the same each time.
       Where a paper lies across its sector means nothing; only its distance (date) and its sector (field) do.</p>`],
     ["labels", "Names and labels", () => `<p>A name is shown only where it fits without covering another. The centre and the selected paper come first, then the papers of a highlighted chain, then those cited most often by other papers of the atlas.
       Zoom in and more names appear; from a closer zoom each name carries its year (with <i>a</i>, <i>b</i> where one author has several papers in a year), and every year ring and sub-field is labelled.</p>`],
-    ["earlier", "The band marked earlier", () => `<p>After re-centring, the centre is the chosen paper, not the oldest of its sector. The papers of the sector that are older than it cannot lie on the rings, which start at its date, so they lie in a thin band around the centre marked <i>earlier</i>, by date within the band. They are papers like any other: click them, or go up a level to see them on rings.</p>`],
+    ["earlier", "The band marked earlier", () => `<p>After re-centring, the centre is the chosen paper, not the oldest of its sector. The papers of the sector that are older than it cannot lie on the rings, which start at its date, so they lie in a thin band around the centre marked <i>earlier</i>, by date within the band, and the panel lists them. They are papers like any other: click them. A click on the band or on its label keeps the field but centres it on its oldest paper, so the earlier papers move onto the rings.</p>`],
     ["edges", "Lines between papers", () => `<p>When a paper is selected, lines join it to the papers of the atlas it cites (solid) and to the later ones that cite it (dashed). The citations come from the reference lists that OpenAlex holds for each paper (${n("cites")} citations within the atlas in all).
       When a claim is selected, the lines show its chain of prerequisites instead (${hl("claims/prereq", "prerequisites")}).</p>`],
   ] },
@@ -1709,8 +1749,8 @@ PHONE.addEventListener && PHONE.addEventListener("change", applyScreen);
   const seen = store.get("mga_seen_version");
   if (!seen) store.set("mga_seen_version", VERSION);
   else $("vernew").hidden = seen === VERSION;
-  if (store.get("mga_banner") !== VERSION) $("banner").hidden = false;
-  $("banner").querySelector(".bclose").addEventListener("click", () => { $("banner").hidden = true; store.set("mga_banner", VERSION); });
+  if (!store.get("mga_banner")) $("banner").hidden = false;     // once closed, it stays closed
+  $("banner").querySelector(".bclose").addEventListener("click", () => { $("banner").hidden = true; store.set("mga_banner", "closed"); });
   buildHelp();
   applyScreen();
   const st = readUrl();

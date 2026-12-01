@@ -2,6 +2,15 @@
 
 Newest version first. Each entry says what you can do or see differently.
 
+## 0.2.0 — 2026-12-01
+
+- **Field names on the map open their field.** Click a field's name on the rim of the disc and that field becomes the whole circle, centred on its oldest paper.
+- **The band marked *earlier* is clickable.** A click on the band or its label keeps the field but centres it on its oldest paper, so the earlier papers move onto the rings.
+- **On a phone, the chosen paper stays in view.** When the details sheet opens, the map slides up so that the paper you tapped is not hidden under it.
+- **Fixed: clicking or tapping a paper or its name did nothing.** It now opens the paper's details again, and a double click (double tap) centres on it.
+- **Fixed: clicking the map no longer draws a focus frame around it.** The frame now shows only when you reach the map with the keyboard. With a mouse, a paper's click target is a little smaller, so neighbouring papers are easier to tell apart.
+- The prototype note at the top, once closed, stays closed in later versions too.
+
 ## 0.1.0 — 2026-12-01
 
 The first version of the atlas.

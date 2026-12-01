@@ -107,7 +107,14 @@ Paul Scherrer Institute).
   colours, which come from the data.
 - **Storage** (`store`, prefix `mga_`): `mga_seen_version` (the "new" marker
   shows only after an upgrade), `mga_help_topic`, `mga_banner` (the prototype
-  note, closed per version).
+  note: once closed, it stays closed).
+- **What a click on the map does** is read at `pointerdown` (`hitAt`): a
+  paper or claim (`data-id`), a field's name on the rim (`data-field`: opens
+  the field), the band marked earlier (`data-earlier`: centres the field on
+  its oldest paper), or nothing (clears the selection). Never read it from the
+  `pointerup` event: the map captures the pointer, so the browser aims
+  `pointerup` at the map itself (the bug of 0.1.0; `tests/smoke.mjs` presses a
+  dot that way).
 - **Test hook** `window.__mga`: `version`, `data`, `layout(view, mode)`,
   `state()`, `frame()`, `select`, `recentre`, `drill`, `up`, `fullAtlas`,
   `setMode`, `setList`, `setLevel`, `search`, `openHelp`, `closeHelp`,

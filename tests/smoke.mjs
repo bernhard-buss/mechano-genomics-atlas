@@ -60,7 +60,11 @@ function run(screen) {
     }
     addEventListener(t, f) { (this.listeners[t] ||= []).push(f); }
     fire(t, ev = {}) { for (const f of this.listeners[t] || []) f({ target: this, preventDefault() {}, ...ev }); }
-    closest() { return null; }
+    closest(sel) {
+      const attr = (sel.match(/^\[([\w-]+)\]$/) || [])[1];
+      for (let e = this; attr && e; e = e.parentNode) if (e.attrs && e.attrs.has(attr)) return e;
+      return null;
+    }
     matches() { return false; }
     querySelector() { return new El("div"); }
     querySelectorAll() { return []; }
@@ -137,6 +141,40 @@ function run(screen) {
     const D = M.data;
     const st = () => M.state();
     if (!M.labels().length) fail(`${screen}: no names on the map`);
+    // a click on a dot selects it, a double click re-centres on it. The browser aims
+    // pointerup at the map once the map has captured the pointer (0.1.0 lost the click).
+    const mapEl = byId.get("map");
+    const dotOf = key => byId.get("g-dots").children.find(g => g.attrs.get("data-id") === key)?.children[0];
+    const press = target => {
+      mapEl.fire("pointerdown", { target, pointerId: 1, clientX: 200, clientY: 200 });
+      mapEl.fire("pointerup", { target: mapEl, pointerId: 1, clientX: 200, clientY: 200 });
+    };
+    const dot = dotOf("mazumder2008decondensation");
+    if (!dot) fail(`${screen}: no dot for mazumder2008decondensation`);
+    else {
+      press(dot); await drain();
+      if (st().sel !== "mazumder2008decondensation") fail(`${screen}: clicking a dot does not select its paper (selected: ${st().sel})`);
+      now += 1000;
+      press(dot); press(dot); await drain();
+      if (st().view.centre !== "mazumder2008decondensation") fail(`${screen}: a double click on a dot does not re-centre on it`);
+      now += 1000;
+      press(mapEl); await drain();
+      if (st().sel !== null) fail(`${screen}: a click on the empty map does not clear the selection`);
+      // a click on the band marked earlier keeps the field and centres it on its oldest paper
+      const centre = st().view.centre, field = st().view.root;
+      if (!M.frame().earlier) fail(`${screen}: no band marked earlier around ${centre}`);
+      // the stub knows no attributes of the static HTML: check it there, then give it to the stub
+      if (!/<circle id="earlier"[^>]*data-earlier/.test(html)) fail(`${screen}: the band #earlier has no data-earlier`);
+      byId.get("earlier").setAttribute("data-earlier", "");
+      press(byId.get("earlier")); await drain();
+      if (st().view.root !== field || st().view.centre === centre || M.frame().earlier) fail(`${screen}: a click on the band marked earlier: ${JSON.stringify(st().view)}`);
+      M.fullAtlas(); await drain();
+      // a click on a field's name on the rim opens that field
+      const label = byId.get("g-flabels").children.find(e => e.attrs.get("data-field") === "nucleus");
+      if (!label) fail(`${screen}: no name of the field nucleus on the rim`);
+      else { press(label); await drain(); if (st().view.root !== "nucleus") fail(`${screen}: a click on a field's name does not open it (${st().view.root})`); }
+      M.fullAtlas(); await drain();
+    }
     // select and re-centre
     M.select("jain2013modular"); await drain();
     if (st().sel !== "jain2013modular" || !/s=jain2013modular/.test(location.search)) fail(`${screen}: selecting a paper`);
