@@ -133,7 +133,12 @@ Paul Scherrer Institute).
   selection (`S.sel`); `up()` steps claim → paper → field → parent field. Each
   of these view changes pushes a history entry (`history.state.mga` counts
   them for the back button); selection, the papers/claims switch and levels
-  only replace it. The arrow keys move a keyboard cursor (`S.cur`,
+  only replace it, except a step made in the panel (a paper or claim in its
+  lists, centring, a field): it pushes an entry with `from`, the step it
+  leaves (`panelFrom`), which the panel offers as its back link (`.pback`,
+  `backLink()`, `history.back()`); before it, the entry it leaves records
+  how far the panel was scrolled (`history.state.scroll`), restored on
+  `popstate`. Back within the same view keeps the zoom. The arrow keys move a keyboard cursor (`S.cur`,
   `moveCursor`), `Enter` selects what it is on, `C` centres it.
 - **The address holds the view** (`stateQuery`, `syncUrl`, `pushUrl`,
   `readUrl`): `c` the centred paper or claim, or `f` the field; `s` what is

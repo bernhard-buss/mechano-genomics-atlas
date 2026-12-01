@@ -485,6 +485,27 @@ function run(screen) {
       if (t && !after.includes(t) && !topics.has(t)) fail(`${screen}: data-help="${t}" has no help entry`);
     }
     for (const m of html.matchAll(/hl\("([^"]+)"/g)) if (!after.includes(m[1])) fail(`${screen}: link to help ${m[1]} has no entry`);
+    // browsing in the panel: each step made there can be undone with the panel's back link (or ‹ and the
+    // browser's back); a selection on the map makes no such step
+    {
+      const pb = byId.get("pbody"), A = "mazumder2010prestressed";
+      const panelClick = (act, id) => { const t = new El("button"); t.setAttribute("data-act", act); if (id) t.setAttribute("data-id", id); pb.fire("click", { target: t }); };
+      const cites = D.cites.filter(([, b]) => b === A).map(([a]) => a), [B, Cc] = cites;
+      M.fullAtlas(); await drain();
+      M.select(A); await drain();
+      if (/data-act="back"/.test(pb.innerHTML)) fail(`${screen}: a back link before any step in the panel`);
+      pb.scrollTop = 345;                    // read down the panel, then follow a link in it
+      panelClick("select", B); await drain();
+      if (pb.scrollTop !== 0) fail(`${screen}: the panel of the next step does not open at its top`);
+      if (st().sel !== B || !(ctx.history.state && ctx.history.state.from === A) || !pb.innerHTML.includes('data-act="back"')) fail(`${screen}: a step in the panel to ${B} offers no way back to ${A} (${JSON.stringify(ctx.history.state)})`);
+      panelClick("select", Cc); await drain();
+      panelClick("back"); await drain();
+      if (st().sel !== B || ctx.history.state.from !== A) fail(`${screen}: back from ${Cc} does not return to ${B} (${st().sel})`);
+      panelClick("back"); await drain();
+      if (st().sel !== A || /data-act="back"/.test(pb.innerHTML)) fail(`${screen}: back twice does not return to ${A}, the start (${st().sel})`);
+      if (pb.scrollTop !== 345) fail(`${screen}: back, the panel is not scrolled to where it was left (${pb.scrollTop})`);
+      M.select(null); await drain();
+    }
     // the chain drawing of a claim: the label of its arrow sits clear of the arrow, its baseline above the
     // arrow's apex by half the stroke, the descenders and a pixel of gap
     if (screen === "desktop") {

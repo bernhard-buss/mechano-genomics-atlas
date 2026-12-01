@@ -2,6 +2,10 @@
 
 Newest version first. Each entry says what you can do or see differently.
 
+## 0.6.0 — 2026-12-01
+
+- **Back to where you came from, in the details.** When you go from one paper or claim to another through the lists in the panel (what it builds on, what builds on it, a claim's earlier and later claims), a link at the top of the panel, ‹ and the name you came from, takes you back, step by step, with the panel scrolled to exactly where you left it. ‹ at the top of the map and the browser's back do the same; going back within the same view keeps your zoom.
+
 ## 0.5.0 — 2026-12-01
 
 - **Copy a picture of the map.** The camera button above the zoom buttons copies the map as you see it to the clipboard as a PNG image, ready to paste into slides, a document or a chat: zoomed and centred as on screen, in light or dark, with the name above the disc and a line at the foot naming the atlas, the view, its address and the date. The buttons over the map are left out. Where the clipboard takes no images, it is saved as a file instead.

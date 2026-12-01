@@ -207,6 +207,8 @@ a{color:var(--accent)}
 #handle{display:none}
 #pbody{overflow:auto;padding:14px 16px 28px;flex:1;min-height:0;overscroll-behavior:contain}
 .ph{display:flex;align-items:center;gap:8px;margin:0 0 8px}
+.pback{border:0;background:none;padding:2px 0;margin:0 0 6px;color:var(--accent);font:inherit;font-size:13px;font-weight:600;cursor:pointer}
+.pback:hover{text-decoration:underline}
 .ph .fpath{flex:1;min-width:0;font-size:12.5px;color:var(--soft);display:flex;align-items:center;gap:6px}
 .ph .fpath button{border:0;background:none;padding:0;color:var(--soft);cursor:pointer;text-align:left}
 .ph .fpath button:hover{color:var(--accent);text-decoration:underline}
@@ -460,7 +462,7 @@ kbd{font:11.5px ui-monospace,Menlo,monospace;border:1px solid var(--rule);border
 <script src="data/atlas.js"></script>
 <script>
 "use strict";
-const VERSION = "0.5.0";
+const VERSION = "0.6.0";
 
 // >>> layout
 // Pure functions: the same data and view give the same picture (tests/layout.mjs runs this block).
@@ -1302,18 +1304,19 @@ function setMode(m) {
 // a click selects a paper or claim (details, lines, highlight); the view stays. One not on the map
 // comes into view: in a field it lies in the band near the centre, from a centred paper the whole
 // atlas opens with it selected. select(null) unselects.
-function select(id) {
+function select(id, o = {}) {
   if (!id) return unselect();
   if (!P.has(id) && !C.has(id)) return;
   if (isClaim(id) && S.mode !== "claims" && !shown(id)) S.mode = "claims";
   if (!shown(id)) {
     if (S.view.focus) go({ root: null, focus: null, sel: id }, { push: true, say: `${isClaim(id) ? clabel(id) : plabel(id)}, in the whole atlas.` });
-    else go({ root: S.view.root, focus: null, sel: id }, { keepZoom: true });
+    else go({ root: S.view.root, focus: null, sel: id }, { keepZoom: true, push: !!o.push });
   } else {
+    const step = o.push && id !== S.sel;     // a step made in the panel: its own history entry, to come back to
     S.sel = id;
     computeHighlights();
     draw();
-    syncUrl();
+    if (step) pushUrl(); else syncUrl();
     refreshUi();
   }
   say(isClaim(id) ? `Claim ${clabel(id)} selected. Double-click to centre it.` : `${plabel(id)} selected: ${P.get(id).title}. Double-click to centre it.`);
@@ -1661,17 +1664,33 @@ function overviewPanel() {
 function renderPanel() {
   const body = $("pbody");
   const id = S.sel || S.view.focus;     // with nothing selected, a centred paper's own details
-  body.innerHTML = !id ? overviewPanel() : isClaim(id) ? claimPanel(id) : paperPanel(id);
+  body.innerHTML = backLink() + (!id ? overviewPanel() : isClaim(id) ? claimPanel(id) : paperPanel(id));
   body.scrollTop = 0;
+}
+// back to the paper or claim the panel came from, where the step was made in the panel
+function backLink() {
+  const st = history.state, f = st && typeof st.from === "string" ? st.from : null;
+  if (f === null) return "";
+  const name = P.has(f) ? plabel(f) : C.has(f) ? `claim ${clabel(f)}` : "";
+  return `<button type="button" class="pback" data-act="back" title="${name ? `Back to ${esc(name)}` : "Back"} (or the browser's back)">‹ ${name ? esc(name) : "Back"}</button>`;
 }
 $("pbody").addEventListener("click", e => {
   const t = e.target.closest("[data-act]");
   if (!t) return;
   const act = t.getAttribute("data-act");
-  if (act === "select") select(t.getAttribute("data-id"));
-  else if (act === "focus") focus(t.getAttribute("data-id"));
-  else if (act === "drill") drill(t.getAttribute("data-field"));
-  else if (act === "close") { if (!DESK.matches && !PHONE.matches) closePanel(); else if (S.sel) unselect(); else if (S.view.focus) up(); }
+  if (act === "back") return history.back();
+  if (act === "select" || act === "focus" || act === "drill") {
+    // the step this click leaves, for the panel's back link, and how far the panel was scrolled there
+    history.replaceState({ ...(history.state || {}), scroll: $("pbody").scrollTop }, "");
+    panelFrom = S.sel || S.view.focus || "";
+    try {
+      if (act === "select") select(t.getAttribute("data-id"), { push: true });
+      else if (act === "focus") focus(t.getAttribute("data-id"));
+      else drill(t.getAttribute("data-field"));
+    } finally { panelFrom = null; }
+    return;
+  }
+  if (act === "close") { if (!DESK.matches && !PHONE.matches) closePanel(); else if (S.sel) unselect(); else if (S.view.focus) up(); }
   else if (act === "mode") setMode(t.getAttribute("data-mode"));
   else if (act === "level") setLevel(t.getAttribute("data-level"));
   else if (act === "expand") setSheet("full");
@@ -2008,11 +2027,15 @@ function urlNow() {
 }
 function syncUrl() {
   const u = urlNow();
-  if (u !== location.pathname + location.search + location.hash) history.replaceState({ mga: (history.state && history.state.mga) || 0 }, "", u);
+  if (u !== location.pathname + location.search + location.hash) history.replaceState({ ...(history.state || {}), mga: (history.state && history.state.mga) || 0 }, "", u);
 }
+// A step made in the panel (a paper or claim in its lists, centring, a field) records the one it leaves as
+// `from`, which the panel offers as its back link (renderPanel); steps on the map or in the path do not.
+let panelFrom = null;
 function pushUrl() {
-  const n = ((history.state && history.state.mga) || 0) + 1;
-  history.pushState({ mga: n }, "", urlNow());
+  const n = ((history.state && history.state.mga) || 0) + 1, st = { mga: n };
+  if (panelFrom !== null) st.from = panelFrom;
+  history.pushState(st, "", urlNow());
 }
 function readUrl() {
   const q = new URLSearchParams(location.search);
@@ -2036,7 +2059,12 @@ window.addEventListener("popstate", () => {
   S.level = st.level;
   S.list = st.list;
   $("list").hidden = !S.list;
-  go(st.view, { mode: st.mode });
+  // back to another selection in the same view keeps the zoom; another view starts from the whole disc
+  const same = (st.view.root || null) === (S.view.root || null) && (st.view.focus || null) === (S.view.focus || null) && st.mode === S.mode;
+  go(st.view, { mode: st.mode, keepZoom: same });
+  // the panel as it was left: scrolled to the same place
+  const y = history.state && history.state.scroll;
+  if (typeof y === "number") $("pbody").scrollTop = y;
 });
 
 // ---------- help ----------
@@ -2053,7 +2081,7 @@ const HELP = [
     ["navigate", "Move and zoom", () => `<p>Drag the map to move it; zoom with the mouse wheel, a two-finger pinch on a trackpad or a touch screen, or the <b>+</b> and <b>−</b> buttons (on a large screen; on a phone or a short window, pinch).
       The round button under them (or the key <kbd>0</kbd>) puts the whole disc back in view; it is always there.</p>
       <p>The further you zoom in, the more names appear, then the year beside each name, then a label on every year ring and the names of the sub-fields (${hl("map/labels", "labels")}).</p>`],
-    ["select", "Select a paper", () => `<p>Click or tap a dot or a name to select the paper: it is highlighted with its lines, and the panel (beside the map on a large screen, over it on a tablet, a sheet from the bottom on a phone) shows the title, the authors, the journal, the date and links to the DOI, PubMed and OpenAlex, the field, its claims, the later papers of the atlas that build on it and the papers it builds on. These lists, like those of claims, run outward in time from it: what it builds on newest first, what builds on it oldest first. Every paper in them can be selected too.</p>
+    ["select", "Select a paper", () => `<p>Click or tap a dot or a name to select the paper: it is highlighted with its lines, and the panel (beside the map on a large screen, over it on a tablet, a sheet from the bottom on a phone) shows the title, the authors, the journal, the date and links to the DOI, PubMed and OpenAlex, the field, its claims, the later papers of the atlas that build on it and the papers it builds on. These lists, like those of claims, run outward in time from it: what it builds on newest first, what builds on it oldest first. Every paper in them can be selected too, and each step you take this way can be taken back: the link at the top of the panel (‹ and the name you came from) returns to it, step by step, scrolled to where you left it, as do ‹ at the top of the map and the browser's back.</p>
       <table><tr><td>the mouse on it</td><td>its title and lines, in a card in the lower-left corner of the map</td></tr>
       <tr><td>one click</td><td>select it</td></tr>
       <tr><td>a click on it again, on the background, or (unless it is the centred paper) the × beside it in the path at the top</td><td>unselect it</td></tr>
