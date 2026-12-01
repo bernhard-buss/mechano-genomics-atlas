@@ -1,32 +1,45 @@
 # Mechano-genomics Atlas
 
-A radial browser of papers and claims in mechanogenomics. Oldest work sits at
-the centre; year rings run outward; sectors follow the research field. A
-claims view and a side panel for claim details and comparisons are part of
-the design; they are not on the page yet.
+A radial map of the Shivashankar group's papers in mechano-genomics and of the
+claims they make. The oldest paper sits at the centre, later ones further out
+by publication date, with a ring for every year; sectors follow the research
+fields and branch into sub-fields. Click a paper for its details and claims, or
+re-centre on it: its sector then opens as the whole circle. A switch shows the
+claims themselves on the map, with the chain of earlier claims each builds on.
 
-**Open it:** once the repository is on GitHub and Pages is enabled, the page
-is intended to be at
-<https://bernhard-buss.github.io/mechano-genomics-atlas/>.
+**Open it:** <https://bernhard-buss.github.io/mechano-genomics-atlas/>
 
 Part of the work of Bernhard Buss in the group of Prof. G.V. Shivashankar
 (ETH Zurich / Paul Scherrer Institute).
 
 ## Status
 
-This is a placeholder. The figure on the page (a centre and rings labelled
-1990, 1995 and 2000) is demo-only, marked as placeholder data. The real
-bibliographic corpus and hand-checked claims will be loaded later from the
-generated `data/` files.
+A prototype. The tree of fields is a first draft, and claims exist for a pilot
+of papers along one line of work; they are drafted by an AI model from the full
+texts, their numbers are checked by script against the papers, and they are
+reviewed in samples. The page says how each claim was checked (Help › Claims).
+
+## How it is made
+
+One HTML file (`index.html`: HTML, CSS and JavaScript, no build step, no
+dependencies, nothing loaded from elsewhere) and the generated data in `data/`,
+exported from a private source (see [data/README.md](data/README.md)). Tests run
+with plain Node:
+
+```bash
+node tests/page.mjs && node tests/data.mjs && node tests/layout.mjs && node tests/smoke.mjs
+```
+
+GitHub Actions runs them on every push and deploys the page to GitHub Pages
+only if they pass.
 
 ## Privacy
 
-The page is a single HTML file without a server or dependencies. It carries
-published bibliographic data and hand-checked claims only (no lab data, no
-PDFs) and runs entirely in the browser; nothing entered is uploaded. It asks
-search engines not to index it
-(`<meta name="robots" content="noindex, nofollow">`); it is still reachable by
-anyone who has the address.
+The page carries published bibliographic data and claims checked against
+published papers only (no lab data, no PDFs, no abstracts) and runs entirely in
+the browser; nothing is uploaded and nothing is tracked. It asks search engines
+not to index it (`<meta name="robots" content="noindex, nofollow">`); it is
+still reachable by anyone who has the address.
 
 ## Licence
 
@@ -34,5 +47,5 @@ MIT, © 2026 ETH Zurich and Paul Scherrer Institute (PSI); see [LICENSE](LICENSE
 
 ## Versions
 
-See [CHANGELOG.md](CHANGELOG.md). Versions change only with changes you can
-see or use in the viewer.
+See [CHANGELOG.md](CHANGELOG.md), also shown in the page behind the version
+chip. Versions change only with changes you can see or use in the viewer.

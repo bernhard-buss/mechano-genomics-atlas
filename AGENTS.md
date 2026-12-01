@@ -10,8 +10,9 @@ Paul Scherrer Institute).
 - The whole tool is `index.html` (HTML + CSS + JS, no build step, no
   dependencies, no CDN) plus the generated `data/`. GitHub Pages is deployed
   by the workflow `.github/workflows/ci.yml` (Pages source "GitHub Actions"):
-  every push to `main` runs `tests/page.mjs` and `tests/data.mjs` and deploys
-  only if both pass, about a minute later. Keep `main` working.
+  every push to `main` runs `tests/page.mjs`, `tests/data.mjs`,
+  `tests/layout.mjs` and `tests/smoke.mjs` and deploys only if all pass,
+  about a minute later. Keep `main` working.
 - **Work on `main` directly**; do not open pull requests. Use semantic commit
   messages. Show the diff and wait for explicit approval before committing.
   Push only when asked (an explicit "push").
@@ -52,7 +53,65 @@ Paul Scherrer Institute).
   release. Changelog entries (newest first, `## Unreleased` or
   `## x.y.z — YYYY-MM-DD`) say what the user can do or see differently, not
   how it was built.
-- Check after changes: `node tests/page.mjs && node tests/data.mjs`.
+- Check after changes: `node tests/page.mjs && node tests/data.mjs && node tests/layout.mjs && node tests/smoke.mjs`;
+  serve the folder (`.claude/static_server.js`, port 8767, git-ignored, with a
+  `.claude/launch.json` named "atlas") and look at it at desktop, tablet and
+  phone sizes, light and dark, with no console errors.
+
+## How the viewer is built
+
+- **The layout is a pure function** (`LAYOUT.layout(data, view, mode)`, the
+  block between `// >>> layout` and `// <<< layout`; `tests/layout.mjs` runs
+  it on its own). Radius = publication date (year and month, mid-year when the
+  month is unknown) on a straight scale from the centre paper to the end of the
+  latest year; angle = sector, in proportion to the papers of each field, the
+  order of `fields`, a gap at 12 o'clock for the year labels; within a field
+  the papers follow golden-ratio steps in date order. A sub-field's border
+  starts at its first paper. In a re-centred view (`view.root` a field,
+  `view.centre` a paper) older papers of the field go into the band
+  `earlier`. In the claims view the claims of a paper share its radius and are
+  spread over its leaf by the same rule. Never add randomness or state.
+- **Drawing** (`draw()`) reads a *frame*: a layout, or `blend()` of two
+  layouts during the re-centre animation (polar interpolation per element by
+  id, fading what appears or goes; 0.9 s ease-in-out, instant under
+  `prefers-reduced-motion`). The world group is scaled by the zoom; dots,
+  rings and lines keep their pixel size (`vector-effect`, radii divided by the
+  scale). Names (`placeLabels()`) are placed in screen space, greedily by
+  priority (centre, selection, chain, then most cited inside the atlas), only
+  where they fit; the year chip from zoom 1.6, every ring and sub-field label
+  from about 2.2–2.6.
+- **Re-centring** (`recentre`, `viewFor`) goes one level deeper in the tree
+  of fields each time (the whole atlas → main field → sub-field); `up()` goes
+  back one level with that field's oldest paper at the centre; `drill(field)`
+  opens a field. Each of these pushes a history entry (`history.state.mga`
+  counts them for the back button); selection and the papers/claims switch
+  only replace it.
+- **The address holds the view** (`stateQuery`, `syncUrl`, `pushUrl`,
+  `readUrl`): `f` field, `c` centre (when not the field's oldest), `v=claims`,
+  `s` paper key or claim id, `lv` level, `m=list`; a `#help/topic/entry` hash
+  is kept. A new state goes into all four and into the help entry
+  `start/share`.
+- **Help is part of every feature** (as in the dermal viewer): an entry in
+  `HELP` (topic → entries), an ⓘ (`<a class="hl" data-help="topic/entry">`)
+  on its control, and, if user-facing, `VERSION` and `CHANGELOG.md`. Numbers
+  in help come from the data (`data-n`, `computeNumbers()`), never typed.
+  `tests/smoke.mjs` fails on a `data-help` or `hl("…")` target without an
+  entry and on a `VERSION` without a changelog entry; `tests/page.mjs` checks
+  the changelog heading and the `data/atlas.js` script tag.
+- **Screens**: desktop (≥ 1100 × 620 px) map and panel side by side; below
+  that the panel is a drawer from the right (`body.popen`; the disc moves into
+  the free part); phones (≤ 700 px) a bottom sheet (`body[data-sheet]` peek,
+  half, full; drag or tap the handle). The page never scrolls; panes scroll on
+  their own. Light and dark follow `prefers-color-scheme` through the colour
+  tokens on `:root`; never hard-code a colour outside them, except the field
+  colours, which come from the data.
+- **Storage** (`store`, prefix `mga_`): `mga_seen_version` (the "new" marker
+  shows only after an upgrade), `mga_help_topic`, `mga_banner` (the prototype
+  note, closed per version).
+- **Test hook** `window.__mga`: `version`, `data`, `layout(view, mode)`,
+  `state()`, `frame()`, `select`, `recentre`, `drill`, `up`, `fullAtlas`,
+  `setMode`, `setList`, `setLevel`, `search`, `openHelp`, `closeHelp`,
+  `helpTargets`, `stateQuery`, `readUrl`, `labels()`.
 
 ## What the viewer is for (specification summary)
 
@@ -96,17 +155,15 @@ The working plan, with the reasons for the layout and data choices, is
   sector sit in a thin "earlier" band around the new centre and are listed in
   the panel.
 
+Built in 0.1.0 with the defaults of `docs/PLAN.md` (section 7): the name
+Mechano-genomics Atlas; a click opens the details, **⊙ Centre here** in the
+panel or a double-click (double-tap) re-centres; animation 0.9 s, ease-in-out;
+the papers / claims switch in the header next to search; a claim sits in its
+paper's sector.
+
 ## Open decisions
 
-Each has a proposed default in `docs/PLAN.md` (section 7).
-
-- The name (default: Mechano-genomics Atlas).
-- The gesture for re-centring (default: a click opens details; a ⊙ control
-  on the chip and in the panel header re-centres; double-click on desktop).
-- Animation duration (default 0.9 s, ease-in-out; none under reduced motion).
-- Where the papers / claims toggle sits (default: header, next to search).
-- How a claim's sub-sector is assigned when the claim has its own topic
-  (default: its paper's sector until a field needs more).
 - How contradictions are labelled and sourced (proposed: only where a paper
   states the disagreement, with its location, or marked "ours" beside both
-  claim texts).
+  claim texts). Until then the claim panel shows the texts side by side and
+  says that no comparison is written yet.

@@ -4,7 +4,9 @@ name: CI and Pages
 #   - the page script compiles, every HTML page keeps its noindex tag,
 #     and data/atlas.json parses (tests/page.mjs)
 #   - the generated data keep the rules the viewer relies on (tests/data.mjs)
-# On main, only if both pass: deploy the site to GitHub Pages.
+#   - the radial layout is deterministic and keeps its rules (tests/layout.mjs)
+#   - the page script runs end to end under a stub DOM (tests/smoke.mjs)
+# On main, only if all pass: deploy the site to GitHub Pages.
 
 on:
   push:
@@ -33,6 +35,10 @@ jobs:
         run: node tests/page.mjs
       - name: Data checks
         run: node tests/data.mjs
+      - name: Layout checks
+        run: node tests/layout.mjs
+      - name: Smoke test
+        run: node tests/smoke.mjs
 
   deploy:
     if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
@@ -45,7 +51,7 @@ jobs:
       - uses: actions/checkout@v7.0.1
       - uses: actions/configure-pages@v6.0.0
       - name: Site files only
-        run: mkdir _site && cp -r index.html CHANGELOG.md README.md LICENSE .nojekyll data _site/
+        run: mkdir _site && cp -r index.html CHANGELOG.md README.md LICENSE .nojekyll data icons _site/
       - uses: actions/upload-pages-artifact@v5.0.0
         with:
           path: _site

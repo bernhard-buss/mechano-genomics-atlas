@@ -237,8 +237,9 @@ window.MGA = {
 - `tests/smoke.mjs`: the page under a stub DOM, as in D (load, first render,
   open a panel, re-centre, switch view, help).
 - `tests/layout.mjs`: the layout is a pure function. Same data, same
-  coordinates (a small golden file). Every paper lies inside its sector and its
-  year band, and no two chips share a position.
+  coordinates (checked by running it twice; no golden file, since every
+  re-export moves papers legitimately). Every paper lies inside its sector and
+  its year band, and no two chips share a position.
 - Private side: `pytest` for the export (rules of section 2.9, determinism, no
   field outside the allow list).
 
@@ -282,8 +283,13 @@ its paper's for now (`topic` stays empty until a field asks for more).
 |---|---|---|---|
 | M1 | Keys for the missing group papers; `atlas/` with `fields.yaml` and `papers.yaml` (drafts for you to edit), `vocab.yaml` and the claim format; `python -m atlas check / fetch / missing / export`; a pilot of claims along one citation chain from the centre; tests on both sides | private | none (data) |
 | M2 | Map, sectors, rings, labels, pan/zoom/pinch, reset, paper panel, search and list, address, help with ⓘ, version chip, changelog, three layouts, dark mode, icons, smoke and layout tests | viewer | 0.1.0 |
-| M3 | Pilot claims: the papers behind G1–G27 and their predecessors, with prerequisites, chain highlight and root claims | both | 0.2.0 |
-| M4 | Re-centring with the animation, breadcrumbs, back / up / full atlas | viewer | 0.3.0 |
-| M5 | Claims view | viewer | 0.4.0 |
-| M6 | Comparisons, contradictions, citation edges for the selection | both | 0.5.0 |
+| M3 | Pilot claims with prerequisites, chain highlight and root claims (built along the chain from the 1997 centre to Roy 2024) | both | 0.1.0 |
+| M4 | Re-centring with the animation, breadcrumbs, back / up / full atlas | viewer | 0.1.0 |
+| M5 | Claims view, and the level of the modelled claim as a highlight | viewer | 0.1.0 |
+| M6 | Citation edges for the selection (0.1.0); comparisons and contradictions (open: section 7) | both | 0.1.0 / later |
+
+M1 to M5 and the citation edges of M6 shipped together as 0.1.0 on
+2026-12-01, the first version online. Next: claims for the papers the pilot's
+claims already cite (listed in the private notes of the claim files), review of
+the tree of fields, then comparisons.
 | later | Time slider (the atlas growing year by year), highlight one author, open-access links, the remaining claims | both | |

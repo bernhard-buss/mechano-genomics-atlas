@@ -50,4 +50,12 @@ try {
   fail("data/atlas.json does not parse: " + e.message);
 }
 
+// the viewer loads its data by a script tag (so it also opens from a file), and
+// every VERSION has its changelog entry
+const index = readFileSync(join(root, "index.html"), "utf8");
+if (!/<script src="data\/atlas\.js"><\/script>/.test(index)) fail("index.html: the script tag for data/atlas.js is missing");
+const version = (index.match(/const VERSION = "([^"]+)"/) || [])[1];
+if (!version) fail("index.html: no VERSION");
+else if (!readFileSync(join(root, "CHANGELOG.md"), "utf8").includes(`\n## ${version} `)) fail(`CHANGELOG.md: no entry "## ${version} — date"`);
+
 if (!process.exitCode) console.log(`page OK: ${htmlFiles.length} html file(s), data/atlas.json parsed`);

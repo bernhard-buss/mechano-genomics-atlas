@@ -33,7 +33,7 @@ window.MGA = {
   },
   {
    "id": "nucleus/prestress",
-   "label": "The prestressed nucleus and chromatin assembly",
+   "label": "Prestress and chromatin assembly",
    "parent": "nucleus",
    "colour": "#0072B2",
    "order": 4
