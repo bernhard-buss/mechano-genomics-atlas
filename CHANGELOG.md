@@ -2,6 +2,24 @@
 
 Newest version first. Each entry says what you can do or see differently.
 
+## 0.3.0 — 2026-12-01
+
+- **Fields and papers.** The map shows either a field or a paper. The atlas opens with every paper on its rings and nothing at the centre: its oldest paper sits nearest the centre. A field, opened by its name on the rim, in the path at the top or in the panel, shows all its papers the same way.
+- **Double-click a paper to centre it.** It moves to the centre, and around it is all later work that builds on it, directly or through other papers, in every field, each in its own field's sector. Older than it, only the papers it cites appear, in the band marked *earlier*. In the claims view a claim is centred the same way.
+- **Select, then centre.** One click selects a paper and shows its details and lines. A click on it again or on the background unselects it, and so does the × beside it in the path at the top (beside a paper that is not centred). A double click in a sector shows that field, and a double click outside the disc goes one level up; one click on a field's name is enough.
+- **The selection stays when you go to a field.** Click a field in the path at the top and the centred paper stays selected, with its details and lines. It sits on its rings if it belongs to that field; otherwise it sits in the band near the centre, marked *outside the field*. A double click on it centres it again. The arrow ↑ steps from a claim to its paper, from a paper to its field, and from a field to its parent.
+- **Lines show which way the dependence runs.** Every line leaves the earlier work outward and enters the later work from the inside. So the references of a paper (or the claims a claim builds on) leave it inward, and the lines to the later work that cites it (or builds on it) leave it outward. The bend reaches out at most a third of the way between the two dates, so a line never overshoots and doubles back; papers of nearly the same date are joined almost straight. Solid and dashed say which side of the paper a line is on.
+- **Link depth, and lines on hover.** **Links − 1 +** at the top right of the map, under the path, sets how many steps of lines a selected paper shows: 1 (the start) only its direct links, 2 also the references of its references and the papers citing its citers, and so on as far as the longest chain of citations in the atlas, each further step fainter but still visible (for a claim: further along its chain). Turned all the way up around a centred paper, the lines reach every paper on the map. Point at another paper with the mouse to see its lines instead of the selection's, with a card in the lower-left corner of the map that gives its title, journal, field and how many papers of the atlas it cites and is cited by (for a claim: its text).
+- **Keyboard:** the arrow keys move a cursor over the map, `Enter` selects the paper under it and `C` centres it.
+- **On a phone held upright the map stays usable.** Selecting or centring a paper keeps the details sheet compact: one line with **Details**. Expanded, the sheet stops under the header, and **▾ Back to the map** (or `Esc`) brings it back. The half-height step is gone.
+- **Your settings are kept.** Papers or claims, map or list, the link depth and light or dark stay as you last set them in this browser. They are part of every link: the address carries them and overrides what a browser keeps, and the link button copies them all, light or dark included, so the link opens the same view for anyone.
+- **Light or dark, as you choose.** The button with the moon (or, in dark, the sun) in the header, beside the help button, switches between light and dark, and your choice holds in this browser whatever your system is set to. Until you choose, the atlas follows your system as before.
+- **The buttons on the map stay in reach on a narrow screen.** On a tablet or a short window, when the details slide in from the right, the path, **Links** and the zoom buttons move aside with the map instead of being covered. The path stays on one line, shortening its steps where room is short.
+- **A phone on its side shows much more of the map.** The details slide in from the right, as on a tablet, instead of a sheet from the bottom, and the header fits in one line.
+- **The prototype note counts.** It says how many claims there are, on how many of the papers, and what they were checked against, all read from the data.
+- Help › Claims names the AI models that draft the claims.
+- Field names no longer show a tooltip when the pointer rests on them.
+
 ## 0.2.0 — 2026-12-01
 
 - **Field names on the map open their field.** Click a field's name on the rim of the disc and that field becomes the whole circle, centred on its oldest paper.

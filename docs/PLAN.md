@@ -1,4 +1,4 @@
-# Mechano-genomics Atlas — plan
+# Mechano-Genomics Atlas — plan
 
 Working plan for the viewer and its data path. Snapshot of 2026-12-01; the
 counts below describe the private sources on that day and will go stale.
@@ -32,7 +32,7 @@ Decisions, once taken, move into `AGENTS.md` (rules) and out of section 7.
 - **The name.** In the full texts in `outputs/literature/` (mostly the group's
   papers), "mechano-genomic" occurs 39 times in 10 papers and "mechanogenomic"
   9 times in 5. "Mechanogenome" does not occur. Recommendation: keep
-  **Mechano-genomics Atlas**, which matches the repository name and the page
+  **Mechano-Genomics Atlas**, which matches the repository name and the page
   title.
 
 ## 2. Changes to the specification
@@ -245,7 +245,7 @@ window.MGA = {
 
 ## 7. Decisions
 
-**Defaults, unless you say otherwise:** the name stays Mechano-genomics Atlas;
+**Defaults, unless you say otherwise:** the name stays Mechano-Genomics Atlas;
 the chip label is the first author's last name; sections 2 to 6 as written;
 animation 0.9 s; the re-centre control on the chip and in the panel, plus
 double-click on desktop; the papers / claims toggle in the header next to search

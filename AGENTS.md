@@ -1,4 +1,4 @@
-# Mechano-genomics Atlas — notes for coding agents
+# Mechano-Genomics Atlas — notes for coding agents
 
 This file is the one place for these notes. `CLAUDE.md` only imports it (`@AGENTS.md`),
 so that Claude Code reads the same text; add and change notes here, not there.
@@ -56,23 +56,36 @@ Paul Scherrer Institute).
 - Check after changes: `node tests/page.mjs && node tests/data.mjs && node tests/layout.mjs && node tests/smoke.mjs`;
   serve the folder (`.claude/static_server.js`, port 8767, git-ignored, with a
   `.claude/launch.json` named "atlas") and look at it at desktop, tablet and
-  phone sizes, light and dark, with no console errors.
+  phone sizes, a phone on its side too (e.g. 667 × 375), light and dark, with
+  no console errors. `tests/smoke.mjs` runs its scenario on three screens:
+  desktop, phone (upright, the sheet) and sideways (the drawer).
 
 ## How the viewer is built
 
 - **The layout is a pure function** (`LAYOUT.layout(data, view, mode)`, the
   block between `// >>> layout` and `// <<< layout`; `tests/layout.mjs` runs
   it on its own). Radius = publication date (year and month, mid-year when the
-  month is unknown) on a straight scale from the centre paper to the end of the
-  latest year; angle = sector, in proportion to the papers of each field, the
-  order of `fields`, a gap at 12 o'clock for the year labels; within a field
-  the papers follow golden-ratio steps in date order. A sub-field's border
-  starts at its first paper. In a re-centred view (`view.root` a field,
-  `view.centre` a paper) older papers of the field go into the band
-  `earlier`. In the claims view the claims of a paper share its radius and are
+  month is unknown) on a straight scale from the oldest paper shown (or the
+  centred paper) to the end of the latest year; angle = sector, in proportion
+  to the papers of each field, the order of `fields`, a gap at 12 o'clock for
+  the year labels; within a field the papers follow golden-ratio steps in date
+  order. A sub-field's border starts at its first paper. Two kinds of view:
+  - a **field** (`view.root` a field, or null for the whole atlas; no
+    `view.focus`): every paper of it, nothing at the centre, the oldest on the
+    innermost ring. `view.sel` keeps a paper or claim selected from before: of
+    the field, it is simply on its rings; of another field, it lies in the band
+    near the centre (`outside`, labelled *outside the field*), at the angle of
+    the field papers it is linked with;
+  - a **focus** (`view.focus` a paper key, or a claim id in the claims view):
+    it at the centre (r = 0), all later work that builds on it in any field
+    (the transitive closure of "cited by", for a claim of "built on by"), and
+    older than it only what it depends on directly (its references, its
+    prerequisites), in the band `earlier`.
+  The sector tree is cut from the lowest field that holds every paper shown
+  (`base`). In the claims view the claims of a paper share its radius and are
   spread over its leaf by the same rule. Never add randomness or state.
 - **Drawing** (`draw()`) reads a *frame*: a layout, or `blend()` of two
-  layouts during the re-centre animation (polar interpolation per element by
+  layouts during the animation between views (polar interpolation per element by
   id, fading what appears or goes; 0.9 s ease-in-out, instant under
   `prefers-reduced-motion`). The world group is scaled by the zoom; dots,
   rings and lines keep their pixel size (`vector-effect`, radii divided by the
@@ -80,16 +93,56 @@ Paul Scherrer Institute).
   priority (centre, selection, chain, then most cited inside the atlas), only
   where they fit; the year chip from zoom 1.6, every ring and sub-field label
   from about 2.2–2.6.
-- **Re-centring** (`recentre`, `viewFor`) goes one level deeper in the tree
-  of fields each time (the whole atlas → main field → sub-field); `up()` goes
-  back one level with that field's oldest paper at the centre; `drill(field)`
-  opens a field. Each of these pushes a history entry (`history.state.mga`
-  counts them for the back button); selection and the papers/claims switch
-  only replace it.
+- **Lines** (`drawEdges`, `edgePath`): every entry of `EDGES` reads "a depends
+  on b". A line leaves b (the earlier work, the cause) outward along b's radius
+  and enters a (the later work, the dependent) from the inside along a's
+  radius, whatever is selected; each handle is at most a third of the radial
+  distance between the ends (none for equal dates), so a line never overshoots
+  and doubles back (only where the later work lies further in does it turn); solid or dashed only says on which side of
+  the selection the line lies (references and prerequisites solid, citing
+  and building-on work dashed); to the link depth `S.depth` (control
+  **Links − 1 +**, `#depthbar`, `setDepth`, 1–`DEPTH_MAX`; every visit opens at 1, not stored)
+  each further step `out2` (references of references), `in2` (citers of
+  citers), `pre2`, `post2` for claims, fainter per step (inline opacity
+  `lineFade(lvl)`, never below 0.25). `DEPTH_MAX` is computed from the data
+  (`stepsFrom`): the most steps any paper or claim needs until every line of
+  its chain is drawn, so at the top of the control a centred paper has a line
+  to every paper on the map; never type it. The lines are those of the hovered paper (`S.hover`, mouse only,
+  `setHover`), else of the selection; the hovered paper is outlined and
+  `#hovercard` (lower-left corner of the map, `hoverCard()`) gives its title,
+  journal, field and citation counts (a claim: its text).
+  `tests/smoke.mjs` checks both ends of every line around a centred paper and
+  a centred claim.
+- **Navigation**: one click selects (`select(id)`: details, lines, highlight;
+  the view stays; one not on the map comes in: in a field in the band, from a
+  centred paper in the whole atlas), a click on the selection again, on the
+  background or on the × in the path unselects (`unselect`; the × stands only
+  beside a selection that is not the centre, where it would read as "leave"),
+  a double click (two within 350 ms on the same target) centres
+  (`focus(id)`). A double click in a sector opens its field, in the band of a
+  centred paper goes to its field, outside the disc's rim goes `up()`; its
+  first click has unselected, so the double click puts the selection back
+  first (`lastTap.sel`), as the path and ↑ keep it. One click on a field's
+  name on the rim opens the field. `drill(field)` and `fullAtlas()` show a field and keep the
+  selection (`S.sel`); `up()` steps claim → paper → field → parent field. Each
+  of these view changes pushes a history entry (`history.state.mga` counts
+  them for the back button); selection, the papers/claims switch and levels
+  only replace it. The arrow keys move a keyboard cursor (`S.cur`,
+  `moveCursor`), `Enter` selects what it is on, `C` centres it.
 - **The address holds the view** (`stateQuery`, `syncUrl`, `pushUrl`,
-  `readUrl`): `f` field, `c` centre (when not the field's oldest), `v=claims`,
-  `s` paper key or claim id, `lv` level, `m=list`; a `#help/topic/entry` hash
-  is kept. A new state goes into all four and into the help entry
+  `readUrl`): `c` the centred paper or claim, or `f` the field; `s` what is
+  selected (with `c` only when it is not the centred one, `s=` for nothing);
+  `lv` level; a `#help/topic/entry` hash is kept. The settings `v`
+  (papers/claims), `m` (map/list), `d` (link depth) and `t` (light/dark) are
+  kept in this browser when the reader changes them (`mga_mode`, `mga_list`,
+  `mga_depth`, `mga_theme`; a centred claim switches to claims without
+  storing it); on opening, the address overrides them (`readUrl`, and the
+  script in `<head>` for `t`), else the kept value, else the start value.
+  The address always carries `v`, `m`, `d` (and `t` once chosen), so a
+  reload keeps an override; the link button (`stateQuery(true)`) adds `t`
+  also when it follows the system, so a shared link opens the same for
+  anyone. Back and forward change neither `d` nor
+  `t`. A new state goes into all four and into the help entry
   `start/share`.
 - **Help is part of every feature** (as in the dermal viewer): an entry in
   `HELP` (topic → entries), an ⓘ (`<a class="hl" data-help="topic/entry">`)
@@ -100,43 +153,59 @@ Paul Scherrer Institute).
   the changelog heading and the `data/atlas.js` script tag.
 - **Screens**: desktop (≥ 1100 × 620 px) map and panel side by side; below
   that the panel is a drawer from the right (`body.popen`; the disc moves into
-  the free part); phones (≤ 700 px) a bottom sheet (`body[data-sheet]` peek,
-  half, full; drag or tap the handle). The page never scrolls; panes scroll on
-  their own. Light and dark follow `prefers-color-scheme` through the colour
-  tokens on `:root`; never hard-code a colour outside them, except the field
-  colours, which come from the data.
+  the free part, and so do the controls on the right of the map: `#crumbs`,
+  `#depthbar`, `#zoombar`; its width is `--drawer`, narrower on short screens);
+  a screen at most 500 px high (a phone on its side) gets the drawer too, and
+  a header in one line (the name kept for screen readers only), because a
+  sheet would leave a strip of map; phones held upright (≤ 700 px wide, over
+  500 px high: `PHONE`, and the same CSS media query) a bottom sheet with two heights only
+  (`body[data-sheet]`: `peek`, a line with the chosen paper and its buttons,
+  so the map stays usable; `full`, up to the header), switched by the handle
+  (*▴ Details* / *▾ Back to the map*), **Details ▴** or `Esc`. Centring a paper
+  never expands it. Over the map: the path row (`#crumbs`: back, up, the
+  path on one line, its steps shrinking with an ellipsis, ☰), under it on the
+  right **Links** (`#depthbar`), the zoom buttons at the lower right, the hover card at the lower left, the prototype
+  note under the two rows. The page never scrolls; panes scroll on
+  their own. Light and dark are the colour tokens on `:root` and
+  `:root[data-theme="dark"]`; `data-theme` on `<html>` follows
+  `prefers-color-scheme` until the reader picks one with the switch in the
+  header (`#themebtn`, `toggleTheme`), which then holds (`mga_theme`); the
+  small script in `<head>` sets it before the first paint, `applyTheme()`
+  keeps it in step. Never hard-code a colour outside the tokens, except the
+  field colours, which come from the data.
 - **Storage** (`store`, prefix `mga_`): `mga_seen_version` (the "new" marker
-  shows only after an upgrade), `mga_help_topic`, `mga_banner` (the prototype
-  note: once closed, it stays closed).
+  shows only after an upgrade), `mga_help_topic`, the settings `mga_mode`,
+  `mga_list`, `mga_depth`, `mga_theme` (`light` or `dark`, only once the
+  reader has chosen; see the address), `mga_banner` (the prototype note: once closed, it stays closed).
 - **What a click on the map does** is read at `pointerdown` (`hitAt`): a
-  paper or claim (`data-id`), a field's name on the rim (`data-field`: opens
-  the field), the band marked earlier (`data-earlier`: centres the field on
-  its oldest paper), or nothing (clears the selection). Never read it from the
+  paper or claim (`data-id`), a field's name on the rim (`data-flabel`), the
+  band (`data-earlier`), a sector (`data-field`), outside the rim (`outside`),
+  or nothing; what each does on one click or two is under Navigation. Never read it from the
   `pointerup` event: the map captures the pointer, so the browser aims
   `pointerup` at the map itself (the bug of 0.1.0; `tests/smoke.mjs` presses a
   dot that way).
 - **Test hook** `window.__mga`: `version`, `data`, `layout(view, mode)`,
-  `state()`, `frame()`, `select`, `recentre`, `drill`, `up`, `fullAtlas`,
-  `setMode`, `setList`, `setLevel`, `search`, `openHelp`, `closeHelp`,
+  `state()`, `frame()`, `select`, `focus`, `drill`, `up`, `fullAtlas`,
+  `setMode`, `setList`, `setLevel`, `moveCursor`, `search`, `openHelp`, `closeHelp`,
   `helpTargets`, `stateQuery`, `readUrl`, `labels()`.
 
 ## What the viewer is for (specification summary)
 
-- Radial layout: the oldest paper at the centre; rings by year, with year
-  markers every five years; sectors as a tree by research field.
+- Radial layout: the oldest paper nearest the centre; rings by year, with
+  year markers every five years; sectors as a tree by research field.
 - Zoom levels: author last name, then a year chip, then more detail.
-- Clicking a paper chip has two actions: open the side panel with details and
-  claims, or re-center. Re-centering uses a smooth animation: the chosen
-  paper moves to the centre, and the sector it belonged to — including child
-  sectors and papers — expands outward to become the entire new circle,
-  preserving the relative sector structure and ring layout, with papers
-  redistributing onto the new rings by time. The animation is continuous, not
-  a hard cut. Breadcrumbs, back / up / back-to-full-atlas controls, and the
-  address record the current centre.
+- Two kinds of view (decision of 2026-12-01, replacing the first drill-down):
+  a **field** or the whole atlas (every paper of it, nothing at the centre),
+  and a **paper** (clicked: it at the centre with all later work that builds
+  on it, directly or not, in every field; older only what it depends on). The
+  change between views is a smooth animation, not a hard cut. Breadcrumbs,
+  back / up / whole-atlas controls and the address record the view; going to
+  a field keeps the paper selected (outside the field: in the band near the
+  centre).
 - A toggle switches the whole visualization between a papers view and a
   claims view. In claims view, claims are the nodes on the same radial
-  time-by-field layout; clicking a claim opens its modelled text in the side
-  panel, or re-centers on that claim with the same animation.
+  time-by-field layout; clicking a claim centres it the same way, with the
+  claims that build on it, and shows its modelled text in the side panel.
 - Claim-level prerequisite links, and in the claim detail a concise
   comparison with related or prerequisite claims: what is new, what is
   shared, and what contradicts.
@@ -147,26 +216,36 @@ The working plan, with the reasons for the layout and data choices, is
 ## Decisions (2026-12-01)
 
 - **Corpus.** Shivashankar's papers from the first single-molecule paper of
-  1997 on; that paper is the centre. Papers by other groups enter only as
+  1997 on; that paper is the oldest, nearest the centre. Papers by other groups enter only as
   prerequisites of checked claims or from a short hand-kept list, and are
   drawn as hollow chips.
 - **Export source.** An `atlas/` folder in the private repository
   `dermal-rejuvenation` (field tree, paper → field, one claims file per
   paper, comparisons, citation pairs); `pixi run export-atlas` writes
   `data/atlas.js` and `data/atlas.json` here.
-- **Claims.** Drafted by Claude from the full text with their section or
+- **Claims.** Drafted by AI models from the full text with their section or
   figure, numbers checked against the text by script, exported as
-  `full text`; Bernhard reviews a sample of every batch. Comparisons follow
+  `full text`; Bernhard reviews a sample of every batch. The models are named
+  in Help › Claims › *Who writes and checks the claims* and in the README
+  (Claude Opus and Fable, Gemini Carbon and Neon, ChatGPT Astra and Sol, and
+  Grok 4.8); keep both lists in step when another model drafts claims. Comparisons follow
   the same path and stay labelled "generated" until checked.
-- **Re-centring** is a drill-down into the sector. Older papers of that
-  sector sit in a thin "earlier" band around the new centre and are listed in
-  the panel.
+- **Fields and papers** (later the same day, replacing the drill-down of
+  0.1.0 and 0.2.0): the atlas and a field have no centred paper; a click on a
+  paper (claim) centres it with all later work that builds on it, directly or
+  indirectly, in every field, as the default and only way (no switch: the
+  path leads to the containing field); the band *earlier* holds only what the
+  centre depends on directly; a selection carries over to field views,
+  outside its field in the band near the centre. Lines leave the earlier
+  work outward and enter the later work from the inside.
+- **A centred paper shows every step** of the later work that builds on it,
+  however far (confirmed after seeing that early papers then reach nearly the
+  whole atlas: Roopa 2003 reaches 83 of 99). The link depth (**Links − 1 +**)
+  sets only how many steps of lines are drawn, never which papers are shown.
 
-Built in 0.1.0 with the defaults of `docs/PLAN.md` (section 7): the name
-Mechano-genomics Atlas; a click opens the details, **⊙ Centre here** in the
-panel or a double-click (double-tap) re-centres; animation 0.9 s, ease-in-out;
-the papers / claims switch in the header next to search; a claim sits in its
-paper's sector.
+Built with the defaults of `docs/PLAN.md` (section 7): the name
+Mechano-Genomics Atlas; animation 0.9 s, ease-in-out; the papers / claims
+switch in the header next to search; a claim sits in its paper's sector.
 
 ## Open decisions
 

@@ -1,11 +1,13 @@
-# Mechano-genomics Atlas
+# Mechano-Genomics Atlas
 
 A radial map of the Shivashankar group's papers in mechano-genomics and of the
-claims they make. The oldest paper sits at the centre, later ones further out
-by publication date, with a ring for every year; sectors follow the research
-fields and branch into sub-fields. Click a paper for its details and claims, or
-re-centre on it: its sector then opens as the whole circle. A switch shows the
-claims themselves on the map, with the chain of earlier claims each builds on.
+claims they make. The papers sit on a disc by publication date, the oldest
+nearest the centre and later ones further out, with a ring for every year;
+sectors follow the research fields and branch into sub-fields. Click a paper
+for its details, its claims and lines to the papers it cites and that cite it;
+double-click it to centre it, with all later work that builds on it, in every
+field. A switch shows the claims themselves on the map, with the chain of
+earlier claims each builds on.
 
 **Open it:** <https://bernhard-buss.github.io/mechano-genomics-atlas/>
 
@@ -15,9 +17,10 @@ Part of the work of Bernhard Buss in the group of Prof. G.V. Shivashankar
 ## Status
 
 A prototype. The tree of fields is a first draft, and claims exist for a pilot
-of papers along one line of work; they are drafted by an AI model from the full
-texts, their numbers are checked by script against the papers, and they are
-reviewed in samples. The page says how each claim was checked (Help › Claims).
+of papers along one line of work; they are drafted by AI models (Claude Opus and
+Fable, Gemini Carbon and Neon, ChatGPT Astra and Sol, and Grok 4.8) from the
+full texts, their numbers are checked by script against the papers, and they
+are reviewed in samples. The page says how each claim was checked (Help › Claims).
 
 ## How it is made
 
