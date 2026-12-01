@@ -2,6 +2,14 @@
 
 Newest version first. Each entry says what you can do or see differently.
 
+## 0.3.1 — 2026-12-01
+
+- **No more prototype note.** The atlas now covers the group's papers in mechano-genomics, each with its claims, so the note at the top is gone, and the overview and the help no longer speak of a pilot: they count the claims on the papers shown.
+- **Links** sits at the right end of the path at the top again on a desktop, where there is no menu button; it moves to a second row, under the menu button, only on smaller screens.
+- Lines between papers of nearly the same date bend out a little again at both ends, so you can still see which way they run; the bend stays short, so a line does not overshoot.
+- **Lists run outward in time.** In the details, what a paper or claim builds on is listed newest first, its latest reference at the top, and what builds on it oldest first, its earliest citer at the top. The papers with claims in the overview are listed newest first.
+- In a claim's drawing of the chain from the molecule to the tissue, the word on the arrow (such as *increases*) no longer sits on the arrow: it keeps a small gap above it, also on the widest arrows.
+
 ## 0.3.0 — 2026-12-01
 
 - **Fields and papers.** The map shows either a field or a paper. The atlas opens with every paper on its rings and nothing at the centre: its oldest paper sits nearest the centre. A field, opened by its name on the rim, in the path at the top or in the panel, shows all its papers the same way.

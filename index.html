@@ -140,8 +140,11 @@ a{color:var(--accent)}
 
 /* overlays on the map */
 .overlay{position:absolute;z-index:5}
-#crumbs{top:8px;left:8px;right:8px;display:flex;align-items:center;gap:6px;pointer-events:none}
-#crumbs>*{pointer-events:auto}
+/* the path row, and Links: at its right end on a desktop (no menu button there), else in a second row under ☰ */
+#crumbs{top:8px;left:8px;right:8px;display:flex;flex-direction:column;align-items:stretch;gap:6px;pointer-events:none}
+#crumbs .crow{display:flex;align-items:center;gap:6px;min-width:0}
+#crumbs .crow>*,#depthbar{pointer-events:auto}
+#depthbar{align-self:flex-end}
 /* the path stays one line over the map: where it is short of room, its steps shrink with an ellipsis */
 #crumbs .path{display:flex;align-items:center;flex-wrap:nowrap;white-space:nowrap;overflow:hidden;gap:2px 4px;background:var(--chip);border:1px solid var(--rule);border-radius:9px;
   padding:3px 8px;box-shadow:var(--shadow);font-size:13px;min-width:0}
@@ -157,7 +160,6 @@ a{color:var(--accent)}
 #crumbs .ib{background:var(--chip);box-shadow:var(--shadow);width:32px;height:32px}
 #crumbs #ovbtn{margin-left:auto}    /* the menu button at the right end, Links (#depthbar) right under it */
 /* Links: the second row on the right of the map, under the menu button */
-#depthbar{top:46px;right:8px;transition:right .25s ease}
 .depth{display:inline-flex;align-items:center;gap:2px;background:var(--chip);border:1px solid var(--rule);border-radius:9px;
   padding:2px 4px 2px 7px;box-shadow:var(--shadow);font-size:12.5px;color:var(--soft);flex:none}
 .depth button{border:0;background:none;width:24px;height:24px;border-radius:6px;cursor:pointer;font-size:15px;line-height:1;color:var(--ink)}
@@ -178,9 +180,6 @@ a{color:var(--accent)}
 #hovercard .hc-m{color:var(--soft)}
 #hovercard .hc-k{color:var(--faint);font-size:11.5px;margin-top:4px}
 #zoombar .ib{background:var(--chip);box-shadow:var(--shadow)}
-#banner{left:50%;transform:translateX(-50%);top:84px;max-width:min(560px,calc(100% - 20px));background:var(--warn-bg);color:var(--warn);
-  border-radius:10px;padding:8px 34px 8px 12px;font-size:12.5px;box-shadow:var(--shadow)}
-#banner .bclose{position:absolute;right:6px;top:5px;border:0;background:none;font-size:17px;line-height:1;cursor:pointer;color:inherit;padding:2px 6px}
 #databad{position:absolute;inset:20% 10% auto;z-index:50;background:#B3261E;color:#fff;padding:14px 16px;border-radius:10px}
 
 /* list */
@@ -266,6 +265,9 @@ a{color:var(--accent)}
 @media (min-width:1100px) and (min-height:620px){
   #panel{width:var(--panel-w);border-left:1px solid var(--rule)}
   .xclose.ov,.xov{display:none}
+  #crumbs{flex-direction:row;align-items:center}
+  #crumbs .crow{flex:1}
+  #depthbar{align-self:auto}
 }
 /* tablet and small windows: the panel is a drawer over the map */
 @media not all and (min-width:1100px) and (min-height:620px){
@@ -274,7 +276,6 @@ a{color:var(--accent)}
   body.popen #panel{transform:none;visibility:visible}
   /* the controls on the right of the map move with the disc into the part the open drawer leaves free */
   #crumbs,#zoombar{transition:right .25s ease}
-  body.popen:not(.phone) #depthbar{right:calc(var(--drawer) + 8px)}
   body.popen:not(.phone) #crumbs{right:calc(var(--drawer) + 8px)}
   body.popen:not(.phone) #zoombar{right:calc(var(--drawer) + 10px)}
 }
@@ -301,8 +302,6 @@ a{color:var(--accent)}
   #crumbs{top:6px;left:6px;right:6px}
   #crumbs .path{flex-wrap:nowrap;white-space:nowrap;overflow:hidden;flex:1}
   #crumbs .path .ctrw{display:none}
-  #depthbar{top:44px;right:6px}
-  #banner{top:80px}
   #list{padding-bottom:calc(var(--peek) + 20px)}
   #list thead{display:none}
   #list tr{display:grid;grid-template-columns:auto 1fr;gap:0 8px;padding:8px 10px;border-bottom:1px solid var(--rule)}
@@ -345,7 +344,7 @@ kbd{font:11.5px ui-monospace,Menlo,monospace;border:1px solid var(--rule);border
 #hmain code{font:12.5px ui-monospace,Menlo,monospace;background:var(--bg);border-radius:4px;padding:0 3px}
 #hmain .flash{animation:flash 1.6s ease}
 @keyframes flash{0%,40%{background:var(--hl-2)}100%{background:transparent}}
-@media (prefers-reduced-motion:reduce){#hmain .flash{animation:none}#panel,#crumbs,#zoombar,#depthbar{transition:none}}
+@media (prefers-reduced-motion:reduce){#hmain .flash{animation:none}#panel,#crumbs,#zoombar{transition:none}}
 #hresults a{display:block;padding:6px 0;text-decoration:none}
 #hresults mark{background:var(--warn-bg);color:inherit}
 .hback{display:none}
@@ -407,22 +406,19 @@ kbd{font:11.5px ui-monospace,Menlo,monospace;border:1px solid var(--rule);border
       <g id="g-chips"></g>
     </svg>
     <nav id="crumbs" class="overlay" aria-label="Where you are">
-      <button type="button" class="ib" id="backbtn" title="Back (Backspace)" aria-label="Back"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M10 3L5 8l5 5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></button>
-      <button type="button" class="ib" id="upbtn" title="Up one level (U)" aria-label="Up one level"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 10l5-5 5 5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></button>
-      <div class="path" id="path"></div>
-      <a class="hl" href="#help/start/recentre" data-help="start/recentre" title="Fields and focus, back, up">ⓘ</a>
-      <span id="lvslot"></span>
-      <button type="button" class="ib xov" id="ovbtn" title="About this view" aria-label="About this view"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 4h10M3 8h10M3 12h10" stroke="currentColor" stroke-width="1.6"/></svg></button>
+      <div class="crow">
+        <button type="button" class="ib" id="backbtn" title="Back (Backspace)" aria-label="Back"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M10 3L5 8l5 5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></button>
+        <button type="button" class="ib" id="upbtn" title="Up one level (U)" aria-label="Up one level"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 10l5-5 5 5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></button>
+        <div class="path" id="path"></div>
+        <a class="hl" href="#help/start/recentre" data-help="start/recentre" title="Fields and focus, back, up">ⓘ</a>
+        <span id="lvslot"></span>
+        <button type="button" class="ib xov" id="ovbtn" title="About this view" aria-label="About this view"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 4h10M3 8h10M3 12h10" stroke="currentColor" stroke-width="1.6"/></svg></button>
+      </div>
+      <div id="depthbar" class="depth" role="group" aria-label="Link depth" title="How many steps of lines to show">
+        <svg class="dic" width="15" height="15" viewBox="0 0 15 15" aria-hidden="true"><circle cx="3.2" cy="11.8" r="2" fill="currentColor"/><circle cx="11.8" cy="3.2" r="2" fill="currentColor"/><path d="M4.6 10.4C5.5 6 9 9 10.4 4.6" fill="none" stroke="currentColor" stroke-width="1.4" stroke-dasharray="2.2 1.6"/></svg><span>Links</span><button type="button" id="dminus" aria-label="Fewer steps of lines">−</button><output id="dval" aria-live="polite">1</output><button type="button" id="dplus" aria-label="More steps of lines">+</button>
+        <a class="hl" href="#help/map/edges" data-help="map/edges">ⓘ</a>
+      </div>
     </nav>
-    <div id="depthbar" class="overlay depth" role="group" aria-label="Link depth" title="How many steps of lines to show">
-      <svg class="dic" width="15" height="15" viewBox="0 0 15 15" aria-hidden="true"><circle cx="3.2" cy="11.8" r="2" fill="currentColor"/><circle cx="11.8" cy="3.2" r="2" fill="currentColor"/><path d="M4.6 10.4C5.5 6 9 9 10.4 4.6" fill="none" stroke="currentColor" stroke-width="1.4" stroke-dasharray="2.2 1.6"/></svg><span>Links</span><button type="button" id="dminus" aria-label="Fewer steps of lines">−</button><output id="dval" aria-live="polite">1</output><button type="button" id="dplus" aria-label="More steps of lines">+</button>
-      <a class="hl" href="#help/map/edges" data-help="map/edges">ⓘ</a>
-    </div>
-    <div id="banner" class="overlay" role="note" hidden>
-      <span id="btext"><b>Prototype.</b></span>
-      <a class="hl" href="#help/claims/checking" data-help="claims/checking">How claims are checked ⓘ</a>
-      <button type="button" class="bclose" aria-label="Close this note">×</button>
-    </div>
     <div id="zoombar" class="overlay">
       <button type="button" class="ib" id="zin" title="Zoom in (+)" aria-label="Zoom in"><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M7 2v10M2 7h10" stroke="currentColor" stroke-width="1.8"/></svg></button>
       <button type="button" class="ib" id="zout" title="Zoom out (−)" aria-label="Zoom out"><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M2 7h10" stroke="currentColor" stroke-width="1.8"/></svg></button>
@@ -455,7 +451,7 @@ kbd{font:11.5px ui-monospace,Menlo,monospace;border:1px solid var(--rule);border
 <script src="data/atlas.js"></script>
 <script>
 "use strict";
-const VERSION = "0.3.0";
+const VERSION = "0.3.1";
 
 // >>> layout
 // Pure functions: the same data and view give the same picture (tests/layout.mjs runs this block).
@@ -705,6 +701,13 @@ const LEVEL =new Map(D.vocab.levels.map((l, i) => [l.id, { ...l, i }]));
 const EFFECT = new Map(D.vocab.effects.map(e => [e.id, e]));
 const KIND = new Map(D.vocab.kinds.map(k => [k.id, k]));
 const ORDER = [...D.papers].sort((a, b) => ptime(a) - ptime(b) || (a.key < b.key ? -1 : 1)).map(p => p.key);
+// lists of papers and claims in the panel run outward in time from the paper: what it builds on newest first
+// (its latest reference on top), what builds on it oldest first (its earliest citer on top); by the date of the
+// paper, then by claim number
+const RANK = new Map(ORDER.map((k, i) => [k, i]));
+const rankOf = id => RANK.get(C.has(id) ? C.get(id).paper : id), claimN = (a, b) => C.has(a) && C.has(b) ? C.get(a).n - C.get(b).n : 0;
+const newestFirst = (a, b) => rankOf(b) - rankOf(a) || claimN(a, b);
+const oldestFirst = (a, b) => rankOf(a) - rankOf(b) || claimN(a, b);
 
 // author–year labels, with a, b, c where one author has several papers in a year
 const YEARTAG = new Map();
@@ -1017,13 +1020,15 @@ function posOf(id) {
 // the inside (that one depends on it). So a paper's references leave it inward, and the lines to the
 // papers citing it leave it outward. Solid or dashed is separate: it says on which side of the
 // selection a line lies (computeHighlights). Every EDGES entry reads "a depends on b".
+const FAN_MIN = 0.1;      // the shortest fan-out of a line, as a share of its length (0.35 at most)
 function edgePath(cause, dep) {
   const [x0, y0] = pt(cause.r, cause.theta), [x1, y1] = pt(dep.r, dep.theta);
   // How far the line fans out along each radius: at most a third of the radial distance between its
-  // ends, so it never overshoots and doubles back. Only where the later work truly lies further in than
-  // the earlier (dr ≤ 0) must it turn back, and gets a modest bend for that.
+  // ends, so it does not overshoot and double back, but never less than FAN_MIN of its length, so that
+  // papers of nearly the same date still show at both ends which way the line runs. Only where the later
+  // work truly lies further in than the earlier (dr ≤ 0) must it turn back, and gets a modest bend for that.
   const d = Math.hypot(x1 - x0, y1 - y0) || 1, dr = dep.r - cause.r;
-  const k = dr > 0 ? Math.min(0.35 * d, dr / 3) : 0.25 * d;
+  const k = dr > 0 ? Math.max(FAN_MIN * d, Math.min(0.35 * d, dr / 3)) : 0.25 * d;
   // out of the cause along its radius, outward (a paper at the centre: toward the other end)
   const [c0x, c0y] = cause.r > 1 ? [x0 + Math.sin(cause.theta) * k, y0 - Math.cos(cause.theta) * k] : [x0 + (x1 - x0) * 0.3, y0 + (y1 - y0) * 0.3];
   // into the dependent from the inside, along its radius, never past the centre
@@ -1423,14 +1428,19 @@ function modelSvg(c) {
   const n = D.vocab.levels.length, x = i => 14 + i * (312 / (n - 1)), Y = 36;
   const ends = m.measures ? [m.measures.level] : [m.from.level, m.to.level];
   const col = colour(P.get(c.paper).field);
-  let s = `<svg viewBox="0 0 340 66" role="img" aria-label="${esc(modelText(c))}">`;
+  let s = "", top = 0;
   if (!m.measures) {
     const a = x(LEVEL.get(m.from.level).i), b = x(LEVEL.get(m.to.level).i);
     const lift = 10 + Math.min(18, Math.abs(b - a) / 8);
     const d = a === b ? `M${a - 5} ${Y - 7}C${a - 16} ${Y - 30} ${a + 16} ${Y - 30} ${a + 5} ${Y - 7}` : `M${a} ${Y - 7}Q${(a + b) / 2} ${Y - 7 - lift * 2} ${b} ${Y - 7}`;
     s += `<path class="arr" d="${d}" marker-end="url(#ah)"/>`;
-    s += `<text class="eff" x="${(a + b) / 2}" y="${Math.max(9, Y - 9 - lift)}" text-anchor="middle">${esc(EFFECT.get(m.effect) ? m.effect : m.effect)}</text>`;
+    // the label sits clear of the arrow: its baseline above the arrow's apex by half the stroke, the
+    // descenders of the label and a pixel of gap; the drawing grows upward where a high arrow needs it
+    const apex = a === b ? Y - 24.25 : Y - 7 - lift, ly = apex - 4;
+    top = Math.min(0, Math.floor(ly - 10));
+    s += `<text class="eff" x="${(a + b) / 2}" y="${ly}" text-anchor="middle">${esc(EFFECT.get(m.effect) ? m.effect : m.effect)}</text>`;
   } else s += `<text class="eff" x="${x(LEVEL.get(m.measures.level).i)}" y="12" text-anchor="middle">measures</text>`;
+  s = `<svg viewBox="0 ${top} 340 ${66 - top}" role="img" aria-label="${esc(modelText(c))}">` + s;
   const labelled = [];
   D.vocab.levels.forEach((l, i) => {
     const on = ends.includes(l.id);
@@ -1458,10 +1468,10 @@ function claimCard(c, o = {}) {
     ? `<p class="mw"><b>Measures</b> ${esc(m.measures.what)}${m.system ? ` · in ${esc(m.system)}` : ""}${m.readout ? ` · read out by ${esc(m.readout)}` : ""}</p>`
     : `<p class="mw"><b>${esc(m.from.what)}</b> ${esc(EFFECT.has(m.effect) ? m.effect : m.effect)} <b>${esc(m.to.what)}</b>${m.system ? ` · in ${esc(m.system)}` : ""}${m.readout ? ` · read out by ${esc(m.readout)}` : ""}</p>`;
   const pre = c.pre.length ? `<ul class="refs"><li class="w">Builds on <a class="hl" href="#help/claims/prereq" data-help="claims/prereq">ⓘ</a></li>` +
-    c.pre.map(q => `<li><button type="button" data-act="select" data-id="${esc(q.id)}">${esc(clabel(q.id))}</button> <span class="w">— cited at ${esc(q.where)}</span></li>`).join("") + "</ul>"
+    [...c.pre].sort((x, y) => newestFirst(x.id, y.id)).map(q => `<li><button type="button" data-act="select" data-id="${esc(q.id)}">${esc(clabel(q.id))}</button> <span class="w">— cited at ${esc(q.where)}</span></li>`).join("") + "</ul>"
     : `<p class="where">A root claim: it names no earlier claim of the atlas. <a class="hl" href="#help/claims/prereq" data-help="claims/prereq">ⓘ</a></p>`;
-  const post = (builtOnBy.get(c.id) || []);
-  const postHtml = post.length ? `<ul class="refs"><li class="w">Built on by</li>` + post.map(d => `<li><button type="button" data-act="select" data-id="${esc(d.id)}">${esc(clabel(d.id))}</button></li>`).join("") + "</ul>" : "";
+  const post = [...(builtOnBy.get(c.id) || [])].sort((x, y) => oldestFirst(x.id, y.id));
+  const postHtml = post.length ? `<ul class="refs later"><li class="w">Built on by</li>` + post.map(d => `<li><button type="button" data-act="select" data-id="${esc(d.id)}">${esc(clabel(d.id))}</button></li>`).join("") + "</ul>" : "";
   return `<article class="claim${c.id === S.sel ? " on" : ""}">
     <header><button type="button" class="cid" data-act="select" data-id="${esc(c.id)}">${esc(o.title || clabel(c.id))}</button>${statusBadge(c)}
       <a class="kind" href="#help/claims/kinds" data-help="claims/kinds">${esc(c.kind)}</a></header>
@@ -1478,10 +1488,10 @@ const claimItem = id => `<li><button type="button" data-act="select" data-id="${
 function dependsHtml(id) {
   const focused = id === S.view.focus, help = `<a class="hl" href="#help/map/earlier" data-help="map/earlier">ⓘ</a>`;
   if (isClaim(id)) {
-    const ids = C.get(id).pre.map(q => q.id);
+    const ids = C.get(id).pre.map(q => q.id).sort(newestFirst);
     return ids.length ? `<h3>What it builds on (${ids.length}) ${help}</h3><ul class="plist">${ids.map(claimItem).join("")}</ul>` : "";
   }
-  const keys = ORDER.filter(k => (citesOut.get(id) || []).includes(k));
+  const keys = ORDER.filter(k => (citesOut.get(id) || []).includes(k)).sort(newestFirst);
   if (!keys.length) return `<h3>What it builds on</h3><p class="lead">It cites no other paper of the atlas.</p>`;
   return `<h3>What it builds on (${keys.length}) ${help}</h3>
     <p class="lead">The papers of the atlas it cites${focused ? ", in the band marked <i>earlier</i>" : ""} (solid lines; they leave it inward).</p>
@@ -1493,23 +1503,23 @@ function buildsHtml(id) {
   if (isClaim(id)) {
     const seen = new Set(), queue = [id];
     while (queue.length) for (const d of builtOnBy.get(queue.pop()) || []) if (!seen.has(d.id)) { seen.add(d.id); queue.push(d.id); }
-    const ids = [...seen].sort((a, b) => ORDER.indexOf(C.get(a).paper) - ORDER.indexOf(C.get(b).paper) || C.get(a).n - C.get(b).n);
+    const ids = [...seen].sort(oldestFirst);
     if (!ids.length) return `<h3>Building on it ${help}</h3><p class="lead">No later claim of the atlas builds on it yet.</p>`;
     const direct = new Set((builtOnBy.get(id) || []).map(d => d.id));
     const d = ids.filter(x => direct.has(x)), i = ids.filter(x => !direct.has(x));
     return `<h3>Building on it (${ids.length}) ${help}</h3>
-      ${d.length ? `<p class="lead">Directly (${d.length}):</p><ul class="plist">${d.map(claimItem).join("")}</ul>` : ""}
-      ${i.length ? `<p class="lead">Through other claims (${i.length}):</p><ul class="plist">${i.map(claimItem).join("")}</ul>` : ""}`;
+      ${d.length ? `<p class="lead">Directly (${d.length}):</p><ul class="plist later">${d.map(claimItem).join("")}</ul>` : ""}
+      ${i.length ? `<p class="lead">Through other claims (${i.length}):</p><ul class="plist later">${i.map(claimItem).join("")}</ul>` : ""}`;
   }
-  const all = descendantsOf(id), keys = ORDER.filter(k => all.has(k));
+  const all = descendantsOf(id), keys = ORDER.filter(k => all.has(k)).sort(oldestFirst);
   if (!keys.length) return `<h3>Building on it ${help}</h3><p class="lead">No later paper of the atlas cites it.</p>`;
   const direct = new Set(citesIn.get(id) || []);
   const d = keys.filter(k => direct.has(k)), i = keys.filter(k => !direct.has(k));
   const fields = new Set(keys.map(k => P.get(k).field.split("/")[0])).size;
   return `<h3>Building on it (${keys.length}) ${help}</h3>
     <p class="lead">All later papers of the atlas that build on it, in ${fields} field${fields === 1 ? "" : "s"}${focused ? "" : `; <button type="button" class="cid" data-act="focus" data-id="${esc(id)}">centre it</button> (or double-click it) to see them all on the map`}.</p>
-    ${d.length ? `<p class="lead">Citing it directly (${d.length}; dashed lines, they leave it outward):</p><ul class="plist">${d.map(paperItem).join("")}</ul>` : ""}
-    ${i.length ? `<p class="lead">Through other papers (${i.length}${focused ? "; dotted lines" : ""}):</p><ul class="plist">${i.map(paperItem).join("")}</ul>` : ""}`;
+    ${d.length ? `<p class="lead">Citing it directly (${d.length}; dashed lines, they leave it outward):</p><ul class="plist later">${d.map(paperItem).join("")}</ul>` : ""}
+    ${i.length ? `<p class="lead">Through other papers (${i.length}${focused ? "; dotted lines" : ""}):</p><ul class="plist later">${i.map(paperItem).join("")}</ul>` : ""}`;
 }
 const focusHead = (fid, label, text, id) => {
   const focused = id === S.view.focus;
@@ -1542,7 +1552,7 @@ function claimPanel(id) {
   const sideBySide = c.pre.length
     ? `<h3>Compared with what it builds on <a class="hl" href="#help/claims/compare" data-help="claims/compare">ⓘ</a></h3>
        <p class="note">No comparison has been written yet. The texts are shown side by side, unchanged.</p>
-       <div class="side">${c.pre.map(q => claimCard(C.get(q.id), { compact: true })).join("")}</div>` : "";
+       <div class="side">${c.pre.map(q => q.id).sort(newestFirst).map(q => claimCard(C.get(q), { compact: true })).join("")}</div>` : "";
   return `${focusHead(p.field, clabel(id), c.text, id)}
     <h2>Claim ${esc(clabel(id))}</h2>
     <p class="meta">of <button type="button" class="cid" data-act="select" data-id="${esc(c.paper)}">${esc(plabel(c.paper))}</button>, <i>${esc(p.title)}</i></p>
@@ -1569,9 +1579,9 @@ function overviewPanel() {
       <a class="hl" href="#help/start/what" data-help="start/what">ⓘ</a></p>
     ${legend.length ? `<h3>${root ? "Sub-fields" : "Fields"} <a class="hl" href="#help/map/sectors" data-help="map/sectors">ⓘ</a></h3>
       <ul class="legend">${legend.map(([f, n]) => `<li><button type="button" data-act="drill" data-field="${esc(f)}"><span class="sw" style="--c:${colour(f)}"></span><span class="t">${esc(F.get(f).label)}</span><span class="n">${n}</span></button></li>`).join("")}</ul>` : ""}
-    <h3>Claims so far <a class="hl" href="#help/claims/checking" data-help="claims/checking">ⓘ</a></h3>
-    ${withClaims.length ? `<p class="lead">${nClaims} claims on ${withClaims.length} paper${withClaims.length > 1 ? "s" : ""} of this view, a pilot along one line of work. Switch to <button type="button" class="cid" data-act="mode" data-mode="claims">Claims</button> to see them on the map.</p>
-      <ul class="plist">${withClaims.map(k => `<li><button type="button" data-act="select" data-id="${esc(k)}"><span class="sw" style="--c:${colour(P.get(k).field)}"></span><span class="t">${esc(plabel(k))} · ${esc(P.get(k).title)}</span><span class="n">${claimsOf.get(k).length}</span></button></li>`).join("")}</ul>`
+    <h3>Claims <a class="hl" href="#help/claims/checking" data-help="claims/checking">ⓘ</a></h3>
+    ${withClaims.length ? `<p class="lead">${nClaims} claims on ${withClaims.length === inView.length ? `all ${inView.length}` : `${withClaims.length} of the ${inView.length}`} paper${inView.length > 1 ? "s" : ""} of this view. Switch to <button type="button" class="cid" data-act="mode" data-mode="claims">Claims</button> to see them on the map.</p>
+      <ul class="plist">${[...withClaims].sort(newestFirst).map(k => `<li><button type="button" data-act="select" data-id="${esc(k)}"><span class="sw" style="--c:${colour(P.get(k).field)}"></span><span class="t">${esc(plabel(k))} · ${esc(P.get(k).title)}</span><span class="n">${claimsOf.get(k).length}</span></button></li>`).join("")}</ul>`
       : `<p class="lead">No paper of this view has checked claims yet.</p>`}`;
 }
 function renderPanel() {
@@ -1859,7 +1869,7 @@ const HELP = [
     ["navigate", "Move and zoom", () => `<p>Drag the map to move it; zoom with the mouse wheel, a two-finger pinch on a trackpad or a touch screen, or the <b>+</b> and <b>−</b> buttons.
       The round button under them (or the key <kbd>0</kbd>) puts the whole disc back in view; it is always there.</p>
       <p>The further you zoom in, the more names appear, then the year beside each name, then a label on every year ring and the names of the sub-fields (${hl("map/labels", "labels")}).</p>`],
-    ["select", "Select a paper", () => `<p>Click or tap a dot or a name to select the paper: it is highlighted with its lines, and the panel (beside the map on a large screen, over it on a tablet, a sheet from the bottom on a phone) shows the title, the authors, the journal, the date and links to the DOI, PubMed and OpenAlex, the field, its claims, the later papers of the atlas that build on it and the papers it builds on. Every paper in these lists can be selected too.</p>
+    ["select", "Select a paper", () => `<p>Click or tap a dot or a name to select the paper: it is highlighted with its lines, and the panel (beside the map on a large screen, over it on a tablet, a sheet from the bottom on a phone) shows the title, the authors, the journal, the date and links to the DOI, PubMed and OpenAlex, the field, its claims, the later papers of the atlas that build on it and the papers it builds on. These lists, like those of claims, run outward in time from it: what it builds on newest first, what builds on it oldest first. Every paper in them can be selected too.</p>
       <table><tr><td>the mouse on it</td><td>its title and lines, in a card in the lower-left corner of the map</td></tr>
       <tr><td>one click</td><td>select it</td></tr>
       <tr><td>a click on it again, on the background, or (unless it is the centred paper) the × beside it in the path at the top</td><td>unselect it</td></tr>
@@ -1913,7 +1923,7 @@ const HELP = [
     ["across", "All that builds on a paper", () => `<p>A centred paper shows all later work that builds on it, in whatever field: the papers that cite it, the papers that cite those, and so on. Each keeps its own field's sector (with its sub-fields), so the circle shows how far the paper's influence reaches. The sectors share the circle in proportion to the papers they show, so a much-cited paper's own field can be the smaller part.</p>
       <p>Its lines show the papers that cite it directly (dashed), and with a higher link depth (${hl("map/edges", "lines")}), fainter, the papers citing those; point at any paper to see its own lines. In the claims view a centred claim shows the claims that build on it the same way. To see a field on its own, click the field in the path at the top.</p>`],
     ["edges", "Lines between papers", () => `<p>For the selected paper, lines join it to the papers of the atlas it cites (solid) and to the later papers that cite it (dashed). Solid or dashed says on which side of the paper a line lies.</p>
-      <p><b>Links − 1 +</b> at the top right of the map, under the path, sets how many steps the lines go: 1 (the default) only its direct links; 2 also the references of its references and the papers citing its citers; and so on up to ${n("depthMax")}, as many as the longest chain of citations in the atlas needs, each further step fainter. So around a centred paper the lines can reach every paper on the map. Your choice is kept in this browser and in the address (<code>d=</code>), so a link shows the same lines.</p><p> Point at another paper with the mouse to see its lines instead, for as long as the pointer rests on it; a card in the lower-left corner of the map then gives its title, journal, field and how many papers of the atlas it cites and is cited by (for a claim: its text).</p><p>The bend shows which way the dependence runs, at both ends of every line: a line leaves the earlier work outward, because it is a cause for the later one, and enters the later work from the inside, because that one depends on it. So a paper's references leave it inward and reach the cited papers from outside, and the lines to the papers citing it leave it outward and reach them from inside.</p><p>The citations come from the reference lists that OpenAlex holds for each paper (${n("cites")} citations within the atlas in all).
+      <p><b>Links − 1 +</b> at the top right of the map (under the menu button where there is one) sets how many steps the lines go: 1 (the default) only its direct links; 2 also the references of its references and the papers citing its citers; and so on up to ${n("depthMax")}, as many as the longest chain of citations in the atlas needs, each further step fainter. So around a centred paper the lines can reach every paper on the map. Your choice is kept in this browser and in the address (<code>d=</code>), so a link shows the same lines.</p><p> Point at another paper with the mouse to see its lines instead, for as long as the pointer rests on it; a card in the lower-left corner of the map then gives its title, journal, field and how many papers of the atlas it cites and is cited by (for a claim: its text).</p><p>The bend shows which way the dependence runs, at both ends of every line: a line leaves the earlier work outward, because it is a cause for the later one, and enters the later work from the inside, because that one depends on it. So a paper's references leave it inward and reach the cited papers from outside, and the lines to the papers citing it leave it outward and reach them from inside.</p><p>The citations come from the reference lists that OpenAlex holds for each paper (${n("cites")} citations within the atlas in all).
       When a claim is selected, the lines show its chain of prerequisites instead (${hl("claims/prereq", "prerequisites")}).</p>`],
   ] },
   { topic: "papers", title: "Papers and sources", entries: [
@@ -1926,7 +1936,7 @@ const HELP = [
   { topic: "claims", title: "Claims", entries: [
     ["what", "What a claim is", () => `<p>A claim is one statement of a paper in our own words: shorter than an abstract and more precise, with the place in the paper it is read from (section, figure or page).
       A paper has a few: its main findings first, then a method it introduces or a model, then the authors' interpretation where later work builds on it.</p>
-      <p>So far ${n("claims")} claims on ${n("claimPapers")} papers are checked: a pilot along one line of work from the centre outward. The others follow.</p>`],
+      <p>The atlas holds ${n("claims")} claims, on ${n("claimsReach")} papers.</p>`],
     ["status", "How a claim was checked", () => `<p>Each claim carries a badge:</p><table>
       <tr><td><span class="badge">full text</span></td><td>checked against the paper's full text, at the place given</td></tr>
       <tr><td><span class="badge ab">abstract</span></td><td>checked against the abstract only</td></tr>
@@ -1946,14 +1956,14 @@ const HELP = [
   ] },
   { topic: "views", title: "Views", entries: [
     ["toggle", "Papers or claims", () => `<p><b>Papers</b> shows each paper as a dot. <b>Claims</b> shows each checked claim as a small diamond, at its paper's date and in its paper's field, spread over the sector; the papers stay as faint dots for orientation. A field shows all claims of its papers; a centred claim shows the claims that build on it (key <kbd>V</kbd> switches; a centred paper shows the claims of the papers that build on it).</p>`],
-    ["screens", "On a phone, a tablet, a desktop", () => `<p>On a large screen the details sit beside the map. On a tablet, a short window or a phone on its side they slide in over the map from the right; the button with three lines opens the overview. On a phone held upright they are a sheet from the bottom with two heights: compact, a line with the chosen paper and its buttons, so the map stays free; and expanded, up to the header, with all the details. <b>Details ▴</b> or the handle expands it; <b>▾ Back to the map</b> on the handle (or <kbd>Esc</kbd>) brings it back to compact.</p><p>On a tablet or a short window, the path at the top, <b>Links</b> under it and the zoom buttons move aside when the details slide in, so they stay in reach.</p>`],
+    ["screens", "On a phone, a tablet, a desktop", () => `<p>On a large screen the details sit beside the map. On a tablet, a short window or a phone on its side they slide in over the map from the right; the button with three lines opens the overview. On a phone held upright they are a sheet from the bottom with two heights: compact, a line with the chosen paper and its buttons, so the map stays free; and expanded, up to the header, with all the details. <b>Details ▴</b> or the handle expands it; <b>▾ Back to the map</b> on the handle (or <kbd>Esc</kbd>) brings it back to compact.</p><p>On a tablet or a short window, the path and <b>Links</b> at the top and the zoom buttons move aside when the details slide in, so they stay in reach.</p>`],
     ["theme", "Light and dark", () => `<p>The atlas follows the light or dark setting of your system or browser. To choose for yourself, use the button with the moon (in light) or the sun (in dark) in the header, beside the help button: it switches between light and dark, and your choice holds in this browser, whatever the system is set to, until you switch again. In the address, <code>t=dark</code> or <code>t=light</code> overrides it (${hl("start/share", "share a view")}).</p>`],
   ] },
   { topic: "changelog", title: "Changelog", entries: () => CHANGELOG.entries },
   { topic: "about", title: "About", entries: [
     ["project", "The project", () => `<p>Part of the work of Bernhard Buss in the group of Prof. G.V. Shivashankar (ETH Zurich / Paul Scherrer Institute). The code is public at <a href="https://github.com/bernhard-buss/mechano-genomics-atlas" target="_blank" rel="noopener">github.com/bernhard-buss/mechano-genomics-atlas</a>, under the MIT licence.</p>`],
     ["privacy", "Privacy", () => `<p>The page is a single file without a server: it loads nothing from elsewhere, tracks no one and uploads nothing. It asks search engines not to index it; it is still open to anyone with the address.
-      It keeps a few small things in your browser's storage: which version you last saw, the last help topic, your settings (papers or claims, map or list, the link depth, and light or dark once you have chosen), and whether you closed the note at the top.</p>`],
+      It keeps a few small things in your browser's storage: which version you last saw, the last help topic, your settings (papers or claims, map or list, the link depth, and light or dark once you have chosen).</p>`],
     ["data", "Public values only", () => `<p>The page carries published bibliographic data and claims checked against published papers, nothing else: no lab data, no papers' files. It is generated from a private source and never edited by hand.</p>`],
   ] },
 ];
@@ -1978,15 +1988,7 @@ function computeNumbers() {
   N.mainFields = D.fields.filter(f => !f.parent).length;
   N.subFields = D.fields.filter(f => f.parent).length;
   N.depthMax = DEPTH_MAX;
-}
-// the prototype note, from the data: how far the claims reach, and what they were checked against
-function bannerHtml() {
-  const nc = N.claims, np = N.claimPapers;
-  const against = D.claims.every(c => c.status === "full text") ? "the full texts" : D.claims.every(c => c.status === "abstract") ? "the abstracts" : "the papers";
-  const claims = nc
-    ? `${nc} claim${nc === 1 ? "" : "s"} on ${np} of the ${N.papers} papers so far, checked against ${against}`
-    : `no claims are checked yet`;
-  return `<b>Prototype.</b> The fields are a first draft, and ${claims}.`;
+  N.claimsReach = N.claimPapers === N.papers ? `all ${N.papers}` : `${N.claimPapers} of its ${N.papers}`;
 }
 function fillHelpNumbers() {
   for (const el of document.querySelectorAll("[data-n]")) { const k = el.getAttribute("data-n"); if (k in N) el.textContent = N[k]; }
@@ -2129,9 +2131,6 @@ DARK.addEventListener && DARK.addEventListener("change", applyTheme);     // fol
   const seen = store.get("mga_seen_version");
   if (!seen) store.set("mga_seen_version", VERSION);
   else $("vernew").hidden = seen === VERSION;
-  $("btext").innerHTML = bannerHtml();
-  if (!store.get("mga_banner")) $("banner").hidden = false;     // once closed, it stays closed
-  $("banner").querySelector(".bclose").addEventListener("click", () => { $("banner").hidden = true; store.set("mga_banner", "closed"); });
   buildHelp();
   applyScreen();
   const st = readUrl();

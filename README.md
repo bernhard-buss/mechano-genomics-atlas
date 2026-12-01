@@ -16,11 +16,12 @@ Part of the work of Bernhard Buss in the group of Prof. G.V. Shivashankar
 
 ## Status
 
-A prototype. The tree of fields is a first draft, and claims exist for a pilot
-of papers along one line of work; they are drafted by AI models (Claude Opus and
-Fable, Gemini Carbon and Neon, ChatGPT Astra and Sol, and Grok 4.8) from the
-full texts, their numbers are checked by script against the papers, and they
-are reviewed in samples. The page says how each claim was checked (Help › Claims).
+The atlas holds the group's papers in mechano-genomics from 1997 on, each with
+its claims. The claims are drafted by AI models (Claude Opus and Fable, Gemini
+Carbon and Neon, ChatGPT Astra and Sol, and Grok 4.8) from the full texts, their
+numbers are checked by script against the papers, and they are reviewed in
+samples. The page says how each claim was checked (Help › Claims). The tree of
+fields is a first draft.
 
 ## How it is made
 

@@ -146,9 +146,8 @@ function run(screen) {
     const within = (f, root) => !root || f === root || f.startsWith(root + "/");
     const refsOf = k => D.cites.filter(([a]) => a === k).map(([, b]) => b);
     const buildsOn = key => { const out = new Set(), q = [key]; while (q.length) { const k = q.pop(); for (const [a, b] of D.cites) if (b === k && a !== key && !out.has(a)) { out.add(a); q.push(a); } } return out; };
-    const note = byId.get("btext").innerHTML;
-    const nPapers = new Set(D.claims.map(c => c.paper)).size;
-    if (!note.includes(`${D.claims.length} claim`) || !note.includes(`on ${nPapers} of the ${D.papers.length} papers`)) fail(`${screen}: the prototype note does not carry the counts: ${note}`);
+    // no prototype note and no talk of a pilot: the atlas holds every paper with its claims
+    if (/prototype|pilot/i.test(html)) fail(`${screen}: the page still speaks of a prototype or a pilot`);
     if (!M.labels().length) fail(`${screen}: no names on the map`);
 
     // light or dark: the system's (light in this stub) until the switch in the header picks one, which then
@@ -225,10 +224,12 @@ function run(screen) {
         const entersFromInside = Math.hypot(x1, y1) < 1 || (c1x - x1) * x1 + (c1y - y1) * y1 <= 0;
         if (!leavesOut || !entersFromInside) bad.push(cls);
         // toward later work further out, a line fans out at most a third of the radial distance at each
-        // end, so it does not overshoot and double back
-        const r0 = Math.hypot(x0, y0), r1 = Math.hypot(x1, y1), dr = r1 - r0;
-        if (dr > 1 && r0 > 1 && (Math.hypot(c0x - x0, c0y - y0) > dr / 3 + 0.05 || Math.hypot(c1x - x1, c1y - y1) > dr / 3 + 0.05))
-          bad.push(cls + " (fans out too far)");
+        // end, so it does not overshoot and double back; but at least a tenth of its length (FAN_MIN), so
+        // that papers of nearly the same date still show which way it runs
+        const r0 = Math.hypot(x0, y0), r1 = Math.hypot(x1, y1), dr = r1 - r0, chord = Math.hypot(x1 - x0, y1 - y0);
+        const most = Math.max(dr / 3, 0.1 * chord) + 0.05, h0 = Math.hypot(c0x - x0, c0y - y0), h1 = Math.hypot(c1x - x1, c1y - y1);
+        if (dr > 1 && r0 > 1 && (h0 > most || h1 > most)) bad.push(cls + " (fans out too far)");
+        if (dr > 0 && r0 > 1 && r1 > 1 && h0 < 0.1 * chord - 0.05) bad.push(cls + " (no fan-out)");
       }
       if (bad.length) fail(`${screen}: ${bad.length} lines around ${label} do not leave the earlier work outward and enter the later from inside (${bad})`);
       return seen;
@@ -422,6 +423,36 @@ function run(screen) {
       if (t && !after.includes(t) && !topics.has(t)) fail(`${screen}: data-help="${t}" has no help entry`);
     }
     for (const m of html.matchAll(/hl\("([^"]+)"/g)) if (!after.includes(m[1])) fail(`${screen}: link to help ${m[1]} has no entry`);
+    // the chain drawing of a claim: the label of its arrow sits clear of the arrow, its baseline above the
+    // arrow's apex by half the stroke, the descenders and a pixel of gap
+    if (screen === "desktop") {
+      let tight = 0;
+      for (const c of D.claims) {
+        if (!c.model || c.model.measures) continue;
+        M.focus(c.id);
+        const svg = (byId.get("pbody").innerHTML.match(/<svg viewBox="[^"]*" role="img"[\s\S]*?<\/svg>/) || [""])[0];
+        const d = (svg.match(/class="arr" d="([^"]+)"/) || [])[1], ly = +(svg.match(/class="eff" x="[^"]+" y="([-\d.]+)"/) || [])[1];
+        if (!d) { tight++; continue; }
+        const n = d.match(/-?[\d.]+/g).map(Number);
+        const apex = d.includes("Q") ? (n[1] + n[3]) / 2 : (2 * n[1] + 6 * n[3]) / 8;   // quadratic or cubic (a loop)
+        if (!(ly <= apex - 3.8)) tight++;
+      }
+      if (tight) fail(`desktop: ${tight} claim drawings put the arrow's label on the arrow`);
+    }
+    // the lists in the panel run outward in time: what a paper or claim builds on newest first, what builds
+    // on it (class later) oldest first
+    if (screen === "desktop") {
+      const yearOf = id => { const c = D.claims.find(x => x.id === id); return D.papers.find(pp => pp.key === (c ? c.paper : id)).year; };
+      let rising = [];
+      for (const id of [...D.papers.map(pp => pp.key), ...D.claims.map(c => c.id)]) {
+        M.focus(id);
+        for (const [ul, later] of byId.get("pbody").innerHTML.matchAll(/<ul class="(?:plist|refs)( later)?">[\s\S]*?<\/ul>/g)) {
+          const ys = [...ul.matchAll(/data-id="([^"]+)"/g)].map(m => yearOf(m[1]));
+          if (ys.some((y, i) => i && (later ? y < ys[i - 1] : y > ys[i - 1]))) rising.push(id);
+        }
+      }
+      if (rising.length) fail(`desktop: lists in the panel of ${rising.length} papers or claims do not run outward in time (e.g. ${rising[0]})`);
+    }
     // every paper and claim, centred, renders its panel
     for (const pp of D.papers) M.focus(pp.key);
     for (const c of D.claims) M.focus(c.id);

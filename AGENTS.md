@@ -97,8 +97,10 @@ Paul Scherrer Institute).
   on b". A line leaves b (the earlier work, the cause) outward along b's radius
   and enters a (the later work, the dependent) from the inside along a's
   radius, whatever is selected; each handle is at most a third of the radial
-  distance between the ends (none for equal dates), so a line never overshoots
-  and doubles back (only where the later work lies further in does it turn); solid or dashed only says on which side of
+  distance between the ends, so a line does not overshoot and double back,
+  but at least `FAN_MIN` (0.1) of the line's length, so papers of nearly the
+  same date still show the direction (only where the later work lies further
+  in does it turn); solid or dashed only says on which side of
   the selection the line lies (references and prerequisites solid, citing
   and building-on work dashed); to the link depth `S.depth` (control
   **Links − 1 +**, `#depthbar`, `setDepth`, 1–`DEPTH_MAX`; every visit opens at 1, not stored)
@@ -162,10 +164,12 @@ Paul Scherrer Institute).
   (`body[data-sheet]`: `peek`, a line with the chosen paper and its buttons,
   so the map stays usable; `full`, up to the header), switched by the handle
   (*▴ Details* / *▾ Back to the map*), **Details ▴** or `Esc`. Centring a paper
-  never expands it. Over the map: the path row (`#crumbs`: back, up, the
-  path on one line, its steps shrinking with an ellipsis, ☰), under it on the
-  right **Links** (`#depthbar`), the zoom buttons at the lower right, the hover card at the lower left, the prototype
-  note under the two rows. The page never scrolls; panes scroll on
+  never expands it. Over the map: `#crumbs` holds the path row (`.crow`:
+  back, up, the path on one line, its steps shrinking with an ellipsis, ☰)
+  and **Links** (`#depthbar`): on a desktop, where there is no ☰, one row
+  with **Links** at its right end; elsewhere two rows, **Links** under ☰.
+  The zoom buttons at the lower right, the hover card at the lower left.
+  The page never scrolls; panes scroll on
   their own. Light and dark are the colour tokens on `:root` and
   `:root[data-theme="dark"]`; `data-theme` on `<html>` follows
   `prefers-color-scheme` until the reader picks one with the switch in the
@@ -176,7 +180,7 @@ Paul Scherrer Institute).
 - **Storage** (`store`, prefix `mga_`): `mga_seen_version` (the "new" marker
   shows only after an upgrade), `mga_help_topic`, the settings `mga_mode`,
   `mga_list`, `mga_depth`, `mga_theme` (`light` or `dark`, only once the
-  reader has chosen; see the address), `mga_banner` (the prototype note: once closed, it stays closed).
+  reader has chosen; see the address).
 - **What a click on the map does** is read at `pointerdown` (`hitAt`): a
   paper or claim (`data-id`), a field's name on the rim (`data-flabel`), the
   band (`data-earlier`), a sector (`data-field`), outside the rim (`outside`),
