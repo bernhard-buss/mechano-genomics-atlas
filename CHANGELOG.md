@@ -2,6 +2,12 @@
 
 Newest version first. Each entry says what you can do or see differently.
 
+## 0.4.1 — 2026-12-01
+
+- **The list starts newest first.** Sorted by date, the list now shows the newest papers at the top. An arrow beside *Date*, *Author* and *Field* (or a second click on the same one) turns the order round. Your order is kept like your other settings, and a link to the list carries it.
+- Fixed: when a link opened the list directly, the name above the disc showed over the list.
+- **Unselecting clears everything.** When you unselect a paper (or claim), its lines and the outlines of the papers it is linked with go away at once, their names included. A click on the selected paper to unselect it no longer leaves its lines showing because the pointer still rests on it; they come back only when you point at it again.
+
 ## 0.4.0 — 2026-12-01
 
 - **The name of what you see, above the disc.** *Mechano-Genomics* for the whole atlas, the field's full name when you open a field, and for a centred paper the field that holds all it shows. On a phone held on its side it is left out, to keep the map's height.

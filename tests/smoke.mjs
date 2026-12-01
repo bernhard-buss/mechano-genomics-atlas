@@ -198,8 +198,19 @@ function run(screen) {
     // a phone on its side has too little height for the sheet: the details slide in from the right, as on a tablet
     if (screen === "sideways" && (body.classList.contains("phone") || !body.classList.contains("popen"))) fail(`sideways: selecting does not open the drawer (${body.classList.toString()})`);
     now += 1000;
+    mapEl.fire("pointerover", { target: dotOf(key), pointerType: "mouse" });
     press(dotOf(key)); await drain();
     if (st().sel) fail(`${screen}: a second click on the selected paper does not unselect it`);
+    // with the mouse still on it, unselecting clears its lines and every highlight, the names' too
+    const lit = () => {
+      const dots = byId.get("g-dots").children.flatMap(g => g.children).filter(d => d.classList && ["on", "sel", "rel", "hov"].some(c => d.classList.contains(c))).length;
+      const chips = byId.get("g-chips").children.filter(g => ["sel", "rel", "hov"].some(c => g.classList.contains(c))).length;
+      return { lines: byId.get("g-edges").children.length, dots, chips };
+    };
+    const cleared = lit();
+    if (cleared.lines || cleared.dots || cleared.chips) fail(`${screen}: unselecting a paper leaves highlights (${JSON.stringify(cleared)})`);
+    mapEl.fire("pointerover", { target: mapEl, pointerType: "mouse" }); await drain();
+    if (lit().lines) fail(`${screen}: lines come back after unselecting`);
     now += 1000;
     press(dotOf(key)); await drain();
     now += 1000;
@@ -402,6 +413,24 @@ function run(screen) {
     // list and search
     M.setList(true); await drain();
     if (!byId.get("list").innerHTML.includes("rowbtn")) fail(`${screen}: the list is empty`);
+    // its order: dates newest first at the start; the arrow turns it round; kept, and in the address
+    {
+      const rows = () => [...byId.get("list").innerHTML.matchAll(/class="rowbtn" data-id="([^"]+)"/g)].map(m => D.papers.find(pp => pp.key === m[1]));
+      const years = () => rows().map(pp => pp.year);
+      let ys = years();
+      if (st().order !== "date-desc" || ys[0] < ys[ys.length - 1]) fail(`${screen}: the list does not start newest first (${st().order}: ${ys[0]}…${ys[ys.length - 1]})`);
+      const arrow = () => byId.get("list").innerHTML.match(/data-sortdir[^>]*aria-label="([^"]+)"/);
+      if (!arrow() || !/Newest first/.test(arrow()[1])) fail(`${screen}: no arrow that says the order (${arrow() && arrow()[1]})`);
+      M.setSort("date", "asc"); await drain();
+      ys = years();
+      if (ys[0] > ys[ys.length - 1] || store.get("mga_sort") !== "date-asc" || !/o=date-asc/.test(location.search)) fail(`${screen}: turning the order round (${ys[0]}…${ys[ys.length - 1]}, ${store.get("mga_sort")}, ${location.search})`);
+      M.setSort("author"); await drain();
+      const names = rows().map(pp => pp.first);
+      if (st().order !== "author-asc" || names[0].localeCompare(names[names.length - 1]) > 0) fail(`${screen}: by author does not start A to Z (${st().order}: ${names[0]}…${names[names.length - 1]})`);
+      M.setSort("date"); await drain();
+      if (st().order !== "date-desc") fail(`${screen}: back to the date, the list does not start newest first again`);
+      if (!byId.get("vtitle").hidden) fail(`${screen}: the title above the disc shows over the list`);
+    }
     M.setMode("claims"); await drain();
     if (!byId.get("list").innerHTML.includes("rowbtn")) fail(`${screen}: the list of claims is empty`);
     M.setMode("papers"); M.setList(false); await drain();

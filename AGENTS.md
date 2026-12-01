@@ -112,7 +112,9 @@ Paul Scherrer Institute).
   (`stepsFrom`): the most steps any paper or claim needs until every line of
   its chain is drawn, so at the top of the control a centred paper has a line
   to every paper on the map; never type it. The lines are those of the hovered paper (`S.hover`, mouse only,
-  `setHover`), else of the selection; the hovered paper is outlined and
+  `setHover`; not a paper just unselected by a click on it, until the pointer
+  leaves it: `hoverMuted`), else of the selection; `drawEdges` sets the
+  classes of dots and names alike; the hovered paper is outlined and
   `#hovercard` (lower-left corner of the map, `hoverCard()`) gives its title,
   journal, field and citation counts (a claim: its text).
   `tests/smoke.mjs` checks both ends of every line around a centred paper and
@@ -137,9 +139,10 @@ Paul Scherrer Institute).
   `readUrl`): `c` the centred paper or claim, or `f` the field; `s` what is
   selected (with `c` only when it is not the centred one, `s=` for nothing);
   `lv` level; a `#help/topic/entry` hash is kept. The settings `v`
-  (papers/claims), `m` (map/list), `d` (link depth) and `t` (light/dark) are
-  kept in this browser when the reader changes them (`mga_mode`, `mga_list`,
-  `mga_depth`, `mga_theme`; a centred claim switches to claims without
+  (papers/claims), `m` (map/list), `o` (the list's order: `date-desc` at the
+  start, `setSort`; written while the list is shown), `d` (link depth) and
+  `t` (light/dark) are kept in this browser when the reader changes them
+  (`mga_mode`, `mga_list`, `mga_sort`, `mga_depth`, `mga_theme`; a centred claim switches to claims without
   storing it); on opening, the address overrides them (`readUrl`, and the
   script in `<head>` for `t`), else the kept value, else the start value.
   The address always carries `v`, `m`, `d` (and `t` once chosen), so a
@@ -185,7 +188,7 @@ Paul Scherrer Institute).
   field colours, which come from the data.
 - **Storage** (`store`, prefix `mga_`): `mga_seen_version` (the "new" marker
   shows only after an upgrade), `mga_help_topic`, the settings `mga_mode`,
-  `mga_list`, `mga_depth`, `mga_theme` (`light` or `dark`, only once the
+  `mga_list`, `mga_sort`, `mga_depth`, `mga_theme` (`light` or `dark`, only once the
   reader has chosen; see the address).
 - **What a click on the map does** is read at `pointerdown` (`hitAt`): a
   paper or claim (`data-id`), a field's name on the rim (`data-flabel`), the

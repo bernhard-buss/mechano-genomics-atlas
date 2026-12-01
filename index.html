@@ -189,6 +189,7 @@ a{color:var(--accent)}
 #list{position:absolute;inset:0;overflow:auto;background:var(--bg);padding:58px 14px 24px;z-index:4}
 #list .lhead{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0 0 10px}
 #list .lhead .seg button{padding:4px 9px;font-size:12.5px}
+#list .lhead .sortdir{width:30px;height:28px}
 #list table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--rule);border-radius:10px;overflow:hidden}
 #list th{text-align:left;font-size:12px;color:var(--soft);font-weight:600;padding:7px 10px;border-bottom:1px solid var(--rule);background:var(--panel)}
 #list td{padding:7px 10px;border-bottom:1px solid var(--rule);vertical-align:top}
@@ -456,7 +457,7 @@ kbd{font:11.5px ui-monospace,Menlo,monospace;border:1px solid var(--rule);border
 <script src="data/atlas.js"></script>
 <script>
 "use strict";
-const VERSION = "0.4.0";
+const VERSION = "0.4.1";
 
 // >>> layout
 // Pure functions: the same data and view give the same picture (tests/layout.mjs runs this block).
@@ -733,7 +734,7 @@ const paperOf = id => isClaim(id) ? C.get(id).paper : id;
 
 // ---------- state ----------
 const S = {
-  view: { root: null, focus: null }, mode: "papers", list: false, sel: null, level: null, cur: null, hover: null, depth: 1,
+  view: { root: null, focus: null }, mode: "papers", list: false, sortDir: "desc", sel: null, level: null, cur: null, hover: null, depth: 1,
   z: { k: 1, px: 0, py: 0 }, layout: null, frame: null, anim: null, s0: 1, cx: 0, cy: 0, W: 0, H: 0,
   sort: "date", hist: 0, links: true, theme: null,
 };
@@ -863,6 +864,7 @@ function renderTitle() {
   const L = S.layout, fid = !L ? null : S.view.focus ? L.base : S.view.root;
   const title = fid ? F.get(fid).label : "Mechano-Genomics";
   const t = $("vtitle");
+  if (t.hidden !== (S.list || S.H < 420)) { fit(); if (S.frame) draw(); }   // list opened from the address, or back
   if (t.textContent === title) return;
   const h = t.offsetHeight;
   t.textContent = title;
@@ -1005,7 +1007,6 @@ function setHover(id) {
   S.hover = id;
   computeHighlights();
   drawEdges();
-  for (const [k, el] of pool.chip) el.g.classList.toggle("hov", k === id);
   const card = $("hovercard");
   card.hidden = !id;
   if (id) card.innerHTML = hoverCard(id);
@@ -1096,6 +1097,12 @@ function drawEdges() {
     el.dot.classList.toggle("cur", id === S.cur);
     el.dot.classList.toggle("hov", id === S.hover);
   }
+  // the names follow too, so unselecting (or the end of a hover) clears their outlines at once
+  for (const [id, el] of pool.chip) {
+    el.g.classList.toggle("sel", id === S.sel);
+    el.g.classList.toggle("rel", (ON.has(id) || REL.has(id)) && id !== S.sel);
+    el.g.classList.toggle("hov", id === S.hover);
+  }
 }
 
 // ---------- labels: names where they fit ----------
@@ -1159,7 +1166,7 @@ function placeLabels() {
     if (b.yy) { el.yr.removeAttribute("display"); el.yr.setAttribute("x", f2(6 + nw + 5)); el.yr.textContent = it.yr; }
     else el.yr.setAttribute("display", "none");
     el.g.setAttribute("class", "chip" + (it.id === S.sel ? " sel" : "") + (it.id === Fr.centre && !claimsMode ? " ctr" : "") +
-      ((ON.has(it.id) || REL.has(it.id)) && it.id !== S.sel ? " rel" : ""));
+      ((ON.has(it.id) || REL.has(it.id)) && it.id !== S.sel ? " rel" : "") + (it.id === S.hover ? " hov" : ""));
     el.g.setAttribute("opacity", f2(it.n.op));
   }
   for (const [id, el] of pool.chip) if (!used.has(id)) el.g.setAttribute("display", "none");
@@ -1327,7 +1334,7 @@ function zoomButton(f) {
   if (REDUCED.matches) { S.z = z1; redraw(); } else animateTo(S.layout, z1);
 }
 const pointers = new Map();
-let drag = null, pinch = null, moved = false, downAt = null, downId = null, lastTap = { t: 0, id: null };
+let drag = null, pinch = null, moved = false, downAt = null, downId = null, lastTap = { t: 0, id: null }, hoverMuted = null;
 const map = G.map;
 const localXY = e => { const b = map.getBoundingClientRect(); return [e.clientX - b.left, e.clientY - b.top]; };
 // what lies under the pointer is read at pointerdown: once the map captures the pointer,
@@ -1395,7 +1402,12 @@ map.addEventListener("pointerup", e => {
   lastTap = twice ? { t: 0, id: null } : { t: now, id: target, sel: S.sel };
   if (id) {
     if (twice) return focus(id);
-    return id === S.sel ? unselect() : select(id);
+    if (id !== S.sel) return select(id);
+    // a click on the selection unselects it; its hover lines stay off until the pointer leaves it, or the
+    // click would seem to do nothing
+    hoverMuted = id;
+    unselect();
+    return setHover(null);
   }
   if (!twice) return unselect();
   // The first click of a double click on the background unselected; the selection carries over to the
@@ -1407,10 +1419,11 @@ map.addEventListener("pointerup", e => {
 map.addEventListener("pointercancel", endPointer);
 map.addEventListener("pointerover", e => {
   if (e.pointerType && e.pointerType !== "mouse" || pointers.size) return;
-  const t = e.target && e.target.closest ? e.target.closest("[data-id]") : null;
-  setHover(t ? t.getAttribute("data-id") : null);
+  const t = e.target && e.target.closest ? e.target.closest("[data-id]") : null, id = t ? t.getAttribute("data-id") : null;
+  if (id !== hoverMuted) hoverMuted = null;
+  setHover(hoverMuted ? null : id);
 });
-map.addEventListener("pointerleave", () => setHover(null));
+map.addEventListener("pointerleave", () => { hoverMuted = null; setHover(null); });
 map.addEventListener("wheel", e => {
   e.preventDefault();
   const [x, y] = localXY(e);
@@ -1733,6 +1746,20 @@ function setList(on) {
   refreshUi();
   if (S.list) renderList();
 }
+// The list's order, a setting (kept as mga_sort, in the address as o= while the list is shown): each column
+// starts in its natural direction, dates newest first; a second click on it, or the arrow, turns it round.
+const SORT_START = { date: "desc", author: "asc", field: "asc" };
+const SORT_WORDS = { date: ["Oldest first", "Newest first"], author: ["A to Z", "Z to A"], field: ["In the order of the map", "In reverse order"] };
+const sortOf = v => { const m = /^(date|author|field)-(asc|desc)$/.exec(v || ""); return m ? { sort: m[1], dir: m[2] } : null; };
+function setSort(key, dir) {
+  if (!SORT_START[key]) return;
+  S.sort = key;
+  S.sortDir = dir === "asc" || dir === "desc" ? dir : SORT_START[key];
+  store.set("mga_sort", `${S.sort}-${S.sortDir}`);
+  syncUrl();
+  renderList();
+  say(`List: by ${S.sort}, ${SORT_WORDS[S.sort][S.sortDir === "asc" ? 0 : 1].toLowerCase()}.`);
+}
 function renderList() {
   const q = $("q").value.trim();
   const hits = q ? new Set(searchAll(q, 9999).map(r => r.id)) : null;
@@ -1740,19 +1767,25 @@ function renderList() {
   const sorts = { date: (a, b) => ORDER.indexOf(a) - ORDER.indexOf(b),
     author: (a, b) => P.get(a).first.localeCompare(P.get(b).first) || ORDER.indexOf(a) - ORDER.indexOf(b),
     field: (a, b) => F.get(P.get(a).field).order - F.get(P.get(b).field).order || ORDER.indexOf(a) - ORDER.indexOf(b) };
+  const sign = S.sortDir === "desc" ? -1 : 1, by = (a, b) => sign * sorts[S.sort](a, b);
+  const now = SORT_WORDS[S.sort][S.sortDir === "asc" ? 0 : 1], next = SORT_WORDS[S.sort][S.sortDir === "asc" ? 1 : 0];
+  const arrow = S.sortDir === "asc"
+    ? `<path d="M4 13V3M1.6 5.4L4 3l2.4 2.4M8.5 4h3M8.5 8h4.5M8.5 12h6"/>`
+    : `<path d="M4 3v10M1.6 10.6L4 13l2.4-2.4M8.5 4h6M8.5 8h4.5M8.5 12h3"/>`;
   const head = `<div class="lhead"><b id="lcount"></b><span class="seg" role="group" aria-label="Sort">${["date", "author", "field"].map(s =>
     `<button type="button" data-sort="${s}" aria-pressed="${S.sort === s}">${s[0].toUpperCase() + s.slice(1)}</button>`).join("")}</span>
+    <button type="button" class="ib sortdir" data-sortdir aria-label="${now}; switch to ${next.toLowerCase()}" title="${now}; click for ${next.toLowerCase()}"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">${arrow}</svg></button>
     <a class="hl" href="#help/start/list" data-help="start/list">ⓘ</a></div>`;
   let rows, n;
   if (S.mode === "claims") {
     const ids = D.claims.filter(c => L.nodes.has(c.paper) && (!hits || hits.has(c.id) || hits.has(c.paper))).map(c => c.id)
-      .sort((a, b) => sorts[S.sort](C.get(a).paper, C.get(b).paper) || C.get(a).n - C.get(b).n);
+      .sort((a, b) => by(C.get(a).paper, C.get(b).paper) || C.get(a).n - C.get(b).n);
     n = `${ids.length} claim${ids.length === 1 ? "" : "s"}`;
     rows = `<table><thead><tr><th>Claim</th><th>Text</th><th>Status</th></tr></thead><tbody>${ids.map(id => { const c = C.get(id); return `<tr class="${id === S.sel ? "sel" : ""}">
       <td class="n"><span class="sw" style="--c:${colour(P.get(c.paper).field)}"></span>${esc(clabel(id))}</td>
       <td class="c-title"><button type="button" class="rowbtn" data-id="${esc(id)}">${esc(c.text)}</button></td><td class="n">${esc(c.status)} · ${esc(c.kind)}</td></tr>`; }).join("")}</tbody></table>`;
   } else {
-    const keys = ORDER.filter(k => L.nodes.has(k) && (!hits || hits.has(k) || (claimsOf.get(k) || []).some(c => hits.has(c.id)))).sort(sorts[S.sort]);
+    const keys = ORDER.filter(k => L.nodes.has(k) && (!hits || hits.has(k) || (claimsOf.get(k) || []).some(c => hits.has(c.id)))).sort(by);
     n = `${keys.length} paper${keys.length === 1 ? "" : "s"}`;
     rows = `<table><thead><tr><th>Date</th><th>Author</th><th>Title</th><th>Field</th><th>Claims</th></tr></thead><tbody>${keys.map(k => { const p = P.get(k); return `<tr class="${k === S.sel ? "sel" : ""}">
       <td class="n">${esc(pdate(p))}</td><td><span class="sw" style="--c:${colour(p.field)}"></span>${esc(p.first)}${p.authors.length > 1 ? " et al." : ""}</td>
@@ -1764,7 +1797,8 @@ function renderList() {
 }
 $("list").addEventListener("click", e => {
   const s = e.target.closest("[data-sort]");
-  if (s) { S.sort = s.getAttribute("data-sort"); renderList(); return; }
+  if (s) { const k = s.getAttribute("data-sort"); return setSort(k, k === S.sort ? (S.sortDir === "asc" ? "desc" : "asc") : null); }
+  if (e.target.closest("[data-sortdir]")) return setSort(S.sort, S.sortDir === "asc" ? "desc" : "asc");
   const r = e.target.closest(".rowbtn");
   if (r) select(r.getAttribute("data-id"));
 });
@@ -1847,6 +1881,7 @@ function stateQuery(all) {
   q.set("v", S.mode);
   q.set("m", S.list ? "list" : "map");
   q.set("d", String(S.depth));
+  if (all || S.list) q.set("o", `${S.sort}-${S.sortDir}`);
   const th = all ? themeNow() : themeSet();
   if (th) q.set("t", th);
   const s = q.toString();
@@ -1878,7 +1913,8 @@ function readUrl() {
            level: lv && LEVEL.has(lv) ? lv : null,
            list: m === "list" || m === "map" ? m === "list" : store.get("mga_list") === "list",
            depth: d >= 1 ? Math.min(d, DEPTH_MAX) : null,       // depth and theme: read on opening, not on back and forward
-           theme: t === "light" || t === "dark" ? t : null };
+           theme: t === "light" || t === "dark" ? t : null,
+           order: sortOf(q.get("o")) || sortOf(store.get("mga_sort")) || { sort: "date", dir: "desc" } };
 }
 window.addEventListener("popstate", () => {
   const st = readUrl();
@@ -1917,7 +1953,7 @@ const HELP = [
       <p>The path at the top says where you are: <b>Atlas</b> › field › sub-field, then the centred paper (and claim). Click a field in it to see that field: the paper stays selected there, on its rings if it belongs to the field, otherwise in the band near the centre marked <i>outside the field</i>; a double click (or its name in the path) centres it again, the × beside it unselects it. The arrow <b>↑</b> (key <kbd>U</kbd>) goes up one step (claim → paper → field → parent field), <b>‹</b> (or the browser's back) returns to the view before.</p>`],
     ["search", "Search", () => `<p>The search box finds papers by author (any author's family name), words of the title, the journal, the year or the key, and claims by their text.
       <kbd>/</kbd> puts the cursor there; arrow keys and <kbd>Enter</kbd> pick a result, which is then selected (and comes into view: in a field in the band near the centre, from a centred paper in the whole atlas). In the list, the search filters the rows.</p>`],
-    ["list", "The list", () => `<p><b>List</b> shows the papers of the current view (or its claims, in the claims view) as a table, sorted by date, author or field. It is the way into the atlas without the map, by keyboard or with a screen reader; a row selects that paper (or claim).</p>`],
+    ["list", "The list", () => `<p><b>List</b> shows the papers of the current view (or its claims, in the claims view) as a table, sorted by date, author or field. By date it starts newest first, by author A to Z, by field in the order of the map; the arrow beside them (or a second click on the same one) turns the order round. Your order is kept in this browser and in the address while the list is shown (<code>o=date-desc</code>). It is the way into the atlas without the map, by keyboard or with a screen reader; a row selects that paper (or claim).</p>`],
     ["share", "Share a view", () => `<p>The address always holds the view, so a link opens the same view for anyone:</p>
       <table><tr><th>In the address</th><th>Means</th></tr>
       <tr><td><code>f=nucleus/prestress</code></td><td>a field shown (without it: the whole atlas)</td></tr>
@@ -1926,10 +1962,11 @@ const HELP = [
       <tr><td><code>lv=chromatin</code></td><td>claims at one level of the chain highlighted</td></tr>
       <tr><td><code>v=claims</code>, <code>v=papers</code></td><td>the claims or the papers view</td></tr>
       <tr><td><code>m=list</code>, <code>m=map</code></td><td>the list or the map</td></tr>
+      <tr><td><code>o=date-desc</code></td><td>the order of the list: <code>date</code>, <code>author</code> or <code>field</code>, <code>asc</code> or <code>desc</code> (with the list only)</td></tr>
       <tr><td><code>d=2</code></td><td>the link depth: how many steps of lines</td></tr>
       <tr><td><code>t=dark</code>, <code>t=light</code></td><td>dark or light</td></tr>
       <tr><td><code>#help/topic/entry</code></td><td>this help, open at an entry</td></tr></table>
-      <p>The last four are settings. Each is kept in this browser as you last set it, and the address overrides it: a link with <code>d=3</code> opens with three steps of lines, one without uses what you set last. The address always carries the first three, and light or dark once you have chosen; the link button in the header copies it with all four, so the link opens the same view for anyone.</p>`],
+      <p>Papers or claims, map or list, the list's order, the link depth and light or dark are settings. Each is kept in this browser as you last set it, and the address overrides it: a link with <code>d=3</code> opens with three steps of lines, one without uses what you set last. The address always carries the first three, and light or dark once you have chosen; the link button in the header copies it with all four, so the link opens the same view for anyone.</p>`],
     ["keys", "Keyboard", () => `<table>
       <tr><td><kbd>/</kbd></td><td>search</td></tr><tr><td><kbd>?</kbd></td><td>help</td></tr>
       <tr><td><kbd>←</kbd> <kbd>→</kbd></td><td>move the cursor to the previous or next paper (or claim) by date, on the map</td></tr>
@@ -1997,7 +2034,7 @@ const HELP = [
   { topic: "about", title: "About", entries: [
     ["project", "The project", () => `<p>Part of the work of Bernhard Buss in the group of Prof. G.V. Shivashankar (ETH Zurich / Paul Scherrer Institute). The code is public at <a href="https://github.com/bernhard-buss/mechano-genomics-atlas" target="_blank" rel="noopener">github.com/bernhard-buss/mechano-genomics-atlas</a>, under the MIT licence.</p>`],
     ["privacy", "Privacy", () => `<p>The page is a single file without a server: it loads nothing from elsewhere, tracks no one and uploads nothing. It asks search engines not to index it; it is still open to anyone with the address.
-      It keeps a few small things in your browser's storage: which version you last saw, the last help topic, your settings (papers or claims, map or list, the link depth, and light or dark once you have chosen).</p>`],
+      It keeps a few small things in your browser's storage: which version you last saw, the last help topic, your settings (papers or claims, map or list, the list's order, the link depth, and light or dark once you have chosen).</p>`],
     ["data", "Public values only", () => `<p>The page carries published bibliographic data and claims checked against published papers, nothing else: no lab data, no papers' files. It is generated from a private source and never edited by hand.</p>`],
   ] },
 ];
@@ -2170,6 +2207,7 @@ DARK.addEventListener && DARK.addEventListener("change", applyTheme);     // fol
   const st = readUrl();
   S.theme = st.theme;
   applyTheme();
+  S.sort = st.order.sort; S.sortDir = st.order.dir;
   // the link depth: from the address (a shared link shows the same lines), else as last set in this browser, else 1
   S.depth = st.depth || Math.max(1, Math.min(DEPTH_MAX, Math.round(+store.get("mga_depth")) || 1));
   $("dval").textContent = S.depth; $("dminus").disabled = S.depth <= 1; $("dplus").disabled = S.depth >= DEPTH_MAX;
@@ -2185,8 +2223,8 @@ DARK.addEventListener && DARK.addEventListener("change", applyTheme);     // fol
 // test hook
 window.__mga = {
   version: VERSION, data: D, layout: (v, m) => LAYOUT.layout(D, v, m || S.mode),
-  state: () => ({ view: { ...S.view }, mode: S.mode, sel: S.sel, level: S.level, list: S.list, depth: S.depth, depthMax: DEPTH_MAX, z: { ...S.z }, query: stateQuery() }),
-  frame: () => S.frame, select, focus, drill, up, fullAtlas, setMode, setList, setLevel, moveCursor, setHover, setDepth, search: searchAll,
+  state: () => ({ view: { ...S.view }, mode: S.mode, sel: S.sel, level: S.level, list: S.list, order: `${S.sort}-${S.sortDir}`, depth: S.depth, depthMax: DEPTH_MAX, z: { ...S.z }, query: stateQuery() }),
+  frame: () => S.frame, select, focus, drill, up, fullAtlas, setMode, setList, setLevel, moveCursor, setHover, setDepth, setSort, search: searchAll,
   openHelp, closeHelp, helpTargets, stateQuery, readUrl, labels: () => [...pool.chip].filter(([, e]) => e.g.getAttribute("display") !== "none").map(([id]) => id),
 };
 </script>
