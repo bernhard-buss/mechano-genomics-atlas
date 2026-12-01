@@ -28,7 +28,8 @@ Paul Scherrer Institute).
 - **Every factual statement has a checked source.** Never state a value, DOI,
   finding or claim text from memory. Check each claim against its abstract or
   full text before it is shown on the page, and record the source location
-  and its status (sourced, analogue, or placeholder). Until a claim has been
+  and its status (`full text`, `abstract`, or `placeholder` for demo data
+  only; `unchecked` claims are never exported). Until a claim has been
   checked against its sources, any comparison that involves it is marked
   unverified. A comparison (what is new, shared or contradicting) must come
   from the claim texts themselves; if a model writes it, mark it as generated
@@ -72,15 +73,38 @@ Paul Scherrer Institute).
   comparison with related or prerequisite claims: what is new, what is
   shared, and what contradicts.
 
+The working plan, with the reasons for the layout and data choices, is
+`docs/PLAN.md`.
+
+## Decisions (2026-12-01)
+
+- **Corpus.** Shivashankar's papers from the first single-molecule paper of
+  1997 on; that paper is the centre. Papers by other groups enter only as
+  prerequisites of checked claims or from a short hand-kept list, and are
+  drawn as hollow chips.
+- **Export source.** An `atlas/` folder in the private repository
+  `dermal-rejuvenation` (field tree, paper → field, one claims file per
+  paper, comparisons, citation pairs); `pixi run export-atlas` writes
+  `data/atlas.js` and `data/atlas.json` here.
+- **Claims.** Drafted by Claude from the full text with their section or
+  figure, numbers checked against the text by script, exported as
+  `full text`; Bernhard reviews a sample of every batch. Comparisons follow
+  the same path and stay labelled "generated" until checked.
+- **Re-centring** is a drill-down into the sector. Older papers of that
+  sector sit in a thin "earlier" band around the new centre and are listed in
+  the panel.
+
 ## Open decisions
 
-- The gesture for re-center (the default click opens details; re-center sits
-  on a small control on the chip or in the panel header; a double-click
-  shortcut is undecided).
-- How to place earlier papers in the same sector as a new centre (a visible
-  "earlier" ring zone, or a list in the side panel).
-- Animation duration (suggested 0.8 to 1.2 seconds, ease-in-out).
-- Where the papers / claims toggle sits.
-- How a claim's sub-sector is assigned when the claim has its own topic.
-- Whether claim comparisons are hand-written or generated.
-- How contradictions are labelled and sourced.
+Each has a proposed default in `docs/PLAN.md` (section 7).
+
+- The name (default: Mechano-genomics Atlas).
+- The gesture for re-centring (default: a click opens details; a ⊙ control
+  on the chip and in the panel header re-centres; double-click on desktop).
+- Animation duration (default 0.9 s, ease-in-out; none under reduced motion).
+- Where the papers / claims toggle sits (default: header, next to search).
+- How a claim's sub-sector is assigned when the claim has its own topic
+  (default: its paper's sector until a field needs more).
+- How contradictions are labelled and sourced (proposed: only where a paper
+  states the disagreement, with its location, or marked "ours" beside both
+  claim texts).
