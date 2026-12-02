@@ -415,6 +415,30 @@
    "role": "other"
   },
   {
+   "key": "ogston1973transport",
+   "first": "Ogston",
+   "authors": [
+    [
+     "Ogston",
+     "Alexander George"
+    ],
+    [
+     "Preston",
+     "B. N."
+    ],
+    [
+     "Wells",
+     "J. D."
+    ]
+   ],
+   "year": 1973,
+   "title": "On the transport of compact particles through solutions of chain-polymers",
+   "venue": "Proceedings of the Royal Society of London. A. Mathematical and Physical Sciences",
+   "doi": "10.1098/rspa.1973.0064",
+   "field": "transport/diffusion",
+   "role": "other"
+  },
+  {
    "key": "weigand1974negro",
    "first": "Weigand",
    "authors": [
@@ -439,6 +463,26 @@
    "pmid": "4835777",
    "openalex": "W2006071776",
    "field": "skin/ethnicity",
+   "role": "other"
+  },
+  {
+   "key": "elias1975permeability",
+   "first": "Elias",
+   "authors": [
+    [
+     "Elias",
+     "P M"
+    ],
+    [
+     "Friend",
+     "D S"
+    ]
+   ],
+   "year": 1975,
+   "title": "The permeability barrier in mammalian epidermis.",
+   "venue": "The Journal of cell biology",
+   "doi": "10.1083/jcb.65.1.180",
+   "field": "transport/skin",
    "role": "other"
   },
   {
@@ -489,6 +533,30 @@
    "pmid": "952748",
    "openalex": "W2031626975",
    "field": "transport/skin",
+   "role": "other"
+  },
+  {
+   "key": "bergstresser1978counting",
+   "first": "Bergstresser",
+   "authors": [
+    [
+     "Bergstresser",
+     "Paul R"
+    ],
+    [
+     "Pariser",
+     "Robert J"
+    ],
+    [
+     "Taylor",
+     "J Richard"
+    ]
+   ],
+   "year": 1978,
+   "title": "Counting and Sizing of Epidermal Cells in Normal Human Skin",
+   "venue": "Journal of Investigative Dermatology",
+   "doi": "10.1111/1523-1747.ep12541516",
+   "field": "skin/epidermis",
    "role": "other"
   },
   {
@@ -668,6 +736,26 @@
    "role": "other"
   },
   {
+   "key": "ignotz1985adipogenesis",
+   "first": "Ignotz",
+   "authors": [
+    [
+     "Ignotz",
+     "R A"
+    ],
+    [
+     "Massagué",
+     "J"
+    ]
+   ],
+   "year": 1985,
+   "title": "Type beta transforming growth factor controls the adipogenic differentiation of 3T3 fibroblasts.",
+   "venue": "Proceedings of the National Academy of Sciences",
+   "doi": "10.1073/pnas.82.24.8530",
+   "field": "tgfb/responses",
+   "role": "other"
+  },
+  {
    "key": "brincat1985thickness",
    "first": "Brincat",
    "authors": [
@@ -711,6 +799,122 @@
    "role": "other"
   },
   {
+   "key": "ignotz1986fibronectin",
+   "first": "Ignotz",
+   "authors": [
+    [
+     "Ignotz",
+     "R A"
+    ],
+    [
+     "Massagué",
+     "J"
+    ]
+   ],
+   "year": 1986,
+   "title": "Transforming growth factor-beta stimulates the expression of fibronectin and collagen and their incorporation into the extracellular matrix.",
+   "venue": "Journal of Biological Chemistry",
+   "doi": "10.1016/s0021-9258(17)35666-1",
+   "field": "tgfb/responses",
+   "role": "other"
+  },
+  {
+   "key": "kehrl1986tcells",
+   "first": "Kehrl",
+   "authors": [
+    [
+     "Kehrl",
+     "J H"
+    ],
+    [
+     "Wakefield",
+     "L M"
+    ],
+    [
+     "Roberts",
+     "A B"
+    ],
+    [
+     "Jakowlew",
+     "S"
+    ],
+    [
+     "Alvarez-Mon",
+     "M"
+    ],
+    [
+     "Derynck",
+     "R"
+    ],
+    [
+     "Sporn",
+     "M B"
+    ],
+    [
+     "Fauci",
+     "A S"
+    ]
+   ],
+   "year": 1986,
+   "title": "Production of transforming growth factor beta by human T lymphocytes and its potential role in the regulation of T cell growth.",
+   "venue": "The Journal of experimental medicine",
+   "doi": "10.1084/jem.163.5.1037",
+   "field": "tgfb/responses",
+   "role": "other"
+  },
+  {
+   "key": "roberts1986fibrosis",
+   "first": "Roberts",
+   "authors": [
+    [
+     "Roberts",
+     "A B"
+    ],
+    [
+     "Sporn",
+     "M B"
+    ],
+    [
+     "Assoian",
+     "R K"
+    ],
+    [
+     "Smith",
+     "J M"
+    ],
+    [
+     "Roche",
+     "N S"
+    ],
+    [
+     "Wakefield",
+     "L M"
+    ],
+    [
+     "Heine",
+     "U I"
+    ],
+    [
+     "Liotta",
+     "L A"
+    ],
+    [
+     "Falanga",
+     "V"
+    ],
+    [
+     "Kehrl",
+     "J H"
+    ]
+   ],
+   "year": 1986,
+   "title": "Transforming growth factor type beta: rapid induction of fibrosis and angiogenesis in vivo and stimulation of collagen formation in vitro.",
+   "venue": "Proceedings of the National Academy of Sciences",
+   "doi": "10.1073/pnas.83.12.4167",
+   "field": "tgfb/responses",
+   "role": "other"
+  },
+  {
    "key": "massague1986internalization",
    "first": "Massagué",
    "authors": [
@@ -731,6 +935,97 @@
    "pmid": "2874147",
    "openalex": "W2063181556",
    "field": "tgfb/signalling",
+   "role": "other"
+  },
+  {
+   "key": "sprugel1987kinetics",
+   "first": "Sprugel",
+   "authors": [
+    [
+     "Sprugel",
+     "K. H."
+    ],
+    [
+     "McPherson",
+     "J. M."
+    ],
+    [
+     "Clowes",
+     "A. W."
+    ],
+    [
+     "Ross",
+     "R."
+    ]
+   ],
+   "year": 1987,
+   "title": "Effects of growth factors in vivo. I. Cell ingrowth into porous subcutaneous chambers",
+   "venue": "The American journal of pathology",
+   "field": "tgfb/signalling",
+   "role": "other"
+  },
+  {
+   "key": "varga1987collagen",
+   "first": "Varga",
+   "authors": [
+    [
+     "Varga",
+     "J"
+    ],
+    [
+     "Rosenbloom",
+     "J"
+    ],
+    [
+     "Jimenez",
+     "S A"
+    ]
+   ],
+   "year": 1987,
+   "title": "Transforming growth factor β (TGFβ) causes a persistent increase in steady-state amounts of type I and type III collagen and fibronectin mRNAs in normal human dermal fibroblasts",
+   "venue": "Biochemical Journal",
+   "doi": "10.1042/bj2470597",
+   "field": "tgfb/responses",
+   "role": "other"
+  },
+  {
+   "key": "wahl1987monocyte",
+   "first": "Wahl",
+   "authors": [
+    [
+     "Wahl",
+     "S M"
+    ],
+    [
+     "Hunt",
+     "D A"
+    ],
+    [
+     "Wakefield",
+     "L M"
+    ],
+    [
+     "McCartney-Francis",
+     "N"
+    ],
+    [
+     "Wahl",
+     "L M"
+    ],
+    [
+     "Roberts",
+     "A B"
+    ],
+    [
+     "Sporn",
+     "M B"
+    ]
+   ],
+   "year": 1987,
+   "title": "Transforming growth factor type beta induces monocyte chemotaxis and growth factor production.",
+   "venue": "Proceedings of the National Academy of Sciences",
+   "doi": "10.1073/pnas.84.16.5788",
+   "field": "tgfb/responses",
    "role": "other"
   },
   {
@@ -805,6 +1100,186 @@
    "pmid": "3676091",
    "openalex": "W2139238288",
    "field": "skin/matrix",
+   "role": "other"
+  },
+  {
+   "key": "coffey1988keratinocytes",
+   "first": "Coffey",
+   "authors": [
+    [
+     "Coffey",
+     "Robert J."
+    ],
+    [
+     "Bascom",
+     "Charles C."
+    ],
+    [
+     "Sipes",
+     "Nancy J."
+    ],
+    [
+     "Graves-Deal",
+     "Ramona"
+    ],
+    [
+     "Weissman",
+     "Bernard E."
+    ],
+    [
+     "Moses",
+     "Harold L."
+    ]
+   ],
+   "year": 1988,
+   "title": "Selective Inhibition of Growth-Related Gene Expression in Murine Keratinocytes by Transforming Growth Factor β",
+   "venue": "Molecular and Cellular Biology",
+   "doi": "10.1128/mcb.8.8.3088-3093.1988",
+   "field": "tgfb/responses",
+   "role": "other"
+  },
+  {
+   "key": "kazama1988charge",
+   "first": "Kazama",
+   "authors": [
+    [
+     "Kazama",
+     "Takashi"
+    ],
+    [
+     "Yaoita",
+     "Eishin"
+    ],
+    [
+     "Ito",
+     "Masaaki"
+    ],
+    [
+     "Sato",
+     "Yoshio"
+    ]
+   ],
+   "year": 1988,
+   "title": "Charge-selective Permeability of Dermo-epidermal Junction: Tracer Studies with Cationic and Anionic Ferritins",
+   "venue": "Journal of Investigative Dermatology",
+   "doi": "10.1111/1523-1747.ep12476939",
+   "field": "transport/skin",
+   "role": "other"
+  },
+  {
+   "key": "montesano1988contraction",
+   "first": "Montesano",
+   "authors": [
+    [
+     "Montesano",
+     "R"
+    ],
+    [
+     "Orci",
+     "L"
+    ]
+   ],
+   "year": 1988,
+   "title": "Transforming growth factor beta stimulates collagen-matrix contraction by fibroblasts: implications for wound healing.",
+   "venue": "Proceedings of the National Academy of Sciences",
+   "doi": "10.1073/pnas.85.13.4894",
+   "field": "tgfb/responses",
+   "role": "other"
+  },
+  {
+   "key": "kazama1989enzyme",
+   "first": "Kazama",
+   "authors": [
+    [
+     "Kazama",
+     "Takashi"
+    ],
+    [
+     "Oguro",
+     "Keiko"
+    ],
+    [
+     "Sato",
+     "Yoshio"
+    ]
+   ],
+   "year": 1989,
+   "title": "Effect of Enzyme Digestion on Anionic Sites and Charge-Selective Permeability of Dermo-Epidermal Junction",
+   "venue": "Journal of Investigative Dermatology",
+   "doi": "10.1111/1523-1747.ep12284433",
+   "field": "transport/skin",
+   "role": "other"
+  },
+  {
+   "key": "overall1989collagenase",
+   "first": "Overall",
+   "authors": [
+    [
+     "Overall",
+     "C M"
+    ],
+    [
+     "Wrana",
+     "J L"
+    ],
+    [
+     "Sodek",
+     "J"
+    ]
+   ],
+   "year": 1989,
+   "title": "Independent Regulation of Collagenase, 72-kDa Progelatinase, and Metalloendoproteinase Inhibitor Expression in Human Fibroblasts by Transforming Growth Factor-β",
+   "venue": "Journal of Biological Chemistry",
+   "doi": "10.1016/s0021-9258(18)94267-5",
+   "field": "tgfb/responses",
+   "role": "other"
+  },
+  {
+   "key": "rabilloud1988albumin",
+   "first": "Rabilloud",
+   "authors": [
+    [
+     "Rabilloud",
+     "Thierry"
+    ],
+    [
+     "Asselineau",
+     "Daniel"
+    ],
+    [
+     "Darmon",
+     "Michel"
+    ]
+   ],
+   "year": 1989,
+   "title": "Presence of serum albumin in normal human epidermis: Possible implications for the nutrition and physiology of stratified epithelia",
+   "venue": "Molecular Biology Reports",
+   "doi": "10.1007/bf00788173",
+   "field": "transport/skin",
+   "role": "other"
+  },
+  {
+   "key": "reed1989exclusion",
+   "first": "Reed",
+   "authors": [
+    [
+     "Reed",
+     "R. K."
+    ],
+    [
+     "Lepsoe",
+     "S."
+    ],
+    [
+     "Wiig",
+     "H."
+    ]
+   ],
+   "year": 1989,
+   "title": "Interstitial exclusion of albumin in rat dermis and subcutis in over- and dehydration",
+   "venue": "American Journal of Physiology-Heart and Circulatory Physiology",
+   "doi": "10.1152/ajpheart.1989.257.6.h1819",
+   "field": "transport/diffusion",
    "role": "other"
   },
   {
@@ -909,6 +1384,38 @@
    "role": "other"
   },
   {
+   "key": "battegay1990bimodal",
+   "first": "Battegay",
+   "authors": [
+    [
+     "Battegay",
+     "Edouard J."
+    ],
+    [
+     "Raines",
+     "Elaine W."
+    ],
+    [
+     "Seifert",
+     "Ronald A."
+    ],
+    [
+     "Bowen-Pope",
+     "Daniel F."
+    ],
+    [
+     "Ross",
+     "Russell"
+    ]
+   ],
+   "year": 1990,
+   "title": "TGF-β induces bimodal proliferation of connective tissue cells via complex control of an autocrine PDGF loop",
+   "venue": "Cell",
+   "doi": "10.1016/0092-8674(90)90448-n",
+   "field": "tgfb/responses",
+   "role": "other"
+  },
+  {
    "key": "branchet1990thickness",
    "first": "Branchet",
    "authors": [
@@ -936,6 +1443,42 @@
    "role": "other"
   },
   {
+   "key": "cheifetz1990isoforms",
+   "first": "Cheifetz",
+   "authors": [
+    [
+     "Cheifetz",
+     "S"
+    ],
+    [
+     "Hernandez",
+     "H"
+    ],
+    [
+     "Laiho",
+     "M"
+    ],
+    [
+     "ten Dijke",
+     "P"
+    ],
+    [
+     "Iwata",
+     "K K"
+    ],
+    [
+     "Massagué",
+     "J"
+    ]
+   ],
+   "year": 1990,
+   "title": "Distinct transforming growth factor-beta (TGF-beta) receptor subsets as determinants of cellular responsiveness to three TGF-beta isoforms",
+   "venue": "Journal of Biological Chemistry",
+   "doi": "10.1016/s0021-9258(17)30535-5",
+   "field": "tgfb/signalling",
+   "role": "other"
+  },
+  {
    "key": "denda1990facial",
    "first": "Denda",
    "authors": [
@@ -954,6 +1497,126 @@
    "doi": "10.5107/sccj.23.316",
    "openalex": "W2009879919",
    "field": "skin/thickness",
+   "role": "other"
+  },
+  {
+   "key": "supersaxo1990lymphatic",
+   "first": "Supersaxo",
+   "authors": [
+    [
+     "Supersaxo",
+     "Andreas"
+    ],
+    [
+     "Hein",
+     "Wayne R."
+    ],
+    [
+     "Steffen",
+     "Hans"
+    ]
+   ],
+   "year": 1990,
+   "title": "Effect of Molecular Weight on the Lymphatic Absorption of Water-Soluble Compounds Following Subcutaneous Administration",
+   "venue": "Pharmaceutical Research",
+   "doi": "10.1023/a:1015880819328",
+   "field": "transport/skin",
+   "role": "other"
+  },
+  {
+   "key": "varga1990ifn",
+   "first": "Varga",
+   "authors": [
+    [
+     "Varga",
+     "J."
+    ],
+    [
+     "Olsen",
+     "A."
+    ],
+    [
+     "Herhal",
+     "J."
+    ],
+    [
+     "Constantine",
+     "G."
+    ],
+    [
+     "Rosenbloom",
+     "J."
+    ],
+    [
+     "Jimenez",
+     "S. A."
+    ]
+   ],
+   "year": 1990,
+   "title": "Interferon‐γ reverses the stimulation of collagen but not fibronectin gene expression by transforming growth factor‐ β in normal human fibroblasts",
+   "venue": "European Journal of Clinical Investigation",
+   "doi": "10.1111/j.1365-2362.1990.tb01890.x",
+   "field": "tgfb/signalling",
+   "role": "other"
+  },
+  {
+   "key": "wakefield1990halflife",
+   "first": "Wakefield",
+   "authors": [
+    [
+     "Wakefield",
+     "L M"
+    ],
+    [
+     "Winokur",
+     "T S"
+    ],
+    [
+     "Hollands",
+     "R S"
+    ],
+    [
+     "Christopherson",
+     "K"
+    ],
+    [
+     "Levinson",
+     "A D"
+    ],
+    [
+     "Sporn",
+     "M B"
+    ]
+   ],
+   "year": 1990,
+   "title": "Recombinant latent transforming growth factor beta 1 has a longer plasma half-life in rats than active transforming growth factor beta 1, and a different tissue distribution.",
+   "venue": "Journal of Clinical Investigation",
+   "doi": "10.1172/jci114932",
+   "field": "tgfb/signalling",
+   "role": "other"
+  },
+  {
+   "key": "yamaguchi1990decorin",
+   "first": "Yamaguchi",
+   "authors": [
+    [
+     "Yamaguchi",
+     "Yu"
+    ],
+    [
+     "Mann",
+     "David M."
+    ],
+    [
+     "Ruoslahti",
+     "Erkki"
+    ]
+   ],
+   "year": 1990,
+   "title": "Negative regulation of transforming growth factor-β by the proteoglycan decorin",
+   "venue": "Nature",
+   "doi": "10.1038/346281a0",
+   "field": "tgfb/signalling",
    "role": "other"
   },
   {
@@ -1035,6 +1698,30 @@
    "pmid": "2229632",
    "openalex": "W2051046695",
    "field": "skin/matrix",
+   "role": "other"
+  },
+  {
+   "key": "paralkar1991collagen",
+   "first": "Paralkar",
+   "authors": [
+    [
+     "Paralkar",
+     "Vishwas M."
+    ],
+    [
+     "Vukicevic",
+     "Slobodan"
+    ],
+    [
+     "Reddi",
+     "A.H."
+    ]
+   ],
+   "year": 1991,
+   "title": "Transforming growth factor β type 1 binds to collagen IV of basement membrane matrix: Implications for development",
+   "venue": "Developmental Biology",
+   "doi": "10.1016/0012-1606(91)90081-d",
+   "field": "tgfb/signalling",
    "role": "other"
   },
   {
@@ -1127,6 +1814,66 @@
    "role": "other"
   },
   {
+   "key": "shull1992null",
+   "first": "Shull",
+   "authors": [
+    [
+     "Shull",
+     "Marcia M."
+    ],
+    [
+     "Ormsby",
+     "Ilona"
+    ],
+    [
+     "Kier",
+     "Ann B."
+    ],
+    [
+     "Pawlowski",
+     "Sharon"
+    ],
+    [
+     "Diebold",
+     "Ronald J."
+    ],
+    [
+     "Yin",
+     "Moying"
+    ],
+    [
+     "Allen",
+     "Ruth"
+    ],
+    [
+     "Sidman",
+     "Charles"
+    ],
+    [
+     "Proetzel",
+     "Gabriele"
+    ],
+    [
+     "Calvin",
+     "Dawn"
+    ],
+    [
+     "Annunziata",
+     "Nikki"
+    ],
+    [
+     "Doetschman",
+     "Thomas"
+    ]
+   ],
+   "year": 1992,
+   "title": "Targeted disruption of the mouse transforming growth factor-β1 gene results in multifocal inflammatory disease",
+   "venue": "Nature",
+   "doi": "10.1038/359693a0",
+   "field": "tgfb/in-vivo",
+   "role": "other"
+  },
+  {
    "key": "castelobranco1992hrt",
    "first": "Castelo-Branco",
    "authors": [
@@ -1151,6 +1898,86 @@
    "pmid": "1345134",
    "openalex": "W2002085952",
    "field": "skin/hormones",
+   "role": "other"
+  },
+  {
+   "key": "desmouliere1993asma",
+   "first": "Desmoulière",
+   "authors": [
+    [
+     "Desmoulière",
+     "A"
+    ],
+    [
+     "Geinoz",
+     "A"
+    ],
+    [
+     "Gabbiani",
+     "F"
+    ],
+    [
+     "Gabbiani",
+     "G"
+    ]
+   ],
+   "year": 1993,
+   "title": "Transforming growth factor-beta 1 induces alpha-smooth muscle actin expression in granulation tissue myofibroblasts and in quiescent and growing cultured fibroblasts",
+   "venue": "The Journal of cell biology",
+   "doi": "10.1083/jcb.122.1.103",
+   "field": "tgfb/responses",
+   "role": "other"
+  },
+  {
+   "key": "lopezcasillas1993betaglycan",
+   "first": "López-Casillas",
+   "authors": [
+    [
+     "López-Casillas",
+     "Fernando"
+    ],
+    [
+     "Wrana",
+     "Jeffrey L."
+    ],
+    [
+     "Massagué",
+     "Joan"
+    ]
+   ],
+   "year": 1993,
+   "title": "Betaglycan presents ligand to the TGFβ signaling receptor",
+   "venue": "Cell",
+   "doi": "10.1016/0092-8674(93)90368-z",
+   "field": "tgfb/signalling",
+   "role": "other"
+  },
+  {
+   "key": "pepper1993angiogenesis",
+   "first": "Pepper",
+   "authors": [
+    [
+     "Pepper",
+     "M.S."
+    ],
+    [
+     "Vassalli",
+     "J.-D."
+    ],
+    [
+     "Orci",
+     "L."
+    ],
+    [
+     "Montesano",
+     "R."
+    ]
+   ],
+   "year": 1993,
+   "title": "Biphasic Effect of Transforming Growth Factor-β1 on in Vitro Angiogenesis",
+   "venue": "Experimental Cell Research",
+   "doi": "10.1006/excr.1993.1043",
+   "field": "tgfb/responses",
    "role": "other"
   },
   {
@@ -1189,6 +2016,34 @@
    "role": "other"
   },
   {
+   "key": "reed1994aged",
+   "first": "Reed",
+   "authors": [
+    [
+     "Reed",
+     "May J."
+    ],
+    [
+     "Vernon",
+     "Robert B."
+    ],
+    [
+     "Abrass",
+     "Itamar B."
+    ],
+    [
+     "Sage",
+     "E. Helene"
+    ]
+   ],
+   "year": 1994,
+   "title": "TGF‐β1 induces the expression of type I collagen and SPARC, and enhances contraction of collagen gels, by fibroblasts from young and aged donors",
+   "venue": "Journal of Cellular Physiology",
+   "doi": "10.1002/jcp.1041580121",
+   "field": "tgfb/responses",
+   "role": "other"
+  },
+  {
    "key": "seidenari1994echography",
    "first": "Seidenari",
    "authors": [
@@ -1213,6 +2068,66 @@
    "title": "Echographic evaluation with image analysis of normal skin: variations according to age and sex",
    "venue": "Skin pharmacology : the official journal of the Skin Pharmacology Society",
    "field": "skin/thickness",
+   "role": "other"
+  },
+  {
+   "key": "vitellaro1994stereology",
+   "first": "Vitellaro‐Zuccarello",
+   "authors": [
+    [
+     "Vitellaro‐Zuccarello",
+     "Laura"
+    ],
+    [
+     "Cappelletti",
+     "Silvia"
+    ],
+    [
+     "Rossi",
+     "Vera Dal Pozzo"
+    ],
+    [
+     "Sari‐Gorla",
+     "Mirella"
+    ]
+   ],
+   "year": 1994,
+   "title": "Stereological analysis of collagen and elastic fibers in the normal human dermis: Variability with age, sex, and body region",
+   "venue": "The Anatomical Record",
+   "doi": "10.1002/ar.1092380202",
+   "field": "skin/matrix",
+   "role": "other"
+  },
+  {
+   "key": "wrana1994receptor",
+   "first": "Wrana",
+   "authors": [
+    [
+     "Wrana",
+     "Jeffrey L."
+    ],
+    [
+     "Attisano",
+     "Liliana"
+    ],
+    [
+     "Wieser",
+     "Rotraud"
+    ],
+    [
+     "Ventura",
+     "Francesc"
+    ],
+    [
+     "Massagué",
+     "Joan"
+    ]
+   ],
+   "year": 1994,
+   "title": "Mechanism of activation of the TGF-β receptor",
+   "venue": "Nature",
+   "doi": "10.1038/370341a0",
+   "field": "tgfb/signalling",
    "role": "other"
   },
   {
@@ -1336,6 +2251,94 @@
    "role": "other"
   },
   {
+   "key": "proetzel1995tgfb3",
+   "first": "Proetzel",
+   "authors": [
+    [
+     "Proetzel",
+     "Gabriele"
+    ],
+    [
+     "Pawlowski",
+     "Sharon A."
+    ],
+    [
+     "Wiles",
+     "Michael V."
+    ],
+    [
+     "Yin",
+     "Moying"
+    ],
+    [
+     "Boivin",
+     "Gregory P."
+    ],
+    [
+     "Howles",
+     "Philip N."
+    ],
+    [
+     "Ding",
+     "Jixang"
+    ],
+    [
+     "Ferguson",
+     "Mark W. J."
+    ],
+    [
+     "Doetschman",
+     "Thomas"
+    ]
+   ],
+   "year": 1995,
+   "title": "Transforming growth factor–β3 is required for secondary palate fusion",
+   "venue": "Nature Genetics",
+   "doi": "10.1038/ng1295-409",
+   "field": "tgfb/in-vivo",
+   "role": "other"
+  },
+  {
+   "key": "zambruno1995integrins",
+   "first": "Zambruno",
+   "authors": [
+    [
+     "Zambruno",
+     "G"
+    ],
+    [
+     "Marchisio",
+     "P C"
+    ],
+    [
+     "Marconi",
+     "A"
+    ],
+    [
+     "Vaschieri",
+     "C"
+    ],
+    [
+     "Melchiori",
+     "A"
+    ],
+    [
+     "Giannetti",
+     "A"
+    ],
+    [
+     "De Luca",
+     "M"
+    ]
+   ],
+   "year": 1995,
+   "title": "Transforming growth factor-beta 1 modulates beta 1 and beta 5 integrin receptors and induces the de novo expression of the alpha v beta 6 heterodimer in normal human keratinocytes: implications for wound healing.",
+   "venue": "The Journal of cell biology",
+   "doi": "10.1083/jcb.129.3.853",
+   "field": "tgfb/responses",
+   "role": "other"
+  },
+  {
    "key": "shah1995scarring",
    "first": "Shah",
    "authors": [
@@ -1441,6 +2444,229 @@
    "role": "other"
   },
   {
+   "key": "barcelloshoff1996redox",
+   "first": "Barcellos-Hoff",
+   "authors": [
+    [
+     "Barcellos-Hoff",
+     "M H"
+    ],
+    [
+     "Dix",
+     "T A"
+    ]
+   ],
+   "year": 1996,
+   "title": "Redox-mediated activation of latent transforming growth factor-beta 1.",
+   "venue": "Molecular Endocrinology",
+   "doi": "10.1210/mend.10.9.8885242",
+   "field": "tgfb/activation",
+   "role": "other"
+  },
+  {
+   "key": "quaglino1996dermis",
+   "first": "Quaglino",
+   "authors": [
+    [
+     "Quaglino",
+     "D."
+    ],
+    [
+     "Bergamini",
+     "G."
+    ],
+    [
+     "Boraldi",
+     "F."
+    ],
+    [
+     "Pasquali Ronchetti",
+     "I."
+    ]
+   ],
+   "year": 1996,
+   "title": "Ultrastructural and morphometrical evaluations on normal human dermal connective tissue--the influence of age, sex and body region",
+   "venue": "The British journal of dermatology",
+   "field": "skin/matrix",
+   "role": "other"
+  },
+  {
+   "key": "braverman1997microcirculation",
+   "first": "Braverman",
+   "authors": [
+    [
+     "Braverman",
+     "Irwin M."
+    ]
+   ],
+   "year": 1997,
+   "title": "The Cutaneous Microcirculation: Ultrastructure and Microanatomical Organization",
+   "venue": "Microcirculation",
+   "doi": "10.3109/10739689709146797",
+   "field": "skin/hypodermis",
+   "role": "other"
+  },
+  {
+   "key": "francis1997distances",
+   "first": "Francis",
+   "authors": [
+    [
+     "Francis",
+     "Karl"
+    ],
+    [
+     "Palsson",
+     "Bernhard O."
+    ]
+   ],
+   "year": 1997,
+   "title": "Effective intercellular communication distances are determined by the relative time constants for cyto/chemokine secretion and diffusion",
+   "venue": "Proceedings of the National Academy of Sciences",
+   "doi": "10.1073/pnas.94.23.12258",
+   "field": "transport/range",
+   "role": "other"
+  },
+  {
+   "key": "lyon1997heparan",
+   "first": "Lyon",
+   "authors": [
+    [
+     "Lyon",
+     "Malcolm"
+    ],
+    [
+     "Rushton",
+     "Graham"
+    ],
+    [
+     "Gallagher",
+     "John T."
+    ]
+   ],
+   "year": 1997,
+   "title": "The Interaction of the Transforming Growth Factor-βs with Heparin/Heparan Sulfate Is Isoform-specific",
+   "venue": "Journal of Biological Chemistry",
+   "doi": "10.1074/jbc.272.29.18000",
+   "field": "tgfb/signalling",
+   "role": "other"
+  },
+  {
+   "key": "murata1997tgfb3",
+   "first": "Murata",
+   "authors": [
+    [
+     "Murata",
+     "Hiroshi"
+    ],
+    [
+     "Zhou",
+     "Linda"
+    ],
+    [
+     "Ochoa",
+     "Sofia"
+    ],
+    [
+     "Hasan",
+     "Anthony"
+    ],
+    [
+     "Badiavas",
+     "Evangelos"
+    ],
+    [
+     "Falanga",
+     "Vincent"
+    ]
+   ],
+   "year": 1997,
+   "title": "TGF-β3 Stimulates and Regulates Collagen Synthesis Through TGF-β1-Dependent and Independent Mechanisms",
+   "venue": "Journal of Investigative Dermatology",
+   "doi": "10.1111/1523-1747.ep12286451",
+   "field": "tgfb/responses",
+   "role": "other"
+  },
+  {
+   "key": "sanford1997tgfb2",
+   "first": "Sanford",
+   "authors": [
+    [
+     "Sanford",
+     "L. Philip"
+    ],
+    [
+     "Ormsby",
+     "Ilona"
+    ],
+    [
+     "Groot",
+     "Adriana C. Gittenberger-de"
+    ],
+    [
+     "Sariola",
+     "Hannu"
+    ],
+    [
+     "Friedman",
+     "Rick"
+    ],
+    [
+     "Boivin",
+     "Gregory P."
+    ],
+    [
+     "Cardell",
+     "Emma Lou"
+    ],
+    [
+     "Doetschman",
+     "Thomas"
+    ]
+   ],
+   "year": 1997,
+   "title": "TGFβ2 knockout mice have multiple developmental defects that are non-overlapping with other TGFβ knockout phenotypes",
+   "venue": "Development",
+   "doi": "10.1242/dev.124.13.2659",
+   "field": "tgfb/in-vivo",
+   "role": "other"
+  },
+  {
+   "key": "shinozaki1997fibrosis",
+   "first": "Shinozaki",
+   "authors": [
+    [
+     "Shinozaki",
+     "Mikio"
+    ],
+    [
+     "Kawara",
+     "Shigeru"
+    ],
+    [
+     "Hayashi",
+     "Nobukazu"
+    ],
+    [
+     "Kakinuma",
+     "Takashi"
+    ],
+    [
+     "Igarashi",
+     "Atsuyuki"
+    ],
+    [
+     "Takehara",
+     "Kazuhiko"
+    ]
+   ],
+   "year": 1997,
+   "title": "Induction of Subcutaneous Tissue Fibrosis in Newborn Mice by Transforming Growth Factor β—Simultaneous Application with Basic Fibroblast Growth Factor Causes Persistent Fibrosis",
+   "venue": "Biochemical and Biophysical Research Communications",
+   "doi": "10.1006/bbrc.1997.7134",
+   "field": "tgfb/responses",
+   "role": "other"
+  },
+  {
    "key": "koli1997processing",
    "first": "Koli",
    "authors": [
@@ -1484,6 +2710,82 @@
    "openalex": "W2083876734",
    "field": "physics/molecules",
    "role": "group"
+  },
+  {
+   "key": "raghunath1998ltbp",
+   "first": "Raghunath",
+   "authors": [
+    [
+     "Raghunath",
+     "Michael"
+    ],
+    [
+     "Unsöld",
+     "Christine"
+    ],
+    [
+     "Bruckner-Tuderman",
+     "Leena"
+    ],
+    [
+     "Kubitscheck",
+     "Ulrich"
+    ],
+    [
+     "Peters",
+     "Reiner"
+    ],
+    [
+     "Meuli",
+     "Martin"
+    ]
+   ],
+   "year": 1998,
+   "title": "The Cutaneous Microfibrillar Apparatus Contains Latent Transforming Growth Factor-β Binding Protein-1 (LTBP-1) and is a Repository for Latent TGF-β1",
+   "venue": "Journal of Investigative Dermatology",
+   "doi": "10.1046/j.1523-1747.1998.00339.x",
+   "field": "tgfb/activation",
+   "role": "other"
+  },
+  {
+   "key": "serini1998eda",
+   "first": "Serini",
+   "authors": [
+    [
+     "Serini",
+     "Guido"
+    ],
+    [
+     "Bochaton-Piallat",
+     "Marie-Luce"
+    ],
+    [
+     "Ropraz",
+     "Patricia"
+    ],
+    [
+     "Geinoz",
+     "Antoine"
+    ],
+    [
+     "Borsi",
+     "Laura"
+    ],
+    [
+     "Zardi",
+     "Luciano"
+    ],
+    [
+     "Gabbiani",
+     "Giulio"
+    ]
+   ],
+   "year": 1998,
+   "title": "The Fibronectin Domain ED-A Is Crucial for Myofibroblastic Phenotype Induction by Transforming Growth Factor-β1",
+   "venue": "The Journal of Cell Biology",
+   "doi": "10.1083/jcb.142.3.873",
+   "field": "tgfb/responses",
+   "role": "other"
   },
   {
    "key": "ghahary1998igf1",
@@ -1585,6 +2887,202 @@
    "pmid": "9892947",
    "openalex": "W1973944706",
    "field": "skin/thickness",
+   "role": "other"
+  },
+  {
+   "key": "arora1999compliance",
+   "first": "Arora",
+   "authors": [
+    [
+     "Arora",
+     "Pamela D."
+    ],
+    [
+     "Narani",
+     "Nazanin"
+    ],
+    [
+     "McCulloch",
+     "Christopher A.G."
+    ]
+   ],
+   "year": 1999,
+   "title": "The Compliance of Collagen Gels Regulates Transforming Growth Factor-β Induction of α-Smooth Muscle Actin in Fibroblasts",
+   "venue": "The American Journal of Pathology",
+   "doi": "10.1016/s0002-9440(10)65334-5",
+   "field": "tgfb/responses",
+   "role": "other"
+  },
+  {
+   "key": "hebda1999transplanted",
+   "first": "Hebda",
+   "authors": [
+    [
+     "Hebda",
+     "Patricia A."
+    ],
+    [
+     "Dohar",
+     "Joseph E."
+    ]
+   ],
+   "year": 1999,
+   "title": "Transplanted fetal fibroblasts: Survival and distribution over time in normal adult dermis compared with autogenic, allogenic, and xenogenic adult fibroblasts",
+   "venue": "Otolaryngology–Head and Neck Surgery",
+   "doi": "10.1016/s0194-5998(99)70179-8",
+   "field": "delivery/cell-therapy",
+   "role": "other"
+  },
+  {
+   "key": "krasagakis1999melanocytes",
+   "first": "Krasagakis",
+   "authors": [
+    [
+     "Krasagakis",
+     "Konstantin"
+    ],
+    [
+     "Kr�ger-Krasagakes",
+     "Sabine"
+    ],
+    [
+     "Fimmel",
+     "Sabine"
+    ],
+    [
+     "Eberle",
+     "J�rgen"
+    ],
+    [
+     "Th�lke",
+     "Daniela"
+    ],
+    [
+     "Von Der Ohe",
+     "Maren"
+    ],
+    [
+     "Mansmann",
+     "Ulrich"
+    ],
+    [
+     "Orfanos",
+     "Constantin E."
+    ]
+   ],
+   "year": 1999,
+   "title": "Desensitization of melanoma cells to autocrine TGF-beta isoforms",
+   "venue": "Journal of Cellular Physiology",
+   "doi": "10.1002/(sici)1097-4652(199902)178:2<179::aid-jcp7>3.0.co;2-5",
+   "field": "tgfb/responses",
+   "role": "other"
+  },
+  {
+   "key": "mori1999ctgf",
+   "first": "Mori",
+   "authors": [
+    [
+     "Mori",
+     "Toshifumi"
+    ],
+    [
+     "Kawara",
+     "Shigeru"
+    ],
+    [
+     "Shinozaki",
+     "Mikio"
+    ],
+    [
+     "Hayashi",
+     "Nobukazu"
+    ],
+    [
+     "Kakinuma",
+     "Takashi"
+    ],
+    [
+     "Igarashi",
+     "Atsuyuki"
+    ],
+    [
+     "Takigawa",
+     "Masaharu"
+    ],
+    [
+     "Nakanishi",
+     "Toru"
+    ],
+    [
+     "Takehara",
+     "Kazuhiko"
+    ]
+   ],
+   "year": 1999,
+   "title": "Role and interaction of connective tissue growth factor with transforming growth factor-beta in persistent fibrosis: A mouse fibrosis model",
+   "venue": "Journal of Cellular Physiology",
+   "doi": "10.1002/(sici)1097-4652(199910)181:1<153::aid-jcp16>3.0.co;2-k",
+   "field": "tgfb/responses",
+   "role": "other"
+  },
+  {
+   "key": "munger1999integrin",
+   "first": "Munger",
+   "authors": [
+    [
+     "Munger",
+     "John S"
+    ],
+    [
+     "Huang",
+     "Xiaozhu"
+    ],
+    [
+     "Kawakatsu",
+     "Hisaaki"
+    ],
+    [
+     "Griffiths",
+     "Mark J.D"
+    ],
+    [
+     "Dalton",
+     "Stephen L"
+    ],
+    [
+     "Wu",
+     "Jianfeng"
+    ],
+    [
+     "Pittet",
+     "Jean-François"
+    ],
+    [
+     "Kaminski",
+     "Naftali"
+    ],
+    [
+     "Garat",
+     "Chrystelle"
+    ],
+    [
+     "Matthay",
+     "Michael A"
+    ],
+    [
+     "Rifkin",
+     "Daniel B"
+    ],
+    [
+     "Sheppard",
+     "Dean"
+    ]
+   ],
+   "year": 1999,
+   "title": "A Mechanism for Regulating Pulmonary Inflammation and Fibrosis: The Integrin αvβ6 Binds and Activates Latent TGF β1",
+   "venue": "Cell",
+   "doi": "10.1016/s0092-8674(00)80545-0",
+   "field": "tgfb/activation",
    "role": "other"
   },
   {
@@ -1696,6 +3194,134 @@
    "role": "other"
   },
   {
+   "key": "foitzik2000catagen",
+   "first": "Foitzik",
+   "authors": [
+    [
+     "Foitzik",
+     "Kerstin"
+    ],
+    [
+     "Lindner",
+     "Gerd"
+    ],
+    [
+     "Mueller‐Roever",
+     "Sven"
+    ],
+    [
+     "Maurer",
+     "Marcus"
+    ],
+    [
+     "Botchkareva",
+     "Natasha"
+    ],
+    [
+     "Botchkarev",
+     "Vladimir"
+    ],
+    [
+     "Handjiski",
+     "Bori"
+    ],
+    [
+     "Metz",
+     "Martin"
+    ],
+    [
+     "Hibino",
+     "Toshihiko"
+    ],
+    [
+     "Soma",
+     "Tsutomu"
+    ],
+    [
+     "Paolo Dotto",
+     "G."
+    ],
+    [
+     "Paus",
+     "Ralf"
+    ]
+   ],
+   "year": 2000,
+   "title": "Control of murine hair follicle regression (catagen) by TGF‐β1 in vivo",
+   "venue": "The FASEB Journal",
+   "doi": "10.1096/fasebj.14.5.752",
+   "field": "tgfb/responses",
+   "role": "other"
+  },
+  {
+   "key": "kavsak2000smurf2",
+   "first": "Kavsak",
+   "authors": [
+    [
+     "Kavsak",
+     "Peter"
+    ],
+    [
+     "Rasmussen",
+     "Richele K."
+    ],
+    [
+     "Causing",
+     "Carrie G."
+    ],
+    [
+     "Bonni",
+     "Shirin"
+    ],
+    [
+     "Zhu",
+     "Haitao"
+    ],
+    [
+     "Thomsen",
+     "Gerald H."
+    ],
+    [
+     "Wrana",
+     "Jeffrey L."
+    ]
+   ],
+   "year": 2000,
+   "title": "Smad7 Binds to Smurf2 to Form an E3 Ubiquitin Ligase that Targets the TGFβ Receptor for Degradation",
+   "venue": "Molecular Cell",
+   "doi": "10.1016/s1097-2765(00)00134-9",
+   "field": "tgfb/signalling",
+   "role": "other"
+  },
+  {
+   "key": "olsson2000mastcells",
+   "first": "Olsson",
+   "authors": [
+    [
+     "Olsson",
+     "Niclas"
+    ],
+    [
+     "Piek",
+     "Ester"
+    ],
+    [
+     "ten Dijke",
+     "Peter"
+    ],
+    [
+     "Nilsson",
+     "Gunnar"
+    ]
+   ],
+   "year": 2000,
+   "title": "Human mast cell migration in response to members of the transforming growth factor-β family",
+   "venue": "Journal of Leukocyte Biology",
+   "doi": "10.1002/jlb.67.3.350",
+   "field": "tgfb/responses",
+   "role": "other"
+  },
+  {
    "key": "seidenari2000children",
    "first": "Seidenari",
    "authors": [
@@ -1768,6 +3394,54 @@
    "role": "other"
   },
   {
+   "key": "verrecchia2000tnf",
+   "first": "Verrecchia",
+   "authors": [
+    [
+     "Verrecchia",
+     "Franck"
+    ],
+    [
+     "Pessah",
+     "Marcia"
+    ],
+    [
+     "Atfi",
+     "Azeddine"
+    ],
+    [
+     "Mauviel",
+     "Alain"
+    ]
+   ],
+   "year": 2000,
+   "title": "Tumor Necrosis Factor-α Inhibits Transforming Growth Factor-β /Smad Signaling in Human Dermal Fibroblasts via AP-1 Activation",
+   "venue": "Journal of Biological Chemistry",
+   "doi": "10.1074/jbc.m005310200",
+   "field": "tgfb/signalling",
+   "role": "other"
+  },
+  {
+   "key": "yu2000mmp9",
+   "first": "Yu",
+   "authors": [
+    [
+     "Yu",
+     "Qin"
+    ],
+    [
+     "Stamenkovic",
+     "Ivan"
+    ]
+   ],
+   "year": 2000,
+   "title": "Cell surface-localized matrix metalloproteinase-9 proteolytically activates TGF-β and promotes tumor invasion and angiogenesis",
+   "venue": "Genes & Development",
+   "doi": "10.1101/gad.14.2.163",
+   "field": "tgfb/activation",
+   "role": "other"
+  },
+  {
    "key": "whitmore2000caliper",
    "first": "Whitmore",
    "authors": [
@@ -1807,6 +3481,110 @@
    "pmid": "11203465",
    "openalex": "W1993651535",
    "field": "transport/diffusion",
+   "role": "other"
+  },
+  {
+   "key": "bauer2001langerhans",
+   "first": "Bauer",
+   "authors": [
+    [
+     "Bauer",
+     "Jürgen"
+    ],
+    [
+     "Bahmer",
+     "Friedrich A."
+    ],
+    [
+     "Wörl",
+     "Jürgen"
+    ],
+    [
+     "Neuhuber",
+     "Winfried"
+    ],
+    [
+     "Schuler",
+     "Gerold"
+    ],
+    [
+     "Fartasch",
+     "Manigé"
+    ]
+   ],
+   "year": 2001,
+   "title": "A Strikingly Constant Ratio Exists Between Langerhans Cells and Other Epidermal Cells in Human Skin. A Stereologic Study Using the Optical Disector Method and the Confocal Laser Scanning Microscope11Presented in part at the International Investigative Dermatology 1998, Cologne, Germany 1998.",
+   "venue": "Journal of Investigative Dermatology",
+   "doi": "10.1046/j.1523-1747.2001.01247.x",
+   "field": "skin/epidermis",
+   "role": "other"
+  },
+  {
+   "key": "frippiat2001senescence",
+   "first": "Frippiat",
+   "authors": [
+    [
+     "Frippiat",
+     "Christophe"
+    ],
+    [
+     "Chen",
+     "Qin M."
+    ],
+    [
+     "Zdanov",
+     "Stephanie"
+    ],
+    [
+     "Magalhaes",
+     "Joao-Padro"
+    ],
+    [
+     "Remacle",
+     "Jose"
+    ],
+    [
+     "Toussaint",
+     "Olivier"
+    ]
+   ],
+   "year": 2001,
+   "title": "Subcytotoxic H2O2 Stress Triggers a Release of Transforming Growth Factor-β1, Which Induces Biomarkers of Cellular Senescence of Human Diploid Fibroblasts",
+   "venue": "Journal of Biological Chemistry",
+   "doi": "10.1074/jbc.m006809200",
+   "field": "senescence/markers",
+   "role": "other"
+  },
+  {
+   "key": "hinz2001tension",
+   "first": "Hinz",
+   "authors": [
+    [
+     "Hinz",
+     "Boris"
+    ],
+    [
+     "Mastrangelo",
+     "Dominique"
+    ],
+    [
+     "Iselin",
+     "Christophe E."
+    ],
+    [
+     "Chaponnier",
+     "Christine"
+    ],
+    [
+     "Gabbiani",
+     "Giulio"
+    ]
+   ],
+   "year": 2001,
+   "title": "Mechanical Tension Controls Granulation Tissue Contractile Activity and Myofibroblast Differentiation",
+   "venue": "The American Journal of Pathology",
+   "doi": "10.1016/s0002-9440(10)61776-2",
+   "field": "tgfb/responses",
    "role": "other"
   },
   {
@@ -1858,6 +3636,214 @@
    "pmid": "18498486",
    "openalex": "W2019380163",
    "field": "skin/matrix",
+   "role": "other"
+  },
+  {
+   "key": "chan2002latent",
+   "first": "Chan",
+   "authors": [
+    [
+     "Chan",
+     "Teddy"
+    ],
+    [
+     "Ghahary",
+     "Aziz"
+    ],
+    [
+     "Demare",
+     "Jack"
+    ],
+    [
+     "Yang",
+     "Liju"
+    ],
+    [
+     "Iwashina",
+     "Takashi"
+    ],
+    [
+     "Scott",
+     "PaulG."
+    ],
+    [
+     "Tredget",
+     "Edward E."
+    ]
+   ],
+   "year": 2002,
+   "title": "Development, characterization, and wound healing of the keratin 14 promoted transforming growth factor‐β1 transgenic mouse",
+   "venue": "Wound Repair and Regeneration",
+   "doi": "10.1046/j.1524-475x.2002.11101.x",
+   "field": "tgfb/activation",
+   "role": "other"
+  },
+  {
+   "key": "furuse2002claudin",
+   "first": "Furuse",
+   "authors": [
+    [
+     "Furuse",
+     "Mikio"
+    ],
+    [
+     "Hata",
+     "Masaki"
+    ],
+    [
+     "Furuse",
+     "Kyoko"
+    ],
+    [
+     "Yoshida",
+     "Yoko"
+    ],
+    [
+     "Haratake",
+     "Akinori"
+    ],
+    [
+     "Sugitani",
+     "Yoshinobu"
+    ],
+    [
+     "Noda",
+     "Tetsuo"
+    ],
+    [
+     "Kubo",
+     "Akiharu"
+    ],
+    [
+     "Tsukita",
+     "Shoichiro"
+    ]
+   ],
+   "year": 2002,
+   "title": "Claudin-based tight junctions are crucial for the mammalian epidermal barrier",
+   "venue": "The Journal of Cell Biology",
+   "doi": "10.1083/jcb.200110122",
+   "field": "transport/skin",
+   "role": "other"
+  },
+  {
+   "key": "lin2002ultrathick",
+   "first": "Lin",
+   "authors": [
+    [
+     "Lin",
+     "Che-Hsin"
+    ],
+    [
+     "Lee",
+     "Gwo-Bin"
+    ],
+    [
+     "Chang",
+     "Bao-Wen"
+    ],
+    [
+     "Chang",
+     "Guan-Liang"
+    ]
+   ],
+   "year": 2002,
+   "title": "A new fabrication process for ultra-thick microfluidic microstructures utilizing SU-8 photoresist",
+   "venue": "Journal of Micromechanics and Microengineering",
+   "doi": "10.1088/0960-1317/12/5/312",
+   "field": "delivery/microneedles",
+   "role": "other"
+  },
+  {
+   "key": "quan2002uv",
+   "first": "Quan",
+   "authors": [
+    [
+     "Quan",
+     "TaiHao"
+    ],
+    [
+     "He",
+     "TianYuan"
+    ],
+    [
+     "Kang",
+     "Sewon"
+    ],
+    [
+     "Voorhees",
+     "John J."
+    ],
+    [
+     "Fisher",
+     "Gary J."
+    ]
+   ],
+   "year": 2002,
+   "title": "Ultraviolet Irradiation Alters Transforming Growth Factor β/Smad Pathway in Human Skin In Vivo",
+   "venue": "Journal of Investigative Dermatology",
+   "doi": "10.1046/j.1523-1747.2002.01834.x",
+   "field": "tgfb/responses",
+   "role": "other"
+  },
+  {
+   "key": "sato2002p38",
+   "first": "Sato",
+   "authors": [
+    [
+     "Sato",
+     "Madoka"
+    ],
+    [
+     "Shegogue",
+     "Daniel"
+    ],
+    [
+     "Gore",
+     "Elizabeth A."
+    ],
+    [
+     "Smith",
+     "Edwin A."
+    ],
+    [
+     "Trojanowska",
+     "Maria"
+    ],
+    [
+     "Mcdermott",
+     "Paul J."
+    ]
+   ],
+   "year": 2002,
+   "title": "Role of p38 MAPK in Transforming Growth Factor β Stimulation of Collagen Production by Scleroderma and Healthy Dermal Fibroblasts",
+   "venue": "Journal of Investigative Dermatology",
+   "doi": "10.1046/j.1523-1747.2002.01719.x",
+   "field": "tgfb/signalling",
+   "role": "other"
+  },
+  {
+   "key": "soma2002catagen",
+   "first": "Soma",
+   "authors": [
+    [
+     "Soma",
+     "Tsutomu"
+    ],
+    [
+     "Tsuji",
+     "Yumiko"
+    ],
+    [
+     "Hibino",
+     "Toshihiko"
+    ]
+   ],
+   "year": 2002,
+   "title": "Involvement of Transforming Growth Factor-β2 in Catagen Induction During the Human Hair Cycle",
+   "venue": "Journal of Investigative Dermatology",
+   "doi": "10.1046/j.1523-1747.2002.01746.x",
+   "field": "tgfb/responses",
    "role": "other"
   },
   {
@@ -2054,6 +4040,114 @@
    "role": "other"
   },
   {
+   "key": "leddy2003cartilage",
+   "first": "Leddy",
+   "authors": [
+    [
+     "Leddy",
+     "Holly A."
+    ],
+    [
+     "Guilak",
+     "Farshid"
+    ]
+   ],
+   "year": 2003,
+   "title": "Site-Specific Molecular Diffusion in Articular Cartilage Measured using Fluorescence Recovery after Photobleaching",
+   "venue": "Annals of Biomedical Engineering",
+   "doi": "10.1114/1.1581879",
+   "field": "transport/diffusion",
+   "role": "other"
+  },
+  {
+   "key": "miller2003density",
+   "first": "Miller",
+   "authors": [
+    [
+     "Miller",
+     "C. C."
+    ],
+    [
+     "Godeau",
+     "G."
+    ],
+    [
+     "Lebreton‐DeCoster",
+     "C."
+    ],
+    [
+     "Desmoulière",
+     "A."
+    ],
+    [
+     "Pellat",
+     "B."
+    ],
+    [
+     "Dubertret",
+     "L."
+    ],
+    [
+     "Coulomb",
+     "B."
+    ]
+   ],
+   "year": 2003,
+   "title": "Validation of a morphometric method for evaluating fibroblast numbers in normal and pathologic tissues",
+   "venue": "Experimental Dermatology",
+   "doi": "10.1034/j.1600-0625.2003.00023.x",
+   "field": "skin/matrix",
+   "role": "other"
+  },
+  {
+   "key": "thannickal2003fak",
+   "first": "Thannickal",
+   "authors": [
+    [
+     "Thannickal",
+     "Victor J."
+    ],
+    [
+     "Lee",
+     "Daniel Y."
+    ],
+    [
+     "White",
+     "Eric S."
+    ],
+    [
+     "Cui",
+     "Zongbin"
+    ],
+    [
+     "Larios",
+     "Jose M."
+    ],
+    [
+     "Chacon",
+     "Raquel"
+    ],
+    [
+     "Horowitz",
+     "Jeffrey C."
+    ],
+    [
+     "Day",
+     "Regina M."
+    ],
+    [
+     "Thomas",
+     "Peedikayil E."
+    ]
+   ],
+   "year": 2003,
+   "title": "Myofibroblast differentiation by transforming growth factor-beta1 is dependent on cell adhesion and integrin signaling via focal adhesion kinase",
+   "venue": "Journal of Biological Chemistry",
+   "doi": "10.1074/jbc.m208544200",
+   "field": "tgfb/responses",
+   "role": "other"
+  },
+  {
    "key": "hanasono2003fibroblasts",
    "first": "Hanasono",
    "authors": [
@@ -2174,6 +4268,190 @@
    "pmid": "14690333",
    "openalex": "W1982974441",
    "field": "skin/epidermis",
+   "role": "other"
+  },
+  {
+   "key": "ghosh2004pparg",
+   "first": "Ghosh",
+   "authors": [
+    [
+     "Ghosh",
+     "Asish K."
+    ],
+    [
+     "Bhattacharyya",
+     "Swati"
+    ],
+    [
+     "Lakos",
+     "Gabriella"
+    ],
+    [
+     "Chen",
+     "Shu‐Jen"
+    ],
+    [
+     "Mori",
+     "Yasuji"
+    ],
+    [
+     "Varga",
+     "John"
+    ]
+   ],
+   "year": 2004,
+   "title": "Disruption of transforming growth factor β signaling and profibrotic responses in normal skin fibroblasts by peroxisome proliferator–activated receptor γ",
+   "venue": "Arthritis & Rheumatism",
+   "doi": "10.1002/art.20104",
+   "field": "tgfb/signalling",
+   "role": "other"
+  },
+  {
+   "key": "grotendorst2004combinatorial",
+   "first": "Grotendorst",
+   "authors": [
+    [
+     "Grotendorst",
+     "Gary R."
+    ],
+    [
+     "Rahmanie",
+     "Hamed"
+    ],
+    [
+     "Duncan",
+     "Matthew R."
+    ]
+   ],
+   "year": 2004,
+   "title": "Combinatorial signaling pathways determine fibroblast proliferation and myofibroblast differentiation",
+   "venue": "The FASEB Journal",
+   "doi": "10.1096/fj.03-0699com",
+   "field": "tgfb/responses",
+   "role": "other"
+  },
+  {
+   "key": "omahony2004igg",
+   "first": "O’Mahony",
+   "authors": [
+    [
+     "O’Mahony",
+     "Susan"
+    ],
+    [
+     "Rose",
+     "Sarah L."
+    ],
+    [
+     "Chilvers",
+     "Alison J."
+    ],
+    [
+     "Ballinger",
+     "James R."
+    ],
+    [
+     "Solanki",
+     "Chandra K."
+    ],
+    [
+     "Barber",
+     "Robert W."
+    ],
+    [
+     "Mortimer",
+     "Peter S."
+    ],
+    [
+     "Purushotham",
+     "Arnie D."
+    ],
+    [
+     "Peters",
+     "A. Michael"
+    ]
+   ],
+   "year": 2004,
+   "title": "Finding an optimal method for imaging lymphatic vessels of the upper limb",
+   "venue": "European Journal of Nuclear Medicine and Molecular Imaging",
+   "doi": "10.1007/s00259-003-1399-3",
+   "field": "transport/skin",
+   "role": "other"
+  },
+  {
+   "key": "quan2004uv",
+   "first": "Quan",
+   "authors": [
+    [
+     "Quan",
+     "Taihao"
+    ],
+    [
+     "He",
+     "Tianyuan"
+    ],
+    [
+     "Kang",
+     "Sewon"
+    ],
+    [
+     "Voorhees",
+     "John J."
+    ],
+    [
+     "Fisher",
+     "Gary J."
+    ]
+   ],
+   "year": 2004,
+   "title": "Solar Ultraviolet Irradiation Reduces Collagen in Photoaged Human Skin by Blocking Transforming Growth Factor-β Type II Receptor/Smad Signaling",
+   "venue": "The American Journal of Pathology",
+   "doi": "10.1016/s0002-9440(10)63337-8",
+   "field": "tgfb/responses",
+   "role": "other"
+  },
+  {
+   "key": "williams2004postbake",
+   "first": "Williams",
+   "authors": [
+    [
+     "Williams",
+     "John D."
+    ],
+    [
+     "Wang",
+     "Wanjun"
+    ]
+   ],
+   "year": 2004,
+   "title": "Study on the postbaking process and the effects on UV lithography of high aspect ratio SU-8 microstructures",
+   "venue": "Journal of Micro/Nanopatterning, Materials, and Metrology",
+   "doi": "10.1117/1.1792650",
+   "field": "delivery/microneedles",
+   "role": "other"
+  },
+  {
+   "key": "yasui2004shg",
+   "first": "Yasui",
+   "authors": [
+    [
+     "Yasui",
+     "Takeshi"
+    ],
+    [
+     "Tohno",
+     "Yoshiyuki"
+    ],
+    [
+     "Araki",
+     "Tsutomu"
+    ]
+   ],
+   "year": 2004,
+   "title": "Characterization of collagen orientation in human dermis by two-dimensional second-harmonic-generation polarimetry",
+   "venue": "Journal of Biomedical Optics",
+   "doi": "10.1117/1.1644116",
+   "field": "skin/matrix",
    "role": "other"
   },
   {
@@ -2342,6 +4620,146 @@
    "role": "group"
   },
   {
+   "key": "belyakov2005skin",
+   "first": "Belyakov",
+   "authors": [
+    [
+     "Belyakov",
+     "Oleg V."
+    ],
+    [
+     "Mitchell",
+     "Stephen A."
+    ],
+    [
+     "Parikh",
+     "Deep"
+    ],
+    [
+     "Randers-Pehrson",
+     "Gerhard"
+    ],
+    [
+     "Marino",
+     "Stephen A."
+    ],
+    [
+     "Amundson",
+     "Sally A."
+    ],
+    [
+     "Geard",
+     "Charles R."
+    ],
+    [
+     "Brenner",
+     "David J."
+    ]
+   ],
+   "year": 2005,
+   "title": "Biological effects in unirradiated human tissue induced by radiation damage up to 1 mm away",
+   "venue": "Proceedings of the National Academy of Sciences",
+   "doi": "10.1073/pnas.0505020102",
+   "field": "transport/range",
+   "role": "other"
+  },
+  {
+   "key": "debacqchainiaux2005uvb",
+   "first": "Debacq-Chainiaux",
+   "authors": [
+    [
+     "Debacq-Chainiaux",
+     "Florence"
+    ],
+    [
+     "Borlon",
+     "Céline"
+    ],
+    [
+     "Pascal",
+     "Thierry"
+    ],
+    [
+     "Royer",
+     "Véronique"
+    ],
+    [
+     "Eliaers",
+     "François"
+    ],
+    [
+     "Ninane",
+     "Noëlle"
+    ],
+    [
+     "Carrard",
+     "Géraldine"
+    ],
+    [
+     "Friguet",
+     "Bertrand"
+    ],
+    [
+     "de Longueville",
+     "Françoise"
+    ],
+    [
+     "Boffe",
+     "Sophie"
+    ],
+    [
+     "Remacle",
+     "José"
+    ],
+    [
+     "Toussaint",
+     "Olivier"
+    ]
+   ],
+   "year": 2005,
+   "title": "Repeated exposure of human skin fibroblasts to UVB at subcytotoxic level triggers premature senescence through the TGF-β1 signaling pathway",
+   "venue": "Journal of Cell Science",
+   "doi": "10.1242/jcs.01651",
+   "field": "senescence/markers",
+   "role": "other"
+  },
+  {
+   "key": "modi2005igg",
+   "first": "Modi",
+   "authors": [
+    [
+     "Modi",
+     "Stephanie"
+    ],
+    [
+     "Stanton",
+     "Anthony W. B."
+    ],
+    [
+     "Mellor",
+     "Russell H."
+    ],
+    [
+     "Peters",
+     "A. Michael"
+    ],
+    [
+     "Levick",
+     "J. Rodney"
+    ],
+    [
+     "Mortimer",
+     "Peter S."
+    ]
+   ],
+   "year": 2005,
+   "title": "Regional Distribution of Epifascial Swelling and Epifascial Lymph Drainage Rate Constants in Breast Cancer-Related Lymphedema",
+   "venue": "Lymphatic Research and Biology",
+   "doi": "10.1089/lrb.2005.3.3",
+   "field": "transport/skin",
+   "role": "other"
+  },
+  {
    "key": "nouveaurichard2005ageing",
    "first": "Nouveau-Richard",
    "authors": [
@@ -2390,6 +4808,110 @@
    "pmid": "16154324",
    "openalex": "W1991092008",
    "field": "skin/ethnicity",
+   "role": "other"
+  },
+  {
+   "key": "martanto2006microinfusion",
+   "first": "Martanto",
+   "authors": [
+    [
+     "Martanto",
+     "Wijaya"
+    ],
+    [
+     "Moore",
+     "Jason S."
+    ],
+    [
+     "Kashlan",
+     "Osama"
+    ],
+    [
+     "Kamath",
+     "Rachna"
+    ],
+    [
+     "Wang",
+     "Ping M."
+    ],
+    [
+     "O'Neal",
+     "Jessica M."
+    ],
+    [
+     "Prausnitz",
+     "Mark R."
+    ]
+   ],
+   "year": 2006,
+   "title": "Microinfusion Using Hollow Microneedles",
+   "venue": "Pharmaceutical Research",
+   "doi": "10.1007/s11095-005-8498-8",
+   "field": "delivery/microneedles",
+   "role": "other"
+  },
+  {
+   "key": "mata2006multilayer",
+   "first": "Mata",
+   "authors": [
+    [
+     "Mata",
+     "Alvaro"
+    ],
+    [
+     "Fleischman",
+     "Aaron J"
+    ],
+    [
+     "Roy",
+     "Shuvo"
+    ]
+   ],
+   "year": 2006,
+   "title": "Fabrication of multi-layer SU-8 microstructures",
+   "venue": "Journal of Micromechanics and Microengineering",
+   "doi": "10.1088/0960-1317/16/2/012",
+   "field": "delivery/microneedles",
+   "role": "other"
+  },
+  {
+   "key": "serpero2006polyp",
+   "first": "Serpero",
+   "authors": [
+    [
+     "Serpero",
+     "L"
+    ],
+    [
+     "Petecchia",
+     "L"
+    ],
+    [
+     "Sabatini",
+     "F"
+    ],
+    [
+     "Giuliani",
+     "M"
+    ],
+    [
+     "Silvestri",
+     "M"
+    ],
+    [
+     "Diblasi",
+     "P"
+    ],
+    [
+     "Rossi",
+     "G"
+    ]
+   ],
+   "year": 2006,
+   "title": "The effect of transforming growth factor (TGF)-β1 and (TGF)-β2 on nasal polyp fibroblast activities involved upper airway remodeling: Modulation by fluticasone propionate",
+   "venue": "Immunology Letters",
+   "doi": "10.1016/j.imlet.2006.01.003",
+   "field": "tgfb/responses",
    "role": "other"
   },
   {
@@ -2527,6 +5049,174 @@
    "openalex": "W2082359849",
    "field": "nucleus/structure",
    "role": "group"
+  },
+  {
+   "key": "jeyapalan2007primates",
+   "first": "Jeyapalan",
+   "authors": [
+    [
+     "Jeyapalan",
+     "Jessie C."
+    ],
+    [
+     "Ferreira",
+     "Mark"
+    ],
+    [
+     "Sedivy",
+     "John M."
+    ],
+    [
+     "Herbig",
+     "Utz"
+    ]
+   ],
+   "year": 2007,
+   "title": "Accumulation of senescent cells in mitotic tissue of aging primates",
+   "venue": "Mechanisms of Ageing and Development",
+   "doi": "10.1016/j.mad.2006.11.008",
+   "field": "senescence/markers",
+   "role": "other"
+  },
+  {
+   "key": "laurent2007needlelength",
+   "first": "Laurent",
+   "authors": [
+    [
+     "Laurent",
+     "Aurélie"
+    ],
+    [
+     "Mistretta",
+     "Frédéric"
+    ],
+    [
+     "Bottigioli",
+     "David"
+    ],
+    [
+     "Dahel",
+     "Karima"
+    ],
+    [
+     "Goujon",
+     "Catherine"
+    ],
+    [
+     "Nicolas",
+     "Jean François"
+    ],
+    [
+     "Hennino",
+     "Anca"
+    ],
+    [
+     "Laurent",
+     "Philippe E."
+    ]
+   ],
+   "year": 2007,
+   "title": "Echographic measurement of skin thickness in adults by high frequency ultrasound to assess the appropriate microneedle length for intradermal delivery of vaccines",
+   "venue": "Vaccine",
+   "doi": "10.1016/j.vaccine.2007.05.046",
+   "field": "skin/thickness",
+   "role": "other"
+  },
+  {
+   "key": "rolfe2007fetal",
+   "first": "Rolfe",
+   "authors": [
+    [
+     "Rolfe",
+     "Kerstin J."
+    ],
+    [
+     "Richardson",
+     "Janette"
+    ],
+    [
+     "Vigor",
+     "Charlotte"
+    ],
+    [
+     "Irvine",
+     "Laurie M."
+    ],
+    [
+     "Grobbelaar",
+     "Addie O."
+    ],
+    [
+     "Linge",
+     "Claire"
+    ]
+   ],
+   "year": 2007,
+   "title": "A Role for TGF-β1-Induced Cellular Responses during Wound Healing of the Non-Scarring Early Human Fetus?",
+   "venue": "Journal of Investigative Dermatology",
+   "doi": "10.1038/sj.jid.5700951",
+   "field": "tgfb/responses",
+   "role": "other"
+  },
+  {
+   "key": "swartz2007interstitial",
+   "first": "Swartz",
+   "authors": [
+    [
+     "Swartz",
+     "Melody A."
+    ],
+    [
+     "Fleury",
+     "Mark E."
+    ]
+   ],
+   "year": 2007,
+   "title": "Interstitial Flow and Its Effects in Soft Tissues",
+   "venue": "Annual Review of Biomedical Engineering",
+   "doi": "10.1146/annurev.bioeng.9.060906.151850",
+   "field": "transport/diffusion",
+   "role": "other"
+  },
+  {
+   "key": "verbaan2007arrays",
+   "first": "Verbaan",
+   "authors": [
+    [
+     "Verbaan",
+     "F.J."
+    ],
+    [
+     "Bal",
+     "S.M."
+    ],
+    [
+     "van den Berg",
+     "D.J."
+    ],
+    [
+     "Groenink",
+     "W.H.H."
+    ],
+    [
+     "Verpoorten",
+     "H."
+    ],
+    [
+     "Lüttge",
+     "R."
+    ],
+    [
+     "Bouwstra",
+     "J.A."
+    ]
+   ],
+   "year": 2007,
+   "title": "Assembled microneedle arrays enhance the transport of compounds varying over a large range of molecular weight across human dermatomed skin",
+   "venue": "Journal of Controlled Release",
+   "doi": "10.1016/j.jconrel.2006.11.009",
+   "field": "delivery/microneedles",
+   "role": "other"
   },
   {
    "key": "kicheva2007dpp",
@@ -2676,6 +5366,138 @@
    "role": "group"
   },
   {
+   "key": "kretsos2008dermis",
+   "first": "Kretsos",
+   "authors": [
+    [
+     "Kretsos",
+     "Kosmas"
+    ],
+    [
+     "Miller",
+     "Matthew A."
+    ],
+    [
+     "Zamora-Estrada",
+     "Grettel"
+    ],
+    [
+     "Kasting",
+     "Gerald B."
+    ]
+   ],
+   "year": 2008,
+   "title": "Partitioning, diffusivity and clearance of skin permeants in mammalian dermis",
+   "venue": "International Journal of Pharmaceutics",
+   "doi": "10.1016/j.ijpharm.2007.06.020",
+   "field": "transport/skin",
+   "role": "other"
+  },
+  {
+   "key": "sykova2008brain",
+   "first": "Syková",
+   "authors": [
+    [
+     "Syková",
+     "Eva"
+    ],
+    [
+     "Nicholson",
+     "Charles"
+    ]
+   ],
+   "year": 2008,
+   "title": "Diffusion in Brain Extracellular Space",
+   "venue": "Physiological Reviews",
+   "doi": "10.1152/physrev.00027.2007",
+   "field": "transport/diffusion",
+   "role": "other"
+  },
+  {
+   "key": "thorne2008lactoferrin",
+   "first": "Thorne",
+   "authors": [
+    [
+     "Thorne",
+     "Robert G."
+    ],
+    [
+     "Lakkaraju",
+     "Aparna"
+    ],
+    [
+     "Rodriguez-Boulan",
+     "Enrique"
+    ],
+    [
+     "Nicholson",
+     "Charles"
+    ]
+   ],
+   "year": 2008,
+   "title": "In vivo diffusion of lactoferrin in brain extracellular space is regulated by interactions with heparan sulfate",
+   "venue": "Proceedings of the National Academy of Sciences",
+   "doi": "10.1073/pnas.0711345105",
+   "field": "transport/diffusion",
+   "role": "other"
+  },
+  {
+   "key": "wong2008rdeb",
+   "first": "Wong",
+   "authors": [
+    [
+     "Wong",
+     "Tracy"
+    ],
+    [
+     "Gammon",
+     "Luke"
+    ],
+    [
+     "Liu",
+     "Lu"
+    ],
+    [
+     "Mellerio",
+     "Jemima E."
+    ],
+    [
+     "Dopping-Hepenstal",
+     "Patricia J.C."
+    ],
+    [
+     "Pacy",
+     "John"
+    ],
+    [
+     "Elia",
+     "George"
+    ],
+    [
+     "Jeffery",
+     "Rosemary"
+    ],
+    [
+     "Leigh",
+     "Irene M."
+    ],
+    [
+     "Navsaria",
+     "Harshad"
+    ],
+    [
+     "McGrath",
+     "John A."
+    ]
+   ],
+   "year": 2008,
+   "title": "Potential of Fibroblast Cell Therapy for Recessive Dystrophic Epidermolysis Bullosa",
+   "venue": "Journal of Investigative Dermatology",
+   "doi": "10.1038/jid.2008.78",
+   "field": "delivery/cell-therapy",
+   "role": "other"
+  },
+  {
    "key": "marino2008sensitivity",
    "first": "Marino",
    "authors": [
@@ -2821,6 +5643,54 @@
    "pmid": "19115004",
    "openalex": "W2081747986",
    "field": "senescence/fibroblasts",
+   "role": "other"
+  },
+  {
+   "key": "shiwen2009tak1",
+   "first": "Shi‐Wen",
+   "authors": [
+    [
+     "Shi‐Wen",
+     "Xu"
+    ],
+    [
+     "Parapuram",
+     "Sunil K."
+    ],
+    [
+     "Pala",
+     "Daphne"
+    ],
+    [
+     "Chen",
+     "Yunliang"
+    ],
+    [
+     "Carter",
+     "David E."
+    ],
+    [
+     "Eastwood",
+     "Mark"
+    ],
+    [
+     "Denton",
+     "Christopher P."
+    ],
+    [
+     "Abraham",
+     "David J."
+    ],
+    [
+     "Leask",
+     "Andrew"
+    ]
+   ],
+   "year": 2009,
+   "title": "Requirement of transforming growth factor β–activated kinase 1 for transforming growth factor β–induced α‐smooth muscle actin expression and extracellular matrix contraction in fibroblasts",
+   "venue": "Arthritis & Rheumatism",
+   "doi": "10.1002/art.24223",
+   "field": "tgfb/signalling",
    "role": "other"
   },
   {
@@ -3095,6 +5965,86 @@
    "role": "other"
   },
   {
+   "key": "danysh2010capsule",
+   "first": "Danysh",
+   "authors": [
+    [
+     "Danysh",
+     "Brian P."
+    ],
+    [
+     "Patel",
+     "Tapan P."
+    ],
+    [
+     "Czymmek",
+     "Kirk J."
+    ],
+    [
+     "Edwards",
+     "David A."
+    ],
+    [
+     "Wang",
+     "Liyun"
+    ],
+    [
+     "Pande",
+     "Jayanti"
+    ],
+    [
+     "Duncan",
+     "Melinda K."
+    ]
+   ],
+   "year": 2010,
+   "title": "Characterizing molecular diffusion in the lens capsule",
+   "venue": "Matrix Biology",
+   "doi": "10.1016/j.matbio.2009.12.004",
+   "field": "transport/diffusion",
+   "role": "other"
+  },
+  {
+   "key": "donnelly2010geometry",
+   "first": "Donnelly",
+   "authors": [
+    [
+     "Donnelly",
+     "Ryan F."
+    ],
+    [
+     "Garland",
+     "Martin J."
+    ],
+    [
+     "Morrow",
+     "Desmond I.J."
+    ],
+    [
+     "Migalska",
+     "Katarzyna"
+    ],
+    [
+     "Singh",
+     "Thakur Raghu Raj"
+    ],
+    [
+     "Majithiya",
+     "Rita"
+    ],
+    [
+     "Woolfson",
+     "A. David"
+    ]
+   ],
+   "year": 2010,
+   "title": "Optical coherence tomography is a valuable tool in the study of the effects of microneedle geometry on skin penetration characteristics and in-skin dissolution",
+   "venue": "Journal of Controlled Release",
+   "doi": "10.1016/j.jconrel.2010.08.008",
+   "field": "delivery/microneedles",
+   "role": "other"
+  },
+  {
    "key": "mazumder2010organization",
    "first": "Mazumder",
    "authors": [
@@ -3296,6 +6246,194 @@
    "role": "other"
   },
   {
+   "key": "li2011fascial",
+   "first": "Li",
+   "authors": [
+    [
+     "Li",
+     "Weihui"
+    ],
+    [
+     "Ahn",
+     "Andrew C."
+    ]
+   ],
+   "year": 2011,
+   "title": "Subcutaneous Fascial Bands—A Qualitative and Morphometric Analysis",
+   "venue": "PLoS ONE",
+   "doi": "10.1371/journal.pone.0023987",
+   "field": "skin/hypodermis",
+   "role": "other"
+  },
+  {
+   "key": "mccollum2011avotermin",
+   "first": "McCollum",
+   "authors": [
+    [
+     "McCollum",
+     "P T"
+    ],
+    [
+     "Bush",
+     "J A"
+    ],
+    [
+     "James",
+     "G"
+    ],
+    [
+     "Mason",
+     "T"
+    ],
+    [
+     "O'Kane",
+     "S"
+    ],
+    [
+     "McCollum",
+     "C"
+    ],
+    [
+     "Krievins",
+     "D"
+    ],
+    [
+     "Shiralkar",
+     "S"
+    ],
+    [
+     "Ferguson",
+     "M W J"
+    ]
+   ],
+   "year": 2011,
+   "title": "Randomized phase II clinical trial of avotermin versus placebo for scar improvement",
+   "venue": "British Journal of Surgery",
+   "doi": "10.1002/bjs.7438",
+   "field": "tgfb/in-vivo",
+   "role": "other"
+  },
+  {
+   "key": "nakerakanti2011ccn2",
+   "first": "Nakerakanti",
+   "authors": [
+    [
+     "Nakerakanti",
+     "Sashidhar S."
+    ],
+    [
+     "Bujor",
+     "Andreea M."
+    ],
+    [
+     "Trojanowska",
+     "Maria"
+    ]
+   ],
+   "year": 2011,
+   "title": "CCN2 Is Required for the TGF-β Induced Activation of Smad1 - Erk1/2 Signaling Network",
+   "venue": "PLoS ONE",
+   "doi": "10.1371/journal.pone.0021911",
+   "field": "tgfb/signalling",
+   "role": "other"
+  },
+  {
+   "key": "yuki2011tight",
+   "first": "Yuki",
+   "authors": [
+    [
+     "Yuki",
+     "Takuo"
+    ],
+    [
+     "Hachiya",
+     "Akira"
+    ],
+    [
+     "Kusaka",
+     "Ayumi"
+    ],
+    [
+     "Sriwiriyanont",
+     "Penkanok"
+    ],
+    [
+     "Visscher",
+     "Marty O."
+    ],
+    [
+     "Morita",
+     "Kazumasa"
+    ],
+    [
+     "Muto",
+     "Masahiko"
+    ],
+    [
+     "Miyachi",
+     "Yoshiki"
+    ],
+    [
+     "Sugiyama",
+     "Yoshinori"
+    ],
+    [
+     "Inoue",
+     "Shintaro"
+    ]
+   ],
+   "year": 2011,
+   "title": "Characterization of Tight Junctions and Their Disruption by UVB in Human Epidermis and Cultured Keratinocytes",
+   "venue": "Journal of Investigative Dermatology",
+   "doi": "10.1038/jid.2010.385",
+   "field": "transport/skin",
+   "role": "other"
+  },
+  {
+   "key": "zi2011dynamics",
+   "first": "Zi",
+   "authors": [
+    [
+     "Zi",
+     "Zhike"
+    ],
+    [
+     "Feng",
+     "Zipei"
+    ],
+    [
+     "Chapnick",
+     "Douglas A"
+    ],
+    [
+     "Dahl",
+     "Markus"
+    ],
+    [
+     "Deng",
+     "Difan"
+    ],
+    [
+     "Klipp",
+     "Edda"
+    ],
+    [
+     "Moustakas",
+     "Aristidis"
+    ],
+    [
+     "Liu",
+     "Xuedong"
+    ]
+   ],
+   "year": 2011,
+   "title": "Quantitative analysis of transient and sustained transforming growth factor‐β signaling dynamics",
+   "venue": "Molecular Systems Biology",
+   "doi": "10.1038/msb.2011.22",
+   "field": "tgfb/signalling",
+   "role": "other"
+  },
+  {
    "key": "burton2011hmts",
    "first": "Burton",
    "authors": [
@@ -3483,6 +6621,34 @@
    "pmid": "22772636",
    "openalex": "W2155967354",
    "field": "skin/thickness",
+   "role": "other"
+  },
+  {
+   "key": "gupta2012anesthesia",
+   "first": "Gupta",
+   "authors": [
+    [
+     "Gupta",
+     "Jyoti"
+    ],
+    [
+     "Denson",
+     "Donald D."
+    ],
+    [
+     "Felner",
+     "Eric I."
+    ],
+    [
+     "Prausnitz",
+     "Mark R."
+    ]
+   ],
+   "year": 2012,
+   "title": "Rapid Local Anesthesia in Humans Using Minimally Invasive Microneedles",
+   "venue": "The Clinical Journal of Pain",
+   "doi": "10.1097/ajp.0b013e318225dbe9",
+   "field": "delivery/microneedles",
    "role": "other"
   },
   {
@@ -3926,6 +7092,166 @@
    "role": "other"
   },
   {
+   "key": "albro2013superficial",
+   "first": "Albro",
+   "authors": [
+    [
+     "Albro",
+     "Michael B."
+    ],
+    [
+     "Nims",
+     "Robert J."
+    ],
+    [
+     "Cigan",
+     "Alexander D."
+    ],
+    [
+     "Yeroushalmi",
+     "Kevin J."
+    ],
+    [
+     "Alliston",
+     "Tamara"
+    ],
+    [
+     "Hung",
+     "Clark T."
+    ],
+    [
+     "Ateshian",
+     "Gerard A."
+    ]
+   ],
+   "year": 2013,
+   "title": "Accumulation of Exogenous Activated TGF-β in the Superficial Zone of Articular Cartilage",
+   "venue": "Biophysical Journal",
+   "doi": "10.1016/j.bpj.2013.02.052",
+   "field": "transport/engineered-tissue",
+   "role": "other"
+  },
+  {
+   "key": "mcnairn2013sebocytes",
+   "first": "McNairn",
+   "authors": [
+    [
+     "McNairn",
+     "Adrian J"
+    ],
+    [
+     "Doucet",
+     "Yanne"
+    ],
+    [
+     "Demaude",
+     "Julien"
+    ],
+    [
+     "Brusadelli",
+     "Marion"
+    ],
+    [
+     "Gordon",
+     "Christopher B"
+    ],
+    [
+     "Uribe-Rivera",
+     "Armando"
+    ],
+    [
+     "Lambert",
+     "Paul F"
+    ],
+    [
+     "Bouez",
+     "Charbel"
+    ],
+    [
+     "Breton",
+     "Lionel"
+    ],
+    [
+     "Guasch",
+     "Géraldine"
+    ]
+   ],
+   "year": 2013,
+   "title": "TGFβ signaling regulates lipogenesis in human sebaceous glands cells",
+   "venue": "BMC Dermatology",
+   "doi": "10.1186/1471-5945-13-2",
+   "field": "tgfb/responses",
+   "role": "other"
+  },
+  {
+   "key": "petrof2013erosions",
+   "first": "Petrof",
+   "authors": [
+    [
+     "Petrof",
+     "G."
+    ],
+    [
+     "Martinez-Queipo",
+     "M."
+    ],
+    [
+     "Mellerio",
+     "J.E."
+    ],
+    [
+     "Kemp",
+     "P."
+    ],
+    [
+     "McGrath",
+     "J.A."
+    ]
+   ],
+   "year": 2013,
+   "title": "Fibroblast cell therapy enhances initial healing in recessive dystrophic epidermolysis bullosa wounds: results of a randomized, vehicle-controlled trial",
+   "venue": "British Journal of Dermatology",
+   "doi": "10.1111/bjd.12599",
+   "field": "delivery/cell-therapy",
+   "role": "other"
+  },
+  {
+   "key": "yoshida2013sg2",
+   "first": "Yoshida",
+   "authors": [
+    [
+     "Yoshida",
+     "Kazue"
+    ],
+    [
+     "Yokouchi",
+     "Mariko"
+    ],
+    [
+     "Nagao",
+     "Keisuke"
+    ],
+    [
+     "Ishii",
+     "Ken"
+    ],
+    [
+     "Amagai",
+     "Masayuki"
+    ],
+    [
+     "Kubo",
+     "Akiharu"
+    ]
+   ],
+   "year": 2013,
+   "title": "Functional tight junction barrier localizes in the second layer of the stratum granulosum of human epidermis",
+   "venue": "Journal of Dermatological Science",
+   "doi": "10.1016/j.jdermsci.2013.04.021",
+   "field": "transport/skin",
+   "role": "other"
+  },
+  {
    "key": "longo2013confocal",
    "first": "Longo",
    "authors": [
@@ -4354,6 +7680,70 @@
    "pmid": "24083168",
    "openalex": "W2076149676",
    "field": "skin/hypodermis",
+   "role": "other"
+  },
+  {
+   "key": "he2014oxidative",
+   "first": "He",
+   "authors": [
+    [
+     "He",
+     "Tianyuan"
+    ],
+    [
+     "Quan",
+     "Taihao"
+    ],
+    [
+     "Shao",
+     "Yuan"
+    ],
+    [
+     "Voorhees",
+     "John J."
+    ],
+    [
+     "Fisher",
+     "Gary J."
+    ]
+   ],
+   "year": 2014,
+   "title": "Oxidative exposure impairs TGF-β pathway via reduction of type II receptor and SMAD3 in human skin fibroblasts",
+   "venue": "AGE",
+   "doi": "10.1007/s11357-014-9623-6",
+   "field": "tgfb/signalling",
+   "role": "other"
+  },
+  {
+   "key": "romgens2014tip",
+   "first": "Römgens",
+   "authors": [
+    [
+     "Römgens",
+     "A.M."
+    ],
+    [
+     "Bader",
+     "D.L."
+    ],
+    [
+     "Bouwstra",
+     "J.A."
+    ],
+    [
+     "Baaijens",
+     "F.P.T."
+    ],
+    [
+     "Oomens",
+     "C.W.J."
+    ]
+   ],
+   "year": 2014,
+   "title": "Monitoring the penetration process of single microneedles with varying tip diameters",
+   "venue": "Journal of the Mechanical Behavior of Biomedical Materials",
+   "doi": "10.1016/j.jmbbm.2014.09.015",
+   "field": "delivery/microneedles",
    "role": "other"
   },
   {
@@ -4850,6 +8240,86 @@
    "role": "other"
   },
   {
+   "key": "marangoni2015adipocytes",
+   "first": "Marangoni",
+   "authors": [
+    [
+     "Marangoni",
+     "Roberta Goncalves"
+    ],
+    [
+     "Korman",
+     "Benjamin D."
+    ],
+    [
+     "Wei",
+     "Jun"
+    ],
+    [
+     "Wood",
+     "Tammara A."
+    ],
+    [
+     "Graham",
+     "Lauren V."
+    ],
+    [
+     "Whitfield",
+     "Michael L."
+    ],
+    [
+     "Scherer",
+     "Philipp E."
+    ],
+    [
+     "Tourtellotte",
+     "Warren G."
+    ],
+    [
+     "Varga",
+     "John"
+    ]
+   ],
+   "year": 2015,
+   "title": "Myofibroblasts in Murine Cutaneous Fibrosis Originate From Adiponectin‐Positive Intradermal Progenitors",
+   "venue": "Arthritis & Rheumatology",
+   "doi": "10.1002/art.38990",
+   "field": "skin/hypodermis",
+   "role": "other"
+  },
+  {
+   "key": "romgens2015diffusion",
+   "first": "Römgens",
+   "authors": [
+    [
+     "Römgens",
+     "Anne M."
+    ],
+    [
+     "Bader",
+     "Dan L."
+    ],
+    [
+     "Bouwstra",
+     "Joke A."
+    ],
+    [
+     "Baaijens",
+     "Frank P.T."
+    ],
+    [
+     "Oomens",
+     "Cees W.J."
+    ]
+   ],
+   "year": 2015,
+   "title": "Diffusion profile of macromolecules within and between human skin layers for (trans)dermal drug delivery",
+   "venue": "Journal of the Mechanical Behavior of Biomedical Materials",
+   "doi": "10.1016/j.jmbbm.2015.06.019",
+   "field": "transport/skin",
+   "role": "other"
+  },
+  {
    "key": "shivashankar2015mechanobiology",
    "first": "Shivashankar",
    "authors": [
@@ -4900,6 +8370,46 @@
    "openalex": "W2149575268",
    "field": "mechanotransduction/cytoskeleton",
    "role": "group"
+  },
+  {
+   "key": "yokouchi2015tracers",
+   "first": "Yokouchi",
+   "authors": [
+    [
+     "Yokouchi",
+     "Mariko"
+    ],
+    [
+     "Kubo",
+     "Akiharu"
+    ],
+    [
+     "Kawasaki",
+     "Hiroshi"
+    ],
+    [
+     "Yoshida",
+     "Kazue"
+    ],
+    [
+     "Ishii",
+     "Ken"
+    ],
+    [
+     "Furuse",
+     "Mikio"
+    ],
+    [
+     "Amagai",
+     "Masayuki"
+    ]
+   ],
+   "year": 2015,
+   "title": "Epidermal tight junction barrier function is altered by skin inflammation, but not by filaggrin-deficient stratum corneum",
+   "venue": "Journal of Dermatological Science",
+   "doi": "10.1016/j.jdermsci.2014.11.007",
+   "field": "transport/skin",
+   "role": "other"
   },
   {
    "key": "milewski2015dermis",
@@ -5245,6 +8755,58 @@
    "pmid": "26508650",
    "openalex": "W2267074947",
    "field": "skin/thickness",
+   "role": "other"
+  },
+  {
+   "key": "lichtman2016isoforms",
+   "first": "Lichtman",
+   "authors": [
+    [
+     "Lichtman",
+     "Michael K."
+    ],
+    [
+     "Otero‐Vinas",
+     "Marta"
+    ],
+    [
+     "Falanga",
+     "Vincent"
+    ]
+   ],
+   "year": 2016,
+   "title": "Transforming growth factor beta (TGF‐β) isoforms in wound healing and fibrosis",
+   "venue": "Wound Repair and Regeneration",
+   "doi": "10.1111/wrr.12398",
+   "field": "tgfb/in-vivo",
+   "role": "other"
+  },
+  {
+   "key": "romgens2016compartment",
+   "first": "Römgens",
+   "authors": [
+    [
+     "Römgens",
+     "Anne M."
+    ],
+    [
+     "Bader",
+     "Dan L."
+    ],
+    [
+     "Bouwstra",
+     "Joke A."
+    ],
+    [
+     "Oomens",
+     "Cees W.J."
+    ]
+   ],
+   "year": 2016,
+   "title": "A theoretical compartment model for antigen kinetics in the skin",
+   "venue": "European Journal of Pharmaceutical Sciences",
+   "doi": "10.1016/j.ejps.2016.01.007",
+   "field": "transport/skin",
    "role": "other"
   },
   {
@@ -5862,6 +9424,114 @@
    "role": "group"
   },
   {
+   "key": "firooz2017echodensity",
+   "first": "Firooz",
+   "authors": [
+    [
+     "Firooz",
+     "A."
+    ],
+    [
+     "Rajabi‐Estarabadi",
+     "A."
+    ],
+    [
+     "Zartab",
+     "H."
+    ],
+    [
+     "Pazhohi",
+     "N."
+    ],
+    [
+     "Fanian",
+     "F."
+    ],
+    [
+     "Janani",
+     "L."
+    ]
+   ],
+   "year": 2017,
+   "title": "The influence of gender and age on the thickness and echo‐density of skin",
+   "venue": "Skin Research and Technology",
+   "doi": "10.1111/srt.12294",
+   "field": "skin/thickness",
+   "role": "other"
+  },
+  {
+   "key": "ma2017basement",
+   "first": "Ma",
+   "authors": [
+    [
+     "Ma",
+     "Mengqi"
+    ],
+    [
+     "Cao",
+     "Xueya"
+    ],
+    [
+     "Dai",
+     "Jianli"
+    ],
+    [
+     "Pastor-Pareja",
+     "José C."
+    ]
+   ],
+   "year": 2017,
+   "title": "Basement Membrane Manipulation in Drosophila Wing Discs Affects Dpp Retention but Not Growth Mechanoregulation",
+   "venue": "Developmental Cell",
+   "doi": "10.1016/j.devcel.2017.06.004",
+   "field": "transport/morphogen",
+   "role": "other"
+  },
+  {
+   "key": "oyleryaniv2017niches",
+   "first": "Oyler-Yaniv",
+   "authors": [
+    [
+     "Oyler-Yaniv",
+     "Alon"
+    ],
+    [
+     "Oyler-Yaniv",
+     "Jennifer"
+    ],
+    [
+     "Whitlock",
+     "Benjamin M."
+    ],
+    [
+     "Liu",
+     "Zhiduo"
+    ],
+    [
+     "Germain",
+     "Ronald N."
+    ],
+    [
+     "Huse",
+     "Morgan"
+    ],
+    [
+     "Altan-Bonnet",
+     "Grégoire"
+    ],
+    [
+     "Krichevsky",
+     "Oleg"
+    ]
+   ],
+   "year": 2017,
+   "title": "A Tunable Diffusion-Consumption Mechanism of Cytokine Propagation Enables Plasticity in Cell-to-Cell Communication in the Immune System",
+   "venue": "Immunity",
+   "doi": "10.1016/j.immuni.2017.03.011",
+   "field": "transport/range",
+   "role": "other"
+  },
+  {
    "key": "wang2017contacts",
    "first": "Wang",
    "authors": [
@@ -6448,6 +10118,54 @@
    "role": "group"
   },
   {
+   "key": "strasen2018variability",
+   "first": "Strasen",
+   "authors": [
+    [
+     "Strasen",
+     "Jette"
+    ],
+    [
+     "Sarma",
+     "Uddipan"
+    ],
+    [
+     "Jentsch",
+     "Marcel"
+    ],
+    [
+     "Bohn",
+     "Stefan"
+    ],
+    [
+     "Sheng",
+     "Caibin"
+    ],
+    [
+     "Horbelt",
+     "Daniel"
+    ],
+    [
+     "Knaus",
+     "Petra"
+    ],
+    [
+     "Legewie",
+     "Stefan"
+    ],
+    [
+     "Loewer",
+     "Alexander"
+    ]
+   ],
+   "year": 2018,
+   "title": "Cell‐specific responses to the cytokine TGFβ are determined by variability in protein levels",
+   "venue": "Molecular Systems Biology",
+   "doi": "10.15252/msb.20177733",
+   "field": "tgfb/signalling",
+   "role": "other"
+  },
+  {
    "key": "ghaffarizadeh2018physicell",
    "first": "Ghaffarizadeh",
    "authors": [
@@ -6973,6 +10691,62 @@
    "role": "group"
   },
   {
+   "key": "cordeiro2020templates",
+   "first": "Cordeiro",
+   "authors": [
+    [
+     "Cordeiro",
+     "Ana Sara"
+    ],
+    [
+     "Tekko",
+     "Ismaiel A."
+    ],
+    [
+     "Jomaa",
+     "Mohamed H."
+    ],
+    [
+     "Vora",
+     "Lalitkumar"
+    ],
+    [
+     "McAlister",
+     "Emma"
+    ],
+    [
+     "Volpe-Zanutto",
+     "Fabiana"
+    ],
+    [
+     "Nethery",
+     "Matthew"
+    ],
+    [
+     "Baine",
+     "Paul T."
+    ],
+    [
+     "Mitchell",
+     "Neil"
+    ],
+    [
+     "McNeill",
+     "David W."
+    ],
+    [
+     "Donnelly",
+     "Ryan F."
+    ]
+   ],
+   "year": 2020,
+   "title": "Two-Photon Polymerisation 3D Printing of Microneedle Array Templates with Versatile Designs: Application in the Development of Polymeric Drug Delivery Systems",
+   "venue": "Pharmaceutical Research",
+   "doi": "10.1007/s11095-020-02887-9",
+   "field": "delivery/microneedles",
+   "role": "other"
+  },
+  {
    "key": "idda2020senescence",
    "first": "Idda",
    "authors": [
@@ -7336,6 +11110,130 @@
    "role": "other"
   },
   {
+   "key": "jacobse2021adalimumab",
+   "first": "Jacobse",
+   "authors": [
+    [
+     "Jacobse",
+     "Justin"
+    ],
+    [
+     "ten Voorde",
+     "Wouter"
+    ],
+    [
+     "Tandon",
+     "Anushka"
+    ],
+    [
+     "Romeijn",
+     "Stefan G."
+    ],
+    [
+     "Grievink",
+     "Hendrika W."
+    ],
+    [
+     "van der Maaden",
+     "Koen"
+    ],
+    [
+     "van Esdonk",
+     "Michiel J."
+    ],
+    [
+     "Moes",
+     "Dirk Jan A.R."
+    ],
+    [
+     "Loeff",
+     "Floris"
+    ],
+    [
+     "Bloem",
+     "Karien"
+    ],
+    [
+     "de Vries",
+     "Annick"
+    ],
+    [
+     "Rispens",
+     "Theo"
+    ],
+    [
+     "Wolbink",
+     "Gertjan"
+    ],
+    [
+     "de Kam",
+     "Marieke"
+    ],
+    [
+     "Ziagkos",
+     "Dimitrios"
+    ],
+    [
+     "Moerland",
+     "Matthijs"
+    ],
+    [
+     "Jiskoot",
+     "Wim"
+    ],
+    [
+     "Bouwstra",
+     "Joke"
+    ],
+    [
+     "Burggraaf",
+     "Jacobus"
+    ],
+    [
+     "Schrier",
+     "Lenneke"
+    ],
+    [
+     "Rissmann",
+     "Robert"
+    ],
+    [
+     "ten Cate",
+     "Rebecca"
+    ]
+   ],
+   "year": 2021,
+   "title": "Comprehensive evaluation of microneedle‐based intradermal adalimumab delivery vs. subcutaneous administration: results of a randomized controlled clinical trial",
+   "venue": "British Journal of Clinical Pharmacology",
+   "doi": "10.1111/bcp.14729",
+   "field": "delivery/microneedles",
+   "role": "other"
+  },
+  {
+   "key": "mosetzupan2021elastin",
+   "first": "Moset Zupan",
+   "authors": [
+    [
+     "Moset Zupan",
+     "Andreja"
+    ],
+    [
+     "Nietupski",
+     "Carolyn"
+    ],
+    [
+     "Schutte",
+     "Stacey C."
+    ]
+   ],
+   "year": 2021,
+   "title": "Cyclic Adenosine Monophosphate Eliminates Sex Differences in Estradiol-Induced Elastin Production from Engineered Dermal Substitutes",
+   "venue": "International Journal of Molecular Sciences",
+   "doi": "10.3390/ijms22126358",
+   "field": "skin/hormones",
+   "role": "other"
+  },
+  {
    "key": "yang2021translation",
    "first": "Yang",
    "authors": [
@@ -7642,6 +11540,46 @@
    "role": "group"
   },
   {
+   "key": "farrokhi2022rejection",
+   "first": "Farrokhi",
+   "authors": [
+    [
+     "Farrokhi",
+     "Ali"
+    ],
+    [
+     "Rahavi",
+     "MohammadReza"
+    ],
+    [
+     "Jo",
+     "Sumin"
+    ],
+    [
+     "Jalili",
+     "Reza"
+    ],
+    [
+     "Lim",
+     "C. James"
+    ],
+    [
+     "Ghahsary",
+     "Aziz"
+    ],
+    [
+     "Reid",
+     "Gregor S. D."
+    ]
+   ],
+   "year": 2022,
+   "title": "Inflammatory Immune Responses Trigger Rejection of Allogeneic Fibroblasts Transplanted into Mouse Skin",
+   "venue": "Cell Transplantation",
+   "doi": "10.1177/09636897221113803",
+   "field": "delivery/cell-therapy",
+   "role": "other"
+  },
+  {
    "key": "lintzeri2022epidermis",
    "first": "Lintzeri",
    "authors": [
@@ -7901,6 +11839,62 @@
    "openalex": "W4310937776",
    "field": "learning",
    "role": "group"
+  },
+  {
+   "key": "urban2023isoforms",
+   "first": "Urban",
+   "authors": [
+    [
+     "Urban",
+     "Lukáš"
+    ],
+    [
+     "Čoma",
+     "Matúš"
+    ],
+    [
+     "Lacina",
+     "Lukáš"
+    ],
+    [
+     "Szabo",
+     "Pavol"
+    ],
+    [
+     "Sabová",
+     "Jana"
+    ],
+    [
+     "Urban",
+     "Tomáš"
+    ],
+    [
+     "Šuca",
+     "Hubert"
+    ],
+    [
+     "Lukačín",
+     "Štefan"
+    ],
+    [
+     "Zajíček",
+     "Robert"
+    ],
+    [
+     "Smetana",
+     "Karel"
+    ],
+    [
+     "Gál",
+     "Peter"
+    ]
+   ],
+   "year": 2023,
+   "title": "Heterogeneous response to TGF-β1/3 isoforms in fibroblasts of different origins: implications for wound healing and tumorigenesis",
+   "venue": "Histochemistry and Cell Biology",
+   "doi": "10.1007/s00418-023-02221-5",
+   "field": "tgfb/in-vivo",
+   "role": "other"
   },
   {
    "key": "yuan2023thesis",
@@ -8579,6 +12573,38 @@
    "pmid": "39447669",
    "openalex": "W4403627715",
    "field": "transport/engineered-tissue",
+   "role": "other"
+  },
+  {
+   "key": "ramamurthy2025borders",
+   "first": "Ramamurthy",
+   "authors": [
+    [
+     "Ramamurthy",
+     "Madhi Oli"
+    ],
+    [
+     "Subramanian",
+     "Poorvi"
+    ],
+    [
+     "Aravindan",
+     "Sivaroopan"
+    ],
+    [
+     "Periyasamy",
+     "Loganayaki"
+    ],
+    [
+     "Aravindan",
+     "Natarajan"
+    ]
+   ],
+   "year": 2025,
+   "title": "Radiation Without Borders: Unraveling Bystander and Non-Targeted Effects in Oncology",
+   "venue": "Cells",
+   "doi": "10.3390/cells14221761",
+   "field": "transport/range",
    "role": "other"
   },
   {
@@ -12181,11 +16207,44 @@
    "pre": []
   },
   {
+   "id": "ogston1973transport.1",
+   "paper": "ogston1973transport",
+   "n": 1,
+   "text": "Retardation of compact particles in chain-polymer solutions is explained by a stochastic (obstruction) model of diffusional migration.",
+   "where": "Summary; Theory and Results (PDF pp. 1, 9)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
    "id": "weigand1974negro.1",
    "paper": "weigand1974negro",
    "n": 1,
    "text": "Stratum corneum of Negroes and Caucasians compared (25 Caucasians and 21 Negroes aged 21–46 for tape stripping; biopsies and cadaver skin for the rest): significantly more cellophane-tape strips were required to remove the stratum corneum of the Negro subjects, and significantly more cell layers were present in it (cadaver specimens, average 21.8 against 16.7 layers, p < .01, Mann–Whitney U) at nearly the same thickness (6.5 against 7.2 µm). The density in air was higher in Negroes (p < .05); buoyant density in organic solvents was lower in Negroes, whereas isopyknic sucrose-gradient ultracentrifugation, which the authors take to portray the true relationship because it does not delipidise, gave higher values in Negroes (p < .01); the authors read this as the 'greater microscopic compactness' of the Negro stratum corneum.",
    "where": "Abstract; Results, Tables I–II, Fig. 3, Fig. 6 (page images, read by OCR)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "elias1975permeability.1",
+   "paper": "elias1975permeability",
+   "n": 1,
+   "text": "Water-soluble tracers (horseradish peroxidase, lanthanum, ferritin) were injected into neonatal mice or into isolated upper epidermal sheets. They percolated through the intercellular spaces to the upper stratum granulosum, where further egress was impeded. In vivo, after subcutaneous injection, horseradish peroxidase, lanthanum and thorium dioxide rose from the dermis through the epidermal intercellular space; topical tracers did not get beneath the uppermost stratum corneum. The paper does not describe the passage of the basement membrane itself.",
+   "where": "Abstract; Methods, Tracer Studies; Results, Perfusion Studies, Figs. 11–12 (PDF pp. 1–2, 6)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "shuster1975collagen.1",
+   "paper": "shuster1975collagen",
+   "n": 1,
+   "text": "Forearm skin collagen decreased linearly with age and was less in females at all ages. Skin collagen and dermal thickness are directly related in males at all ages and in females over 60 years, but not in females under 60, whose skin thickness stays constant until the fifth decade.",
+   "where": "Summary; Results 1–3 and Figs. 1–3; Discussion (PDF pp. 1–4)",
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
@@ -12208,6 +16267,17 @@
    "n": 1,
    "text": "Skin biopsies incubated in vitro with horseradish peroxidase as a tracer showed it extending through the intercellular spaces of the epithelium up to, but not into, the stratum corneum, as in studies using the tracer in vivo where an intercellular permeability barrier was demonstrated in the upper cell layers.",
    "where": "Summary; Results, Figs. 1, 2, 7",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "bergstresser1978counting.1",
+   "paper": "bergstresser1978counting",
+   "n": 1,
+   "text": "Forearm, back and thigh of 6 adult men: the mean densities of nucleated epidermal cells were 452, 483 and 487 per 10⁴ µm² of surface.",
+   "where": "Abstract; Results (PDF p. 1)",
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
@@ -12291,6 +16361,17 @@
    "pre": []
   },
   {
+   "id": "ignotz1985adipogenesis.1",
+   "paper": "ignotz1985adipogenesis",
+   "n": 1,
+   "text": "3T3-L1 preadipocytes: TGF-β potently inhibits adipogenic conversion (ID50 approximately equal to 25 pM). Its receptors resemble those of other cell types.",
+   "where": "Abstract; Results (PDF pp. 1–5)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
    "id": "brincat1985thickness.1",
    "paper": "brincat1985thickness",
    "n": 1,
@@ -12302,11 +16383,88 @@
    "pre": []
   },
   {
+   "id": "ignotz1986fibronectin.1",
+   "paper": "ignotz1986fibronectin",
+   "n": 1,
+   "text": "TGF-β increases the expression of fibronectin and collagen and their incorporation into the extracellular matrix; this is a general response seen in primary cultures and established lines of cells of various types, normal and transformed. In chick embryo fibroblasts the effect on fibronectin is rapid, selective, persistent and specific, involves transcriptional events and is not mimicked by the other growth factors tested.",
+   "where": "Abstract; Results (PDF pp. 1–8)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "kehrl1986tcells.1",
+   "paper": "kehrl1986tcells",
+   "n": 1,
+   "text": "Human T lymphocytes: picogram amounts of TGF-β suppressed DNA synthesis of IL-2-stimulated cells by 60-80 % and inhibited the IL-2-induced upregulation of the IL-2 and transferrin receptors. Activation raised the number of TGF-β receptors per cell five- to sixfold at unchanged affinity and raised TGF-β production 10-50-fold; activated T4 and T8 cells make TGF-β mRNA, so T cells are themselves a source.",
+   "where": "Summary; Results, Figs. 1–6, Table II (PDF pp. 1–11)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "roberts1986fibrosis.1",
+   "paper": "roberts1986fibrosis",
+   "n": 1,
+   "text": "Newborn mice, subcutaneous TGF-β: granulation tissue (angiogenesis and fibroblasts activated to make collagen) formed at the injection site within 2-3 days. In vitro TGF-β increased collagen formation in an NRK rat fibroblast line and in early-passage human dermal fibroblasts; EGF and PDGF did not cause these in vivo and in vitro effects, and EGF antagonised the effect of TGF-β on collagen formation in rat and human fibroblast cultures.",
+   "where": "Abstract; Results (PDF pp. 1–3)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
    "id": "massague1986internalization.1",
    "paper": "massague1986internalization",
    "n": 1,
    "text": "In BALB/c 3T3 mouse fibroblasts, 125I-TGF-β bound to the cell-surface receptor at 4 °C was converted within a short time at 37 °C into an acid-resistant state (about 90 % of it was removable by acid at 4 °C); cell-bound TGF-β was degraded and the degradation products released, and lysosomotropic bases (chloroquine, methylamine, ammonium) and monensin inhibited degradation and release. The authors conclude that the TGF-β:receptor complex is rapidly internalised and TGF-β is directed to lysosomes, while receptors recycle or come from a large intracellular pool.",
    "where": "Summary; Results, Fig. 4 and text (acid release, degradation, chloroquine and monensin)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "sprugel1987kinetics.1",
+   "paper": "sprugel1987kinetics",
+   "n": 1,
+   "text": "Clearance of ¹²⁵I-TGF-β from subcutaneous collagen chambers in rats was biphasic; initial-phase half-life 22 h (PDGF 12 h, bFGF 9 h).",
+   "where": "Abstract; Results, Figs. 7–9 (PDF pp. 1, 8–9)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "varga1987collagen.1",
+   "paper": "varga1987collagen",
+   "n": 1,
+   "text": "Normal human dermal fibroblasts: TGF-β raised the rate of collagen production 2–3-fold, the steady-state amounts of type I and type III collagen mRNAs 2–3-fold and of fibronectin mRNAs 5–8-fold. The increased production and the raised mRNAs remained elevated for at least 72 h after TGF-β was removed.",
+   "where": "Summary; Results, Figs. 1–5 (PDF pp. 1–6)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "wahl1987monocyte.1",
+   "paper": "wahl1987monocyte",
+   "n": 1,
+   "text": "Human peripheral blood monocytes: TGF-β is a chemoattractant at 0.1 to 10 pg/ml, with high-affinity receptors (Kd 1-10 pM). Above 1 ng/ml the monocytes generate mediators that enhance fibroblast growth, and interleukin 1 gene expression is induced within hours.",
+   "where": "Abstract; Results, Fig. 1 (PDF pp. 1–2)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "wakefield1987receptor.1",
+   "paper": "wakefield1987receptor",
+   "n": 1,
+   "text": "High-affinity TGF-β receptors (Kd = 1–60 pM) were found on every cell type assayed. Receptor number is inversely related to affinity (r = +0.85), and ligand-induced down-regulation, where seen, was not extensive. The inactive form makes up greater than 98% of the autocrine TGF-β secreted by all twelve cell types assayed, and it cannot bind the receptor without activation.",
+   "where": "Abstract; Results; Discussion (PDF pp. 1, 10)",
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
@@ -12331,6 +16489,83 @@
    "where": "Results and Table 1 read on the page images, PDF pp. 3–4; the text layer garbles the percentages",
    "status": "full text",
    "checked": "2026-11-17",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "coffey1988keratinocytes.1",
+   "paper": "coffey1988keratinocytes",
+   "n": 1,
+   "text": "Murine keratinocytes (BALB/MK line): TGF-β reversibly arrests growth, also abrogates EGF-stimulated mitogenesis of quiescent cells, and does not induce terminal differentiation. It markedly decreased c-myc and KC gene expression in growing cells and reduced the EGF induction of both in quiescent cells, c-myc at a posttranscriptional level; it had no effect on c-fos.",
+   "where": "Abstract; Results (PDF pp. 1–5)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "kazama1988charge.1",
+   "paper": "kazama1988charge",
+   "n": 1,
+   "text": "Newborn rat epidermal sheets with the lamina densa of the dermal–epidermal junction exposed. A large number of cationic ferritins (pI 8.0–9.4) passed the lamina densa and formed clusters on both aspects of it and in the intercellular space. Far fewer native anionic ferritins (pI 4.1–4.6) passed, and more did after protamine neutralised the negative charges. The authors call the junction's basement membrane a charge-selective filter, \"not as selective a barrier as the glomerular basement membrane\".",
+   "where": "Summary; Results (PDF pp. 1–5)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "montesano1988contraction.1",
+   "paper": "montesano1988contraction",
+   "n": 1,
+   "text": "TGF-β, but not the other growth factors tested (platelet-derived growth factor among them), markedly enhanced the ability of BHK-21, 3T3-L1 and human foreskin fibroblasts to contract collagen gels.",
+   "where": "Abstract; Results, Figs. 1–2 (PDF pp. 1–2)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "kazama1989enzyme.1",
+   "paper": "kazama1989enzyme",
+   "n": 1,
+   "text": "Same preparation. Heparitinase removed the junction's anionic sites completely. Heparitinase or neuraminidase increased the number of anionic ferritins penetrating into the lamina lucida. Heparan sulfate, the main component of the anionic sites, plays an important role in the charge selectivity.",
+   "where": "Summary; Results, Figs. 2–6 (PDF pp. 1–6)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "overall1989collagenase.1",
+   "paper": "overall1989collagenase",
+   "n": 1,
+   "text": "Quiescent human fibroblasts in 1.0 ng/ml (40 pM) TGF-β: procollagenase expression fell by about 50 % on day 1 and about 75 % on day 2, to undetectable levels on days 3 and 4. In the same cultures the 72-kDa progelatinase rose up to 1.8-fold, TIMP rose 1.7-fold on day 4, and PAI-1 synthesis rose more than 10-fold.",
+   "where": "Abstract; Results, Figs. 1–6 (PDF pp. 1–6)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "rabilloud1988albumin.1",
+   "paper": "rabilloud1988albumin",
+   "n": 1,
+   "text": "Plasma proteins such as albumin are present within normal human epidermis. This supports the idea that relatively large molecules can diffuse through the epidermal basement membrane into the epidermis.",
+   "where": "Abstract; Discussion (PDF pp. 1, 6)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "reed1989exclusion.1",
+   "paper": "reed1989exclusion",
+   "n": 1,
+   "text": "Rats, dermis and subcutis measured separately. Albumin exclusion was 1.03 (SD 0.47) ml/g fat-free dry weight in subcutis and 0.85 (SD 0.21) in dermis, that is 44.1 and 57.8 % of the interstitial fluid volume. Collagen accounts for two-thirds of the exclusion and hyaluronan for one-third.",
+   "where": "Abstract; Results, Tables (PDF pp. 1, 4–6)",
+   "status": "full text",
+   "checked": "2026-12-02",
    "kind": "finding",
    "pre": []
   },
@@ -12379,6 +16614,17 @@
    "pre": []
   },
   {
+   "id": "battegay1990bimodal.1",
+   "paper": "battegay1990bimodal",
+   "n": 1,
+   "text": "TGF-β1 at 1-2 fg per cell elicits maximal proliferation of cultured smooth muscle cells, and higher amounts are less stimulatory; human fibroblasts and chondrocytes respond alike. At low concentrations DNA synthesis is delayed by 10-12 h compared with PDGF, PDGF-AA appears in the medium at 24 h and anti-PDGF IgG blocks the DNA synthesis. At higher concentrations TGF-β1 decreases transcripts and expression of the PDGF receptor α subunit.",
+   "where": "Summary; Results (PDF pp. 1–7)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
    "id": "branchet1990thickness.1",
    "paper": "branchet1990thickness",
    "n": 1,
@@ -12412,6 +16658,17 @@
    "pre": []
   },
   {
+   "id": "cheifetz1990isoforms.1",
+   "paper": "cheifetz1990isoforms",
+   "n": 1,
+   "text": "As a growth inhibitor of Mv1Lu mink lung epithelial cells TGF-β3 is somewhat more potent (ED50 = 0.5 pM against 2 pM) than TGF-β1 and TGF-β2. In fetal bovine heart endothelial (FBHE) cells TGF-β1 and TGF-β3 are at least 50-fold more potent than TGF-β2 (ED50 ≥ 0.5 nM). The three isoforms have similar affinity for betaglycan but differ in binding to receptors I and II; a subset with high affinity for TGF-β2 (KD about 10 pM) was found in Mv1Lu cells and not in FBHE cells. Cell lines, not skin.",
+   "where": "Abstract; Results (PDF pp. 1–6)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
    "id": "denda1990facial.1",
    "paper": "denda1990facial",
    "n": 1,
@@ -12419,6 +16676,61 @@
    "where": "Table 2 and Figs 1–4 read on the page images, PDF pp. 2–3; the text layer of the Japanese pages is not usable",
    "status": "full text",
    "checked": "2026-11-17",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "supersaxo1990lymphatic.1",
+   "paper": "supersaxo1990lymphatic",
+   "n": 1,
+   "text": "Sheep, subcutaneous injection. Cumulative recovery in the lymph draining the site (% of dose, mean ± SD, N = 3): 4.0 ± 1.5 (MW 246.2), 21.0 ± 7.1 (inulin, MW 5200), 38.6 ± 6.7 (cytochrome c, MW 12,300) and 59.5 ± 7.7 (interferon α-2a, MW 19,000). The relation is linear in molecular weight over this range; MW greater than 16,000 is absorbed mainly by the lymphatics.",
+   "where": "Abstract; Results, Figs. 1–2 (PDF p. 1)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "varga1990ifn.1",
+   "paper": "varga1990ifn",
+   "n": 1,
+   "text": "Normal human dermal fibroblasts: IFN-γ added to TGF-β-treated cultures abrogated the stimulation of collagen production in a dose-dependent manner and resulted in a net inhibition, with parallel changes in collagen mRNA (transcriptional and post-transcriptional). The TGF-β-induced increase in fibronectin synthesis was augmented further by IFN-γ.",
+   "where": "Summary; Results; Discussion (PDF pp. 1, 4–6)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "wakefield1990halflife.1",
+   "paper": "wakefield1990halflife",
+   "n": 1,
+   "text": "Active TGF-β1 has a plasma half-life of 2–3 min in rats; in the latent complex > 100 min.",
+   "where": "Abstract; Results, Table I (PDF pp. 1, 4)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "wakefield1990halflife.2",
+   "paper": "wakefield1990halflife",
+   "n": 2,
+   "text": "Under physiological conditions TGF-β1 is made as a biologically latent complex.",
+   "where": "Abstract; Introduction (PDF pp. 1–2)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "yamaguchi1990decorin.1",
+   "paper": "yamaguchi1990decorin",
+   "n": 1,
+   "text": "The proteoglycan decorin binds TGF-β; in Chinese hamster ovary cells, where TGF-β is an autocrine growth stimulus, this accounts at least in part for the effect of decorin on their morphology and growth. As TGF-β induces decorin synthesis in many cell types, the authors suggest decorin may be part of a feedback system regulating cell growth.",
+   "where": "Letter text (PDF pp. 1–4)",
+   "status": "full text",
+   "checked": "2026-12-02",
    "kind": "finding",
    "pre": []
   },
@@ -12456,6 +16768,17 @@
    "pre": []
   },
   {
+   "id": "paralkar1991collagen.1",
+   "paper": "paralkar1991collagen",
+   "n": 1,
+   "text": "Radiolabelled TGF-β bound to collagen IV with greater affinity than to the other extracellular matrix macromolecules tested. Laminin and fibronectin did not interfere, and TGF-β2 competed with TGF-β1. The abstract gives no affinity constant.",
+   "where": "Abstract; Results (PDF pp. 1–4)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
    "id": "corcuff1991racial.1",
    "paper": "corcuff1991racial",
    "n": 1,
@@ -12489,6 +16812,17 @@
    "pre": []
   },
   {
+   "id": "shull1992null.1",
+   "paper": "shull1992null",
+   "n": 1,
+   "text": "Mice lacking TGF-β1 show no gross developmental abnormalities, but about 20 days after birth they succumb to a wasting syndrome with a multifocal, mixed inflammatory cell response and tissue necrosis, leading to organ failure and death.",
+   "where": "Abstract; Results; Discussion (PDF pp. 1–5)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
    "id": "castelobranco1992hrt.1",
    "paper": "castelobranco1992hrt",
    "n": 1,
@@ -12500,6 +16834,39 @@
    "pre": []
   },
   {
+   "id": "desmouliere1993asma.1",
+   "paper": "desmouliere1993asma",
+   "n": 1,
+   "text": "Subcutaneous TGF-β1 in rats produces a granulation tissue rich in α-SM actin-expressing myofibroblasts; platelet-derived growth factor and tumour necrosis factor-α, despite their profibrotic activity, do not induce α-SM actin in myofibroblasts. TGF-β1 induces α-SM actin protein and mRNA in growing and quiescent cultured fibroblasts, and neutralising antibody to TGF-β1 in serum-containing medium lowers their α-SM actin.",
+   "where": "Abstract; Results (PDF pp. 1–8)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "lopezcasillas1993betaglycan.1",
+   "paper": "lopezcasillas1993betaglycan",
+   "n": 1,
+   "text": "The heteromeric signalling receptor has a limited ability to bind TGF-β. Betaglycan (the TGF-β type III receptor) presents TGF-β directly to its kinase subunit, forming a high-affinity ternary complex; it increases binding to the signalling receptor, enhances responsiveness and eliminates marked biological differences between the isoforms.",
+   "where": "Summary; Results; Discussion (PDF pp. 1, 2, 6)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "pepper1993angiogenesis.1",
+   "paper": "pepper1993angiogenesis",
+   "n": 1,
+   "text": "Microvascular endothelial cells in three-dimensional collagen or fibrin gels: TGF-β1 at high concentrations (5-10 ng/ml) inhibited invasion and capillary lumen formation, while lower concentrations (100 pg/ml-1 ng/ml) potentiated invasion induced by bFGF and VEGF, optimally at 200-500 pg/ml. The authors conclude that the response to a cytokine depends on the other cytokines present and on its concentration.",
+   "where": "Abstract; Results (PDF p. 1)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
    "id": "kelley1993autoinduction.1",
    "paper": "kelley1993autoinduction",
    "n": 1,
@@ -12507,6 +16874,17 @@
    "where": "Abstract, PDF p. 1; Results and Fig. 6, PDF p. 5; the \"≤ 15\" confirmed on the page image; secreted TGF-β measured in acid-activated medium in the Mv1Lu bioassay, see R3",
    "status": "full text",
    "checked": "2026-11-13",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "reed1994aged.1",
+   "paper": "reed1994aged",
+   "n": 1,
+   "text": "Dermal fibroblasts of young and elderly donors (26, 29, 65, 89, 90 and 92 years): with one young exception, 10 ng/ml TGF-β1 for 44 hours raised secreted type I collagen and SPARC 1.6- to 5.5-fold and their mRNAs 2.0- to 6.2-fold; the dose response (0.1-10 ng/ml) was as vigorous in aged as in young cells, and collagen gel contraction was stimulated to a similar degree in all donors.",
+   "where": "Abstract; Results, Figs. 1–4 (PDF pp. 1–4)",
+   "status": "full text",
+   "checked": "2026-12-02",
    "kind": "finding",
    "pre": []
   },
@@ -12533,6 +16911,28 @@
    "pre": []
   },
   {
+   "id": "vitellaro1994stereology.1",
+   "paper": "vitellaro1994stereology",
+   "n": 1,
+   "text": "In skin biopsies from the trunk or the limbs of 26 males and 19 females the fractional volume of collagen fibres was constant through the dermis layers and always higher in females than in males, except in the second and third decades of life; collagen fibre density rose with age up to 30–40 years and then fell.",
+   "where": "Abstract; Results; Discussion (PDF pp. 1, 7)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "wrana1994receptor.1",
+   "paper": "wrana1994receptor",
+   "n": 1,
+   "text": "TGF-β signals through two transmembrane serine/threonine kinases, receptors I and II. It binds directly to receptor II, a constitutively active kinase; receptor I is then recruited into the complex and phosphorylated by receptor II, which lets it propagate the signal.",
+   "where": "Abstract; Results; Discussion (PDF pp. 1, 5–6)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
    "id": "hoffmann1994sonography.1",
    "paper": "hoffmann1994sonography",
    "n": 1,
@@ -12540,6 +16940,17 @@
    "where": "Table 1, Subjects, Results and Discussion read on the page images, PDF pp. 2–3, 7, 9–11; the OCR text layer is garbled",
    "status": "full text",
    "checked": "2026-11-18",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "hildebrand1994decorin.1",
+   "paper": "hildebrand1994decorin",
+   "n": 1,
+   "text": "Latent TGF-β1 precursor binds slightly to fibromodulin and not at all to decorin and biglycan.",
+   "where": "Abstract; Discussion (PDF p. 7)",
+   "status": "full text",
+   "checked": "2026-12-02",
    "kind": "finding",
    "pre": []
   },
@@ -12562,6 +16973,28 @@
    "where": "Table 1 and Results read on the page image, PDF p. 3; the text layer garbles the decimal points",
    "status": "full text",
    "checked": "2026-11-17",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "proetzel1995tgfb3.1",
+   "paper": "proetzel1995tgfb3",
+   "n": 1,
+   "text": "Mice lacking TGF-β3 show an incompletely penetrant failure of the palatal shelves to fuse, leading to cleft palate; the defect appears to come from impaired adhesion of the apposing medial edge epithelia. No craniofacial abnormalities were observed.",
+   "where": "Abstract; Results (PDF pp. 1, 5)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "zambruno1995integrins.1",
+   "paper": "zambruno1995integrins",
+   "n": 1,
+   "text": "Normal human keratinocytes: in growing colonies, but not in fully stratified cultured epidermis, TGF-β1 upregulates the integrins α5β1, αvβ5 and α2β1, downregulates α3β1, induces de novo expression of αvβ6 and stimulates migration toward fibronectin and vitronectin. The authors read this as the integrin pattern of keratinocytes at the wound edge, and as how a growth-inhibiting factor can still promote epidermal wound healing.",
+   "where": "Abstract; Results; Discussion (PDF pp. 1–2, 10)",
+   "status": "full text",
+   "checked": "2026-12-02",
    "kind": "finding",
    "pre": []
   },
@@ -12593,6 +17026,105 @@
    "n": 1,
    "text": "SA-β-gal in sections of skin from 20 donors aged 20–90 y, scored blind: none of the young donors (<40 y) showed dermal staining and all but one old (>69 y) donor did; the grade (− to ++++, Table 2) counts positive cells and is not a share. The donors are mostly face and scalp skin, i.e. not photoprotected.",
    "where": "Results, 'SA-β-Gal in Human Skin', Table 2, PDF p. 4",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "barcelloshoff1996redox.1",
+   "paper": "barcelloshoff1996redox",
+   "n": 1,
+   "text": "Reactive oxygen species activate latent TGF-β1 in a cell-free system: irradiation (100 Gray) gave 26 % of thermal activation, metal-catalysed ascorbate oxidation as much as thermal activation or more.",
+   "where": "Abstract; Results (PDF pp. 1–4)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "quaglino1996dermis.1",
+   "paper": "quaglino1996dermis",
+   "n": 1,
+   "text": "In dermal biopsies from 50 healthy Caucasian subjects (6 fetal months to 83 years), ultrastructure and morphometry of collagen, elastic fibres and mesenchymal cells showed only slight or negligible differences between males and females.",
+   "where": "Summary; Materials and methods; Results (PDF pp. 1–4)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "braverman1997microcirculation.1",
+   "paper": "braverman1997microcirculation",
+   "n": 1,
+   "text": "The two horizontal vascular plexuses of skin sit 1–1.5 mm below the surface and at the dermal–subcutaneous junction. No measurement of capillary clearance resolved against depth was found; published decay lengths are one value per permeant over the whole dermis (P11).",
+   "where": "Abstract; Introduction (PDF pp. 1–2)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "francis1997distances.1",
+   "paper": "francis1997distances",
+   "n": 1,
+   "text": "A single cell can effectively communicate with a soluble signal within a domain of about 250 µm, within 10–30 min; the process is governed by one dimensionless group with a maximal value.",
+   "where": "Abstract; Results, Eq. 11 and Table 1 (PDF pp. 1, 4–5)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "lyon1997heparan.1",
+   "paper": "lyon1997heparan",
+   "n": 1,
+   "text": "TGF-β1 and -β2, but not -β3, bind heparin and highly sulfated heparan sulfate. Heparin and liver heparan sulfate potentiate TGF-β1 by antagonising its binding and inactivation by α2-macroglobulin.",
+   "where": "Summary; Results (PDF pp. 1–6)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "murata1997tgfb3.1",
+   "paper": "murata1997tgfb3",
+   "n": 1,
+   "text": "Human dermal fibroblast cultures: TGF-β3 (0.1 to 100 pg per ml) increased DNA synthesis up to 50 %; collagen protein synthesis rose up to 200 % (0.1 to 5 ng per ml) and α1(I) procollagen mRNA also rose, with maximal effects (200 % of control) by 24 h (maximal procollagen mRNA stimulation between 1 and 5 ng per ml). Collagen lattice contraction increased by more than 50 %, to a similar extent as with TGF-β1.",
+   "where": "Abstract; Results, Figs. 1–5 (PDF pp. 1–3)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "murata1997tgfb3.2",
+   "paper": "murata1997tgfb3",
+   "n": 2,
+   "text": "The collagen response to TGF-β3 runs partly through TGF-β1 and partly not: it was partially blocked by a TGF-β1-specific antisense oligonucleotide but still 35 % above baseline in dermal fibroblasts from TGF-β1 knock-out mice. When TGF-β3 (0.1 to 5 ng per ml) was added together with TGF-β1, α1(I) procollagen, α1(III) procollagen and TGF-β1 mRNA fell toward baseline; the authors conclude TGF-β3 can dampen and fine-tune the TGF-β programme of collagen deposition.",
+   "where": "Abstract; Results (PDF pp. 1, 4)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "sanford1997tgfb2.1",
+   "paper": "sanford1997tgfb2",
+   "n": 1,
+   "text": "Mice lacking TGF-β2 show perinatal mortality and a wide range of developmental defects for a single gene disruption (cardiac, lung, craniofacial, limb, spinal column, eye, inner ear and urogenital). There is no phenotypic overlap with TGF-β1- and TGF-β3-null mice, which the authors take to mean numerous non-compensated functions between the isoforms.",
+   "where": "Abstract; Results; Discussion, Table 1 (PDF pp. 1, 6)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "shinozaki1997fibrosis.1",
+   "paper": "shinozaki1997fibrosis",
+   "n": 1,
+   "text": "Newborn mice, subcutaneous injection: TGF-β1, β2 and β3 each induced granulation tissue after 3 days that had disappeared after 7 days, more pronounced with TGF-β2 or β3 than with TGF-β1; connective tissue growth factor mRNA was strongly expressed in the fibroblasts at the injection site. TGF-β together with bFGF caused fibrosis that persisted for at least 2 weeks, while bFGF alone caused slight fibrotic changes after 7 days.",
+   "where": "Abstract; Results, Figs. 1–3 (PDF pp. 1–4)",
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
@@ -12693,6 +17225,28 @@
     "system": "λ DNA between a coverslip and a 3.2 µm latex bead, 0.1 M PBS, pH 7.4, in vitro",
     "readout": "bead displacement in the trap, by microscopy"
    },
+   "pre": []
+  },
+  {
+   "id": "raghunath1998ltbp.1",
+   "paper": "raghunath1998ltbp",
+   "n": 1,
+   "text": "Normal human skin: LTBP-1 and latent TGF-β1 sit on fibrillin-containing microfibrils, including the candelabra-like structures of the papillary dermis. The microfibrillar apparatus is a repository for latent TGF-β in the skin.",
+   "where": "Abstract; Results; Discussion (PDF pp. 1, 4)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "serini1998eda.1",
+   "paper": "serini1998eda",
+   "n": 1,
+   "text": "Fibroblasts (rat granulation tissue and cultured rat fibroblasts; human subcutaneous fibroblasts in the PAI-1 experiment, Fig. 7): ED-A fibronectin deposition precedes α-SM actin expression in granulation tissue in vivo and after TGF-β1 in vitro. Seeding fibroblasts on ED-A fibronectin does not by itself elicit α-SM actin, but the anti-ED-A antibody IST-9, or soluble recombinant ED-A, blocks the TGF-β1-triggered rise of α-SM actin and of collagen I, not that of PAI-1 mRNA. The authors conclude ED-A-containing fibronectin is necessary for the myofibroblastic phenotype induced by TGF-β1.",
+   "where": "Abstract; Methods; Results, Figs. 1–7 (PDF pp. 1–7)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
    "pre": []
   },
   {
@@ -12848,6 +17402,61 @@
    "n": 1,
    "text": "By 20 MHz ultrasound in 90 individuals (29 men and 61 women aged 18–94) the subepidermal low-echogenic band (SLEB) was found 'exclusively in sun-exposed areas'; its thickness increased with age at the dorsal (P = 0.0051) and ventral forearm (P = 0.006) and not significantly at the forehead.",
    "where": "Results, PDF p. 4–5",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "arora1999compliance.1",
+   "paper": "arora1999compliance",
+   "n": 1,
+   "text": "Human gingival fibroblasts on collagen: TGF-β1 (10 ng/ml, 6 days) raised α-SMA protein ninefold on collagen-coated plastic, less than 3-fold in anchored collagen gels and only minimally in floating gels, the more compliant the matrix the less. Blocking the α2 and β1 integrin subunits to lower intracellular tension prevented the rise in all three matrices.",
+   "where": "Abstract; Methods, Cell Culture; Results, Figs. 1–8 (PDF pp. 1, 3, 8)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "hebda1999transplanted.1",
+   "paper": "hebda1999transplanted",
+   "n": 1,
+   "text": "Labelled fibroblasts injected intradermally into adult rabbit skin followed a biphasic curve — a rise and fall over 0–28 days, then a slow decrease — and were still detectable at 56 days, without signs of rejection.",
+   "where": "Abstract; Results (PDF pp. 1, 4)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "krasagakis1999melanocytes.1",
+   "paper": "krasagakis1999melanocytes",
+   "n": 1,
+   "text": "Human melanocytes against melanoma cell lines: at 0.5 ng/ml of TGF-β1, β2 and β3 the average growth inhibition of melanocytes was 52, 46 and 50 % against 15, 11 and 18 % of melanoma cells (P < 0.0001); DNA synthesis was inhibited 86, 78 and 80 % in melanocytes and not at all in melanoma cells. Melanoma cells secreted more TGF-β1 (615 against 118 pg/ml) and TGF-β3 (193 against 30 pg/ml). The Results text gives 13 % (not 11 %) for β2 in melanoma cells and 85 % (not 86 %) for β1 DNA synthesis in melanocytes.",
+   "where": "Abstract; Results, Tables 1–3 (PDF pp. 1, 5)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "mori1999ctgf.1",
+   "paper": "mori1999ctgf",
+   "n": 1,
+   "text": "Newborn mice, subcutaneous injection: a single application of TGF-β or bFGF gave transient granulation tissue that disappeared despite 7 days of consecutive injections, and CTGF alone slight granulation. TGF-β plus CTGF produced fibrotic tissue that persisted for at least 14 days, as did CTGF given 4 to 7 days after TGF-β on the first 1-3 days. The authors conclude that TGF-β causes the induction and CTGF is needed for the maintenance of skin fibrosis.",
+   "where": "Abstract; Results, Day 11 section (PDF pp. 1–4)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "munger1999integrin.1",
+   "paper": "munger1999integrin",
+   "n": 1,
+   "text": "TGF-β family members are secreted in inactive complexes with the latency-associated peptide (LAP). TGF-β1 LAP is a ligand for the integrin αvβ6, and αvβ6-expressing cells induce spatially restricted activation of TGF-β1; mice lacking the integrin are protected from pulmonary fibrosis.",
+   "where": "Summary; Results (PDF pp. 1–5)",
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
@@ -13088,6 +17697,39 @@
    "pre": []
   },
   {
+   "id": "foitzik2000catagen.1",
+   "paper": "foitzik2000catagen",
+   "n": 1,
+   "text": "Mouse hair follicles: at day 18 post partum follicles of TGF-β1-null mice were still in early catagen while those of wild-type littermates had reached telogen, with more Ki-67-positive and fewer apoptotic cells. Injecting TGF-β1 into the back skin of mice induced premature catagen, with fewer proliferating follicle keratinocytes and more TUNEL-positive cells.",
+   "where": "Abstract; Results, Fig. 2 (PDF pp. 1, 5–6)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "kavsak2000smurf2.1",
+   "paper": "kavsak2000smurf2",
+   "n": 1,
+   "text": "Smad7 binds the ubiquitin ligase Smurf2, which is exported from the nucleus and recruited to the activated TGF-β receptor, where it causes degradation of receptors and of Smad7. IFN-γ, which stimulates Smad7 expression, induces Smad7-Smurf2 complex formation and increases TGF-β receptor turnover.",
+   "where": "Summary; Results, Figs. 1–6 (PDF pp. 1–6)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "olsson2000mastcells.1",
+   "paper": "olsson2000mastcells",
+   "n": 1,
+   "text": "Human mast cells (HMC-1 line and cultured primary cells): the three TGF-β isoforms are chemotactic with a maximum at approximately 40 fM, TGF-β3 more effective than TGF-β1 and TGF-β2 at that concentration. TGF-β1, TGF-β2 and, less efficiently, TGF-β3 inhibited the proliferation of HMC-1 cells.",
+   "where": "Abstract; Results, Fig. 1 (PDF pp. 1–4)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
    "id": "seidenari2000children.1",
    "paper": "seidenari2000children",
    "n": 1,
@@ -13106,6 +17748,28 @@
    "where": "Table 1 and text of Results read on the extracted layout of PDF p. 3",
    "status": "full text",
    "checked": "2026-11-18",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "verrecchia2000tnf.1",
+   "paper": "verrecchia2000tnf",
+   "n": 1,
+   "text": "Human dermal fibroblasts: TNF-α prevents TGF-β-induced Smad-specific gene transactivation without inducing detectable Smad7. The c-Jun and JunB that TNF-α induces block Smad3-mediated transcription, by off-DNA interaction with Smad3 and reduced Smad3-DNA binding, and Jun members compete with Smad3 for the co-activator p300.",
+   "where": "Abstract; Results (PDF pp. 1–15)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "yu2000mmp9.1",
+   "paper": "yu2000mmp9",
+   "n": 1,
+   "text": "MMP-9, as well as MMP-2, proteolytically cleaves latent TGF-β. MMP-9 on the surface of normal keratinocytes, docked by CD44, can activate latent TGF-β.",
+   "where": "Summary; Results (PDF pp. 2–8)",
+   "status": "full text",
+   "checked": "2026-12-02",
    "kind": "finding",
    "pre": []
   },
@@ -13132,6 +17796,39 @@
    "pre": []
   },
   {
+   "id": "bauer2001langerhans.1",
+   "paper": "bauer2001langerhans",
+   "n": 1,
+   "text": "24 punch biopsies of normal breast skin of eight women, optical disector with confocal microscopy. Epidermal cells other than Langerhans cells: 47,315–104,588 per mm² (mean ± SD 73,952 ± 19,426 per mm²). Langerhans cells: 912–1806 per mm² (1394 ± 321 per mm²). One Langerhans cell to 53 other epidermal cells.",
+   "where": "Abstract; Results, Table I (PDF pp. 1–3)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "frippiat2001senescence.1",
+   "paper": "frippiat2001senescence",
+   "n": 1,
+   "text": "Human diploid fibroblasts: subcytotoxic H2O2 stress releases TGF-β1, which regulates the induction of several senescence biomarkers 3 days later (morphology, senescence-associated β-galactosidase, and the mRNA of fibronectin, apolipoprotein J, osteonectin and SM22). Neutralising TGF-β1 or its receptor TGF-β RII with antibodies sharply decreased the share of cells with senescence markers.",
+   "where": "Abstract; Results (PDF pp. 1–7)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "hinz2001tension.1",
+   "paper": "hinz2001tension",
+   "n": 1,
+   "text": "Two rat models in vivo: myofibroblast features (stress fibres, ED-A fibronectin, α-SMA) appeared earlier in splinted (more tense) wounds and persisted in them after control wounds had lost them from day 10. Releasing granuloma pouches from tension lowered F-actin (2 days), α-SMA (3 days) and ED-A fibronectin (5 days); contractility followed α-SMA. The authors conclude mechanical tension is crucial for myofibroblast modulation and contractile activity.",
+   "where": "Abstract; Results, Figs. 1–5 (PDF pp. 2–7)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
    "id": "diridollou2001ageing.1",
    "paper": "diridollou2001ageing",
    "n": 1,
@@ -13139,6 +17836,72 @@
    "where": "Results; exponents of the slopes read on the page image, PDF p. 5",
    "status": "full text",
    "checked": "2026-11-17",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "chan2002latent.1",
+   "paper": "chan2002latent",
+   "n": 1,
+   "text": "K14-TGF-β1 transgenic mice: excess latent TGF-β1 made in the epidermis delayed re-epithelialisation of excisional wounds. After that, \"the cells of the epidermis stimulate dermal fibroblasts leading to fibrosis through a paracrine mechanism\": type I procollagen mRNA was higher (highest at day 9) and wound collagen was significantly higher by day 5. This was in wounds, where the junction is disrupted.",
+   "where": "Abstract; Results (PDF pp. 1–2)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "furuse2002claudin.1",
+   "paper": "furuse2002claudin",
+   "n": 1,
+   "text": "Wild-type mice: occludin-positive tight junctions in the stratum granulosum efficiently prevented a subcutaneously injected tracer (approximately 600 D) from diffusing toward the skin surface. In claudin-1-deficient epidermis it passed.",
+   "where": "Abstract; Results, Fig. 8 (PDF pp. 1, 6)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "lin2002ultrathick.1",
+   "paper": "lin2002ultrathick",
+   "n": 1,
+   "text": "A constant-volume-injection coating gave SU-8 50 films up to 1.5 mm thick in a single coating, measured at 494.32 ± 17.13 µm for a nominal 500 µm film (n = 7), uniform to better than 3.1 % over 10 × 10 cm².",
+   "where": "Abstract; Experimental, UV glue bonding; Results (PDF pp. 2–6)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "quan2002uv.1",
+   "paper": "quan2002uv",
+   "n": 1,
+   "text": "Sun-protected adult human skin expresses TGF-β1, β2, β3 transcripts in a ratio of 1:5:3; TβRII mRNA fell 60 % within 4 h after UV and recovered by 24 h.",
+   "where": "Abstract; Results, Fig. 5 (PDF pp. 1, 5–6); UV, not chronological ageing",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "sato2002p38.1",
+   "paper": "sato2002p38",
+   "n": 1,
+   "text": "Dermal fibroblasts, scleroderma and healthy: TGF-β gives a prolonged activation of p38 MAPK, a p38 inhibitor suppressed the TGF-β stimulation of collagen I mRNA and of the α2(I) collagen promoter, and p38α enhanced and potentiated it. The authors call this a costimulatory role for p38 in TGF-β induction of the collagen I gene.",
+   "where": "Abstract; Results, Figs. 1–4 (PDF pp. 1–3)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "soma2002catagen.1",
+   "paper": "soma2002catagen",
+   "n": 1,
+   "text": "Human hair follicles: TGF-β2 and TGF-β type II receptor colocalise with apoptotic cells in the regressing epithelial strands of the anagen-catagen transition; TGF-β1 and TGF-β3 were mostly negative there. In organ culture TGF-β2 significantly suppressed hair elongation, and a neutralising antibody or fetuin, a TGF-β antagonist, elongated follicles in a concentration-dependent manner.",
+   "where": "Abstract; Results, Figs. 2–5 (PDF pp. 1–5)",
+   "status": "full text",
+   "checked": "2026-12-02",
    "kind": "finding",
    "pre": []
   },
@@ -13262,6 +18025,17 @@
    "pre": []
   },
   {
+   "id": "ramanujan2002collagen.1",
+   "paper": "ramanujan2002collagen",
+   "n": 1,
+   "text": "FRAP in collagen I gels of 0–4.5 % w/v; after a tortuosity correction gel values matched tumour xenografts of equal collagen content; hyaluronan hindered less; collagen may obstruct diffusion more than convection.",
+   "where": "Abstract; Results, Figs. 2 and 5 (PDF pp. 4, 7)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
    "id": "ramanujan2002collagen.2",
    "paper": "ramanujan2002collagen",
    "n": 2,
@@ -13291,6 +18065,39 @@
    "where": "Table 1 read on the page image, PDF p. 3",
    "status": "full text",
    "checked": "2026-11-17",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "leddy2003cartilage.1",
+   "paper": "leddy2003cartilage",
+   "n": 1,
+   "text": "In cartilage, diffusion coefficients vary with depth in a size-dependent way (40 and 70 kDa slower, 3 and 500 kDa faster in the surface zone), attributed to zonal collagen and proteoglycan differences.",
+   "where": "Abstract; Results (PDF pp. 1, 4)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "miller2003density.1",
+   "paper": "miller2003density",
+   "n": 1,
+   "text": "Mid-dermis fibroblast counts 2100–4100 per mm³ in young normal donors (morphometric method validation; no papillary/reticular split).",
+   "where": "Abstract; Results (PDF pp. 1, 6, 8)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "thannickal2003fak.1",
+   "paper": "thannickal2003fak",
+   "n": 1,
+   "text": "Human lung fibroblasts (not skin): stable expression of the myofibroblast phenotype needs both TGF-β1 and adhesion-dependent signals. TGF-β1-induced differentiation is blocked in non-adherent cells although Smad2 phosphorylation is preserved; TGF-β1 induces focal adhesion kinase (FAK) phosphorylation at Tyr-397, dependent on adhesion and delayed relative to Smad signalling, and inhibiting FAK blocks α-SMA expression, stress fibres and hypertrophy.",
+   "where": "Abstract; Results, Figs. 1–6 (PDF pp. 1–3)",
+   "status": "full text",
+   "checked": "2026-12-02",
    "kind": "finding",
    "pre": []
   },
@@ -13432,6 +18239,17 @@
    "pre": []
   },
   {
+   "id": "sandbymoller2003epidermis.1",
+   "paper": "sandbymoller2003epidermis",
+   "n": 1,
+   "text": "Biopsies from three body sites of 71 volunteers: stratum corneum 18.3 ± 4.9 µm and cellular epidermis 56.6 ± 11.5 µm at the dorsal forearm (shoulder 11.0 and 70.3 µm, buttock 14.9 and 81.5 µm); body site explains most of the variation.",
+   "where": "Abstract; Results (PDF p. 1)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
    "id": "sandbymoller2003epidermis.2",
    "paper": "sandbymoller2003epidermis",
    "n": 2,
@@ -13439,6 +18257,72 @@
    "where": "abstract, Table I, Results, Discussion",
    "status": "full text",
    "checked": "2026-11-17",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "ghosh2004pparg.1",
+   "paper": "ghosh2004pparg",
+   "n": 1,
+   "text": "Normal human skin fibroblasts express a functional PPARγ. Ligand activation modestly suppressed basal collagen gene expression and abrogated the TGF-β-induced stimulation, in a concentration-dependent manner; it abrogated TGF-β-induced α-SMA expression and suppressed Smad-dependent transcription, with no effect on Smad3 or Smad7 protein.",
+   "where": "Abstract; Results (PDF pp. 1–3)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "grotendorst2004combinatorial.1",
+   "paper": "grotendorst2004combinatorial",
+   "n": 1,
+   "text": "NRK-49F fibroblasts (a continuous line of normal rat kidney fibroblasts): the proliferation, myofibroblast differentiation and increased collagen synthesis in response to TGF-β are regulated through a CTGF-dependent pathway together with either EGF or IGF-2. Proliferating cells do not express α-SMA or raised collagen synthesis; cells expressing α-SMA show no DNA synthesis. The authors describe TGF-β as an inducer that starts a cascade controlled by other factors in the cell's environment.",
+   "where": "Abstract; Methods, Cell cultures; Discussion (PDF pp. 1, 7–9)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "omahony2004igg.1",
+   "paper": "omahony2004igg",
+   "n": 1,
+   "text": "Twelve volunteers, 99mTc-human immunoglobulin or nanocolloid. The depot disappearance rate constant k was approximately three times higher after intradermal than after subcutaneous injection. After intradermal IgG the cardiac blood-pool signal rose about five times faster over the first 60 min.",
+   "where": "Abstract; Methods; Results (PDF pp. 1–8)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "quan2004uv.1",
+   "paper": "quan2004uv",
+   "n": 1,
+   "text": "Solar UV down-regulates TβRII in human skin in vivo (loss within 8 hours, before type I procollagen falls) and in human skin fibroblasts, where it is by transcriptional repression and gives 90 % reduction of cell-surface TGF-β binding. This prevents Smad2/3 activation and lowers type I procollagen; overexpressing TβRII protects.",
+   "where": "Abstract; Results (PDF pp. 1, 4–5)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "williams2004postbake.1",
+   "paper": "williams2004postbake",
+   "n": 1,
+   "text": "Controlling internal stress during the post-exposure bake gave SU-8 aspect ratios up to 40:1 in isolated open-field structures 1–1.5 mm thick with a standard broadband UV source.",
+   "where": "Abstract; Introduction; Results (PDF pp. 1–2)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "yasui2004shg.1",
+   "paper": "yasui2004shg",
+   "n": 1,
+   "text": "SHG polarimetry: reticular dermis roughly uniaxial locally, with orientation angle and degree of organisation varying widely between positions (tangled structure).",
+   "where": "Abstract; Results, Fig. 3; Conclusion (PDF pp. 1, 4, 6)",
+   "status": "full text",
+   "checked": "2026-12-02",
    "kind": "finding",
    "pre": []
   },
@@ -13594,6 +18478,39 @@
    "pre": []
   },
   {
+   "id": "belyakov2005skin.1",
+   "paper": "belyakov2005skin",
+   "n": 1,
+   "text": "In a 3D normal human tissue model irradiated locally with a microbeam, unirradiated cells up to 1 mm away showed a significant increase in damage (1.7-fold micronuclei, 2.8-fold apoptosis).",
+   "where": "Abstract; Results (PDF pp. 1, 5)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "debacqchainiaux2005uvb.1",
+   "paper": "debacqchainiaux2005uvb",
+   "n": 1,
+   "text": "Human skin fibroblasts: 10 subcytotoxic exposures to UVB at 250 mJ/cm2 triggered premature senescence; both latent and active TGF-β1 increased with time after the last exposure, and neutralising antibodies against TGF-β1 or its receptor II sharply attenuated the senescence features.",
+   "where": "Abstract; Results, Fig. 7; Discussion (PDF pp. 11–13)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "modi2005igg.1",
+   "paper": "modi2005igg",
+   "n": 1,
+   "text": "11 women with breast cancer-related lymphoedema, subcutaneous radiolabelled IgG. The epifascial (subcutis) lymph drainage rate constant was 0.085 ± 0.025 %/min proximal and 0.067 ± 0.021 %/min distal in the forearm, and 0.080 ± 0.028 %/min in the non-swollen arm.",
+   "where": "Abstract; Results (PDF pp. 1, 11)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
    "id": "nouveaurichard2005ageing.1",
    "paper": "nouveaurichard2005ageing",
    "n": 1,
@@ -13601,6 +18518,39 @@
    "where": "Summary; Results",
    "status": "full text",
    "checked": "2026-11-18",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "martanto2006microinfusion.1",
+   "paper": "martanto2006microinfusion",
+   "n": 1,
+   "text": "Single hollow glass microneedles inserted 720–1080 µm into human cadaver skin infused 15–96 µL/h without retraction. With greater insertion depth, larger infusion pressure, a bevelled tip or hyaluronidase, flow rates up to 1130 µL/h were reached; the authors explain this by overcoming the flow resistance of dense dermal tissue compressed during insertion.",
+   "where": "Abstract; Results (PDF pp. 1, 6–8)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "mata2006multilayer.1",
+   "paper": "mata2006multilayer",
+   "n": 1,
+   "text": "Multi-level SU-8 microstructures were built from up to six alternating thin and thick layers with a single development step, reaching overall thicknesses up to 500 µm with a minimum lateral feature size of 10 µm.",
+   "where": "Abstract; Results (PDF pp. 2–3)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "serpero2006polyp.1",
+   "paper": "serpero2006polyp",
+   "n": 1,
+   "text": "Nasal-polyp fibroblasts stimulated with 1, 10 and 20 ng/mL TGF-β1 or TGF-β2: α-SMA rose significantly only at the two highest doses, while 1 ng/mL TGF-β1 already raised proliferation.",
+   "where": "Abstract; Results, Figs. 1–4 (PDF pp. 1, 3–5)",
+   "status": "full text",
+   "checked": "2026-12-02",
    "kind": "finding",
    "pre": []
   },
@@ -13710,6 +18660,72 @@
     "system": "tethered chromatin fibers",
     "readout": "fluidity traces before visible decompaction"
    },
+   "pre": []
+  },
+  {
+   "id": "jeyapalan2007primates.1",
+   "paper": "jeyapalan2007primates",
+   "n": 1,
+   "text": "In baboon skin, dermal fibroblasts with damaged telomeres accumulate with age and reach over 15 % of total fibroblasts, while 80 % of cells contain high levels of the heterochromatin protein HIRA.",
+   "where": "Abstract; Results; Discussion (PDF pp. 1, 5, 7)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "laurent2007needlelength.1",
+   "paper": "laurent2007needlelength",
+   "n": 1,
+   "text": "20 MHz ultrasound in 205 women and 137 men aged 18–70 gave mean skin thickness (epidermis plus dermis) of 2.02 mm at the deltoid and 1.91 mm at the waist; the authors conclude a 1.5 mm needle inserted perpendicularly reaches the dermis regardless of gender, age, ethnicity and body mass index.",
+   "where": "Abstract; Results; Discussion (PDF pp. 1, 6–7)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "rolfe2007fetal.1",
+   "paper": "rolfe2007fetal",
+   "n": 1,
+   "text": "Fibroblasts from early human fetal skin (non-scarring) differentiate into myofibroblasts in response to TGF-β1, but more rapidly and short-lived than their postnatal (scarring) counterparts, and fail to show the TGF-β1-induced increase in collagen (mRNA and protein). Smad2/3 and JNK phosphorylation is short-lived in fetal cells, and quiescent fetal fibroblasts, unlike postnatal ones, also phosphorylate ERK in response to TGF-β1.",
+   "where": "Abstract; Results; Discussion (PDF pp. 1, 9)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "swartz2007interstitial.1",
+   "paper": "swartz2007interstitial",
+   "n": 1,
+   "text": "Review of fluid and mass transport in the interstitium.",
+   "where": "Abstract (PDF p. 1); a review of the interstitium, 24 pages; the claim is the aim stated in the abstract",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "verbaan2007arrays.1",
+   "paper": "verbaan2007arrays",
+   "n": 1,
+   "text": "Assembled hollow metal microneedle arrays pierced dermatomed human skin at needle lengths of 900, 700 and 550 µm, while 300 µm needles did not.",
+   "where": "Abstract; Results, Trypan Blue assay and TEWL (PDF pp. 1, 4, 6)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "kicheva2007dpp.1",
+   "paper": "kicheva2007dpp",
+   "n": 1,
+   "text": "Drosophila wing disc: the production rate, effective diffusion coefficient, degradation rate and immobile fraction of Dpp were measured; the four values differ from those of Wg. Dpp spreading requires Dynamin-dependent endocytosis (and so intracellular trafficking), Wg spreading does not.",
+   "where": "Abstract; Results (FRAP and shibire-rescue experiments, PDF pp. 2–3)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
    "pre": []
   },
   {
@@ -13823,6 +18839,61 @@
     "system": "living cells under metabolic, apoptotic or epigenetic perturbation",
     "readout": "region-specific nuclear responses to laser perturbation"
    },
+   "pre": []
+  },
+  {
+   "id": "kretsos2008dermis.1",
+   "paper": "kretsos2008dermis",
+   "n": 1,
+   "text": "Dermal decay lengths of topically applied small permeants 210–920 µm, clearance 0.9–14 × 10⁻⁴ s⁻¹.",
+   "where": "Abstract; Results; Discussion (PDF pp. 1, 11, 14)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "sykova2008brain.1",
+   "paper": "sykova2008brain",
+   "n": 1,
+   "text": "Brain extracellular space (a 2008 review): in normal adult brain the volume fraction is about 20 % and the tortuosity about 1.6. The volume fraction is larger in the neonatal brain (about 40 %) and decreases during postnatal life; in the aged brain it is smaller and the anisotropy of tortuosity is reduced, in rats this correlated with impaired learning.",
+   "where": "Abstract; sect. \"Healthy, developing and aging brain\" (PDF pp. 1, 3, 35, 54); Fig. 7",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "thorne2008lactoferrin.1",
+   "paper": "thorne2008lactoferrin",
+   "n": 1,
+   "text": "Binding to heparan sulfate proteoglycans reduced the effective diffusion coefficient of lactoferrin in rat cortex by about 60 %; HS binding sites in the low-micromolar range.",
+   "where": "Abstract; Results; Discussion (PDF pp. 1, 4)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "wong2008rdeb.1",
+   "paper": "wong2008rdeb",
+   "n": 1,
+   "text": "Single intradermal injections of allogeneic fibroblasts raised type VII collagen at the dermal–epidermal junction at 2 weeks and 3 months in five RDEB subjects; the authors attribute the effect mainly to the recipient's own COL7A1 expression.",
+   "where": "Abstract; Discussion (PDF pp. 1, 7–8)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "marino2008sensitivity.1",
+   "paper": "marino2008sensitivity",
+   "n": 1,
+   "text": "Global (rather than local) uncertainty and sensitivity analysis methods for systems-biology models, deterministic and stochastic.",
+   "where": "Title; Abstract; Sections 1–2 (a review)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
    "pre": []
   },
   {
@@ -14008,6 +19079,17 @@
    "pre": []
   },
   {
+   "id": "shiwen2009tak1.1",
+   "paper": "shiwen2009tak1",
+   "n": 1,
+   "text": "Mouse embryo fibroblasts, wild-type and TAK1-knockout (SV40-immortalised, E9.75), with some experiments on FAK-knockout mouse embryo fibroblasts and on dermal fibroblasts from scleroderma patients and controls: TGF-β could not induce matrix contraction or a group of fibrotic genes, α-SMA among them, without TAK1; JNK phosphorylation in response to TGF-β1 was impaired without TAK1, and the induction of TAK1 was blocked by the FAK/Src inhibitor PP2. The authors conclude TAK1 acts downstream of FAK/Src.",
+   "where": "Abstract; Methods, Cell culture; Results (PDF pp. 1–7)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
    "id": "sugiyamanakagiri2009facial.1",
    "paper": "sugiyamanakagiri2009facial",
    "n": 1,
@@ -14015,6 +19097,17 @@
    "where": "Abstract; Methods; Results 3.1–3.4",
    "status": "full text",
    "checked": "2026-11-18",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "clarke2009depletion.1",
+   "paper": "clarke2009depletion",
+   "n": 1,
+   "text": "The rate at which cells deplete TGF-β from the medium is the principal determinant of Smad signal duration. Depletion has two causes: uptake through a TGF-β type II receptor-dependent mechanism, and reversible binding to the cell surface.",
+   "where": "Abstract; Results (PDF p. 9, Fig. 6); Discussion (PDF p. 12)",
+   "status": "full text",
+   "checked": "2026-12-02",
    "kind": "finding",
    "pre": []
   },
@@ -14060,6 +19153,17 @@
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "method",
+   "pre": []
+  },
+  {
+   "id": "prise2009bystander.1",
+   "paper": "prise2009bystander",
+   "n": 1,
+   "text": "This review states that radiation-induced bystander responses have two main mechanisms: signalling through gap junctions between cells in direct contact, and soluble factors released from irradiated cells; it adds that bystander signalling has close parallels with inflammatory responses, and that cell–cell signalling mediated through gap junctions and inflammatory responses may have an important role in the response of cells and tissues to radiation.",
+   "where": "Abstract; section \"Molecular and cellular bystander mechanisms\" (PDF p. 3)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
    "pre": []
   },
   {
@@ -14174,6 +19278,17 @@
    "pre": []
   },
   {
+   "id": "querleux2009ethnic.2",
+   "paper": "querleux2009ethnic",
+   "n": 2,
+   "text": "In 388 women (the abstract says about 400) of four ethnic groups (African American, Mexican, Caucasian, Chinese) living in the same environment, papillary dermis thickness, estimated by comparing 150 MHz ultrasound with optical coherence tomography (OCT), appeared quite constant irrespective of age or ethnic group. The OCT comparison could be reported for African Americans and Caucasians only.",
+   "where": "Abstract; Methods, Subjects; Results, Figs. 9–10 (PDF pp. 4–5)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
    "id": "querleux2009ethnic.3",
    "paper": "querleux2009ethnic",
    "n": 3,
@@ -14181,6 +19296,28 @@
    "where": "Results and Figs 5–11 read on the page images, PDF pp. 4–5",
    "status": "full text",
    "checked": "2026-11-18",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "danysh2010capsule.1",
+   "paper": "danysh2010capsule",
+   "n": 1,
+   "text": "Lens capsule, a basement membrane, by FRAP in whole living lenses. The probes were dextrans of 3, 10, 40, 150 and 250 kDa and the proteins EGF, γD-crystallin, BSA, transferrin, ceruloplasmin and IgG. The proteins had very different diffusion and partition coefficients and matrix binding from dextrans of similar size, but comparable permeabilities. Ionic interactions influence permeability and binding; neither is predicted by isoelectric point or size alone.",
+   "where": "Abstract; Results (PDF pp. 1–3)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "donnelly2010geometry.1",
+   "paper": "donnelly2010geometry",
+   "n": 1,
+   "text": "Measured by optical coherence tomography in porcine skin, 600 µm polymeric microneedles penetrated 330 µm at 4.4 N per array and 520 µm at 16.4 N; needle interspacing did not change the depth.",
+   "where": "Abstract; Results (PDF pp. 1, 3–4)",
+   "status": "full text",
+   "checked": "2026-12-02",
    "kind": "finding",
    "pre": []
   },
@@ -14234,6 +19371,17 @@
     "system": "living cells and isolated nuclei",
     "readout": "force, optical trap, photobleaching, swelling, inhibitor and laser-perturbation assays"
    },
+   "pre": []
+  },
+  {
+   "id": "quan2010aged.1",
+   "paper": "quan2010aged",
+   "n": 1,
+   "text": "Human dermis expresses TGF-β1, β2 and β3 mRNA in a ratio of 1:0.6:0.4; in aged (≥ 80 y) vs young (21–30 y) skin, TGF-β1 mRNA is reduced 70 % in dermis and 87 % in laser-captured fibroblasts while β2 and β3 do not differ significantly; CCN2/CTGF mRNA falls 50 % in aged dermis and type I procollagen mRNA is significantly lower too.",
+   "where": "Abstract; Results, Figs. 1a–d, 2a and 3a (PDF pp. 2–3)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
    "pre": []
   },
   {
@@ -14446,6 +19594,61 @@
    "pre": []
   },
   {
+   "id": "li2011fascial.1",
+   "paper": "li2011fascial",
+   "n": 1,
+   "text": "Ultrasound of 28 healthy volunteers (upper arm, thigh, lower leg): the subcutaneous fascial bands were contiguous with the dermis and the epimysium. They form an interconnected network that also encases subcutaneous blood vessels.",
+   "where": "Abstract; Results, Figs. (PDF pp. 1–5)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "mccollum2011avotermin.1",
+   "paper": "mccollum2011avotermin",
+   "n": 1,
+   "text": "Avotermin (TGF-β3) 500 ng per 100 µL per linear cm of wound margin improved scars (ToScar difference 16.49 mm, P = 0.036).",
+   "where": "Abstract; Results (PDF pp. 2–4, 9)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "nakerakanti2011ccn2.1",
+   "paper": "nakerakanti2011ccn2",
+   "n": 1,
+   "text": "CCN2 stimulated collagen gene expression at < 50 ng/mL and inhibited it at higher doses.",
+   "where": "Abstract; Results (PDF pp. 1, 6–7)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "yuki2011tight.1",
+   "paper": "yuki2011tight",
+   "n": 1,
+   "text": "Human abdominal skin: a subcutaneously injected paracellular tracer, Sulfo-NHS-LC-Biotin (556.59 Da), was halted in the granular layer, where occludin is expressed.",
+   "where": "Abstract; Results (PDF pp. 1, 3, 6)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "zi2011dynamics.1",
+   "paper": "zi2011dynamics",
+   "n": 1,
+   "text": "In HaCaT keratinocytes, short-term Smad2 phosphorylation is graded (apparent Hill coefficient about 0.8), whereas long-term Smad2 phosphorylation (about 4.5), long-term PAI-1 expression and the growth-inhibitory response (about 4.3) are switch-like to a small change in TGF-β levels.",
+   "where": "Abstract; Results, Figs. 5 and 7 (PDF pp. 1, 4, 9)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
    "id": "burton2011hmts.1",
    "paper": "burton2011hmts",
    "n": 1,
@@ -14611,6 +19814,17 @@
    "pre": []
   },
   {
+   "id": "gupta2012anesthesia.1",
+   "paper": "gupta2012anesthesia",
+   "n": 1,
+   "text": "Hollow microneedles 500 µm long injected lidocaine into the forearm of 15 participants and produced dermal anaesthesia equivalent to a 26-gauge intradermal needle.",
+   "where": "Abstract; Results; Discussion (PDF pp. 1, 5–7)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
    "id": "swat2012compucell3d.1",
    "paper": "swat2012compucell3d",
    "n": 1,
@@ -14768,6 +19982,17 @@
    "pre": []
   },
   {
+   "id": "zhou2012dpp.1",
+   "paper": "zhou2012dpp",
+   "n": 1,
+   "text": "Drosophila wing disc: estimates that ignore the coupling of transport to receptor-mediated uptake and degradation gave Dpp transport rates orders of magnitude too low. Several independent dynamic methods show that Dpp moves by simple, rapid diffusion in the extracellular space.",
+   "where": "Summary; Results, Fig. 1; Discussion (PDF pp. 1–4)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
    "id": "zhou2012dpp.2",
    "paper": "zhou2012dpp",
    "n": 2,
@@ -14775,6 +20000,17 @@
    "where": "the text layer prints ± as 6",
    "status": "full text",
    "checked": "2026-11-21",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "muller2012nodal.1",
+   "paper": "muller2012nodal",
+   "n": 1,
+   "text": "Zebrafish embryos: Nodals have a shorter range than Leftys. Pulse labelling gave similar clearance kinetics for both, and fluorescence recovery gave a higher effective diffusion coefficient for Leftys. The authors conclude that differential diffusivity is the major determinant of the difference in range.",
+   "where": "Abstract; Results, FRAP and pulse-labelling experiments (PDF pp. 3–4)",
+   "status": "full text",
+   "checked": "2026-12-02",
    "kind": "finding",
    "pre": []
   },
@@ -15082,6 +20318,50 @@
    "pre": []
   },
   {
+   "id": "albro2013superficial.1",
+   "paper": "albro2013superficial",
+   "n": 1,
+   "text": "Cartilage explants: active TGF-β1 accumulates in the superficial zone because of an overwhelming concentration of nonspecific binding sites in the matrix. It is unable to penetrate into the middle and deep zones.",
+   "where": "Abstract; Discussion (PDF pp. 1, 8–9)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "mcnairn2013sebocytes.1",
+   "paper": "mcnairn2013sebocytes",
+   "n": 1,
+   "text": "Primary human sebocytes grown without transformation: TGFβ signalling is necessary and sufficient for keeping them undifferentiated. TGFβ1 decreased expression of FADS2 and PPARγ and thereby lipid accumulation, through the TGFβ RII-Smad2 pathway; knockdown of TGFβ receptor II was used to show this.",
+   "where": "Abstract; Results, Fig. 4 (PDF pp. 2, 7, 11)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "petrof2013erosions.1",
+   "paper": "petrof2013erosions",
+   "n": 1,
+   "text": "One intradermal injection of 5 × 10⁶ allogeneic fibroblasts per linear cm of erosion margin increased the healing rate of RDEB erosions within the first 28 days but not thereafter.",
+   "where": "Abstract; Methods; Discussion (PDF pp. 1–2, 8)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "yoshida2013sg2.1",
+   "paper": "yoshida2013sg2",
+   "n": 1,
+   "text": "Human skin ex vivo, with exfoliative toxin and single-chain variable fragments against desmoglein 1 as large diffusion probes. Only the junctions between cells of the second granular layer (SG2) act as a tight-junction barrier, limiting the inside-out diffusion of these proteins. The authors conclude that these tight junctions are a paracellular barrier against soluble proteins, including immunoglobulins and bacterial toxins.",
+   "where": "Abstract; Results; Discussion (PDF pp. 1, 7, 10)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
    "id": "longo2013confocal.1",
    "paper": "longo2013confocal",
    "n": 1,
@@ -15134,6 +20414,17 @@
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "review",
+   "pre": []
+  },
+  {
+   "id": "mirams2013chaste.5",
+   "paper": "mirams2013chaste",
+   "n": 5,
+   "text": "The supplementary Text S1 states that Chaste must be run under Linux (possibly as a virtual machine on Windows or macOS), that as a C++ library it is built from source on the user's own computer together with its dependencies, and that an Ubuntu dependency install takes on the order of 30 minutes followed by a build of a few hours on a desktop PC (about 30 minutes on an 8-core server), up to a day on other Linux systems where no dependency is set up; a port to Windows had been begun but was not available at release 3.1.",
+   "where": "Supplementary Text S1, Installation",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "method",
    "pre": []
   },
   {
@@ -15390,6 +20681,28 @@
    "where": "Abstract; Results, Skin thickness",
    "status": "full text",
    "checked": "2026-11-18",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "he2014oxidative.1",
+   "paper": "he2014oxidative",
+   "n": 1,
+   "text": "Human skin fibroblasts: brief low-level oxidative exposure leads to long-term elevation of reactive oxygen species and impairs the TGF-β pathway by lowering TβRII and SMAD3 protein, which reduces expression of CTGF/CCN2 and type I collagen. Restoring TβRII and SMAD3 together, but not separately, reinstated the signalling; N-acetylcysteine normalised it.",
+   "where": "Abstract; Results, Figs. 1–7 (PDF pp. 1, 7–9)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "romgens2014tip.1",
+   "paper": "romgens2014tip",
+   "n": 1,
+   "text": "Single solid microneedles with tip diameters of 5–37 µm inserted into human ex vivo skin needed 20–167 mN, rising linearly with tip diameter; the force drop occurred at about 160 µm depth for every tip diameter.",
+   "where": "Abstract; Results; Discussion (PDF pp. 1, 6–7)",
+   "status": "full text",
+   "checked": "2026-12-02",
    "kind": "finding",
    "pre": []
   },
@@ -15752,6 +21065,17 @@
    "pre": []
   },
   {
+   "id": "starruss2014morpheus.3",
+   "paper": "starruss2014morpheus",
+   "n": 3,
+   "text": "The supplementary Morpheus user manual (version 1.1) describes the program as a self-contained application of two components, a graphical user interface that edits models as XML, runs and archives jobs (in a SQLite database) and sets up parameter sweeps, and a simulator that reads those XML model files and can also be run from the command line. Both are written in C++ (the interface with Qt), the simulator uses OpenMP for shared-memory parallelism, biochemical networks can be imported in SBML, and large jobs can be sent to a remote high-performance cluster over ssh, currently only through the LSF batch system; binary packages exist for Linux, macOS (10.6 or higher) and Windows.",
+   "where": "Supplementary user manual, Sections 1.1.1, 1.1.2, 2.3",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "method",
+   "pre": []
+  },
+  {
    "id": "kumar2014atr.1",
    "paper": "kumar2014atr",
    "n": 1,
@@ -15951,6 +21275,17 @@
    "pre": []
   },
   {
+   "id": "driskell2014dwat.1",
+   "paper": "driskell2014dwat",
+   "n": 1,
+   "text": "A thick layer of adipocytes underlies the reticular dermis and encases mature hair follicles in rodents and humans. The authors, citing recent data, state that dermal fibroblasts and intradermal adipocytes arise from a common precursor during development (whether they share one postnatally is left open), and propose the names intradermal adipocytes and dermal white adipose tissue.",
+   "where": "Abstract; Introduction; section on nomenclature (PDF pp. 1–2)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
    "id": "driskell2014dwat.2",
    "paper": "driskell2014dwat",
    "n": 2,
@@ -16029,6 +21364,28 @@
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "model",
+   "pre": []
+  },
+  {
+   "id": "marangoni2015adipocytes.1",
+   "paper": "marangoni2015adipocytes",
+   "n": 1,
+   "text": "Mice with bleomycin-induced fibrosis: intradermal adipose tissue was lost and replaced by fibrous tissue before the dermis became fibrotic. Ex vivo, subcutaneous adipocytes were driven by TGF-β to preferentially undergo fibrogenic differentiation. Adiponectin-positive intradermal progenitors became dermal myofibroblasts.",
+   "where": "Abstract; Results; Discussion (PDF pp. 1–3)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "romgens2015diffusion.1",
+   "paper": "romgens2015diffusion",
+   "n": 1,
+   "text": "FRAP + finite elements in human skin: median dermal D = 23 µm²/s (40 kDa dextran) and 9 µm²/s (500 kDa); only marginal variation within and between papillary and reticular dermis; epidermis half the dermal value for 40 kDa.",
+   "where": "Abstract; Results, Fig. 5 (PDF pp. 1, 5–6)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
    "pre": []
   },
   {
@@ -16144,6 +21501,28 @@
     "system": "NIH3T3 fibroblasts on geometric substrates",
     "readout": "FCS bound fractions and times; HP1α immunofluorescence"
    },
+   "pre": []
+  },
+  {
+   "id": "yokouchi2015tracers.1",
+   "paper": "yokouchi2015tracers",
+   "n": 1,
+   "text": "Mice, in vivo permeation assay with tracers of various sizes. With hapten-induced dermatitis the tight junction leaked small tracers (<5 kDa) but not large ones (>30 kDa). Filaggrin deficiency alone left the barrier unchanged.",
+   "where": "Abstract; Results, Figs. 1–4 (PDF pp. 1–8)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "milewski2015dermis.1",
+   "paper": "milewski2015dermis",
+   "n": 1,
+   "text": "Eight peptides and proteins, in humans and minipigs: apparent absorption rate constants were 2- to 20-fold higher from the dermis than from the subcutis. On both routes, small macromolecules were absorbed faster than large ones.",
+   "where": "Abstract; Results (PDF p. 7); Discussion (PDF pp. 10–11)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
    "pre": []
   },
   {
@@ -16514,6 +21893,17 @@
    "pre": []
   },
   {
+   "id": "chopra2015face.1",
+   "paper": "chopra2015face",
+   "n": 1,
+   "text": "Punch biopsies of 39 facial subunits from ten cadaveric heads gave facial epidermal thickness from 29.6 µm (posterior auricular) to 62.6 µm (upper lip), and dermis from 758.9 µm (upper medial eyelid) to 1969.2 µm (lower nasal sidewall).",
+   "where": "Abstract; Methods; Results (PDF p. 4)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
    "id": "chopra2015face.2",
    "paper": "chopra2015face",
    "n": 2,
@@ -16521,6 +21911,28 @@
    "where": "Tables 1–2 read on the page images, PDF pp. 3–4",
    "status": "full text",
    "checked": "2026-11-18",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "lichtman2016isoforms.1",
+   "paper": "lichtman2016isoforms",
+   "n": 1,
+   "text": "TGF-β1 may mediate fibrosis in adult wounds, while TGF-β3 may promote scarless healing in the fetus and reduced scarring in adults (review, hedged).",
+   "where": "Abstract; Introduction (PDF pp. 1–2)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "romgens2016compartment.1",
+   "paper": "romgens2016compartment",
+   "n": 1,
+   "text": "Compartment model of antigen kinetics in skin with receptor binding and cellular uptake: in a sensitivity analysis of the model, with parameters taken from the literature, the initial dose and the receptor concentration had the largest influence on the variance in antigen concentrations within the cells and circulation at equilibrium.",
+   "where": "Abstract; Methods; Discussion (PDF pp. 1–3, 6)",
+   "status": "full text",
+   "checked": "2026-12-02",
    "kind": "finding",
    "pre": []
   },
@@ -16581,6 +21993,17 @@
      "where": "Modular gene regulation under geometric constraints follows the earlier demonstration that micropattern size and shape impose distinct transcriptional modules."
     }
    ]
+  },
+  {
+   "id": "albro2016heterogeneous.1",
+   "paper": "albro2016heterogeneous",
+   "n": 1,
+   "text": "Engineered cartilage (chondrocyte constructs): active TGF-β added to the medium forms a pronounced concentration gradient in the tissue, from high-affinity binding and a high cellular internalisation rate. Biochemical enhancement is entirely absent beyond 1 mm from the surface. Latent TGF-β added instead enhanced biosynthesis uniformly.",
+   "where": "Abstract; Results §3 (Fig. 3B: active TGF-β gradient; Fig. 7: latent TGF-β supplementation); Discussion §4",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
   },
   {
    "id": "albro2016heterogeneous.2",
@@ -16730,6 +22153,17 @@
     "system": "in-vitro culture on engineered substrates",
     "readout": "review of successful substrate-engineering case studies"
    },
+   "pre": []
+  },
+  {
+   "id": "fisher2016size.1",
+   "paper": "fisher2016size",
+   "n": 1,
+   "text": "Human dermal fibroblasts in unrestrained collagen lattices: reduced size and mechanical force specifically down-regulates TβRII (mRNA decreased 57 %, protein 72 %), giving 90 % loss of TGF-β binding and lower Smad3 activity and lower type I collagen, fibronectin and CTGF/CCN2. Restoring size or force reversed it. In aged (80+ y) vs young (21–30 y) buttocks skin dermal fibroblasts, TβRII mRNA was reduced nearly 60 % in association with reduced cell size.",
+   "where": "Abstract; Results, Figs. 3A–D and 6A–D (PDF pp. 2, 5)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
    "pre": []
   },
   {
@@ -17242,6 +22676,39 @@
    "pre": []
   },
   {
+   "id": "firooz2017echodensity.1",
+   "paper": "firooz2017echodensity",
+   "n": 1,
+   "text": "In 30 healthy volunteers (17 women, 13 men, 24–61 years; 22 and 50 MHz ultrasound at cheek, neck, palm, dorsal foot and sole) the dermis was thicker in men, significantly at the neck and the dorsum of the foot, and its echo-density was higher in women at all sites, significantly at the neck; overall, skin thickness decreased with age.",
+   "where": "Abstract; Results; Discussion (PDF pp. 1–3)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "ma2017basement.1",
+   "paper": "ma2017basement",
+   "n": 1,
+   "text": "Drosophila wing disc: eliminating the basement membrane attenuated signalling by the bone morphogenetic protein/TGF-β ligand Dpp, which \"was not efficiently retained within the tissue and escaped to the body cavity\".",
+   "where": "Summary; Results (PDF pp. 2–6)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "oyleryaniv2017niches.1",
+   "paper": "oyleryaniv2017niches",
+   "n": 1,
+   "text": "Cytokine diffusion and consumption create niches with sharp boundaries whose size scales with the density of consuming cells; in vivo interactions over 80–120 µm.",
+   "where": "Summary; Results; Discussion (PDF pp. 2, 10)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
    "id": "wang2017contacts.1",
    "paper": "wang2017contacts",
    "n": 1,
@@ -17706,6 +23173,17 @@
    ]
   },
   {
+   "id": "pomreinke2017bmp.1",
+   "paper": "pomreinke2017bmp",
+   "n": 1,
+   "text": "Zebrafish embryos, fluorescently tagged BMP2b and Chordin: both diffuse and rapidly form extracellular gradients. Chordin does not modulate the diffusivity of BMP2b.",
+   "where": "Abstract; Results, Fig. 4G (PDF pp. 12–14)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
    "id": "pomreinke2017bmp.2",
    "paper": "pomreinke2017bmp",
    "n": 2,
@@ -18090,6 +23568,17 @@
    "pre": []
   },
   {
+   "id": "strasen2018variability.1",
+   "paper": "strasen2018variability",
+   "n": 1,
+   "text": "The response of a single cell to a given TGF-β dose is determined cell specifically by the levels of defined signalling proteins. The abstract gives no size for the cell-to-cell spread.",
+   "where": "Abstract; Discussion (PDF pp. 1, 12–13)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
    "id": "ghaffarizadeh2018physicell.1",
    "paper": "ghaffarizadeh2018physicell",
    "n": 1,
@@ -18131,6 +23620,17 @@
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "review",
+   "pre": []
+  },
+  {
+   "id": "ghaffarizadeh2018physicell.5",
+   "paper": "ghaffarizadeh2018physicell",
+   "n": 5,
+   "text": "In the supplementary S1 Text the PhysiCell authors give the default time steps as 0.01 min for diffusion (from the BioFVM tests: stable and accurate, with a relative error of 5% or less, for typical cancer-biology diffusion, decay and secretion rates), 0.1 min for cell mechanics (found accurate and stable in their own tests) and 6 min for cell processes (which resolves the time scales of about 1 hour in cell cycling, death and volume change). They argue that the cost of cell-cell mechanics is linear in the number of cells, because an interaction data structure of voxel lists, in which a cell's neighbours come from at most 27 lists, bounds the interactions per cell by a constant; the slope can be up to 100 times steeper for simulations dominated by dead (necrotic) cells.",
+   "where": "Supplementary S1 Text, Sections 2.5 and 2.7",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "method",
    "pre": []
   },
   {
@@ -18696,6 +24196,17 @@
    "pre": []
   },
   {
+   "id": "wei2018microneedle.1",
+   "paper": "wei2018microneedle",
+   "n": 1,
+   "text": "Ex vivo human skin, rhodamine dextran 70–2000 kDa: dermal diffusivities 1–20 µm²/s, epidermal 1–8, dermal–epidermal junction 0.7–3 µm²/s (2D Cartesian and axisymmetric Fick analyses).",
+   "where": "Abstract; Results; Conclusions (PDF pp. 1, 9)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
    "id": "wei2018microneedle.2",
    "paper": "wei2018microneedle",
    "n": 2,
@@ -18906,6 +24417,17 @@
      "where": "Sensitivity to compressive force continues the earlier demonstration that short-term compression remodels heterochromatin and transcription in geometrically defined fibroblasts."
     }
    ]
+  },
+  {
+   "id": "cordeiro2020templates.1",
+   "paper": "cordeiro2020templates",
+   "n": 1,
+   "text": "Two-photon-polymerised microneedle templates of 900–1300 µm height, 300–500 µm base width and 100–500 µm interspacing: sharp conical and pyramidal needles inserted to 64–90 % of their height in skin models.",
+   "where": "Abstract; Results (PDF pp. 1, 9, 12)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
   },
   {
    "id": "idda2020senescence.1",
@@ -19279,6 +24801,28 @@
    ]
   },
   {
+   "id": "roy2020rejuvenation.8",
+   "paper": "roy2020rejuvenation",
+   "n": 8,
+   "text": "Partially reprogrammed spheroids redifferentiated in a 3D collagen matrix gave fibroblasts with enhanced cytoskeletal gene expression and actomyosin contractility, increased deposition of the matrix proteins fibronectin and laminin and more collagen remodelling than the parental fibroblast tissue network, and a decrease in DNA damage, which the authors link to an increase of nuclear lamin A.",
+   "where": "Abstract; Significance; Introduction (last paragraph)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "roy2020rejuvenation.9",
+   "paper": "roy2020rejuvenation",
+   "n": 9,
+   "text": "Over the course of the ageing process, fibroblasts lose contractility, which the authors state leads to reduced connective-tissue stiffness; replacement by reprogrammed fibroblasts is proposed as a route to functional rejuvenation of connective tissue.",
+   "where": "Abstract (opening sentences)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "review",
+   "pre": []
+  },
+  {
    "id": "uhler2020coronavirus.1",
    "paper": "uhler2020coronavirus",
    "n": 1,
@@ -19473,6 +25017,28 @@
    "where": "full text (the location is not recorded in the register row)",
    "status": "full text",
    "checked": "2026-11-17",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "jacobse2021adalimumab.1",
+   "paper": "jacobse2021adalimumab",
+   "n": 1,
+   "text": "24 healthy adults, 40 mg adalimumab (0.4 mL). Time to maximum plasma concentration was 95 h [47–120] intradermal (hollow microneedle) against 120 h [96–221] subcutaneous. Relative bioavailability of the intradermal dose was 129 %.",
+   "where": "Abstract; Results (PDF pp. 1–2)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "mosetzupan2021elastin.1",
+   "paper": "mosetzupan2021elastin",
+   "n": 1,
+   "text": "In engineered dermal substitutes made with female and male human dermal fibroblasts, TGF-β levels were significantly higher in the male substitutes than in the female ones and did not change with 17β-estradiol.",
+   "where": "Abstract; Results (PDF p. 1)",
+   "status": "full text",
+   "checked": "2026-12-02",
    "kind": "finding",
    "pre": []
   },
@@ -19699,6 +25265,17 @@
     "system": "breast-tissue biopsies",
     "readout": "nuclear-orientation neighbourhoods plus the mechano-genomic score"
    },
+   "pre": []
+  },
+  {
+   "id": "farrokhi2022rejection.1",
+   "paper": "farrokhi2022rejection",
+   "n": 1,
+   "text": "Allogeneic fibroblasts injected intradermally were rejected one week after transplantation in immunocompetent mice; rejection did not occur in γ-chain-deficient NOD-SCID mice.",
+   "where": "Abstract; Results (PDF pp. 1, 6)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
    "pre": []
   },
   {
@@ -20041,6 +25618,17 @@
    "pre": []
   },
   {
+   "id": "urban2023isoforms.1",
+   "paper": "urban2023isoforms",
+   "n": 1,
+   "text": "In normal, cancer-associated and scar-derived fibroblasts, TGF-β1 activated signalling more potently than TGF-β3; TGF-β3 was rather inhibitory in keloid- and hypertrophic-scar-derived fibroblasts; responses were heterogeneous.",
+   "where": "Abstract; Results; Discussion (PDF pp. 1, 6, 11)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
    "id": "yuan2023thesis.1",
    "paper": "yuan2023thesis",
    "n": 1,
@@ -20178,6 +25766,17 @@
      "where": "Subsequent redifferentiation of these partially reprogrammed cells exhibited enhanced rejuvenation properties (Roy et al. 2020)."
     }
    ]
+  },
+  {
+   "id": "wang2023density.1",
+   "paper": "wang2023density",
+   "n": 1,
+   "text": "In 189 healthy Chinese volunteers (85 men, 104 women, 22–75 years; 22 or 75 MHz ultrasound at 13 sites) the dermis was thicker in men than in women at most sites, the density of epidermis and dermis was lower in men at most sites, and dermis thickness and density were lower in the older age group at almost all sites, significantly at several.",
+   "where": "Abstract; Results 3.2–3.4, Tables 2 and 4 (PDF pp. 2–5)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
   },
   {
    "id": "wang2023density.2",
@@ -20906,6 +26505,50 @@
    ]
   },
   {
+   "id": "roy2024implanting.8",
+   "paper": "roy2024implanting",
+   "n": 8,
+   "text": "Autologous transplantation of ageing cells is described as ineffective because of their increased senescence and reduced tissue-remodelling capability; implanting partially reprogrammed aged cells is proposed as the alternative.",
+   "where": "Abstract (second sentence)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "review",
+   "pre": []
+  },
+  {
+   "id": "roy2024implanting.9",
+   "paper": "roy2024implanting",
+   "n": 9,
+   "text": "For each implantation, spheroids equivalent to 40,000 cells were suspended in 50 μL of growth media and injected with a 1 mL syringe and a 25-gauge needle; every skin model received 2–3 implantation regions of one cell type, and for the rejuvenation experiments the cells were implanted within the 2-mm-deep dermal region; the tissues were grown for 10 days.",
+   "where": "Materials and Methods, implantation of cells into the skin models; Results, Fig. 1a",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "method",
+   "pre": []
+  },
+  {
+   "id": "roy2024implanting.10",
+   "paper": "roy2024implanting",
+   "n": 10,
+   "text": "Two reconstructed full-thickness skin models (Phenion) were used, FT (young) and FT AGED; the FT AGED model, a surrogate for aged human skin, has senescent fibroblasts, reduced synthesis of ECM proteins such as collagen and elastin, and elevated matrix metalloproteinases. Cells were fibroblasts of a 75-year-old donor (GM08401) and of an 11-year-old donor (GM09503) at passages 3–10; partially reprogrammed cells came from 8 days on fibronectin micropatterns of 9000 μm² with an aspect ratio of 1:4.",
+   "where": "Results, first section; Materials and Methods, cells and skin models; Table S1",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "method",
+   "pre": []
+  },
+  {
+   "id": "roy2024implanting.11",
+   "paper": "roy2024implanting",
+   "n": 11,
+   "text": "Implanted partially reprogrammed cells redifferentiate with fibroblast characteristics but do not display a fibrosis signature; αSMA was noticeable only at wound sites. In the wound model the implanted cells show increased αSMA, vimentin and TGF-β signalling pathway activity, which are hallmarks of activated fibroblasts; the authors note that the deposition of ECM proteins could also suggest activation of fibrotic pathways, and therefore assessed how long the activation lasts.",
+   "where": "Abstract; Results (wound-healing and αSMA sections); Discussion",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
    "id": "braunger2024aging.1",
    "paper": "braunger2024aging",
    "n": 1,
@@ -21056,6 +26699,17 @@
    "pre": []
   },
   {
+   "id": "braunger2024aging.7",
+   "paper": "braunger2024aging",
+   "n": 7,
+   "text": "From transcriptomic and Hi-C data of human skin fibroblasts of individuals across age groups, the authors identify a tight coupling between the changes in co-regulation and the changes in co-localisation of genes, and with a time-course prize-collecting Steiner tree algorithm they obtain transcription factors, cofactors and chromatin regulators that could drive cellular ageing.",
+   "where": "Abstract",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "interpretation",
+   "pre": []
+  },
+  {
    "id": "zhang2024representation.1",
    "paper": "zhang2024representation",
    "n": 1,
@@ -21187,6 +26841,17 @@
    "n": 2,
    "text": "Asian against Caucasian women, group by group (Table 2): VE at the cheekbone higher in four of five age groups (15.4 %, p = 0.004; not significant, p = 0.09; 26.4 %, p < 0.001; 11.1 %, p = 0.015; 16.7 %, p = 0.003), 'an average of 15.4%'; SC at the cheekbone 'significantly thicker SC for all age groups (p < 0.001), with a mean increase of 9.6%'; VE at the temple higher at 41–50 (11.4 %) and 51–60 (8.1 %) years only; VE at the mandible higher at 61–70 years (17.5 %) only; undulation of the dermal–epidermal junction 287.6 %, 1052.6 % and 660.9 % higher in Asian women at temple, cheekbone and mandible.",
    "where": "Table 2 and Results, PDF pp. 5–7",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "arnalforne2024dermis.1",
+   "paper": "arnalforne2024dermis",
+   "n": 1,
+   "text": "In photoprotected skin from 25 autopsies in four age groups, the papillary dermis was slightly thicker in the oldest group (55 years and older) than in younger adults (p < 0.05; p = 0.07 against children). The reticular dermis, by contrast, thickened after childhood and became thinner again in old age (lower in the oldest group than in group 2, p = 0.059). Total cellularity and the number of microvessels were lower in both dermal layers (microvessels minimal in the oldest group against 13–25 year olds, p < 0.05).",
+   "where": "Abstract; Results, Fig. 1f–g, Fig. 3e and 4e, Table 5; Discussion",
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
@@ -21386,6 +27051,17 @@
    "where": "Abstract; Section 2.1, p. 179; Section 3.6, p. 184; Fig. 8A",
    "status": "full text",
    "checked": "2026-11-30",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "ramamurthy2025borders.1",
+   "paper": "ramamurthy2025borders",
+   "n": 1,
+   "text": "Bystander signalling networks involve gap junctions, cytokines, extracellular vesicles and oxidative stress.",
+   "where": "Abstract (PDF p. 1); a 60-page review, claim is the abstract's own summary of the review",
+   "status": "full text",
+   "checked": "2026-12-02",
    "kind": "finding",
    "pre": []
   },
@@ -21842,6 +27518,17 @@
     "system": "HeLa, MCF7, MDA-MB-231, PEO1, HEYA8, A549 and HT1080 cells, in vitro",
     "readout": "H3K9ac and H3K27me3 density and foci area, nucleus volume, nanopillar deformation, AFM, transwell migration"
    },
+   "pre": []
+  },
+  {
+   "id": "dilger2025concentration.1",
+   "paper": "dilger2025concentration",
+   "n": 1,
+   "text": "In primary human knee fibroblasts, collagen deposition was consistent across 0.5–40 ng/mL TGF-β1, while α-SMA protein and SMAD2 phosphorylation were induced at 1 ng/mL and robust ACTA2 transcription required 5 ng/mL.",
+   "where": "Abstract; Results, Figs. 3–4 (PDF p. 7)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
    "pre": []
   },
   {
@@ -22332,6 +28019,17 @@
    "pre": []
   },
   {
+   "id": "bauer2026lymphatic.1",
+   "paper": "bauer2026lymphatic",
+   "n": 1,
+   "text": "Lymphatic vessels of human skin and subcutaneous adipose tissue, by single-cell RNA sequencing and three-dimensional imaging: the dermal network has a high proportion of LYVE-1+ pre-collecting vessels with intraluminal valves, virtually no collectors (aSMA+ collectors are rare even in adipose tissue) and no lymphatic muscle cell coverage.",
+   "where": "Abstract; Results, Fig. 1C–E and Fig. 2B–F",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
    "id": "bauer2026lymphatic.2",
    "paper": "bauer2026lymphatic",
    "n": 2,
@@ -22773,6 +28471,17 @@
     "system": "young and old human dermal fibroblasts after TGF-β, with kinase or AP-1 inhibitors",
     "readout": "JUNB costaining with RNA pol II s5"
    },
+   "pre": []
+  },
+  {
+   "id": "liao2026chromatin.11",
+   "paper": "liao2026chromatin",
+   "n": 11,
+   "text": "Fibroblasts (25,000 cells in 400 μL of 1 mg/mL collagen) were cast as 3D gels; anchoring the gel periphery with a glass ring gave tensed gels, unanchored gels were relaxed. After 24 h in 3D culture and 24 h of serum starvation the cells were treated with or without 10 ng/mL TGF-β in serum-free medium for a further 24 h before harvest.",
+   "where": "Materials and Methods, 3D collagen culture and TGF-β treatment",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "method",
    "pre": []
   },
   {
