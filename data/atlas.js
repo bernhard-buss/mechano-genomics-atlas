@@ -745,6 +745,41 @@ window.MGA = {
    "role": "other"
   },
   {
+   "key": "tucker1984binding",
+   "first": "Tucker",
+   "authors": [
+    [
+     "Tucker",
+     "R F"
+    ],
+    [
+     "Branum",
+     "E L"
+    ],
+    [
+     "Shipley",
+     "G D"
+    ],
+    [
+     "Ryan",
+     "R J"
+    ],
+    [
+     "Moses",
+     "H L"
+    ]
+   ],
+   "year": 1984,
+   "month": 11,
+   "title": "Specific binding to cultured cells of 125I-labeled type beta transforming growth factor from human platelets.",
+   "venue": "Proceedings of the National Academy of Sciences",
+   "doi": "10.1073/pnas.81.21.6757",
+   "pmid": "6208555",
+   "openalex": "W2041029576",
+   "field": "tgfb/signalling",
+   "role": "other"
+  },
+  {
    "key": "brincat1985thickness",
    "first": "Brincat",
    "authors": [
@@ -1879,6 +1914,29 @@ window.MGA = {
    "pmid": "15374431",
    "openalex": "W2130284011",
    "field": "skin/matrix",
+   "role": "other"
+  },
+  {
+   "key": "duncan1991il6",
+   "first": "Duncan",
+   "authors": [
+    [
+     "Duncan",
+     "Matthew R"
+    ],
+    [
+     "Berman",
+     "Brian"
+    ]
+   ],
+   "year": 1991,
+   "month": 10,
+   "title": "Stimulation of Collagen and Glycosaminoglycan Production in Cultured Human Adult Dermal Fibroblasts by Recombinant Human Interleukin 6",
+   "venue": "Journal of Investigative Dermatology",
+   "doi": "10.1111/1523-1747.ep12483971",
+   "pmid": "1940439",
+   "openalex": "W1993296447",
+   "field": "tgfb/signalling",
    "role": "other"
   },
   {
@@ -5601,6 +5659,45 @@ window.MGA = {
    "role": "other"
   },
   {
+   "key": "rolfe2007igf1",
+   "first": "Rolfe",
+   "authors": [
+    [
+     "Rolfe",
+     "Kerstin J"
+    ],
+    [
+     "Cambrey",
+     "Alison D"
+    ],
+    [
+     "Richardson",
+     "Janette"
+    ],
+    [
+     "Irvine",
+     "Laurie M"
+    ],
+    [
+     "Grobbelaar",
+     "Adriaan O"
+    ],
+    [
+     "Linge",
+     "Claire"
+    ]
+   ],
+   "year": 2007,
+   "month": 11,
+   "title": "Dermal fibroblasts derived from fetal and postnatal humans exhibit distinct responses to insulin like growth factors",
+   "venue": "BMC Developmental Biology",
+   "doi": "10.1186/1471-213x-7-124",
+   "pmid": "17988375",
+   "openalex": "W2099809497",
+   "field": "tgfb/signalling",
+   "role": "other"
+  },
+  {
    "key": "kretsos2008dermis",
    "first": "Kretsos",
    "authors": [
@@ -6702,6 +6799,39 @@ window.MGA = {
    "role": "other"
   },
   {
+   "key": "song2011fgf2",
+   "first": "Song",
+   "authors": [
+    [
+     "Song",
+     "Rui"
+    ],
+    [
+     "Bian",
+     "Hui-Ning"
+    ],
+    [
+     "Lai",
+     "Wen"
+    ],
+    [
+     "Chen",
+     "Hua-De"
+    ],
+    [
+     "Zhao",
+     "Ke-Seng"
+    ]
+   ],
+   "year": 2011,
+   "month": 5,
+   "title": "Normal skin and hypertrophic scar fibroblasts differentially regulate collagen and fibronectin expression as well as mitochondrial membrane potential in response to basic fibroblast growth factor",
+   "venue": "Brazilian Journal of Medical and Biological Research",
+   "doi": "10.1590/s0100-879x2011007500041",
+   "field": "tgfb/signalling",
+   "role": "other"
+  },
+  {
    "key": "zi2011dynamics",
    "first": "Zi",
    "authors": [
@@ -7280,6 +7410,45 @@ window.MGA = {
    "role": "group"
   },
   {
+   "key": "iyer2012transcription",
+   "first": "Iyer",
+   "authors": [
+    [
+     "Iyer",
+     "K. Venkatesan"
+    ],
+    [
+     "Maharana",
+     "Shovamayee"
+    ],
+    [
+     "Gupta",
+     "Soumya"
+    ],
+    [
+     "Libchaber",
+     "Albert"
+    ],
+    [
+     "Tlusty",
+     "Tsvi"
+    ],
+    [
+     "Shivashankar",
+     "G. V."
+    ]
+   ],
+   "year": 2012,
+   "month": 10,
+   "title": "Modeling and Experimental Methods to Probe the Link between Global Transcription and Spatial Organization of Chromosomes",
+   "venue": "PLoS ONE",
+   "doi": "10.1371/journal.pone.0046628",
+   "pmid": "23049710",
+   "openalex": "W1984490935",
+   "field": "mechanotransduction/force",
+   "role": "group"
+  },
+  {
    "key": "gupta2012deformation",
    "first": "Gupta",
    "authors": [
@@ -7364,6 +7533,41 @@ window.MGA = {
    "openalex": "W2106411181",
    "field": "skin/thickness",
    "role": "other"
+  },
+  {
+   "key": "talwar2013fluctuations",
+   "first": "Talwar",
+   "authors": [
+    [
+     "Talwar",
+     "Shefali"
+    ],
+    [
+     "Kumar",
+     "Abhishek"
+    ],
+    [
+     "Rao",
+     "Madan"
+    ],
+    [
+     "Menon",
+     "Gautam I."
+    ],
+    [
+     "Shivashankar",
+     "G.V."
+    ]
+   ],
+   "year": 2013,
+   "month": 2,
+   "title": "Correlated Spatio-Temporal Fluctuations in Chromatin Compaction States Characterize Stem Cells",
+   "venue": "Biophysical Journal",
+   "doi": "10.1016/j.bpj.2012.12.033",
+   "pmid": "23442906",
+   "openalex": "W2063773455",
+   "field": "nucleus/structure",
+   "role": "group"
   },
   {
    "key": "longo2013confocal",
@@ -13215,6 +13419,49 @@ window.MGA = {
    "role": "other"
   },
   {
+   "key": "chen2025tgfbsmad",
+   "first": "Chen",
+   "authors": [
+    [
+     "Chen",
+     "Feilong"
+    ],
+    [
+     "Lyu",
+     "Lei"
+    ],
+    [
+     "Xing",
+     "Chengyuan"
+    ],
+    [
+     "Chen",
+     "Yu"
+    ],
+    [
+     "Hu",
+     "Shaofan"
+    ],
+    [
+     "Wang",
+     "Meng"
+    ],
+    [
+     "Ai",
+     "Zhengdong"
+    ]
+   ],
+   "year": 2025,
+   "month": 9,
+   "title": "The pivotal role of TGF-β/Smad pathway in fibrosis pathogenesis and treatment",
+   "venue": "Frontiers in Oncology",
+   "doi": "10.3389/fonc.2025.1649179",
+   "pmid": "40969268",
+   "openalex": "W4413961296",
+   "field": "tgfb/in-vivo",
+   "role": "other"
+  },
+  {
    "key": "korzekwa2025face",
    "first": "Korzekwa",
    "authors": [
@@ -13837,6 +14084,10 @@ window.MGA = {
   ],
   [
    "belyaeva2017hotspots",
+   "iyer2012transcription"
+  ],
+  [
+   "belyaeva2017hotspots",
    "maharana2016intermingling"
   ],
   [
@@ -14141,6 +14392,10 @@ window.MGA = {
   ],
   [
    "damodaran2019morphometrics",
+   "talwar2013fluctuations"
+  ],
+  [
+   "damodaran2019morphometrics",
    "uhler2018mechanopathology"
   ],
   [
@@ -14258,6 +14513,10 @@ window.MGA = {
   [
    "fabrikant2013tcell",
    "shivashankar2011mechanosignaling"
+  ],
+  [
+   "fabrikant2013tcell",
+   "talwar2013fluctuations"
   ],
   [
    "fantasia2013elastin",
@@ -14402,6 +14661,10 @@ window.MGA = {
   [
    "ghahary1998igf1",
    "varga1987collagen"
+  ],
+  [
+   "ghanbarzadehnodehi2021membrane",
+   "talwar2013fluctuations"
   ],
   [
    "ghanbarzadehnodehi2021membrane",
@@ -14620,12 +14883,20 @@ window.MGA = {
    "waaijer2012p16"
   ],
   [
+   "ignotz1985adipogenesis",
+   "tucker1984binding"
+  ],
+  [
    "ignotz1986fibronectin",
    "frolik1984receptor"
   ],
   [
    "ignotz1986fibronectin",
    "ignotz1985adipogenesis"
+  ],
+  [
+   "ignotz1986fibronectin",
+   "tucker1984binding"
   ],
   [
    "inforzato2018histomorphometry",
@@ -14808,6 +15079,10 @@ window.MGA = {
    "roberts1986fibrosis"
   ],
   [
+   "kehrl1986tcells",
+   "tucker1984binding"
+  ],
+  [
    "klingberg2014prestress",
    "hinz2001tension"
   ],
@@ -14946,6 +15221,10 @@ window.MGA = {
   [
    "kumar2018nuclear",
    "shivashankar2011mechanosignaling"
+  ],
+  [
+   "kumar2018nuclear",
+   "talwar2013fluctuations"
   ],
   [
    "kumar2018nuclear",
@@ -15265,6 +15544,14 @@ window.MGA = {
   ],
   [
    "maharana2016intermingling",
+   "iyer2012transcription"
+  ],
+  [
+   "maharana2016intermingling",
+   "talwar2013fluctuations"
+  ],
+  [
+   "maharana2016intermingling",
    "talwar2014heterogeneity"
   ],
   [
@@ -15305,6 +15592,10 @@ window.MGA = {
   ],
   [
    "makhija2016telomere",
+   "talwar2013fluctuations"
+  ],
+  [
+   "makhija2016telomere",
    "talwar2014heterogeneity"
   ],
   [
@@ -15318,6 +15609,10 @@ window.MGA = {
   [
    "makhija2018strain",
    "shivashankar2011mechanosignaling"
+  ],
+  [
+   "makhija2018strain",
+   "talwar2013fluctuations"
   ],
   [
    "marangoni2015adipocytes",
@@ -15346,6 +15641,10 @@ window.MGA = {
   [
    "massague1986internalization",
    "ignotz1985adipogenesis"
+  ],
+  [
+   "massague1986internalization",
+   "tucker1984binding"
   ],
   [
    "mata2006multilayer",
@@ -16000,6 +16299,14 @@ window.MGA = {
    "wrana1994receptor"
   ],
   [
+   "rolfe2007igf1",
+   "grotendorst2004combinatorial"
+  ],
+  [
+   "rolfe2007igf1",
+   "rolfe2007fetal"
+  ],
+  [
    "romgens2014tip",
    "donnelly2010geometry"
   ],
@@ -16053,6 +16360,10 @@ window.MGA = {
   ],
   [
    "roy2018confined",
+   "talwar2013fluctuations"
+  ],
+  [
+   "roy2018confined",
    "uhler2017intermingling"
   ],
   [
@@ -16089,6 +16400,10 @@ window.MGA = {
   ],
   [
    "roy2024implanting",
+   "iyer2012transcription"
+  ],
+  [
+   "roy2024implanting",
    "roy2018confined"
   ],
   [
@@ -16118,6 +16433,10 @@ window.MGA = {
   [
    "rupprecht2018fluctuations",
    "ramdas2015cytoskeletal"
+  ],
+  [
+   "rupprecht2018fluctuations",
+   "talwar2013fluctuations"
   ],
   [
    "rupprecht2018fluctuations",
@@ -16512,12 +16831,28 @@ window.MGA = {
    "shuster1975collagen"
   ],
   [
+   "talwar2013fluctuations",
+   "mazumder2007perturbation"
+  ],
+  [
+   "talwar2013fluctuations",
+   "mazumder2010organization"
+  ],
+  [
+   "talwar2013fluctuations",
+   "mazumder2010prestressed"
+  ],
+  [
    "talwar2014heterogeneity",
    "iyer2012mkl"
   ],
   [
    "talwar2014heterogeneity",
    "shivashankar2011mechanosignaling"
+  ],
+  [
+   "talwar2014heterogeneity",
+   "talwar2013fluctuations"
   ],
   [
    "taylor2002color",
@@ -16601,6 +16936,10 @@ window.MGA = {
   ],
   [
    "uhler2016reprogramming",
+   "iyer2012transcription"
+  ],
+  [
+   "uhler2016reprogramming",
    "jain2013modular"
   ],
   [
@@ -16629,6 +16968,10 @@ window.MGA = {
   ],
   [
    "uhler2016reprogramming",
+   "talwar2013fluctuations"
+  ],
+  [
+   "uhler2016reprogramming",
    "talwar2014heterogeneity"
   ],
   [
@@ -16638,6 +16981,10 @@ window.MGA = {
   [
    "uhler2017intermingling",
    "iyer2012mkl"
+  ],
+  [
+   "uhler2017intermingling",
+   "iyer2012transcription"
   ],
   [
    "uhler2017intermingling",
@@ -16690,6 +17037,10 @@ window.MGA = {
   [
    "uhler2017mechanotransduction",
    "iyer2012mkl"
+  ],
+  [
+   "uhler2017mechanotransduction",
+   "iyer2012transcription"
   ],
   [
    "uhler2017mechanotransduction",
@@ -16757,6 +17108,10 @@ window.MGA = {
   ],
   [
    "uhler2017mechanotransduction",
+   "talwar2013fluctuations"
+  ],
+  [
+   "uhler2017mechanotransduction",
    "toh2015lamin"
   ],
   [
@@ -16774,6 +17129,10 @@ window.MGA = {
   [
    "uhler2018mechanopathology",
    "iyer2012mkl"
+  ],
+  [
+   "uhler2018mechanopathology",
+   "iyer2012transcription"
   ],
   [
    "uhler2018mechanopathology",
@@ -16822,6 +17181,10 @@ window.MGA = {
   [
    "uhler2018mechanopathology",
    "shivashankar2011mechanosignaling"
+  ],
+  [
+   "uhler2018mechanopathology",
+   "talwar2013fluctuations"
   ],
   [
    "uhler2018mechanopathology",
@@ -16997,6 +17360,10 @@ window.MGA = {
   ],
   [
    "venkatachalapathy2022checkpoint",
+   "talwar2013fluctuations"
+  ],
+  [
+   "venkatachalapathy2022checkpoint",
    "venkatachalapathy2020primed"
   ],
   [
@@ -17026,6 +17393,10 @@ window.MGA = {
   [
    "vishen2018inclusion",
    "rupprecht2018fluctuations"
+  ],
+  [
+   "vishen2018inclusion",
+   "talwar2013fluctuations"
   ],
   [
    "vishen2018inclusion",
@@ -17128,6 +17499,10 @@ window.MGA = {
    "massague1986internalization"
   ],
   [
+   "wakefield1987receptor",
+   "tucker1984binding"
+  ],
+  [
    "wakefield1990halflife",
    "frolik1984receptor"
   ],
@@ -17146,6 +17521,10 @@ window.MGA = {
   [
    "wang2016geometry",
    "iyer2012mkl"
+  ],
+  [
+   "wang2016geometry",
+   "iyer2012transcription"
   ],
   [
    "wang2016geometry",
@@ -17184,12 +17563,20 @@ window.MGA = {
    "shivashankar2011mechanosignaling"
   ],
   [
+   "wang2016geometry",
+   "talwar2013fluctuations"
+  ],
+  [
    "wang2016insulin",
    "gibney2010insulin"
   ],
   [
    "wang2016insulin",
    "sim2014insulin"
+  ],
+  [
+   "wang2017contacts",
+   "iyer2012transcription"
   ],
   [
    "wang2017contacts",
@@ -17202,6 +17589,10 @@ window.MGA = {
   [
    "wang2017contacts",
    "wang2014superresolution"
+  ],
+  [
+   "wang2017differentiation",
+   "iyer2012transcription"
   ],
   [
    "wang2017differentiation",
@@ -17233,11 +17624,19 @@ window.MGA = {
   ],
   [
    "wang2017differentiation",
+   "talwar2013fluctuations"
+  ],
+  [
+   "wang2017differentiation",
    "wang2014superresolution"
   ],
   [
    "wang2017differentiation",
    "wang2017contacts"
+  ],
+  [
+   "wang2017orientation",
+   "iyer2012transcription"
   ],
   [
    "wang2017orientation",
@@ -17430,6 +17829,10 @@ window.MGA = {
   [
    "zhang2024representation",
    "gupta2012deformation"
+  ],
+  [
+   "zhang2024representation",
+   "talwar2013fluctuations"
   ],
   [
    "zhang2024representation",
@@ -17640,6 +18043,28 @@ window.MGA = {
    "n": 1,
    "text": "In normal rat kidney fibroblasts, saturable receptors for 125I-TGF-β were found with a high-affinity site (dissociation constant 25 to 30 pM, about 17,000 receptors per cell); after addition at 37 °C cell-associated radioactivity declined rapidly through degradation of the ligand, which ammonium acetate, an inhibitor of lysosomal enzymes, prevented, so the authors attribute it to lysosomal proteases.",
    "where": "Summary; Results (binding at 4 °C, degradation at 37 °C with ammonium acetate)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "tucker1984binding.1",
+   "paper": "tucker1984binding",
+   "n": 1,
+   "text": "Purified platelet type β transforming growth factor (TGF-β), radioiodinated with Bolton and Hunter reagent, bound to a variety of cultured cells of epithelial and mesenchymal origin, among them normal human fibroblasts and keratinocytes. In mouse AKR-2B (clone 84A) cells binding was maximal after 2 h at 22 °C; Scatchard analysis gave a Kd of 33 pM with about 10,500 binding sites per cell, in agreement with the ED50 of 40 pM for stimulation of their colony formation in soft agar.",
+   "where": "Abstract; Results, binding of 125I-TGFβ to AKR-2B cells, Fig. 1–2 (PDF pp. 1 and 3, journal pp. 6757–6759)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "tucker1984binding.2",
+   "paper": "tucker1984binding",
+   "n": 2,
+   "text": "The binding sites on AKR-2B cells are specific for TGF-β: epidermal growth factor, fibroblast growth factor and insulin did not compete significantly (tested at 100 times their half-maximal concentration), platelet-derived growth factor competed only slightly at high concentration. Three non-transformed and chemically transformed mouse cell-line pairs bound less TGF-β in the transformed cells, and among human tumour lines binding correlated inversely with their ability to form colonies in soft agar.",
+   "where": "Abstract; Results, Table 1 and competition experiments (PDF p. 3, journal p. 6759)",
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
@@ -18094,6 +18519,28 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-11-17",
    "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "duncan1991il6.1",
+   "paper": "duncan1991il6",
+   "n": 1,
+   "text": "Recombinant human interleukin 6 (rhIL-6), applied for 24 to 96 h to confluent cultures of three lines of human adult dermal fibroblasts, raised the production of collagen and of glycosaminoglycans (hyaluronic acid and chondroitin-4/6-sulfates) in a concentration-dependent way between 10 and 1000 ng/ml, with little effect on fibronectin or total protein.",
+   "where": "Abstract and Results (J Invest Dermatol 97:686–692, p. 686)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "duncan1991il6.2",
+   "paper": "duncan1991il6",
+   "n": 2,
+   "text": "The effective IL-6 concentrations are in the range (about 100 ng/ml) that rhIL-1β-treated fibroblast cultures produce, yet rhIL-1β at 0.2 to 1.0 ng/ml induced significantly more collagen and glycosaminoglycan than the best IL-6 concentration. An anti-IL-6 antibody that neutralised rhIL-6 only fractionally blocked the actions of rhIL-1β, and an anti-IL-1β antibody only minimally inhibited those of IL-6, so the authors conclude that autocrine IL-6 only partly mediates the stimulation by IL-1β, and that IL-6 could act as a paracrine regulator of matrix formation in dermal fibrosis.",
+   "where": "Abstract and Discussion (p. 686)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "interpretation",
    "pre": []
   },
   {
@@ -20127,6 +20574,39 @@ window.MGA = {
    "pre": []
   },
   {
+   "id": "rolfe2007igf1.1",
+   "paper": "rolfe2007igf1",
+   "n": 1,
+   "text": "Fetal dermal fibroblasts (FDF, from skin of less than 14 weeks' gestation) respond to IGF-I and IGF-II with much less proliferation than fibroblasts from mature postnatal skin (MDF; n = 3 strains each, 72 h). With IGF-I, MDF numbers rose to over four times the control at 300 ng/ml, FDF to twice the control, significant only at 100 and 300 ng/ml; the difference between the two was significant at 100 ng/ml (p = 0.0366) and 300 ng/ml (p = 0.0169). IGF-II gave the same picture, with a maximum over four times the control for MDF and about twice for FDF.",
+   "where": "Abstract; Results, \"Proliferation\", Fig. 1 A–B (PDF pp. 2–3)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "rolfe2007igf1.2",
+   "paper": "rolfe2007igf1",
+   "n": 2,
+   "text": "IGF-I increased collagen synthesis of postnatal fibroblasts in a dose-dependent way, maximal from 50 ng/ml at 39 % (p < 0.05) above untreated cells (proline-uptake assay), whereas fetal fibroblasts showed no significant effect of IGF-I on collagen synthesis; the fetal cells did increase collagen synthesis in response to IGF-II.",
+   "where": "Abstract; Results, \"Collagen production\", Fig. 2 (PDF p. 3)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "rolfe2007igf1.3",
+   "paper": "rolfe2007igf1",
+   "n": 3,
+   "text": "The two cell types signal differently: postnatal cells significantly increased phosphorylation of ERK 1 (p44) on IGF-I and of the p46 isoform of Shc on IGF-II, whereas fetal cells increased only an unidentified 100 kDa tyrosine-phosphorylated protein, on IGF-II. The authors link the developmentally regulated response to the transition in skin wound healing from regeneration to fibrosis.",
+   "where": "Abstract; Results, tyrosine phosphorylation (PDF pp. 5–7)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "interpretation",
+   "pre": []
+  },
+  {
    "id": "kretsos2008dermis.1",
    "paper": "kretsos2008dermis",
    "n": 1,
@@ -20934,6 +21414,39 @@ window.MGA = {
    "pre": []
   },
   {
+   "id": "song2011fgf2.1",
+   "paper": "song2011fgf2",
+   "n": 1,
+   "text": "Without bFGF, fibroblasts from hypertrophic scar (HS) outnumbered those from normal skin (19.43 ± 1.27 vs 9.57 ± 0.78 × 10^5; P < 0.05). bFGF raised both counts, peaking at 100 ng/mL (HS 41.50 ± 5.67 × 10^5), while 1000 ng/mL bFGF cut HS fibroblasts to 10.20 ± 0.79 × 10^5 against 30.13 ± 3.90 × 10^5 for normal fibroblasts, a reduction of about 48 % in HS cells with more dead cells.",
+   "where": "Results, effect of bFGF on cell growth, Fig. 2 A, C (PDF pp. 4–5)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "song2011fgf2.2",
+   "paper": "song2011fgf2",
+   "n": 2,
+   "text": "bFGF (1, 10, 100 and 1000 ng/mL) lowered type I collagen in the medium of HS fibroblasts to about 0.015 µg/mL (P < 0.01) while leaving it unchanged in normal fibroblasts; type III collagen was not significantly altered by bFGF in either cell type in the results (the abstract says it was affected in both: an inconsistency of the paper), and fibronectin was up-regulated in normal fibroblasts only.",
+   "where": "Abstract; Results, Fig. 3–4 (PDF pp. 5–6)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "song2011fgf2.3",
+   "paper": "song2011fgf2",
+   "n": 3,
+   "text": "1000 ng/mL bFGF depolarised mitochondria in HS fibroblasts (P < 0.01) and lowered their cellular ATP (P < 0.05), whereas ATP rose in normal fibroblasts (P < 0.01), which the authors take as a differential, mitochondria-involving action of bFGF on normal and scar fibroblasts relevant to early wound healing and scar formation.",
+   "where": "Abstract; Results, mitochondrial membrane potential and ATP (PDF pp. 6–8)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "interpretation",
+   "pre": []
+  },
+  {
    "id": "zi2011dynamics.1",
    "paper": "zi2011dynamics",
    "n": 1,
@@ -21544,6 +22057,50 @@ window.MGA = {
    "pre": []
   },
   {
+   "id": "iyer2012transcription.1",
+   "paper": "iyer2012transcription",
+   "n": 1,
+   "text": "The paper builds an inter-chromosome physical distance (IPD) matrix from the centroid positions of the 22 autosome pairs in 54 interphase nuclei of human male fibroblasts (the only full map of chromosome positions then available, Bolzer et al.), and an inter-chromosomal activity distance (IAD) matrix from the microarray expression of the genes on each chromosome. Comparing the two matrices is the method to test whether chromosomes that lie close are transcribed alike.",
+   "where": "Abstract; Results, \"Methods to probe the correlation…\", Fig. 1–2 B (PDF p. 2)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "method",
+   "pre": []
+  },
+  {
+   "id": "iyer2012transcription.2",
+   "paper": "iyer2012transcription",
+   "n": 2,
+   "text": "In interphase fibroblasts the IAD and IPD matrices correlate positively (slope 1.23, Pearson correlation coefficient 0.58, false discovery rate 0.11), whereas a randomised matrix gave a negative slope and an average coefficient of only 0.12. IAD correlated less with the prometaphase distances (slope 0.44, coefficient 0.27, false discovery rate below 0.29), and a matrix of chromosome base-pair length differences correlated with IAD only weakly (about 0.15), so chromosome size does not explain the link.",
+   "where": "Results, \"Methods to probe the correlation…\", Fig. 2 C–E, Fig. S1, S3, S4, Table S1 (PDF p. 2)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "iyer2012transcription.3",
+   "paper": "iyer2012transcription",
+   "n": 3,
+   "text": "A phenomenological function H, built from the chromosome adjacency matrix (exp(−IPD/λ)) and the activity of 87 annotated transcription-factor networks, quantifies how well positions and network activity match. With the distance parameter λ set to about 7 % of the nuclear radius, randomising the adjacency matrix increased H when all networks are considered and for about 70 % of the individual networks (the other 30 % showed a small decrease), which the authors read as chromosome positions being optimised for the activity of these networks.",
+   "where": "Results, \"Numerical simulation to probe the coupling between chromosome positions and transcription factor networks\", Fig. 4–5 (PDF pp. 4–6)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "model",
+   "pre": []
+  },
+  {
+   "id": "iyer2012transcription.4",
+   "paper": "iyer2012transcription",
+   "n": 4,
+   "text": "The coupling was tested in a second cell type, murine naïve and in vitro activated T cells (global mRNA rising by about 5-fold on activation), by mapping six chromosome pairs by 3D FISH: the chromosome organisation correlated with transcriptional output in both transcriptional states and better than with the expression of muscle cells, which the authors read as a general phenomenon rather than one of fibroblasts.",
+   "where": "Results, \"…murine T cells\", Fig. 6 and Fig. S16 (PDF pp. 6–7)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
    "id": "gupta2012deformation.1",
    "paper": "gupta2012deformation",
    "n": 1,
@@ -21600,6 +22157,61 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-11-17",
    "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "talwar2013fluctuations.1",
+   "paper": "talwar2013fluctuations",
+   "n": 1,
+   "text": "Chromatin compaction was read as the local anisotropy of H2B-EGFP in single nuclei. Individual mouse embryonic stem (ES) cells showed a narrow variation of compaction, whereas primary mouse embryonic fibroblasts (PMEF) showed broad distributions. The spatial correlation of compaction decays exponentially in ES cells with a correlation length of about 2.2 µm when averaged over cells (single cells can be much longer or shorter) and is unstructured and longer ranged there, whereas PMEFs show an emergent length scale.",
+   "where": "Abstract; Results, Fig. 2 H (PDF p. 4, journal p. 556)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "talwar2013fluctuations.2",
+   "paper": "talwar2013fluctuations",
+   "n": 2,
+   "text": "Nuclear area fluctuates more in ES cells than in PMEFs: the relative fluctuation ξ of nuclear area is about 0.05 in ES cells (softer nuclei) against about 0.01 in PMEFs (stiffer nuclei). Both power spectra of the area fluctuations decay as power laws (slopes 1.5 in PMEF and 1.9 in ES cells), and in ES cells the characteristic frequency has a mean of 0.007 Hz, corresponding to about 137 s.",
+   "where": "Results, nuclear area fluctuations, Fig. 4 A–B (PDF p. 6, journal p. 558)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "talwar2013fluctuations.3",
+   "paper": "talwar2013fluctuations",
+   "n": 3,
+   "text": "In ES cells the autocorrelation of the chromatin-compaction signal does not decay to zero within the 600 s observed and oscillates with a characteristic time of about 350 s, so that compaction and nuclear area fluctuate in a correlated way with large amplitude and long timescales; such fluctuations are largely frozen in PMEF. The authors read this as a mark of the stem-cell state, in addition to nuclear plasticity.",
+   "where": "Abstract; Results, Fig. 5 B–E (PDF p. 8, journal p. 560)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "talwar2013fluctuations.4",
+   "paper": "talwar2013fluctuations",
+   "n": 4,
+   "text": "The cytoskeleton and lamina set the size of these fluctuations: actin depolymerisation by cytochalasin D broadened the distribution of nuclear-area fluctuations in PMEF, microtubule depolymerisation by nocodazole produced no significant change, and transient expression of Lamin A/C in ES cells, which lack it, reduced the area fluctuations. FRAP of Actin-EGFP recovered by about 60 % in ES cells (like cortical actin of PMEF) but only about 20 % along PMEF stress fibres.",
+   "where": "Results, cytoskeleton and Lamin A/C, Fig. 1 F–G and Fig. 4 C–H (PDF pp. 4 and 7)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "talwar2013fluctuations.5",
+   "paper": "talwar2013fluctuations",
+   "n": 5,
+   "text": "A simple theoretical model of the coupling between chromatin compaction and nuclear area reproduces the observed dynamics, including a slow oscillation of the nuclear area (100 to 350 s) in ES cells; the ratio of the two timescales can grow when the on/off rate of histone binding falls, as in the suppression of the hyperdynamic histone binding of stem cells during differentiation.",
+   "where": "Results, \"Physical model for observed chromatin and nuclear dynamics\", Fig. 6 (PDF pp. 9–10, journal pp. 561–562)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "model",
    "pre": []
   },
   {
@@ -25300,7 +25912,12 @@ window.MGA = {
     "system": "dividing somatic or cancer cells under lateral or interstitial confinement",
     "readout": "integrative time-course epigenetic, transcriptomic and mechanical analysis"
    },
-   "pre": []
+   "pre": [
+    {
+     "id": "talwar2013fluctuations.3",
+     "where": "Discussion, p. E4748, ref. 27: dynamic chromatin fluctuations in embryonic stem cells"
+    }
+   ]
   },
   {
    "id": "jokhun2018telomeres.1",
@@ -27648,7 +28265,12 @@ window.MGA = {
     "system": "intact Phenion FT AGED human skin equivalents, 10 days post-implantation, in vitro",
     "readout": "vimentin and αSMA immunostaining and qPCR; internuclear pairwise distance (IPD) distribution"
    },
-   "pre": []
+   "pre": [
+    {
+     "id": "iyer2012transcription.1",
+     "where": "Methods 2.4.2, p. 3 & Results 3.2, p. 5: internuclear pairwise physical distance matrix analysis of spatial cell distribution (after Iyer et al., 2012)"
+    }
+   ]
   },
   {
    "id": "roy2024implanting.3",
@@ -29146,6 +29768,28 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "chen2025tgfbsmad.1",
+   "paper": "chen2025tgfbsmad",
+   "n": 1,
+   "text": "Review: dysregulated TGF-β/Smad signalling governs fibrosis. TGF-β1 triggers canonical (Smad2/3-dependent) and noncanonical pathways on receptor binding and drives fibroblast activation, epithelial– mesenchymal transition, excess ECM (e.g. collagen) production and suppressed matrix degradation; the axis is organ-specific (hepatic stellate cells in liver, tubular injury in kidney, EMT in lung, fibroblast activation in the heart) and in skin fibrosis such as scleroderma it stimulates collagen overproduction.",
+   "where": "Abstract; Introduction; skin fibrosis (PDF pp. 1 and 7)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "review",
+   "pre": []
+  },
+  {
+   "id": "chen2025tgfbsmad.2",
+   "paper": "chen2025tgfbsmad",
+   "n": 2,
+   "text": "Review: Smad2 and Smad3 are closely homologous R-Smads with partly redundant function but different selectivity. Smad3 lacks the transcriptional inhibitory domain (TID) and binds DNA directly, whereas Smad2 needs Smad4 for DNA association; SARA deficiency impairs Smad2 phosphorylation far more than Smad3 phosphorylation; Smad2 knockout is embryonically lethal, Smad3-deficient mice survive postnatally but with a shortened lifespan (less than 6 months; minimum survival 1 month).",
+   "where": "Section 3.2, \"Structural and functional similarities and differences between Smad2 and Smad3\" (PDF pp. 3–4)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "review",
    "pre": []
   },
   {
