@@ -27,7 +27,8 @@ D.fields.forEach((f, i) => {
   if (f.order !== i) fail(`field ${f.id}: order ${f.order}, expected ${i}`);
   if (!/^#[0-9A-Fa-f]{6}$/.test(f.colour || "")) fail(`field ${f.id}: colour ${f.colour}`);
   if (!f.short || f.short.length > 20) fail(`field ${f.id}: a short name of a word or two for the rim of the map (${f.short})`);
-  if (f.parent && (!fields.has(f.parent) || !f.id.startsWith(f.parent + "/"))) fail(`field ${f.id}: parent ${f.parent}`);
+  // a path below its parent; a child of a top-level field may keep its old id (fields.yaml, keep_ids)
+  if (f.parent && (!fields.has(f.parent) || !(f.id.startsWith(f.parent + "/") || !fields.get(f.parent).parent))) fail(`field ${f.id}: parent ${f.parent}`);
 });
 
 // the field the viewer opens on (optional, additive; absent = the whole atlas)

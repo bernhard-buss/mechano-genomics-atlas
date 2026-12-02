@@ -29,3 +29,5 @@ No abstracts, no notes, no lab data.
 `node tests/data.mjs` checks the rules the viewer relies on.
 
 Optional top-level `start` (a field id): the field the viewer opens on at a bare address; absent, the whole atlas (additive, `schema` stays 1).
+
+`fields` holds only the fields that have a drawn paper, and their ancestors (a field without papers is left out until it has one), in tree order with `order` counting from 0. A field's `parent` is its place in the tree; its `id` is a path below the parent, except below a top-level field that keeps the ids its children had (`physics`, not `mechano-genomics/physics`), so a field is found by following `parent`, never by the spelling of its id. Ids are unique. Optional `vocab.chains` (additive): the model chains of other top-level fields, `{name: {label, levels: [{id, label}]}}`; a claim's `model` is exported only where it is on the default chain (`vocab.levels`), which is all the viewer draws.

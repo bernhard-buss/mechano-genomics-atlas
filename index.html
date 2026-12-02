@@ -479,7 +479,12 @@ const LAYOUT = (() => {
   const GAP_TOP = 0.07;     // radians left free at 12 o'clock, where the year labels sit
   const GAP = 0.014;        // between the sectors of the outermost level
   const time = p => p.year + ((p.month || 6.5) - 0.5) / 12;   // month unknown: the middle of the year
-  const within = (fid, root) => !root || fid === root || fid.startsWith(root + "/");
+  // inside(fields)(fid, root): is the field fid the field root or below it? By the parents of the data, not by
+  // the spelling of the ids: a top-level field may keep the ids its children had (fields.yaml, keep_ids).
+  const inside = fields => {
+    const par = new Map(fields.map(f => [f.id, f.parent || null]));
+    return (fid, root) => { if (!root) return true; for (let f = fid; f; f = par.get(f)) if (f === root) return true; return false; };
+  };
   const byTime = (a, b) => time(a) - time(b) || (a.key < b.key ? -1 : a.key > b.key ? 1 : 0);
 
   function tree(fields) {
@@ -502,7 +507,7 @@ const LAYOUT = (() => {
   // papers it cites, the claims it builds on), in the band marked earlier. In a field view a selected
   // paper of another field lies in that band instead (marked outside the field).
   function layout(data, view, mode) {
-    const T = tree(data.fields);
+    const T = tree(data.fields), within = inside(data.fields);
     const byKey = new Map(data.papers.map(p => [p.key, p]));
     const claimById = new Map(data.claims.map(c => [c.id, c]));
     const fc = view.focus && claimById.has(view.focus) ? claimById.get(view.focus) : null;
@@ -551,6 +556,9 @@ const LAYOUT = (() => {
     const others = centre ? ps.filter(p => p !== centre) : ps;
     const count = new Map();
     for (const p of others) for (let f = p.field; f; f = T.parent.get(f)) count.set(f, (count.get(f) || 0) + 1);
+    // the whole atlas with papers in one top-level field only is cut from that field, as when it is opened (its
+    // sectors are then its fields, in their colours); with papers in several, each top-level field is a sector
+    if (!base && !centre) { const tops = (T.kids.get("") || []).filter(k => count.get(k)); if (tops.length === 1) base = tops[0]; }
 
     const sectors = [], leaves = [];
     (function split(fid, a0, a1, depth) {
@@ -633,18 +641,10 @@ const LAYOUT = (() => {
              t0, tEnd, earlier: earlier ? [E0, E1] : null,
              rings, sectors, nodes, claims, leaves: leaves.map(L => ({ a0: L.a0, a1: L.a1, field: L.field, n: L.papers.length })) };
   }
-  return { layout, time, within, tree, TAU, R };
+  return { layout, time, inside, tree, TAU, R };
 })();
 // <<< layout
 
-const D = window.MGA;
-const $ = id => document.getElementById(id);
-const SVGNS = "http://www.w3.org/2000/svg";
-const store = {
-  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
-  set(k, v) { try { localStorage.setItem(k, v); } catch (e) { /* private mode */ } },
-  remove(k) { try { localStorage.removeItem(k); } catch (e) { /* private mode */ } },
-};
 // >>> arrows
 // The arrow between two level circles of a modelled claim (pure; tests/layout.mjs runs this block). It is aimed
 // at the circles' centres: it leaves the source circle along the ray from its centre, 1px outside the circle's
@@ -693,6 +693,14 @@ const ARROW = (() => {
 })();
 // <<< arrows
 
+const D = window.MGA;
+const $ = id => document.getElementById(id);
+const SVGNS = "http://www.w3.org/2000/svg";
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) { /* private mode */ } },
+  remove(k) { try { localStorage.removeItem(k); } catch (e) { /* private mode */ } },
+};
 const esc = s => String(s == null ? "" : s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 const svgEl = (tag, attrs, parent) => {
   const e = document.createElementNS(SVGNS, tag);
@@ -726,7 +734,7 @@ function toggleTheme() {
 }
 const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
 const TAU = LAYOUT.TAU, R = LAYOUT.R;
-const within = LAYOUT.within, ptime = LAYOUT.time;
+const ptime = LAYOUT.time;
 
 if (!D) {
   const d = document.createElement("div");
@@ -735,6 +743,7 @@ if (!D) {
   document.body.appendChild(d);
   throw new Error("data/atlas.js missing");
 }
+const within = LAYOUT.inside(D.fields);
 
 // ---------- indices ----------
 const P = new Map(D.papers.map(p => [p.key, p]));
@@ -823,6 +832,8 @@ for (const h of [...D.papers, ...D.claims]) {
 // The field the atlas opens on (D.start, a field id; none = the whole atlas, as before). The root view, the
 // "Atlas" in the path, shows every top-level field as a sibling; a bare address opens START.
 const START = D.start && F.has(D.start) ? D.start : null;
+// the main field of a paper's field: the step of its path just below START (below the atlas without START)
+const mainField = fid => { const p = fieldPath(fid), i = START ? p.indexOf(START) : -1; return p[i + 1] || p[Math.max(i, 0)]; };
 
 // ---------- state ----------
 const S = {
@@ -1696,7 +1707,7 @@ function buildsHtml(id) {
   if (!keys.length) return `<h3>Building on it ${help}</h3><p class="lead">No later paper of the atlas cites it.</p>`;
   const direct = new Set(citesIn.get(id) || []);
   const d = keys.filter(k => direct.has(k)), i = keys.filter(k => !direct.has(k));
-  const fields = new Set(keys.map(k => P.get(k).field.split("/")[0])).size;
+  const fields = new Set(keys.map(k => mainField(P.get(k).field))).size;
   return `<h3>Building on it (${keys.length}) ${help}</h3>
     <p class="lead">All later papers of the atlas that build on it, in ${fields} field${fields === 1 ? "" : "s"}${focused ? "" : `; <button type="button" class="cid" data-act="focus" data-id="${esc(id)}">centre it</button> (or click it again once selected) to see them all on the map`}.</p>
     ${d.length ? `<p class="lead">Citing it directly (${d.length}; dashed lines, they leave it outward):</p><ul class="plist later">${d.map(paperItem).join("")}</ul>` : ""}
@@ -2401,8 +2412,9 @@ function computeNumbers() {
   N.span = `${Math.min(...ys)}–${Math.max(...ys)}`;
   N.lastYear = Math.max(...ys);
   N.oldest = plabel(D.centre);
-  N.mainFields = D.fields.filter(f => !f.parent).length;
-  N.subFields = D.fields.filter(f => f.parent).length;
+  const mains = D.fields.filter(f => (f.parent || null) === START);      // the sectors of the start view, and their sub-fields
+  N.mainFields = mains.length;
+  N.subFields = D.fields.filter(f => f.parent && f.parent !== START && mains.some(m => within(f.id, m.id))).length;
   N.depthMax = DEPTH_MAX;
   N.claimsReach = N.claimPapers === N.papers ? `all ${N.papers}` : `${N.claimPapers} of its ${N.papers}`;
 }

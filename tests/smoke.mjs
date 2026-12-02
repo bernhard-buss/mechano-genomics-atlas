@@ -136,6 +136,7 @@ function run(screen, opts = {}) {
   return (async () => {
     vm.runInContext(dataJs, ctx, { filename: "data/atlas.js" });
     if (opts.start) ctx.MGA.start = opts.start;            // the data may name the field the atlas opens on
+    else delete ctx.MGA.start;                             // the plain runs open on the whole atlas, whatever the real data names
     for (const [i, s] of scripts.entries()) vm.runInContext(s, ctx, { filename: `index.html#script${i}` });
     await drain();
     const M = ctx.__mga;
@@ -701,5 +702,6 @@ const done = [];
 for (const screen of ["desktop", "phone", "sideways"]) done.push(await run(screen));
 done.push(await run("desktop", { start: "nucleus" }));
 done.push(await run("phone", { start: "mechanotransduction" }));
+{ const real = JSON.parse(readFileSync(join(root, "data", "atlas.json"), "utf8")).start; if (real) done.push(await run("desktop", { start: real })); }   // the start the data names itself
 if (failures) process.exitCode = 1;
 else console.log("smoke OK: " + done.join("; "));

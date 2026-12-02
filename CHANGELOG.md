@@ -5,6 +5,7 @@ Newest version first. Each entry says what you can do or see differently.
 ## Unreleased
 
 - **Arrows stop short of the circles.** In a modelled claim's chain, the arrow between two level circles now leaves the source circle 1 px outside its edge and its arrowhead stops 1 px short of the target circle, so the head no longer touches it. The arrow is aimed along the line to the circles' centres at both ends, still as a curved arc with its label above it, and for a claim whose cause and effect sit at the same level the loop leaves and re-enters the circle along such lines too.
+- **A field above Mechano-Genomics.** The atlas now has a top-level field *Mechano-Genomics* that holds the seven main fields (their names, colours and addresses are unchanged), so the whole atlas view has one ring more in the path (**Atlas › Mechano-Genomics › …**) and other top-level fields can sit beside it when they have papers. A field without papers is not shown, and the atlas opens on Mechano-Genomics. While it is the only top-level field with papers, the whole atlas looks as before.
 
 ## 0.8.0 — 2026-12-02
 

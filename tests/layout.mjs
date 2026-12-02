@@ -19,7 +19,8 @@ const block = html.match(/\/\/ >>> layout\n([\s\S]*?)\/\/ <<< layout/);
 if (!block) { fail("no `// >>> layout … // <<< layout` block in index.html"); process.exit(1); }
 const LAYOUT = new Function(block[1] + "\nreturn LAYOUT;")();
 const D = JSON.parse(readFileSync(join(root, "data", "atlas.json"), "utf8"));
-const { layout, time, within, TAU } = LAYOUT;
+const { layout, time, inside, TAU } = LAYOUT;
+const within = inside(D.fields);       // by the parents of the data: a top-level field may keep the ids its children had
 const P = new Map(D.papers.map(p => [p.key, p]));
 const C = new Map(D.claims.map(c => [c.id, c]));
 const ancestors = fid => { const out = []; let f = fid; while (f) { out.push(f); f = D.fields.find(x => x.id === f).parent; } return out; };
@@ -143,6 +144,7 @@ for (const v of views) {
   const G = { ...D, centre: `mg:${D.centre}`, fields: [...a.fields, ...b.fields.map(f => ({ ...f, order: f.order + a.fields.length }))],
     papers: [...a.papers, ...b.papers], cites: [...a.cites, ...b.cites], claims: [...a.claims, ...b.claims], external: [], start: "mg" };
   const top = f => f.split("/")[0];
+  const withinG = inside(G.fields);
   const gviews = [{ name: "global root", root: null }, { name: "mg", root: "mg" }, { name: "alt", root: "alt" }, { name: "alt/nucleus", root: "alt/nucleus" },
     { name: "centred on an mg paper", focus: "mg:mazumder2010prestressed" }, { name: "centred on an alt paper", focus: "alt:mazumder2010prestressed" }];
   for (const v of gviews) for (const mode of ["papers", "claims"]) {
@@ -150,7 +152,7 @@ for (const v of views) {
     const ser = x => JSON.stringify(x, (k, val) => val instanceof Map ? [...val] : val);
     if (ser(L) !== ser(layout(G, v, mode))) fail(`${tag}: two layouts of the same view differ`);
     if (!v.focus) {
-      const want = G.papers.filter(p => within(p.field, v.root)).map(p => p.key);
+      const want = G.papers.filter(p => withinG(p.field, v.root)).map(p => p.key);
       if (shown.length !== want.length || want.some(k => !L.nodes.has(k))) fail(`${tag}: shows ${shown.length} papers, wanted ${want.length}`);
     } else {
       const other = v.focus.startsWith("mg:") ? "alt:" : "mg:";
@@ -158,7 +160,7 @@ for (const v of views) {
       if (!L.nodes.has(v.focus) || L.centre !== v.focus) fail(`${tag}: the centred paper is not at the centre`);
     }
     if (v.root === "mg" && shown.some(k => k.startsWith("alt:"))) fail(`${tag}: shows a paper of the sibling field`);
-    if (v.root === "alt/nucleus" && shown.some(k => !within(G.papers.find(p => p.key === k).field, "alt/nucleus"))) fail(`${tag}: shows a paper outside the field`);
+    if (v.root === "alt/nucleus" && shown.some(k => !withinG(G.papers.find(p => p.key === k).field, "alt/nucleus"))) fail(`${tag}: shows a paper outside the field`);
     if (!v.root && !v.focus) {
       const tops = L.sectors.filter(s => s.depth === 0).sort((x, y) => x.a0 - y.a0);
       if (tops.map(s => s.id).sort().join() !== "alt,mg") fail(`${tag}: top-level sectors ${tops.map(s => s.id)}`);
@@ -170,6 +172,67 @@ for (const v of views) {
       if (mode === "claims" && L.claims.size !== G.claims.length) fail(`${tag}: ${L.claims.size} claims shown of ${G.claims.length}`);
     }
     checked++;
+  }
+}
+// The real data holds one top-level field (mechano-genomics, whose children keep their old ids) and, later, its siblings
+// with papers or without: a sibling domain "sk" with a few papers, a field of it without any, a top-level field
+// without any. Fields are found by their parents, a field without papers has no sector, and while only one
+// top-level field has papers the whole atlas is cut from it, as when it is opened.
+{
+  const mg = D.fields.find(f => !f.parent).id;
+  const tops1 = layout(D, { root: null }, "papers").sectors.filter(s => s.depth === 0).map(s => s.id).sort().join();
+  const mains = D.fields.filter(f => f.parent === mg).map(f => f.id).sort().join();
+  if (D.fields.filter(f => !f.parent).length === 1 && tops1 !== mains) fail(`one top-level field: the whole atlas has sectors ${tops1}, wanted ${mains}`);
+  if (D.fields.filter(f => f.parent === mg).some(f => !within(f.id, mg))) fail("a main field is not within the top-level field");
+  const mgPapers = D.papers.length, some = D.papers.slice(0, 4);
+  const G = { ...D, fields: [...D.fields, { id: "sk", label: "Skin", short: "Skin", parent: null, colour: "#916130", order: D.fields.length },
+      { id: "sk/a", label: "A", short: "A", parent: "sk", colour: "#916130", order: D.fields.length + 1 },
+      { id: "sk/empty", label: "Empty", short: "Empty", parent: "sk", colour: "#916130", order: D.fields.length + 2 },
+      { id: "nothing", label: "Nothing", short: "Nothing", parent: null, colour: "#8A8A8A", order: D.fields.length + 3 }],
+    papers: [...D.papers, ...some.map(p => ({ ...p, key: `sk:${p.key}`, field: "sk/a" }))] };
+  const inG = inside(G.fields);
+  const all = layout(G, { root: null }, "papers"), tops = all.sectors.filter(s => s.depth === 0).map(s => s.id).sort().join();
+  if (tops !== [mg, "sk"].sort().join()) fail(`two populated top-level fields: sectors ${tops}`);
+  if (all.nodes.size !== mgPapers + some.length) fail(`the whole atlas shows ${all.nodes.size} papers`);
+  if (all.sectors.some(s => s.id === "sk/empty" || s.id === "nothing")) fail("a field without papers has a sector");
+  for (const root of [mg, "sk"]) {
+    const L = layout(G, { root }, "papers");
+    if (!L || [...L.nodes.keys()].some(k => !inG(G.papers.find(p => p.key === k).field, root))) fail(`${root}: shows a paper of another top-level field`);
+  }
+  if (layout(G, { root: mg }, "papers").nodes.size !== mgPapers) fail("the top-level field shows other than its papers");
+  for (const root of ["sk/empty", "nothing"]) if (layout(G, { root }, "papers") !== null) fail(`${root}: a field without papers has a layout`);
+  checked += 5;
+}
+// The arrow between two level circles (the block `// >>> arrows`): for every pair of levels, itself included, it
+// leaves the source circle 1px outside its edge along the ray from the centre, its arrowhead's tip stops 1px
+// outside the target circle's edge on the ray to the target's centre, and the head points at that centre.
+{
+  const ab = html.match(/\/\/ >>> arrows\n([\s\S]*?)\/\/ <<< arrows/);
+  if (!ab) fail("no `// >>> arrows … // <<< arrows` block in index.html");
+  else {
+    const ARROW = new Function(ab[1] + "\nreturn ARROW;")();
+    const n = D.vocab.levels.length, X = i => 14 + i * (312 / (n - 1)), Y = 36, r = 5.5, want = r + ARROW.EDGE + ARROW.GAP;
+    const near = (x, y, tag) => { if (Math.abs(x - y) > 0.02) fail(`arrow ${tag}: ${x.toFixed(3)}, wanted ${y.toFixed(3)}`); };
+    let pairs = 0;
+    for (let i = 0; i < n; i++) for (let j = 0; j < n; j++) {
+      const A = [X(i), Y], B = [X(j), Y], lift = 10 + Math.min(18, Math.abs(X(j) - X(i)) / 8), tag = `${D.vocab.levels[i].id} → ${D.vocab.levels[j].id}`;
+      const g = ARROW.between(A, r, B, r, lift);
+      const nums = g.d.match(/-?\d+(\.\d+)?/g).map(Number), p0 = [nums[0], nums[1]], pn = [nums.at(-2), nums.at(-1)], c1 = [nums[2], nums[3]], c2 = [nums.at(-4), nums.at(-3)];
+      near(Math.hypot(p0[0] - A[0], p0[1] - A[1]), want, `${tag}: the start's distance from the source's centre`);
+      near(Math.hypot(g.tip[0] - B[0], g.tip[1] - B[1]), want, `${tag}: the tip's distance from the target's centre`);
+      // the path ends one tip length before the tip, the head pointing along the ray to the centre
+      const u = [(B[0] - g.tip[0]), (B[1] - g.tip[1])], ul = Math.hypot(...u), e = [pn[0] - g.tip[0], pn[1] - g.tip[1]];
+      near(Math.hypot(...e), ARROW.TIP, `${tag}: the path's end from the tip`);
+      near((u[0] * e[1] - u[1] * e[0]) / ul, 0, `${tag}: the head is not aimed at the target's centre`);
+      if (u[0] * e[0] + u[1] * e[1] > 0) fail(`${tag}: the head points away from the target`);
+      const t0 = [c1[0] - p0[0], c1[1] - p0[1]], o = [p0[0] - A[0], p0[1] - A[1]];     // the start leaves along the ray from the centre
+      near((t0[0] * o[1] - t0[1] * o[0]) / Math.hypot(...t0), 0, `${tag}: the start does not leave along the ray from the source's centre`);
+      const t1 = [pn[0] - c2[0], pn[1] - c2[1]];                                         // the end arrives along the ray to the centre
+      near((t1[0] * u[1] - t1[1] * u[0]) / Math.hypot(...t1), 0, `${tag}: the end's tangent is not the ray to the target's centre`);
+      if (!(g.apex < Y - r)) fail(`${tag}: the arc does not rise above the circles (apex ${g.apex})`);
+      pairs++;
+    }
+    checked += pairs;
   }
 }
 if (!process.exitCode) console.log(`layout OK: ${checked} views (papers and claims), ${D.papers.length} papers, ${D.claims.length} claims`);
