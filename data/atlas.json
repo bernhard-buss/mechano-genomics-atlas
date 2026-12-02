@@ -449,6 +449,29 @@
    "role": "other"
   },
   {
+   "key": "whitton1973epidermis",
+   "first": "Whitton",
+   "authors": [
+    [
+     "Whitton",
+     "JUDI T."
+    ],
+    [
+     "Everall",
+     "J.D."
+    ]
+   ],
+   "year": 1973,
+   "month": 11,
+   "title": "The thickness of the epidermis",
+   "venue": "British Journal of Dermatology",
+   "doi": "10.1111/j.1365-2133.1973.tb03007.x",
+   "pmid": "4753709",
+   "openalex": "W2114056631",
+   "field": "skin/epidermis",
+   "role": "other"
+  },
+  {
    "key": "weigand1974negro",
    "first": "Weigand",
    "authors": [
@@ -546,6 +569,24 @@
    "pmid": "952748",
    "openalex": "W2031626975",
    "field": "transport/skin",
+   "role": "other"
+  },
+  {
+   "key": "wada1978epidermis",
+   "first": "Wada",
+   "authors": [
+    [
+     "Wada",
+     "Michitaka"
+    ]
+   ],
+   "year": 1978,
+   "title": "Changes of the Thickness of Epidermal Tissue with Ageing",
+   "venue": "Okajimas Folia Anatomica Japonica",
+   "doi": "10.2535/ofaj1936.54.6_341",
+   "pmid": "652269",
+   "openalex": "W2065242058",
+   "field": "skin/epidermis",
    "role": "other"
   },
   {
@@ -2864,6 +2905,49 @@
    "pmid": "9217007",
    "openalex": "W2101314011",
    "field": "tgfb/in-vivo",
+   "role": "other"
+  },
+  {
+   "key": "lockandersen1997epidermis",
+   "first": "Lock‐Andersen",
+   "authors": [
+    [
+     "Lock‐Andersen",
+     "J."
+    ],
+    [
+     "Therkildsen",
+     "P."
+    ],
+    [
+     "de Olivarius",
+     "F. Fine"
+    ],
+    [
+     "Gniadecka",
+     "M."
+    ],
+    [
+     "Dahlstrem",
+     "K."
+    ],
+    [
+     "Poulsen",
+     "T."
+    ],
+    [
+     "Wulf",
+     "H.‐C."
+    ]
+   ],
+   "year": 1997,
+   "month": 8,
+   "title": "Epidermal thickness, skin pigmentation and constitutive photosensitivity",
+   "venue": "Photodermatology, Photoimmunology & Photomedicine",
+   "doi": "10.1111/j.1600-0781.1997.tb00220.x",
+   "pmid": "9453085",
+   "openalex": "W1993886329",
+   "field": "skin/epidermis",
    "role": "other"
   },
   {
@@ -6303,6 +6387,36 @@
    "role": "other"
   },
   {
+   "key": "mogensen2008oct",
+   "first": "Mogensen",
+   "authors": [
+    [
+     "Mogensen",
+     "Mette"
+    ],
+    [
+     "Morsy",
+     "Hanan A."
+    ],
+    [
+     "Thrane",
+     "Lars"
+    ],
+    [
+     "Jemec",
+     "Gregor B.E."
+    ]
+   ],
+   "year": 2008,
+   "title": "Morphology and Epidermal Thickness of Normal Skin Imaged by Optical Coherence Tomography",
+   "venue": "Dermatology",
+   "doi": "10.1159/000118508",
+   "pmid": "18309240",
+   "openalex": "W2094127000",
+   "field": "skin/epidermis",
+   "role": "other"
+  },
+  {
    "key": "kretsos2008dermis",
    "first": "Kretsos",
    "authors": [
@@ -7074,6 +7188,28 @@
    "openalex": "W142782341",
    "field": "nucleus/prestress",
    "role": "group"
+  },
+  {
+   "key": "rees2010epidermal",
+   "first": "Rees",
+   "authors": [
+    [
+     "Rees",
+     "JL"
+    ],
+    [
+     "Robertson",
+     "K"
+    ]
+   ],
+   "year": 2010,
+   "title": "Variation in Epidermal Morphology in Human Skin at Different Body Sites as Measured by Reflectance Confocal Microscopy",
+   "venue": "Acta Dermato Venereologica",
+   "doi": "10.2340/00015555-0875",
+   "pmid": "20574601",
+   "openalex": "W2002924638",
+   "field": "skin/epidermis",
+   "role": "other"
   },
   {
    "key": "sinha2010factories",
@@ -12429,6 +12565,36 @@
    "role": "other"
   },
   {
+   "key": "czekalla2019epidermis",
+   "first": "Czekalla",
+   "authors": [
+    [
+     "Czekalla",
+     "Carolin"
+    ],
+    [
+     "Schönborn",
+     "Karl Heinz"
+    ],
+    [
+     "Lademann",
+     "Jürgen"
+    ],
+    [
+     "Meinke",
+     "Martina C."
+    ]
+   ],
+   "year": 2019,
+   "title": "Noninvasive Determination of Epidermal and Stratum Corneum Thickness in vivo Using Two-Photon Microscopy and Optical Coherence Tomography: Impact of Body Area, Age, and Gender",
+   "venue": "Skin Pharmacology and Physiology",
+   "doi": "10.1159/000497475",
+   "pmid": "30909274",
+   "openalex": "W2945322835",
+   "field": "skin/epidermis",
+   "role": "other"
+  },
+  {
    "key": "haydont2019dermis",
    "first": "Haydont",
    "authors": [
@@ -13991,6 +14157,53 @@
    "role": "other"
   },
   {
+   "key": "nicolescu2023band",
+   "first": "Nicolescu",
+   "authors": [
+    [
+     "Nicolescu",
+     "Alin Codrut"
+    ],
+    [
+     "Ionescu",
+     "Sinziana"
+    ],
+    [
+     "Ancuta",
+     "Ioan"
+    ],
+    [
+     "Popa",
+     "Valentin-Tudor"
+    ],
+    [
+     "Lupu",
+     "Mihai"
+    ],
+    [
+     "Soare",
+     "Cristina"
+    ],
+    [
+     "Cozma",
+     "Elena-Codruta"
+    ],
+    [
+     "Voiculescu",
+     "Vlad-Mihai"
+    ]
+   ],
+   "year": 2023,
+   "month": 3,
+   "title": "Subepidermal Low-Echogenic Band—Its Utility in Clinical Practice: A Systematic Review",
+   "venue": "Diagnostics",
+   "doi": "10.3390/diagnostics13050970",
+   "pmid": "36900113",
+   "openalex": "W4323312688",
+   "field": "skin/epidermis",
+   "role": "other"
+  },
+  {
    "key": "bonnier2023lcoct",
    "first": "Bonnier",
    "authors": [
@@ -14448,6 +14661,69 @@
    "role": "group"
   },
   {
+   "key": "baumann2024reliability",
+   "first": "Baumann",
+   "authors": [
+    [
+     "Baumann",
+     "Molly E."
+    ],
+    [
+     "Haddad",
+     "Nina Rossa"
+    ],
+    [
+     "Salazar",
+     "Alyssa"
+    ],
+    [
+     "Childers",
+     "W. Lee"
+    ],
+    [
+     "Farrokhi",
+     "Shawn"
+    ],
+    [
+     "Goldstein",
+     "Neil B."
+    ],
+    [
+     "Hendershot",
+     "Brad D."
+    ],
+    [
+     "Reider",
+     "Lisa"
+    ],
+    [
+     "Thompson",
+     "Richard E."
+    ],
+    [
+     "Valerio",
+     "Michael S."
+    ],
+    [
+     "Dearth",
+     "Christopher L."
+    ],
+    [
+     "Garza",
+     "Luis A."
+    ]
+   ],
+   "year": 2024,
+   "month": 7,
+   "title": "Testing the Reliability of Optical Coherence Tomography to Measure Epidermal Thickness and Distinguish Volar and Nonvolar Skin",
+   "venue": "JID Innovations",
+   "doi": "10.1016/j.xjidi.2024.100276",
+   "pmid": "38827331",
+   "openalex": "W4393002282",
+   "field": "skin/epidermis",
+   "role": "other"
+  },
+  {
    "key": "zhang2024representation",
    "first": "Zhang",
    "authors": [
@@ -14676,6 +14952,91 @@
    "pmid": "39447669",
    "openalex": "W4403627715",
    "field": "transport/engineered-tissue",
+   "role": "other"
+  },
+  {
+   "key": "petrova2025epidermis",
+   "first": "N.I. Lobachevsky State University of Nizhny Novgorod",
+   "authors": [
+    [
+     "N.I. Lobachevsky State University of Nizhny Novgorod",
+     "Nizhny Novgorod, Russian Federation"
+    ],
+    [
+     "Petrova",
+     "K.S."
+    ],
+    [
+     "Schennikova",
+     "N.K."
+    ],
+    [
+     "N.I. Lobachevsky State University of Nizhny Novgorod",
+     "Nizhny Novgorod, Russian Federation"
+    ],
+    [
+     "Proidakova",
+     "E.V."
+    ],
+    [
+     "N.I. Lobachevsky State University of Nizhny Novgorod",
+     "Nizhny Novgorod, Russian Federation"
+    ],
+    [
+     "Karpenko",
+     "A.A."
+    ],
+    [
+     "Kstovskaya Central District Hospital",
+     "Kstovo, Russian Federation"
+    ],
+    [
+     "Sovetsky",
+     "A.A."
+    ],
+    [
+     "A.V. Gaponov-Grekhov Institute of Applied Physics of the Russian Academy of Sciences",
+     "Nizhny Novgorod, Russian Federation"
+    ],
+    [
+     "Goeva",
+     "O.N."
+    ],
+    [
+     "N.I. Lobachevsky State University of Nizhny Novgorod",
+     "Nizhny Novgorod, Russian Federation"
+    ],
+    [
+     "Guruli",
+     "G.G."
+    ],
+    [
+     "N.I. Lobachevsky State University of Nizhny Novgorod",
+     "Nizhny Novgorod, Russian Federation"
+    ],
+    [
+     "Brueva",
+     "M.A."
+    ],
+    [
+     "A.V. Gaponov-Grekhov Institute of Applied Physics of the Russian Academy of Sciences",
+     "Nizhny Novgorod, Russian Federation"
+    ],
+    [
+     "Korobova",
+     "A.A."
+    ],
+    [
+     "N.I. Lobachevsky State University of Nizhny Novgorod",
+     "Nizhny Novgorod, Russian Federation"
+    ]
+   ],
+   "year": 2025,
+   "title": "Determination of epidermal thickness at various anatomical sites in healthy volunteers using optical coherence tomography",
+   "venue": "Russian Medical Inquiry",
+   "doi": "10.32364/2587-6821-2025-9-6-1",
+   "openalex": "W4413691642",
+   "field": "skin/epidermis",
    "role": "other"
   },
   {
@@ -15718,6 +16079,26 @@
    "bergstresser1978counting"
   ],
   [
+   "baumann2024reliability",
+   "firooz2017echodensity"
+  ],
+  [
+   "baumann2024reliability",
+   "gambichler2006epidermis"
+  ],
+  [
+   "baumann2024reliability",
+   "lintzeri2022epidermis"
+  ],
+  [
+   "baumann2024reliability",
+   "mogensen2008oct"
+  ],
+  [
+   "baumann2024reliability",
+   "sandbymoller2003epidermis"
+  ],
+  [
    "belyaeva2017hotspots",
    "iyer2012transcription"
   ],
@@ -15744,6 +16125,10 @@
   [
    "belyaeva2021causal",
    "yang2021translation"
+  ],
+  [
+   "bergstresser1978counting",
+   "whitton1973epidermis"
   ],
   [
    "bhattacharya2009plasticity",
@@ -16026,6 +16411,38 @@
    "takema1994facial"
   ],
   [
+   "czekalla2019epidermis",
+   "gambichler2006epidermis"
+  ],
+  [
+   "czekalla2019epidermis",
+   "lockandersen1997epidermis"
+  ],
+  [
+   "czekalla2019epidermis",
+   "mogensen2008oct"
+  ],
+  [
+   "czekalla2019epidermis",
+   "neerken2004oct"
+  ],
+  [
+   "czekalla2019epidermis",
+   "sandbymoller2003epidermis"
+  ],
+  [
+   "czekalla2019epidermis",
+   "sauermann2002clsm"
+  ],
+  [
+   "czekalla2019epidermis",
+   "tsugita2013japanese"
+  ],
+  [
+   "czekalla2019epidermis",
+   "whitton1973epidermis"
+  ],
+  [
    "damodaran2018condensation",
    "jain2013modular"
   ],
@@ -16135,6 +16552,10 @@
   ],
   [
    "delriosancho2023children",
+   "mogensen2008oct"
+  ],
+  [
+   "delriosancho2023children",
    "monnier2020lcoct"
   ],
   [
@@ -16204,6 +16625,10 @@
   [
    "eldomyati2002photoaging",
    "lavker1979aged"
+  ],
+  [
+   "eldomyati2002photoaging",
+   "whitton1973epidermis"
   ],
   [
    "escoffier1989mechanical",
@@ -16331,6 +16756,10 @@
   ],
   [
    "gambichler2006epidermis",
+   "lockandersen1997epidermis"
+  ],
+  [
+   "gambichler2006epidermis",
    "neerken2004oct"
   ],
   [
@@ -16340,6 +16769,10 @@
   [
    "gambichler2006epidermis",
    "sauermann2002clsm"
+  ],
+  [
+   "gambichler2006epidermis",
+   "whitton1973epidermis"
   ],
   [
    "garg2014apoptotic",
@@ -16783,6 +17216,10 @@
   ],
   [
    "jeong2023facial",
+   "mogensen2008oct"
+  ],
+  [
+   "jeong2023facial",
    "takema1994facial"
   ],
   [
@@ -17086,12 +17523,20 @@
    "shuster1975collagen"
   ],
   [
+   "kurban1990histologic",
+   "whitton1973epidermis"
+  ],
+  [
    "lagarrigue2012papilla",
    "lavker1979aged"
   ],
   [
    "lagarrigue2012papilla",
    "neerken2004oct"
+  ],
+  [
+   "lagarrigue2012papilla",
+   "rees2010epidermal"
   ],
   [
    "lagarrigue2012papilla",
@@ -17247,6 +17692,10 @@
   ],
   [
    "liang2026chinese",
+   "nicolescu2023band"
+  ],
+  [
+   "liang2026chinese",
    "wang2023density"
   ],
   [
@@ -17299,6 +17748,10 @@
   ],
   [
    "lintzeri2022epidermis",
+   "czekalla2019epidermis"
+  ],
+  [
+   "lintzeri2022epidermis",
    "gambichler2006epidermis"
   ],
   [
@@ -17307,7 +17760,15 @@
   ],
   [
    "lintzeri2022epidermis",
+   "lockandersen1997epidermis"
+  ],
+  [
+   "lintzeri2022epidermis",
    "mercurio2016brazilian"
+  ],
+  [
+   "lintzeri2022epidermis",
+   "mogensen2008oct"
   ],
   [
    "lintzeri2022epidermis",
@@ -17376,6 +17837,18 @@
   [
    "liu2025regulators",
    "yuan2022lef1"
+  ],
+  [
+   "lockandersen1997epidermis",
+   "kaidbey1979photoprotection"
+  ],
+  [
+   "lockandersen1997epidermis",
+   "thomson1955pigment"
+  ],
+  [
+   "lockandersen1997epidermis",
+   "weigand1974negro"
   ],
   [
    "longo2013confocal",
@@ -17675,6 +18148,10 @@
   ],
   [
    "mercurio2016brazilian",
+   "rees2010epidermal"
+  ],
+  [
+   "mercurio2016brazilian",
    "sauermann2002clsm"
   ],
   [
@@ -17734,12 +18211,32 @@
    "zeng2022nanopillar"
   ],
   [
+   "mogensen2008oct",
+   "gambichler2006epidermis"
+  ],
+  [
+   "mogensen2008oct",
+   "neerken2004oct"
+  ],
+  [
+   "mogensen2008oct",
+   "sandbymoller2003epidermis"
+  ],
+  [
+   "monnier2020lcoct",
+   "czekalla2019epidermis"
+  ],
+  [
    "monnier2020lcoct",
    "neerken2004oct"
   ],
   [
    "monnier2020lcoct",
    "pedrazzani2020lcoct"
+  ],
+  [
+   "monnier2020lcoct",
+   "rees2010epidermal"
   ],
   [
    "monnier2020lcoct",
@@ -17940,6 +18437,10 @@
   [
    "neerken2004oct",
    "takema1994facial"
+  ],
+  [
+   "nicolescu2023band",
+   "crisan2012ultrasound"
   ],
   [
    "overall1989collagenase",
@@ -18547,11 +19048,19 @@
   ],
   [
    "sandbymoller2003epidermis",
+   "lockandersen1997epidermis"
+  ],
+  [
+   "sandbymoller2003epidermis",
    "sauermann2002clsm"
   ],
   [
    "sandbymoller2003epidermis",
    "thomson1955pigment"
+  ],
+  [
+   "sandbymoller2003epidermis",
+   "whitton1973epidermis"
   ],
   [
    "sanford1997tgfb2",
@@ -19786,6 +20295,10 @@
    "waaijer2012p16"
   ],
   [
+   "wada1978epidermis",
+   "whitton1973epidermis"
+  ],
+  [
    "wahl1987monocyte",
    "kehrl1986tcells"
   ],
@@ -20313,6 +20826,39 @@
    "pre": []
   },
   {
+   "id": "whitton1973epidermis.1",
+   "paper": "whitton1973epidermis",
+   "n": 1,
+   "text": "Epidermal thickness was measured on 214 samples from 188 Caucasian volunteers aged 15–89 years (44 samples from women) with a new technique that eliminates the error from the skin's elasticity: 3 mm punch biopsies were taken without anaesthetic, the epidermis was separated from the dermis in sodium bromide solution, dried and weighed, and the dried weight was converted to thickness with factors calibrated on 57 post-mortem samples from nineteen cadavers against Southwood's method (skin restretched to its original size): 100 µg corresponds to 33.3 µm for biopsies below 350 µg and to 24.4 µm above 350 µg.",
+   "where": "Summary; Measurement technique and Results (PDF pp. 1–3, journal pp. 467–469; the 33.3 and 24.4 µm checked on the rendered page 469)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "method",
+   "pre": []
+  },
+  {
+   "id": "whitton1973epidermis.2",
+   "paper": "whitton1973epidermis",
+   "n": 2,
+   "text": "Epidermal thickness varies dramatically with body site, from 17 µm on the face to 485 µm on the fingertip: most of the body surface has an average epidermal thickness of 40–50 µm, about 80 µm on the wrists and backs of the hands, and 400 µm on the front of the fingers; the face and trunk do not differ at the 5 % level, nor do the wrists and backs of the hands, and the six main regions otherwise differ significantly. Conventional measurements that do not correct for shrinkage after excision overestimate it by about a factor of two.",
+   "where": "Discussion (PDF pp. 5–6, journal pp. 471–472) and Conclusions (PDF pp. 9–10, journal pp. 475–476; the 80 and 400 µm checked on the rendered page 476)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "whitton1973epidermis.3",
+   "paper": "whitton1973epidermis",
+   "n": 3,
+   "text": "There is little correlation of epidermal thickness with age (15–89 years) or sex: the thickness is remarkably uniform with increasing age at each body site, and only on the arms and legs does a consistent trend towards a thicker epidermis with advancing age appear; no consistent difference between the sexes was found except possibly on the face, where the eight women over 50 years averaged about 40 µm and the twelve men about 55 µm. The authors conclude that the visible difference between old and young skin is not due to a difference in epidermal thickness and that the belief in a thinner epidermis in the elderly may come from measurements that fail to correct for shrinkage.",
+   "where": "Discussion, 'The variation of epidermal thickness with age' and 'with sex' (PDF pp. 8–9, journal pp. 475) and Conclusions (PDF p. 10, journal p. 476)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "finding",
+   "pre": []
+  },
+  {
    "id": "weigand1974negro.1",
    "paper": "weigand1974negro",
    "n": 1,
@@ -20364,6 +20910,28 @@
    "where": "Summary; Results, Figs. 1, 2, 7",
    "status": "full text",
    "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "wada1978epidermis.1",
+   "paper": "wada1978epidermis",
+   "n": 1,
+   "text": "Epidermal thickness of human skin from the flank of the abdomen (100 subjects aged 18 to 95 years; surgical or autopsy specimens, formalin, 9 µm sections, H&E, measured with an ocular micrometer) ranged from 62.0 µm (28 years) to 23.5 µm (57 years); the mean was 45.7 µm at 10–19 years, 33.3 µm at 80–89 years and 36.4 µm at 90–99 years, a difference of about 10 µm between young and old.",
+   "where": "Material and Methods and Observations, 1.2 (PDF pp. 1–2 and 10, journal pp. 341–342 and 350; digits checked on the rendered page 350)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "wada1978epidermis.2",
+   "paper": "wada1978epidermis",
+   "n": 2,
+   "text": "The decrease with age is in the germinal (viable) layer, which fell by about 10 µm: the germinal layer had 4–6 cell layers in the twenties and 3–4 at 80–89 years, whereas the horny layer stayed at about 10 µm at all ages. The height of the dermal papillae fell from a maximum of 113.9 µm (27 years) to nothing: the value at 10–19 years was about 2.7 times that at 60–69 years and about 5.2 times that over 90 years, and papillae could not be seen in one case at 50–59, three at 70–79, four at 80–89 and one over 90 years.",
+   "where": "Observations, 1.2 and 2.2 (PDF pp. 10 and 12, journal pp. 350 and 352; digits checked on the rendered pages)",
+   "status": "full text",
+   "checked": "2026-12-03",
    "kind": "finding",
    "pre": []
   },
@@ -21288,6 +21856,28 @@
    "where": "Abstract; Results; Discussion, Table 1 (PDF pp. 1, 6)",
    "status": "full text",
    "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "lockandersen1997epidermis.1",
+   "paper": "lockandersen1997epidermis",
+   "n": 1,
+   "text": "In UV-unexposed buttock skin of 73 Caucasians aged 20–85 years (34 healthy, 39 skin-cancer patients), the mean stratum corneum thickness from biopsies was 13.1 µm (SD 2.9, range 9.0–20.0 µm). It did not differ between healthy people and cancer patients (P = 0.41) and was independent of sex (P = 0.61), age (P = 0.56), skin type (P = 0.88) and constitutive pigmentation (P = 0.39), whereas the cellular part of the epidermis became thinner with age.",
+   "where": "Abstract; Results, Epidermal thickness (PDF pp. 1 and 3, journal pp. 153 and 155)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "lockandersen1997epidermis.2",
+   "paper": "lockandersen1997epidermis",
+   "n": 2,
+   "text": "Constitutive skin pigmentation, measured by reflectance spectroscopy, was the main determinant of the UV dose needed for erythema: it alone explained 67 % of the variation for (+) erythema, and a model with an exponential term in pigment and a linear term in stratum corneum thickness reached r = 0.83. The stratum corneum accounted on average for 11 % of the total photoprotection (24 % in the least and 5 % in the most pigmented subject), and the cellular epidermis did not influence the UV sensitivity.",
+   "where": "Abstract; Results and Discussion (PDF pp. 1 and 3–5, journal pp. 153 and 155–157)",
+   "status": "full text",
+   "checked": "2026-12-03",
    "kind": "finding",
    "pre": []
   },
@@ -23499,6 +24089,28 @@
    "pre": []
   },
   {
+   "id": "mogensen2008oct.1",
+   "paper": "mogensen2008oct",
+   "n": 1,
+   "text": "Optical coherence tomography (OCT) of 12 skin regions in 20 healthy volunteers (mean age 34 years, 6 months to 59 years) gave a mean epidermal thickness of 85.03 to 88.65 µm at all sites except the palm, where it was 113.17 ± 6.82 µm (forehead 88.05 ± 6.46 µm, cheek 85.03 ± 8.83 µm).",
+   "where": "Table 2 (PDF p. 5, journal p. 18; the digits checked on the rendered page); Methods and Results (PDF pp. 2–4)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "mogensen2008oct.2",
+   "paper": "mogensen2008oct",
+   "n": 2,
+   "text": "Children had a larger epidermal thickness: the difference between adults and children accounted for 61.70 % of the total variance (p < 0.0001), and age correlated negatively with epidermal thickness at every site except the palm (p < 0.05). Gender (p = 0.50) and skin type (0.44 % of the variance, p = 0.11) had no effect; the authors say the children's data rest on a very small sample.",
+   "where": "Abstract; Results, Table 3 (PDF pp. 1 and 5, journal pp. 14 and 18)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "finding",
+   "pre": []
+  },
+  {
    "id": "kretsos2008dermis.1",
    "paper": "kretsos2008dermis",
    "n": 1,
@@ -24072,6 +24684,28 @@
     "system": "living cells and isolated nuclei",
     "readout": "force, optical trap, photobleaching, swelling, inhibitor and laser-perturbation assays"
    },
+   "pre": []
+  },
+  {
+   "id": "rees2010epidermal.1",
+   "paper": "rees2010epidermal",
+   "n": 1,
+   "text": "Reflectance confocal microscopy (31,311 images in 1491 z-stacks from 10 body sites in 39 subjects) found that thickness varies far more within a site than between sites: within-site variation accounted for 74 % of the variation in papillary length, 59 % for the stratum corneum, 49 % for the epidermis and 50 % for the granular layer. No explanatory variable (body site, sex, smoking, age) had a significant effect on total epidermal thickness, while stratum corneum thickness varied between sites and papillary length was longer at sun-protected sites (p = 0.041).",
+   "where": "Abstract; Results, Experiment 2 (PDF pp. 1–3, journal pp. 368–370)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "rees2010epidermal.2",
+   "paper": "rees2010epidermal",
+   "n": 2,
+   "text": "The derivative method for the stratum corneum thickness is spoiled by a bright 'flare' artefact as the focus passes through the window: on the palm it gave 7 µm against 89 µm by visual analysis of the images, and the same pattern was seen on card, so visual analysis is to be preferred. Skin markings (dermatoglyphs) occupy up to 30 % of the area of the images, are 50–100 µm across and can extend to around 80 µm depth, and the authors say the fine-scale irregularity limits the use of the method for quantitative studies.",
+   "where": "Results, Experiment 1 and 2 (PDF pp. 2–3, journal pp. 369–370)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "method",
    "pre": []
   },
   {
@@ -29419,6 +30053,39 @@
    "pre": []
   },
   {
+   "id": "czekalla2019epidermis.1",
+   "paper": "czekalla2019epidermis",
+   "n": 1,
+   "text": "In 20 skin-healthy subjects aged 18–66 years, two-photon microscopy (2PM) and OCT imaged the epidermis at five body sites. The mean stratum corneum thickness by 2PM was 12.06 µm; the epidermis was thickest at the gluteal region (p < 0.05 against all other sites) and decreased in the order gluteal, dorsal forearm, sural region, volar forearm, abdomen, with thicker epidermis and stratum corneum on solar-exposed areas (p < 0.05).",
+   "where": "Abstract; Results and Discussion (PDF pp. 1 and 3–5, journal pp. 142 and 144–146)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "czekalla2019epidermis.2",
+   "paper": "czekalla2019epidermis",
+   "n": 2,
+   "text": "The epidermal thickness decreased with age (2PM: dorsal forearm p = 0.002, volar forearm p = 0.009; OCT: dorsal forearm p = 0.028, volar forearm p = 0.01, abdomen p = 0.038, sural region p = 0.038); the stratum corneum thinned with age at the abdomen (p = 0.009) but thickened at the gluteal region (p = 0.015). Men had a thicker epidermis than women at every site, significantly at the abdomen (p = 0.028) and sural region (p = 0.041) by 2PM and at the gluteal region (p < 0.001) by OCT; gender did not affect the stratum corneum.",
+   "where": "Results (PDF pp. 3–4, journal pp. 144–145)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "czekalla2019epidermis.3",
+   "paper": "czekalla2019epidermis",
+   "n": 3,
+   "text": "2PM and OCT correlated positively for the epidermal thickness at various skin areas (mean ± SD 87.47 ± 17.44 µm by 2PM against 83.14 ± 16.25 µm by OCT; Pearson r = 0.494, p < 0.0001, n = 97); 2PM measured a thicker epidermis than OCT except at the abdomen. Example: the abdomen of a 23-year-old man had a mean epidermal thickness of 83.51 µm and stratum corneum of 14.86 µm, that of a 57-year-old man 69.22 and 11.31 µm.",
+   "where": "Results, Fig. 2 and Fig. 5 (PDF pp. 3–4, journal pp. 144–145)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "method",
+   "pre": []
+  },
+  {
    "id": "haydont2019dermis.1",
    "paper": "haydont2019dermis",
    "n": 1,
@@ -31078,6 +31745,28 @@
    "pre": []
   },
   {
+   "id": "nicolescu2023band.1",
+   "paper": "nicolescu2023band",
+   "n": 1,
+   "text": "A systematic review (PRISMA) of the subepidermal low-echogenic band (SLEB) of high-frequency ultrasonography (devices above 15 MHz) selected 24 papers from 39 records (34 read in full text). SLEB is a hypoechoic, well-defined band immediately under the epidermis that seems to correspond to the lax papillary dermis; the review names it a marker of intrinsic and extrinsic skin ageing and of inflammatory processes.",
+   "where": "Abstract; Introduction; Results (PDF pp. 1–2, Diagnostics 2023, 13, 970)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "review",
+   "pre": []
+  },
+  {
+   "id": "nicolescu2023band.2",
+   "paper": "nicolescu2023band",
+   "n": 2,
+   "text": "Of the 24 studies, seven dealt with skin ageing. The review reports that SLEB can be perceived as a marker of skin ageing, correlating with forearm skin thickness (p < 0.01, r = 0.512) and indicating destruction of collagen fibres of the papillary dermis and their replacement by elastin and glycosaminoglycans, but that no correlation of SLEB with intrinsic ageing was observed, which suggests a greater impact of UV radiation than of ageing itself.",
+   "where": "Results 3.2 (PDF p. 5) and Discussion (PDF p. 10)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "review",
+   "pre": []
+  },
+  {
    "id": "bonnier2023lcoct.1",
    "paper": "bonnier2023lcoct",
    "n": 1,
@@ -32018,6 +32707,28 @@
    "pre": []
   },
   {
+   "id": "baumann2024reliability.1",
+   "paper": "baumann2024reliability",
+   "n": 1,
+   "text": "Optical coherence tomography on 33 volunteers (6 with limb loss) at two time points, traced by three evaluators, gave a greater epidermal thickness for volar skin (palm, 265.1 ± 50.9 µm, n = 33) than for nonvolar skin: posterior thigh 89.8 ± 18.1 µm (n = 27) and residual limb 93.4 ± 27.4 µm (n = 6), P < .01.",
+   "where": "Abstract (PDF p. 1; the µm of the text layer, printed 'mm', checked on the rendered page); Results (PDF pp. 2–3)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "baumann2024reliability.2",
+   "paper": "baumann2024reliability",
+   "n": 2,
+   "text": "The inter-rater intraclass correlation coefficient was high for the palm (0.887–0.956) but low for the posterior thigh (0.292–0.391) and the residual limb (0.211–0.580); for the two evaluators who used the same display technique it rose to 0.827–0.940 (palm) and 0.633–0.877 (thigh). The authors attribute the poor agreement for nonvolar skin to the difficulty of identifying the dermal–epidermal junction.",
+   "where": "Abstract; Results (PDF pp. 1 and 3)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "finding",
+   "pre": []
+  },
+  {
    "id": "zhang2024representation.1",
    "paper": "zhang2024representation",
    "n": 1,
@@ -32359,6 +33070,28 @@
    "where": "Abstract; Section 2.1, p. 179; Section 3.6, p. 184; Fig. 8A",
    "status": "full text",
    "checked": "2026-11-30",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "petrova2025epidermis.1",
+   "paper": "petrova2025epidermis",
+   "n": 1,
+   "text": "To read OCT scans in micrometres, the authors calibrated the pixel size with surgical sutures of known diameter: axial pixel 9.1 µm in air, 5.98 µm vertically and 6.13 µm horizontally in the suture, and with a mean tissue refractive index of 1.44 a vertical pixel of 6.35 µm in tissue.",
+   "where": "Results and discussion (PDF p. 5, journal p. 304, Russian Medical Inquiry 2025, 9(6):300–305; the decimal commas of the source are written as points, checked on the rendered page)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "method",
+   "pre": []
+  },
+  {
+   "id": "petrova2025epidermis.2",
+   "paper": "petrova2025epidermis",
+   "n": 2,
+   "text": "OCT of 46 healthy volunteers (11 men, 35 women) gave an epidermal thickness of 243.03–279.98 µm in men and 257.85–310.57 µm in women over the 18 non-palmar sites, and of 408.13 ± 76.15 µm (men) and 383.50 ± 55.65 µm (women) on the palm, with a stratum corneum of 205.24 ± 43.65 and 179.72 ± 51.13 µm on the palm.",
+   "where": "Table (PDF p. 4, journal p. 303; digits checked on the rendered page)",
+   "status": "full text",
+   "checked": "2026-12-03",
    "kind": "finding",
    "pre": []
   },
