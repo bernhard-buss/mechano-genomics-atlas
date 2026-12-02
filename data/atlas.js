@@ -370,6 +370,14 @@ window.MGA = {
    "parent": null,
    "colour": "#8A8A8A",
    "order": 45
+  },
+  {
+   "id": "dna-damage",
+   "label": "DNA damage response and apoptosis",
+   "short": "DNA damage",
+   "parent": null,
+   "colour": "#DFAD49",
+   "order": 46
   }
  ],
  "papers": [
@@ -1162,6 +1170,33 @@ window.MGA = {
    "pmid": "3501287",
    "openalex": "W1508850474",
    "field": "tgfb/responses",
+   "role": "other"
+  },
+  {
+   "key": "lyons1988proteolytic",
+   "first": "Lyons",
+   "authors": [
+    [
+     "Lyons",
+     "R M"
+    ],
+    [
+     "Keski-Oja",
+     "J"
+    ],
+    [
+     "Moses",
+     "H L"
+    ]
+   ],
+   "year": 1988,
+   "month": 5,
+   "title": "Proteolytic activation of latent transforming growth factor-beta from fibroblast-conditioned medium.",
+   "venue": "The Journal of cell biology",
+   "doi": "10.1083/jcb.106.5.1659",
+   "pmid": "2967299",
+   "openalex": "W2155383324",
+   "field": "tgfb/activation",
    "role": "other"
   },
   {
@@ -2154,6 +2189,25 @@ window.MGA = {
    "role": "other"
   },
   {
+   "key": "schultzcherry1993thrombospondin",
+   "first": "Schultz-Cherry",
+   "authors": [
+    [
+     "Schultz-Cherry",
+     "S."
+    ]
+   ],
+   "year": 1993,
+   "month": 8,
+   "title": "Thrombospondin causes activation of latent transforming growth factor- beta secreted by endothelial cells by a novel mechanism [published erratum appears in J Cell Biol 1993 Sep;122(5):following 1143]",
+   "venue": "The Journal of Cell Biology",
+   "doi": "10.1083/jcb.122.4.923",
+   "pmid": "8349738",
+   "openalex": "W2097273361",
+   "field": "tgfb/activation",
+   "role": "other"
+  },
+  {
    "key": "seidenari1994echography",
    "first": "Seidenari",
    "authors": [
@@ -2209,6 +2263,37 @@ window.MGA = {
    "pmid": "8263022",
    "openalex": "W2052413295",
    "field": "tgfb/responses",
+   "role": "other"
+  },
+  {
+   "key": "taipale1994ltbp",
+   "first": "Taipale",
+   "authors": [
+    [
+     "Taipale",
+     "J"
+    ],
+    [
+     "Miyazono",
+     "K"
+    ],
+    [
+     "Heldin",
+     "CH"
+    ],
+    [
+     "Keski-Oja",
+     "J"
+    ]
+   ],
+   "year": 1994,
+   "month": 1,
+   "title": "Latent transforming growth factor-beta 1 associates to fibroblast extracellular matrix via latent TGF-beta binding protein",
+   "venue": "The Journal of cell biology",
+   "doi": "10.1083/jcb.124.1.171",
+   "pmid": "8294500",
+   "openalex": "W2166224134",
+   "field": "tgfb/activation",
    "role": "other"
   },
   {
@@ -2841,6 +2926,124 @@ window.MGA = {
    "role": "other"
   },
   {
+   "key": "nakao1997smad",
+   "first": "Nakao",
+   "authors": [
+    [
+     "Nakao",
+     "Atsuhito"
+    ],
+    [
+     "Imamura",
+     "Takeshi"
+    ],
+    [
+     "Souchelnytskyi",
+     "Serhiy"
+    ],
+    [
+     "Kawabata",
+     "Masahiro"
+    ],
+    [
+     "Ishisaki",
+     "Akira"
+    ],
+    [
+     "Oeda",
+     "Eiichi"
+    ],
+    [
+     "Tamaki",
+     "Kiyoshi"
+    ],
+    [
+     "Hanai",
+     "Jun‐ichi"
+    ],
+    [
+     "Heldin",
+     "Carl‐Henrik"
+    ],
+    [
+     "Miyazono",
+     "Kohei"
+    ],
+    [
+     "ten Dijke",
+     "Peter"
+    ]
+   ],
+   "year": 1997,
+   "month": 9,
+   "title": "TGF‐β receptor‐mediated signalling through Smad2, Smad3 and Smad4",
+   "venue": "The EMBO Journal",
+   "doi": "10.1093/emboj/16.17.5353",
+   "pmid": "9311995",
+   "openalex": "W2150073419",
+   "field": "tgfb/signalling",
+   "role": "other"
+  },
+  {
+   "key": "nakao1997smad7",
+   "first": "Nakao",
+   "authors": [
+    [
+     "Nakao",
+     "Atsuhito"
+    ],
+    [
+     "Afrakhte",
+     "Mozhgan"
+    ],
+    [
+     "Morn",
+     "Anita"
+    ],
+    [
+     "Nakayama",
+     "Takuya"
+    ],
+    [
+     "Christian",
+     "Jan L."
+    ],
+    [
+     "Heuchel",
+     "Rainer"
+    ],
+    [
+     "Itoh",
+     "Susumu"
+    ],
+    [
+     "Kawabata",
+     "Masahiro"
+    ],
+    [
+     "Heldin",
+     "Nils-Erik"
+    ],
+    [
+     "Heldin",
+     "Carl-Henrik"
+    ],
+    [
+     "Dijke",
+     "Peter ten"
+    ]
+   ],
+   "year": 1997,
+   "month": 10,
+   "title": "Identification of Smad7, a TGFβ-inducible antagonist of TGF-β signalling",
+   "venue": "Nature",
+   "doi": "10.1038/39369",
+   "pmid": "9335507",
+   "openalex": "W1553444759",
+   "field": "tgfb/signalling",
+   "role": "other"
+  },
+  {
    "key": "francis1997distances",
    "first": "Francis",
    "authors": [
@@ -2943,6 +3146,28 @@ window.MGA = {
    "venue": "Applied Physics Letters",
    "doi": "10.1063/1.121798",
    "openalex": "W2064071893",
+   "field": "physics/molecules",
+   "role": "group"
+  },
+  {
+   "key": "shivashankar1998lithography",
+   "first": "Shivashankar",
+   "authors": [
+    [
+     "Shivashankar",
+     "G. V."
+    ],
+    [
+     "Libchaber",
+     "A."
+    ]
+   ],
+   "year": 1998,
+   "month": 7,
+   "title": "Biomolecular recognition using submicron laser lithography",
+   "venue": "Applied Physics Letters",
+   "doi": "10.1063/1.121852",
+   "openalex": "W2073844342",
    "field": "physics/molecules",
    "role": "group"
   },
@@ -4015,6 +4240,57 @@ window.MGA = {
    "role": "other"
   },
   {
+   "key": "mu2002integrin",
+   "first": "Mu",
+   "authors": [
+    [
+     "Mu",
+     "Dezhi"
+    ],
+    [
+     "Cambier",
+     "Stephanie"
+    ],
+    [
+     "Fjellbirkeland",
+     "Lars"
+    ],
+    [
+     "Baron",
+     "Jody L."
+    ],
+    [
+     "Munger",
+     "John S."
+    ],
+    [
+     "Kawakatsu",
+     "Hisaaki"
+    ],
+    [
+     "Sheppard",
+     "Dean"
+    ],
+    [
+     "Broaddus",
+     "V. Courtney"
+    ],
+    [
+     "Nishimura",
+     "Stephen L."
+    ]
+   ],
+   "year": 2002,
+   "month": 4,
+   "title": "The integrin αvβ8 mediates epithelial homeostasis through MT1-MMP–dependent activation of TGF-β1",
+   "venue": "The Journal of Cell Biology",
+   "doi": "10.1083/jcb.200109100",
+   "pmid": "11970960",
+   "openalex": "W1931073059",
+   "field": "tgfb/activation",
+   "role": "other"
+  },
+  {
    "key": "sato2002p38",
    "first": "Sato",
    "authors": [
@@ -4329,6 +4605,37 @@ window.MGA = {
    "doi": "10.1063/1.1559632",
    "openalex": "W1977024426",
    "field": "physics/molecules",
+   "role": "group"
+  },
+  {
+   "key": "soni2003tracking",
+   "first": "Soni",
+   "authors": [
+    [
+     "Soni",
+     "G.V."
+    ],
+    [
+     "Jaffar Ali",
+     "B.M."
+    ],
+    [
+     "Hatwalne",
+     "Y."
+    ],
+    [
+     "Shivashankar",
+     "G.V."
+    ]
+   ],
+   "year": 2003,
+   "month": 4,
+   "title": "Single Particle Tracking of Correlated Bacterial Dynamics",
+   "venue": "Biophysical Journal",
+   "doi": "10.1016/s0006-3495(03)75068-1",
+   "pmid": "12668471",
+   "openalex": "W1999920252",
+   "field": "physics/active",
    "role": "group"
   },
   {
@@ -4739,6 +5046,41 @@ window.MGA = {
    "openalex": "W1997971479",
    "field": "transport/skin",
    "role": "other"
+  },
+  {
+   "key": "banerjee2004operator",
+   "first": "Banerjee",
+   "authors": [
+    [
+     "Banerjee",
+     "B."
+    ],
+    [
+     "Balasubramanian",
+     "S."
+    ],
+    [
+     "Ananthakrishna",
+     "G."
+    ],
+    [
+     "Ramakrishnan",
+     "T.V."
+    ],
+    [
+     "Shivashankar",
+     "G.V."
+    ]
+   ],
+   "year": 2004,
+   "month": 5,
+   "title": "Tracking Operator State Fluctuations in Gene Expression in Single Cells",
+   "venue": "Biophysical Journal",
+   "doi": "10.1016/s0006-3495(04)74354-4",
+   "pmid": "15111419",
+   "openalex": "W2128615006",
+   "field": "physics/molecules",
+   "role": "group"
   },
   {
    "key": "roopa2004nanotubulation",
@@ -5185,6 +5527,32 @@ window.MGA = {
    "role": "other"
   },
   {
+   "key": "sinha2006anisotropy",
+   "first": "Sinha",
+   "authors": [
+    [
+     "Sinha",
+     "Deepak"
+    ],
+    [
+     "Sastry",
+     "Srikanth"
+    ],
+    [
+     "Shivashankar",
+     "G. V."
+    ]
+   ],
+   "year": 2006,
+   "month": 3,
+   "title": "Probing messenger RNA conformational heterogeneity using single-molecule fluorescence anisotropy",
+   "venue": "Applied Physics Letters",
+   "doi": "10.1063/1.2183358",
+   "openalex": "W2024978863",
+   "field": "physics/molecules",
+   "role": "group"
+  },
+  {
    "key": "serpero2006polyp",
    "first": "Serpero",
    "authors": [
@@ -5226,6 +5594,95 @@ window.MGA = {
    "openalex": "W1983409792",
    "field": "tgfb/responses",
    "role": "other"
+  },
+  {
+   "key": "engler2006elasticity",
+   "first": "Engler",
+   "authors": [
+    [
+     "Engler",
+     "Adam J."
+    ],
+    [
+     "Sen",
+     "Shamik"
+    ],
+    [
+     "Sweeney",
+     "H. Lee"
+    ],
+    [
+     "Discher",
+     "Dennis E."
+    ]
+   ],
+   "year": 2006,
+   "month": 8,
+   "title": "Matrix Elasticity Directs Stem Cell Lineage Specification",
+   "venue": "Cell",
+   "doi": "10.1016/j.cell.2006.06.044",
+   "pmid": "16923388",
+   "openalex": "W2134208433",
+   "field": "mechanotransduction/force",
+   "role": "other"
+  },
+  {
+   "key": "banerjee2006heterogeneity",
+   "first": "Banerjee",
+   "authors": [
+    [
+     "Banerjee",
+     "Bidisha"
+    ],
+    [
+     "Bhattacharya",
+     "Dipanjan"
+    ],
+    [
+     "Shivashankar",
+     "G.V."
+    ]
+   ],
+   "year": 2006,
+   "month": 9,
+   "title": "Chromatin Structure Exhibits Spatio-Temporal Heterogeneity within the Cell Nucleus",
+   "venue": "Biophysical Journal",
+   "doi": "10.1529/biophysj.105.079525",
+   "pmid": "16815897",
+   "openalex": "W2005502890",
+   "field": "nucleus/structure",
+   "role": "group"
+  },
+  {
+   "key": "bhattacharya2006histones",
+   "first": "Bhattacharya",
+   "authors": [
+    [
+     "Bhattacharya",
+     "Dipanjan"
+    ],
+    [
+     "Mazumder",
+     "Aprotim"
+    ],
+    [
+     "Miriam",
+     "S. Annie"
+    ],
+    [
+     "Shivashankar",
+     "G.V."
+    ]
+   ],
+   "year": 2006,
+   "month": 9,
+   "title": "EGFP-Tagged Core and Linker Histones Diffuse via Distinct Mechanisms within Living Cells",
+   "venue": "Biophysical Journal",
+   "doi": "10.1529/biophysj.105.079343",
+   "pmid": "16815908",
+   "openalex": "W2102733735",
+   "field": "nucleus/structure",
+   "role": "group"
   },
   {
    "key": "ressler2006p16",
@@ -5480,6 +5937,33 @@ window.MGA = {
    "role": "group"
   },
   {
+   "key": "nagapriya2007thermal",
+   "first": "Nagapriya",
+   "authors": [
+    [
+     "Nagapriya",
+     "K. S."
+    ],
+    [
+     "Raychaudhuri",
+     "A. K."
+    ],
+    [
+     "Shivashankar",
+     "G. V."
+    ]
+   ],
+   "year": 2007,
+   "month": 6,
+   "title": "Thermal Fluctuations in Histone During Denaturation",
+   "venue": "Journal of Nanoscience and Nanotechnology",
+   "doi": "10.1166/jnn.2007.781",
+   "pmid": "17655004",
+   "openalex": "W2082100830",
+   "field": "physics/molecules",
+   "role": "group"
+  },
+  {
    "key": "tsukahara2007wrinkles",
    "first": "Tsukahara",
    "authors": [
@@ -5620,6 +6104,68 @@ window.MGA = {
    "role": "group"
   },
   {
+   "key": "vijayalakshmi2007sin",
+   "first": "Vijayalakshmi",
+   "authors": [
+    [
+     "Vijayalakshmi",
+     "M."
+    ],
+    [
+     "Shivashankar",
+     "G. V."
+    ],
+    [
+     "Sowdhamini",
+     "R."
+    ]
+   ],
+   "year": 2007,
+   "month": 10,
+   "title": "Simulations of SIN Mutations and Histone Variants in Human Nucleosomes Reveal Altered Protein-DNA and Core Histone Interactions",
+   "venue": "Journal of Biomolecular Structure and Dynamics",
+   "doi": "10.1080/07391102.2007.10507170",
+   "pmid": "22632098",
+   "openalex": "W2030618860",
+   "field": "physics/molecules",
+   "role": "group"
+  },
+  {
+   "key": "rao2007trichostatin",
+   "first": "Rao",
+   "authors": [
+    [
+     "Rao",
+     "Jyothsna"
+    ],
+    [
+     "Bhattacharya",
+     "Dipanjan"
+    ],
+    [
+     "Banerjee",
+     "Bidisha"
+    ],
+    [
+     "Sarin",
+     "Apurva"
+    ],
+    [
+     "Shivashankar",
+     "G.V."
+    ]
+   ],
+   "year": 2007,
+   "month": 11,
+   "title": "Trichostatin-A induces differential changes in histone protein dynamics and expression in HeLa cells",
+   "venue": "Biochemical and Biophysical Research Communications",
+   "doi": "10.1016/j.bbrc.2007.08.120",
+   "pmid": "17869223",
+   "openalex": "W1981348314",
+   "field": "nucleus/structure",
+   "role": "group"
+  },
+  {
    "key": "rolfe2007fetal",
    "first": "Rolfe",
    "authors": [
@@ -5695,6 +6241,37 @@ window.MGA = {
    "pmid": "17988375",
    "openalex": "W2099809497",
    "field": "tgfb/signalling",
+   "role": "other"
+  },
+  {
+   "key": "wipff2007contraction",
+   "first": "Wipff",
+   "authors": [
+    [
+     "Wipff",
+     "Pierre-Jean"
+    ],
+    [
+     "Rifkin",
+     "Daniel B."
+    ],
+    [
+     "Meister",
+     "Jean-Jacques"
+    ],
+    [
+     "Hinz",
+     "Boris"
+    ]
+   ],
+   "year": 2007,
+   "month": 12,
+   "title": "Myofibroblast contraction activates latent TGF-β1 from the extracellular matrix",
+   "venue": "The Journal of Cell Biology",
+   "doi": "10.1083/jcb.200704042",
+   "pmid": "18086923",
+   "openalex": "W1995592152",
+   "field": "tgfb/activation",
    "role": "other"
   },
   {
@@ -5990,6 +6567,37 @@ window.MGA = {
    "role": "other"
   },
   {
+   "key": "sinha2008compartments",
+   "first": "Sinha",
+   "authors": [
+    [
+     "Sinha",
+     "Deepak Kumar"
+    ],
+    [
+     "Banerjee",
+     "Bidisha"
+    ],
+    [
+     "Maharana",
+     "Shovamayee"
+    ],
+    [
+     "Shivashankar",
+     "G.V."
+    ]
+   ],
+   "year": 2008,
+   "month": 12,
+   "title": "Probing the Dynamic Organization of Transcription Compartments and Gene Loci within the Nucleus of Living Cells",
+   "venue": "Biophysical Journal",
+   "doi": "10.1529/biophysj.108.135921",
+   "pmid": "18805931",
+   "openalex": "W2122417755",
+   "field": "nucleus/structure",
+   "role": "group"
+  },
+  {
    "key": "shiwen2009tak1",
    "first": "Shi‐Wen",
    "authors": [
@@ -6078,6 +6686,37 @@ window.MGA = {
    "openalex": "W2042246468",
    "field": "skin/ethnicity",
    "role": "other"
+  },
+  {
+   "key": "bhattacharya2009plasticity",
+   "first": "Bhattacharya",
+   "authors": [
+    [
+     "Bhattacharya",
+     "Dipanjan"
+    ],
+    [
+     "Talwar",
+     "Shefali"
+    ],
+    [
+     "Mazumder",
+     "Aprotim"
+    ],
+    [
+     "Shivashankar",
+     "G.V."
+    ]
+   ],
+   "year": 2009,
+   "month": 5,
+   "title": "Spatio-Temporal Plasticity in Chromatin Organization in Mouse Cell Differentiation and during Drosophila Embryogenesis",
+   "venue": "Biophysical Journal",
+   "doi": "10.1016/j.bpj.2008.11.075",
+   "pmid": "19413989",
+   "openalex": "W2002831389",
+   "field": "nucleus/structure",
+   "role": "group"
   },
   {
    "key": "clarke2009depletion",
@@ -6347,6 +6986,48 @@ window.MGA = {
    "pmid": "20816237",
    "openalex": "W142782341",
    "field": "nucleus/prestress",
+   "role": "group"
+  },
+  {
+   "key": "sinha2010factories",
+   "first": "Sinha",
+   "authors": [
+    [
+     "Sinha",
+     "Bidisha"
+    ],
+    [
+     "Bhattacharya",
+     "Dipanjan"
+    ],
+    [
+     "Sinha",
+     "Deepak Kumar"
+    ],
+    [
+     "Talwar",
+     "Shefali"
+    ],
+    [
+     "Maharana",
+     "Shovamayee"
+    ],
+    [
+     "Gupta",
+     "Soumya"
+    ],
+    [
+     "Shivashankar",
+     "G.V."
+    ]
+   ],
+   "year": 2010,
+   "title": "Dynamic Organization of Chromatin Assembly and Transcription Factories in Living Cells",
+   "venue": "Methods in Cell Biology",
+   "doi": "10.1016/s0091-679x(10)98003-5",
+   "pmid": "20816230",
+   "openalex": "W24138420",
+   "field": "nucleus/structure",
    "role": "group"
   },
   {
@@ -6799,6 +7480,45 @@ window.MGA = {
    "role": "other"
   },
   {
+   "key": "meghana2011polarization",
+   "first": "Meghana",
+   "authors": [
+    [
+     "Meghana",
+     "C."
+    ],
+    [
+     "Ramdas",
+     "Nisha"
+    ],
+    [
+     "Hameed",
+     "Feroz Meeran"
+    ],
+    [
+     "Rao",
+     "Madan"
+    ],
+    [
+     "Shivashankar",
+     "G. V."
+    ],
+    [
+     "Narasimha",
+     "Maithreyi"
+    ]
+   ],
+   "year": 2011,
+   "month": 5,
+   "title": "Integrin adhesion drives the emergent polarization of active cytoskeletal stresses to pattern cell delamination",
+   "venue": "Proceedings of the National Academy of Sciences",
+   "doi": "10.1073/pnas.1018652108",
+   "pmid": "21571643",
+   "openalex": "W2014733626",
+   "field": "mechanotransduction/cytoskeleton",
+   "role": "group"
+  },
+  {
    "key": "song2011fgf2",
    "first": "Song",
    "authors": [
@@ -6876,6 +7596,49 @@ window.MGA = {
    "pmid": "21613981",
    "openalex": "W2165527951",
    "field": "tgfb/signalling",
+   "role": "other"
+  },
+  {
+   "key": "shi2011latent",
+   "first": "Shi",
+   "authors": [
+    [
+     "Shi",
+     "Minlong"
+    ],
+    [
+     "Zhu",
+     "Jianghai"
+    ],
+    [
+     "Wang",
+     "Rui"
+    ],
+    [
+     "Chen",
+     "Xing"
+    ],
+    [
+     "Mi",
+     "Lizhi"
+    ],
+    [
+     "Walz",
+     "Thomas"
+    ],
+    [
+     "Springer",
+     "Timothy A."
+    ]
+   ],
+   "year": 2011,
+   "month": 6,
+   "title": "Latent TGF-β structure and activation",
+   "venue": "Nature",
+   "doi": "10.1038/nature10152",
+   "pmid": "21677751",
+   "openalex": "W2051816002",
+   "field": "tgfb/activation",
    "role": "other"
   },
   {
@@ -7350,6 +8113,84 @@ window.MGA = {
    "openalex": "W1555847433",
    "field": "skin/thickness",
    "role": "other"
+  },
+  {
+   "key": "gupta2012packaging",
+   "first": "Gupta",
+   "authors": [
+    [
+     "Gupta",
+     "Soumya"
+    ],
+    [
+     "Marcel",
+     "Nimi"
+    ],
+    [
+     "Talwar",
+     "Shefali"
+    ],
+    [
+     "Garg",
+     "Megha"
+    ],
+    [
+     "R.",
+     "Indulaxmi"
+    ],
+    [
+     "Perumalsamy",
+     "Lakshmi R."
+    ],
+    [
+     "Sarin",
+     "Apurva"
+    ],
+    [
+     "Shivashankar",
+     "G. V."
+    ]
+   ],
+   "year": 2012,
+   "month": 9,
+   "title": "Developmental Heterogeneity in DNA Packaging Patterns Influences T-Cell Activation and Transmigration",
+   "venue": "PLoS ONE",
+   "doi": "10.1371/journal.pone.0043718",
+   "pmid": "22957031",
+   "openalex": "W2053356813",
+   "field": "nucleus/structure",
+   "role": "group"
+  },
+  {
+   "key": "maharana2012compartments",
+   "first": "Maharana",
+   "authors": [
+    [
+     "Maharana",
+     "Shovamayee"
+    ],
+    [
+     "Sharma",
+     "Divya"
+    ],
+    [
+     "Shi",
+     "Xianke"
+    ],
+    [
+     "Shivashankar",
+     "G.V."
+    ]
+   ],
+   "year": 2012,
+   "month": 9,
+   "title": "Dynamic Organization of Transcription Compartments Is Dependent on Functional Nuclear Architecture",
+   "venue": "Biophysical Journal",
+   "doi": "10.1016/j.bpj.2012.06.036",
+   "pmid": "23009834",
+   "openalex": "W1976275802",
+   "field": "nucleus/structure",
+   "role": "group"
   },
   {
    "key": "hameed2012particles",
@@ -8173,6 +9014,36 @@ window.MGA = {
    "role": "other"
   },
   {
+   "key": "garg2014apoptotic",
+   "first": "Garg",
+   "authors": [
+    [
+     "Garg",
+     "Megha"
+    ],
+    [
+     "Perumalsamy",
+     "Lakshmi R."
+    ],
+    [
+     "Shivashankar",
+     "G. V."
+    ],
+    [
+     "Sarin",
+     "Apurva"
+    ]
+   ],
+   "year": 2014,
+   "title": "The Linker Histone H1.2 Is an Intermediate in the Apoptotic Response to Cytokine Deprivation in T-Effectors",
+   "venue": "International Journal of Cell Biology",
+   "doi": "10.1155/2014/674753",
+   "pmid": "24688545",
+   "openalex": "W1968283093",
+   "field": "dna-damage",
+   "role": "group"
+  },
+  {
    "key": "sim2014insulin",
    "first": "Sim",
    "authors": [
@@ -8274,6 +9145,41 @@ window.MGA = {
    "pmid": "24183171",
    "openalex": "W1972480801",
    "field": "mechanotransduction/cytoskeleton",
+   "role": "group"
+  },
+  {
+   "key": "garg2014ctd",
+   "first": "Garg",
+   "authors": [
+    [
+     "Garg",
+     "M"
+    ],
+    [
+     "Ramdas",
+     "N"
+    ],
+    [
+     "Vijayalakshmi",
+     "M"
+    ],
+    [
+     "Shivashankar",
+     "G V"
+    ],
+    [
+     "Sarin",
+     "A"
+    ]
+   ],
+   "year": 2014,
+   "month": 2,
+   "title": "The C-terminal domain (CTD) in linker histones antagonizes anti-apoptotic proteins to modulate apoptotic outcomes at the mitochondrion",
+   "venue": "Cell Death & Disease",
+   "doi": "10.1038/cddis.2014.20",
+   "pmid": "24525734",
+   "openalex": "W2055117720",
+   "field": "dna-damage",
    "role": "group"
   },
   {
@@ -8634,6 +9540,61 @@ window.MGA = {
    "openalex": "W2144449878",
    "field": "tgfb/activation",
    "role": "other"
+  },
+  {
+   "key": "lee2014multipotency",
+   "first": "Lee",
+   "authors": [
+    [
+     "Lee",
+     "Wong Cheng"
+    ],
+    [
+     "Shi",
+     "Hui"
+    ],
+    [
+     "Poon",
+     "Zhiyong"
+    ],
+    [
+     "Nyan",
+     "Lin Myint"
+    ],
+    [
+     "Kaushik",
+     "Tanwi"
+    ],
+    [
+     "Shivashankar",
+     "G. V."
+    ],
+    [
+     "Chan",
+     "Jerry K. Y."
+    ],
+    [
+     "Lim",
+     "Chwee Teck"
+    ],
+    [
+     "Han",
+     "Jongyoon"
+    ],
+    [
+     "Van Vliet",
+     "Krystyn J."
+    ]
+   ],
+   "year": 2014,
+   "month": 10,
+   "title": "Multivariate biophysical markers predictive of mesenchymal stromal cell multipotency",
+   "venue": "Proceedings of the National Academy of Sciences",
+   "doi": "10.1073/pnas.1402306111",
+   "pmid": "25298531",
+   "openalex": "W2134066291",
+   "field": "cell-state/differentiation",
+   "role": "group"
   },
   {
    "key": "makhija2014anisotropy",
@@ -9261,6 +10222,37 @@ window.MGA = {
    "openalex": "W2267074947",
    "field": "skin/thickness",
    "role": "other"
+  },
+  {
+   "key": "shao2015mdia2",
+   "first": "Shao",
+   "authors": [
+    [
+     "Shao",
+     "Xiaowei"
+    ],
+    [
+     "Kawauchi",
+     "Keiko"
+    ],
+    [
+     "Shivashankar",
+     "G. V."
+    ],
+    [
+     "Bershadsky",
+     "Alexander D."
+    ]
+   ],
+   "year": 2015,
+   "month": 11,
+   "title": "Novel localization of formin mDia2: importin β-mediated delivery to and retention at the cytoplasmic side of the nuclear envelope",
+   "venue": "Biology Open",
+   "doi": "10.1242/bio.013649",
+   "pmid": "26519515",
+   "openalex": "W1849509449",
+   "field": "mechanotransduction/force",
+   "role": "group"
   },
   {
    "key": "wang2016geometry",
@@ -10467,6 +11459,81 @@ window.MGA = {
    "role": "other"
   },
   {
+   "key": "michelini2017lncrna",
+   "first": "Michelini",
+   "authors": [
+    [
+     "Michelini",
+     "Flavia"
+    ],
+    [
+     "Pitchiaya",
+     "Sethuramasundaram"
+    ],
+    [
+     "Vitelli",
+     "Valerio"
+    ],
+    [
+     "Sharma",
+     "Sheetal"
+    ],
+    [
+     "Gioia",
+     "Ubaldo"
+    ],
+    [
+     "Pessina",
+     "Fabio"
+    ],
+    [
+     "Cabrini",
+     "Matteo"
+    ],
+    [
+     "Wang",
+     "Yejun"
+    ],
+    [
+     "Capozzo",
+     "Ilaria"
+    ],
+    [
+     "Iannelli",
+     "Fabio"
+    ],
+    [
+     "Matti",
+     "Valentina"
+    ],
+    [
+     "Francia",
+     "Sofia"
+    ],
+    [
+     "Shivashankar",
+     "G. V."
+    ],
+    [
+     "Walter",
+     "Nils G."
+    ],
+    [
+     "d’Adda di Fagagna",
+     "Fabrizio"
+    ]
+   ],
+   "year": 2017,
+   "month": 12,
+   "title": "Damage-induced lncRNAs control the DNA damage response through interaction with DDRNAs at individual double-strand breaks",
+   "venue": "Nature Cell Biology",
+   "doi": "10.1038/ncb3643",
+   "pmid": "29180822",
+   "openalex": "W2771049305",
+   "field": "dna-damage",
+   "role": "group"
+  },
+  {
    "key": "radhakrishnan2017machinelearning",
    "first": "Radhakrishnan",
    "authors": [
@@ -10522,6 +11589,49 @@ window.MGA = {
    "pmid": "29044247",
    "openalex": "W2766856423",
    "field": "genome",
+   "role": "group"
+  },
+  {
+   "key": "wang2017phosphoinositides",
+   "first": "Wang",
+   "authors": [
+    [
+     "Wang",
+     "Yu-Hsiu"
+    ],
+    [
+     "Hariharan",
+     "Anushya"
+    ],
+    [
+     "Bastianello",
+     "Giulia"
+    ],
+    [
+     "Toyama",
+     "Yusuke"
+    ],
+    [
+     "Shivashankar",
+     "G. V."
+    ],
+    [
+     "Foiani",
+     "Marco"
+    ],
+    [
+     "Sheetz",
+     "Michael P."
+    ]
+   ],
+   "year": 2017,
+   "month": 12,
+   "title": "DNA damage causes rapid accumulation of phosphoinositides for ATR signaling",
+   "venue": "Nature Communications",
+   "doi": "10.1038/s41467-017-01805-9",
+   "pmid": "29242514",
+   "openalex": "W2774985751",
+   "field": "dna-damage",
    "role": "group"
   },
   {
@@ -10635,6 +11745,77 @@ window.MGA = {
    "pmid": "30129955",
    "openalex": "W2885153189",
    "field": "mechanotransduction/force",
+   "role": "group"
+  },
+  {
+   "key": "krishnan2018runx3",
+   "first": "Krishnan",
+   "authors": [
+    [
+     "Krishnan",
+     "Vaidehi"
+    ],
+    [
+     "Chong",
+     "Yu Lin"
+    ],
+    [
+     "Tan",
+     "Tuan Zea"
+    ],
+    [
+     "Kulkarni",
+     "Madhura"
+    ],
+    [
+     "Bin Rahmat",
+     "Muhammad Bakhait"
+    ],
+    [
+     "Tay",
+     "Lavina Sierra"
+    ],
+    [
+     "Sankar",
+     "Haresh"
+    ],
+    [
+     "Jokhun",
+     "Doorgesh S."
+    ],
+    [
+     "Ganesan",
+     "Amudha"
+    ],
+    [
+     "Chuang",
+     "Linda Shyue Huey"
+    ],
+    [
+     "Voon",
+     "Dominic C."
+    ],
+    [
+     "Shivashankar",
+     "GV"
+    ],
+    [
+     "Thiery",
+     "Jean-Paul"
+    ],
+    [
+     "Ito",
+     "Yoshiaki"
+    ]
+   ],
+   "year": 2018,
+   "month": 1,
+   "title": "TGFβ Promotes Genomic Instability after Loss of RUNX3",
+   "venue": "Cancer Research",
+   "doi": "10.1158/0008-5472.can-17-1178",
+   "pmid": "29074538",
+   "openalex": "W2765431322",
+   "field": "dna-damage",
    "role": "group"
   },
   {
@@ -10975,6 +12156,57 @@ window.MGA = {
    "openalex": "W2893938837",
    "field": "mechanotransduction/force",
    "role": "group"
+  },
+  {
+   "key": "fleischer2018transcriptome",
+   "first": "Fleischer",
+   "authors": [
+    [
+     "Fleischer",
+     "Jason G."
+    ],
+    [
+     "Schulte",
+     "Roberta"
+    ],
+    [
+     "Tsai",
+     "Hsiao H."
+    ],
+    [
+     "Tyagi",
+     "Swati"
+    ],
+    [
+     "Ibarra",
+     "Arkaitz"
+    ],
+    [
+     "Shokhirev",
+     "Maxim N."
+    ],
+    [
+     "Huang",
+     "Ling"
+    ],
+    [
+     "Hetzer",
+     "Martin W."
+    ],
+    [
+     "Navlakha",
+     "Saket"
+    ]
+   ],
+   "year": 2018,
+   "month": 12,
+   "title": "Predicting age from the transcriptome of human dermal fibroblasts",
+   "venue": "Genome Biology",
+   "doi": "10.1186/s13059-018-1599-6",
+   "pmid": "30567591",
+   "openalex": "W2905232298",
+   "field": "senescence/fibroblasts",
+   "role": "other"
   },
   {
    "key": "wei2018microneedle",
@@ -11683,6 +12915,49 @@ window.MGA = {
    "role": "group"
   },
   {
+   "key": "belyaeva2021causal",
+   "first": "Belyaeva",
+   "authors": [
+    [
+     "Belyaeva",
+     "Anastasiya"
+    ],
+    [
+     "Cammarata",
+     "Louis"
+    ],
+    [
+     "Radhakrishnan",
+     "Adityanarayanan"
+    ],
+    [
+     "Squires",
+     "Chandler"
+    ],
+    [
+     "Yang",
+     "Karren Dai"
+    ],
+    [
+     "Shivashankar",
+     "G. V."
+    ],
+    [
+     "Uhler",
+     "Caroline"
+    ]
+   ],
+   "year": 2021,
+   "month": 2,
+   "title": "Causal network models of SARS-CoV-2 expression and aging to identify candidates for drug repurposing",
+   "venue": "Nature Communications",
+   "doi": "10.1038/s41467-021-21056-z",
+   "pmid": "33589624",
+   "openalex": "W3032892710",
+   "field": "learning",
+   "role": "group"
+  },
+  {
    "key": "uhler2021lung",
    "first": "Uhler",
    "authors": [
@@ -12115,6 +13390,28 @@ window.MGA = {
    "role": "other"
   },
   {
+   "key": "uhler2022integration",
+   "first": "Uhler",
+   "authors": [
+    [
+     "Uhler",
+     "Caroline"
+    ],
+    [
+     "Shivashankar",
+     "G. V."
+    ]
+   ],
+   "year": 2022,
+   "month": 5,
+   "title": "Machine Learning Approaches to Single-Cell Data Integration and Translation",
+   "venue": "Proceedings of the IEEE",
+   "doi": "10.1109/jproc.2022.3166132",
+   "openalex": "W4226178999",
+   "field": "learning",
+   "role": "group"
+  },
+  {
    "key": "lintzeri2022epidermis",
    "first": "Lintzeri",
    "authors": [
@@ -12264,6 +13561,41 @@ window.MGA = {
    "pmid": "36243826",
    "openalex": "W4306291665",
    "field": "cell-state/reprogramming",
+   "role": "group"
+  },
+  {
+   "key": "das2022enzymatic",
+   "first": "Das",
+   "authors": [
+    [
+     "Das",
+     "Rakesh"
+    ],
+    [
+     "Sakaue",
+     "Takahiro"
+    ],
+    [
+     "Shivashankar",
+     "GV"
+    ],
+    [
+     "Prost",
+     "Jacques"
+    ],
+    [
+     "Hiraiwa",
+     "Tetsuya"
+    ]
+   ],
+   "year": 2022,
+   "month": 12,
+   "title": "How enzymatic activity is involved in chromatin organization",
+   "venue": "eLife",
+   "doi": "10.7554/elife.79901",
+   "pmid": "36472500",
+   "openalex": "W4310773008",
+   "field": "physics/active",
    "role": "group"
   },
   {
@@ -12811,6 +14143,41 @@ window.MGA = {
    "role": "other"
   },
   {
+   "key": "das2024linkandpass",
+   "first": "Das",
+   "authors": [
+    [
+     "Das",
+     "Rakesh"
+    ],
+    [
+     "Sakaue",
+     "Takahiro"
+    ],
+    [
+     "Shivashankar",
+     "G. V."
+    ],
+    [
+     "Prost",
+     "Jacques"
+    ],
+    [
+     "Hiraiwa",
+     "Tetsuya"
+    ]
+   ],
+   "year": 2024,
+   "month": 1,
+   "title": "Chromatin Remodeling Due to Transient-Link-and-Pass Activity Enhances Subnuclear Dynamics",
+   "venue": "Physical Review Letters",
+   "doi": "10.1103/physrevlett.132.058401",
+   "pmid": "38364140",
+   "openalex": "W4391404118",
+   "field": "physics/active",
+   "role": "group"
+  },
+  {
    "key": "roy2024implanting",
    "first": "Roy",
    "authors": [
@@ -12874,13 +14241,7 @@ window.MGA = {
    "pmid": "38062919",
    "openalex": "W4389483151",
    "field": "cell-state/ageing",
-   "role": "group",
-   "builds_on_external": [
-    {
-     "id": "fleischer2018transcriptome",
-     "where": "Results 2.1 (bulk RNA-seq of skin fibroblasts from individuals between 1 and 96 years, Fleischer et al., 2018) and Methods 4.1 (the RNA-seq data were retrieved from that study)"
-    }
-   ]
+   "role": "group"
   },
   {
    "key": "zhang2024representation",
@@ -13185,6 +14546,33 @@ window.MGA = {
    "pmid": "39908115",
    "openalex": "W4407172232",
    "field": "mechanotransduction/force",
+   "role": "group"
+  },
+  {
+   "key": "goswami2025yielding",
+   "first": "Goswami",
+   "authors": [
+    [
+     "Goswami",
+     "Yagyik"
+    ],
+    [
+     "Shivashankar",
+     "G. V."
+    ],
+    [
+     "Sastry",
+     "Srikanth"
+    ]
+   ],
+   "year": 2025,
+   "month": 5,
+   "title": "Yielding behaviour of active particles in bulk and in confinement",
+   "venue": "Nature Physics",
+   "doi": "10.1038/s41567-025-02843-7",
+   "pmid": "40386800",
+   "openalex": "W4408995980",
+   "field": "physics/active",
    "role": "group"
   },
   {
@@ -13670,6 +15058,33 @@ window.MGA = {
    "role": "other"
   },
   {
+   "key": "zhang2026embedding",
+   "first": "Zhang",
+   "authors": [
+    [
+     "Zhang",
+     "Xinyi"
+    ],
+    [
+     "Shivashankar",
+     "G. V."
+    ],
+    [
+     "Uhler",
+     "Caroline"
+    ]
+   ],
+   "year": 2026,
+   "month": 2,
+   "title": "Partially shared multi-modal embedding learns holistic representation of cell state",
+   "venue": "Nature Computational Science",
+   "doi": "10.1038/s43588-025-00948-w",
+   "pmid": "41741805",
+   "openalex": "W7131356262",
+   "field": "learning",
+   "role": "group"
+  },
+  {
    "key": "afarani2026pbmc",
    "first": "Afarani",
    "authors": [
@@ -13936,6 +15351,10 @@ window.MGA = {
   ],
   [
    "afarani2026pbmc",
+   "gupta2012packaging"
+  ],
+  [
+   "afarani2026pbmc",
    "venkatachalapathy2020primed"
   ],
   [
@@ -13973,6 +15392,10 @@ window.MGA = {
   [
    "albro2016heterogeneous",
    "albro2013superficial"
+  ],
+  [
+   "albro2016heterogeneous",
+   "wipff2007contraction"
   ],
   [
    "alisafaei2019shuttling",
@@ -14072,7 +15495,15 @@ window.MGA = {
   ],
   [
    "barcelloshoff1996redox",
+   "lyons1988proteolytic"
+  ],
+  [
+   "barcelloshoff1996redox",
    "roberts1986fibrosis"
+  ],
+  [
+   "barcelloshoff1996redox",
+   "schultzcherry1993thrombospondin"
   ],
   [
    "battegay1990bimodal",
@@ -14093,6 +15524,34 @@ window.MGA = {
   [
    "belyaeva2017hotspots",
    "uhler2017intermingling"
+  ],
+  [
+   "belyaeva2021causal",
+   "mitra2017tnfa"
+  ],
+  [
+   "belyaeva2021causal",
+   "uhler2020coronavirus"
+  ],
+  [
+   "belyaeva2021causal",
+   "yang2020lineages"
+  ],
+  [
+   "belyaeva2021causal",
+   "yang2021translation"
+  ],
+  [
+   "bhattacharya2009plasticity",
+   "banerjee2006heterogeneity"
+  ],
+  [
+   "bhattacharya2009plasticity",
+   "bhattacharya2006histones"
+  ],
+  [
+   "bhattacharya2009plasticity",
+   "rao2007trichostatin"
   ],
   [
    "bonnier2023lcoct",
@@ -14180,6 +15639,10 @@ window.MGA = {
   ],
   [
    "braunger2024aging",
+   "fleischer2018transcriptome"
+  ],
+  [
+   "braunger2024aging",
    "lee2020modules"
   ],
   [
@@ -14248,6 +15711,10 @@ window.MGA = {
   ],
   [
    "challa2023liquidbiopsy",
+   "gupta2012packaging"
+  ],
+  [
+   "challa2023liquidbiopsy",
    "radhakrishnan2017machinelearning"
   ],
   [
@@ -14265,6 +15732,10 @@ window.MGA = {
   [
    "challa2023liquidbiopsy",
    "yang2021translation"
+  ],
+  [
+   "chan2002latent",
+   "lyons1988proteolytic"
   ],
   [
    "chan2002latent",
@@ -14289,6 +15760,10 @@ window.MGA = {
   [
    "clarke2009depletion",
    "massague1986internalization"
+  ],
+  [
+   "clarke2009depletion",
+   "nakao1997smad7"
   ],
   [
    "clarke2009depletion",
@@ -14399,6 +15874,38 @@ window.MGA = {
    "uhler2018mechanopathology"
   ],
   [
+   "das2022enzymatic",
+   "damodaran2018condensation"
+  ],
+  [
+   "das2022enzymatic",
+   "shivashankar2019fatedecisions"
+  ],
+  [
+   "das2022enzymatic",
+   "talwar2013fluctuations"
+  ],
+  [
+   "das2022enzymatic",
+   "uhler2017mechanotransduction"
+  ],
+  [
+   "das2024linkandpass",
+   "das2022enzymatic"
+  ],
+  [
+   "das2024linkandpass",
+   "hameed2012particles"
+  ],
+  [
+   "das2024linkandpass",
+   "maharana2012compartments"
+  ],
+  [
+   "das2024linkandpass",
+   "sinha2008compartments"
+  ],
+  [
    "debacqchainiaux2005uvb",
    "dimri1995biomarker"
   ],
@@ -14497,6 +16004,10 @@ window.MGA = {
   [
    "escoffier1989mechanical",
    "lovell1987collagen"
+  ],
+  [
+   "fabrikant2013tcell",
+   "bhattacharya2009plasticity"
   ],
   [
    "fabrikant2013tcell",
@@ -14627,6 +16138,14 @@ window.MGA = {
    "sauermann2002clsm"
   ],
   [
+   "garg2014apoptotic",
+   "gupta2012packaging"
+  ],
+  [
+   "garg2014ctd",
+   "bhattacharya2006histones"
+  ],
+  [
    "ghaffarizadeh2016biofvm",
    "mirams2013chaste"
   ],
@@ -14661,6 +16180,10 @@ window.MGA = {
   [
    "ghahary1998igf1",
    "varga1987collagen"
+  ],
+  [
+   "ghanbarzadehnodehi2021membrane",
+   "bhattacharya2009plasticity"
   ],
   [
    "ghanbarzadehnodehi2021membrane",
@@ -14735,6 +16258,38 @@ window.MGA = {
    "takema1994facial"
   ],
   [
+   "goswami2025yielding",
+   "ghanbarzadehnodehi2021membrane"
+  ],
+  [
+   "goswami2025yielding",
+   "kumar2014rotation"
+  ],
+  [
+   "goswami2025yielding",
+   "makhija2016telomere"
+  ],
+  [
+   "goswami2025yielding",
+   "roy2018confined"
+  ],
+  [
+   "goswami2025yielding",
+   "roy2020rejuvenation"
+  ],
+  [
+   "goswami2025yielding",
+   "talwar2013fluctuations"
+  ],
+  [
+   "goswami2025yielding",
+   "uhler2017mechanotransduction"
+  ],
+  [
+   "goswami2025yielding",
+   "vishen2018inclusion"
+  ],
+  [
    "grotendorst2004combinatorial",
    "desmouliere1993asma"
   ],
@@ -14763,8 +16318,16 @@ window.MGA = {
    "shivashankar2011mechanosignaling"
   ],
   [
+   "gupta2012packaging",
+   "bhattacharya2009plasticity"
+  ],
+  [
    "gupta2024xray",
    "damodaran2018condensation"
+  ],
+  [
+   "gupta2024xray",
+   "das2022enzymatic"
   ],
   [
    "gupta2024xray",
@@ -14807,12 +16370,36 @@ window.MGA = {
    "marcosgarces2014collagen"
   ],
   [
+   "hameed2009stability",
+   "banerjee2006heterogeneity"
+  ],
+  [
+   "hameed2009stability",
+   "rao2007trichostatin"
+  ],
+  [
+   "hameed2012particles",
+   "banerjee2006heterogeneity"
+  ],
+  [
+   "hameed2012particles",
+   "bhattacharya2006histones"
+  ],
+  [
    "hameed2012particles",
    "hameed2009stability"
   ],
   [
    "hameed2012particles",
+   "maharana2012compartments"
+  ],
+  [
+   "hameed2012particles",
    "mazumder2008decondensation"
+  ],
+  [
+   "hameed2012particles",
+   "sinha2008compartments"
   ],
   [
    "haydont2019dermis",
@@ -14912,6 +16499,18 @@ window.MGA = {
   ],
   [
    "iyer2012mkl",
+   "banerjee2006heterogeneity"
+  ],
+  [
+   "iyer2012mkl",
+   "bhattacharya2006histones"
+  ],
+  [
+   "iyer2012mkl",
+   "rao2007trichostatin"
+  ],
+  [
+   "iyer2012mkl",
    "roopa2006fluidity"
   ],
   [
@@ -14940,7 +16539,15 @@ window.MGA = {
   ],
   [
    "jain2013modular",
+   "engler2006elasticity"
+  ],
+  [
+   "jain2013modular",
    "mazumder2010prestressed"
+  ],
+  [
+   "jain2013modular",
+   "rao2007trichostatin"
   ],
   [
    "jain2013modular",
@@ -15044,6 +16651,10 @@ window.MGA = {
   ],
   [
    "karavelioglu2026secretomes",
+   "gupta2012packaging"
+  ],
+  [
+   "karavelioglu2026secretomes",
    "uhler2017mechanotransduction"
   ],
   [
@@ -15053,6 +16664,10 @@ window.MGA = {
   [
    "kavsak2000smurf2",
    "koli1997processing"
+  ],
+  [
+   "kavsak2000smurf2",
+   "nakao1997smad7"
   ],
   [
    "kawasaki2015rcm",
@@ -15087,6 +16702,18 @@ window.MGA = {
    "hinz2001tension"
   ],
   [
+   "klingberg2014prestress",
+   "shi2011latent"
+  ],
+  [
+   "klingberg2014prestress",
+   "taipale1994ltbp"
+  ],
+  [
+   "klingberg2014prestress",
+   "wipff2007contraction"
+  ],
+  [
    "koehler2009multiphoton",
    "takema1994facial"
   ],
@@ -15113,6 +16740,10 @@ window.MGA = {
   [
    "kretsos2008dermis",
    "braverman1997microcirculation"
+  ],
+  [
+   "kumar2012morphogenetic",
+   "bhattacharya2009plasticity"
   ],
   [
    "kumar2014atr",
@@ -15165,6 +16796,10 @@ window.MGA = {
   [
    "kumar2016nesprin",
    "shivashankar2011mechanosignaling"
+  ],
+  [
+   "kumar2018nuclear",
+   "bhattacharya2009plasticity"
   ],
   [
    "kumar2018nuclear",
@@ -15327,8 +16962,32 @@ window.MGA = {
    "tsukahara2000echogenicity"
   ],
   [
+   "lee2014multipotency",
+   "bhattacharya2009plasticity"
+  ],
+  [
+   "lee2014multipotency",
+   "engler2006elasticity"
+  ],
+  [
+   "lee2014multipotency",
+   "talwar2013fluctuations"
+  ],
+  [
+   "lee2020modules",
+   "fleischer2018transcriptome"
+  ],
+  [
    "lee2020modules",
    "roy2020rejuvenation"
+  ],
+  [
+   "li2014coupling",
+   "bhattacharya2009plasticity"
+  ],
+  [
+   "li2014coupling",
+   "engler2006elasticity"
   ],
   [
    "li2014coupling",
@@ -15345,6 +17004,10 @@ window.MGA = {
   [
    "li2014coupling",
    "shivashankar2011mechanosignaling"
+  ],
+  [
+   "li2015micropillar",
+   "engler2006elasticity"
   ],
   [
    "li2015micropillar",
@@ -15385,6 +17048,10 @@ window.MGA = {
   [
    "liao2026chromatin",
    "braunger2024aging"
+  ],
+  [
+   "liao2026chromatin",
+   "engler2006elasticity"
   ],
   [
    "liao2026chromatin",
@@ -15524,6 +17191,10 @@ window.MGA = {
   ],
   [
    "low2014yaptaz",
+   "engler2006elasticity"
+  ],
+  [
+   "low2014yaptaz",
    "jain2013modular"
   ],
   [
@@ -15543,6 +17214,38 @@ window.MGA = {
    "yamaguchi1990decorin"
   ],
   [
+   "lyons1988proteolytic",
+   "frolik1984receptor"
+  ],
+  [
+   "lyons1988proteolytic",
+   "tucker1984binding"
+  ],
+  [
+   "maharana2012compartments",
+   "banerjee2006heterogeneity"
+  ],
+  [
+   "maharana2012compartments",
+   "mazumder2010prestressed"
+  ],
+  [
+   "maharana2012compartments",
+   "shivashankar2011mechanosignaling"
+  ],
+  [
+   "maharana2012compartments",
+   "sinha2008compartments"
+  ],
+  [
+   "maharana2016intermingling",
+   "banerjee2006heterogeneity"
+  ],
+  [
+   "maharana2016intermingling",
+   "bhattacharya2009plasticity"
+  ],
+  [
    "maharana2016intermingling",
    "iyer2012transcription"
   ],
@@ -15553,6 +17256,14 @@ window.MGA = {
   [
    "maharana2016intermingling",
    "talwar2014heterogeneity"
+  ],
+  [
+   "makhija2016telomere",
+   "bhattacharya2009plasticity"
+  ],
+  [
+   "makhija2016telomere",
+   "engler2006elasticity"
   ],
   [
    "makhija2016telomere",
@@ -15592,6 +17303,10 @@ window.MGA = {
   ],
   [
    "makhija2016telomere",
+   "sinha2008compartments"
+  ],
+  [
+   "makhija2016telomere",
    "talwar2013fluctuations"
   ],
   [
@@ -15600,7 +17315,15 @@ window.MGA = {
   ],
   [
    "makhija2018strain",
+   "bhattacharya2009plasticity"
+  ],
+  [
+   "makhija2018strain",
    "jagielska2017oligodendrocyte"
+  ],
+  [
+   "makhija2018strain",
+   "lee2014multipotency"
   ],
   [
    "makhija2018strain",
@@ -15652,6 +17375,14 @@ window.MGA = {
   ],
   [
    "mazumder2008decondensation",
+   "banerjee2006heterogeneity"
+  ],
+  [
+   "mazumder2008decondensation",
+   "bhattacharya2006histones"
+  ],
+  [
+   "mazumder2008decondensation",
    "mazumder2007perturbation"
   ],
   [
@@ -15679,6 +17410,22 @@ window.MGA = {
    "roopa2006fluidity"
   ],
   [
+   "mazumder2010organization",
+   "soni2003tracking"
+  ],
+  [
+   "mazumder2010prestressed",
+   "bhattacharya2006histones"
+  ],
+  [
+   "mazumder2010prestressed",
+   "bhattacharya2009plasticity"
+  ],
+  [
+   "mazumder2010prestressed",
+   "engler2006elasticity"
+  ],
+  [
    "mazumder2010prestressed",
    "mazumder2007perturbation"
   ],
@@ -15693,6 +17440,14 @@ window.MGA = {
   [
    "mcnairn2013sebocytes",
    "wrana1994receptor"
+  ],
+  [
+   "meghana2011polarization",
+   "mazumder2007perturbation"
+  ],
+  [
+   "meghana2011polarization",
+   "mazumder2008decondensation"
   ],
   [
    "meng2022facial",
@@ -15719,12 +17474,20 @@ window.MGA = {
    "wurm2012rcm"
   ],
   [
+   "michelini2017lncrna",
+   "wang2014superresolution"
+  ],
+  [
    "milewski2015dermis",
    "burton2011hmts"
   ],
   [
    "mine2008papillary",
    "quan2004uv"
+  ],
+  [
+   "mitra2017tnfa",
+   "engler2006elasticity"
   ],
   [
    "mitra2017tnfa",
@@ -15753,6 +17516,10 @@ window.MGA = {
   [
    "mitra2025decompaction",
    "mazumder2008decondensation"
+  ],
+  [
+   "mitra2025decompaction",
+   "rao2007trichostatin"
   ],
   [
    "mitra2025decompaction",
@@ -15851,6 +17618,26 @@ window.MGA = {
    "fantasia2013elastin"
   ],
   [
+   "mu2002integrin",
+   "lyons1988proteolytic"
+  ],
+  [
+   "mu2002integrin",
+   "munger1999integrin"
+  ],
+  [
+   "mu2002integrin",
+   "shull1992null"
+  ],
+  [
+   "mu2002integrin",
+   "tucker1984binding"
+  ],
+  [
+   "mu2002integrin",
+   "yu2000mmp9"
+  ],
+  [
    "muller2012nodal",
    "kicheva2007dpp"
   ],
@@ -15872,11 +17659,31 @@ window.MGA = {
   ],
   [
    "munger1999integrin",
+   "schultzcherry1993thrombospondin"
+  ],
+  [
+   "munger1999integrin",
    "shull1992null"
   ],
   [
    "murata1997tgfb3",
    "shah1995scarring"
+  ],
+  [
+   "nakao1997smad",
+   "frolik1984receptor"
+  ],
+  [
+   "nakao1997smad",
+   "wrana1994receptor"
+  ],
+  [
+   "nakao1997smad7",
+   "nakao1997smad"
+  ],
+  [
+   "nakazawa2016fhl2",
+   "engler2006elasticity"
   ],
   [
    "nakazawa2016fhl2",
@@ -15956,7 +17763,15 @@ window.MGA = {
   ],
   [
    "paysan2025image2reg",
+   "banerjee2006heterogeneity"
+  ],
+  [
+   "paysan2025image2reg",
    "belyaeva2017hotspots"
+  ],
+  [
+   "paysan2025image2reg",
+   "belyaeva2021causal"
   ],
   [
    "paysan2025image2reg",
@@ -15977,6 +17792,10 @@ window.MGA = {
   [
    "paysan2025image2reg",
    "uhler2018mechanopathology"
+  ],
+  [
+   "paysan2025image2reg",
+   "uhler2022integration"
   ],
   [
    "paysan2025image2reg",
@@ -16088,6 +17907,10 @@ window.MGA = {
   ],
   [
    "quan2002uv",
+   "nakao1997smad7"
+  ],
+  [
+   "quan2002uv",
    "proetzel1995tgfb3"
   ],
   [
@@ -16195,12 +18018,28 @@ window.MGA = {
    "makhija2016telomere"
   ],
   [
+   "radhakrishnan2017positioning",
+   "soni2003tracking"
+  ],
+  [
+   "raghunath1998ltbp",
+   "taipale1994ltbp"
+  ],
+  [
    "ramamurthy2025borders",
    "prise2009bystander"
   ],
   [
    "ramanujan2002collagen",
    "phillips2000hindered"
+  ],
+  [
+   "ramdas2015cytoskeletal",
+   "bhattacharya2006histones"
+  ],
+  [
+   "ramdas2015cytoskeletal",
+   "bhattacharya2009plasticity"
   ],
   [
    "ramdas2015cytoskeletal",
@@ -16247,6 +18086,14 @@ window.MGA = {
    "shivashankar2011mechanosignaling"
   ],
   [
+   "rao2007trichostatin",
+   "banerjee2006heterogeneity"
+  ],
+  [
+   "rao2007trichostatin",
+   "bhattacharya2006histones"
+  ],
+  [
    "reed1994aged",
    "ignotz1986fibronectin"
   ],
@@ -16269,6 +18116,10 @@ window.MGA = {
   [
    "roberts1986fibrosis",
    "kehrl1986tcells"
+  ],
+  [
+   "rolfe2007fetal",
+   "nakao1997smad"
   ],
   [
    "rolfe2007fetal",
@@ -16337,6 +18188,10 @@ window.MGA = {
   [
    "roopa2006fluidity",
    "soni2004collective"
+  ],
+  [
+   "roy2018confined",
+   "engler2006elasticity"
   ],
   [
    "roy2018confined",
@@ -16444,6 +18299,10 @@ window.MGA = {
   ],
   [
    "ruprecht2016substrates",
+   "engler2006elasticity"
+  ],
+  [
+   "ruprecht2016substrates",
    "li2014coupling"
   ],
   [
@@ -16503,6 +18362,26 @@ window.MGA = {
    "yang2021translation"
   ],
   [
+   "schultzcherry1993thrombospondin",
+   "lyons1988proteolytic"
+  ],
+  [
+   "schultzcherry1993thrombospondin",
+   "paralkar1991collagen"
+  ],
+  [
+   "schultzcherry1993thrombospondin",
+   "roberts1986fibrosis"
+  ],
+  [
+   "schultzcherry1993thrombospondin",
+   "wakefield1990halflife"
+  ],
+  [
+   "schultzcherry1993thrombospondin",
+   "yamaguchi1990decorin"
+  ],
+  [
    "serini1998eda",
    "desmouliere1993asma"
   ],
@@ -16535,6 +18414,22 @@ window.MGA = {
    "shivashankar2011mechanosignaling"
   ],
   [
+   "shao2015mdia2",
+   "bhattacharya2006histones"
+  ],
+  [
+   "shao2015mdia2",
+   "bhattacharya2009plasticity"
+  ],
+  [
+   "shao2015mdia2",
+   "shao2015formin"
+  ],
+  [
+   "shi2011latent",
+   "munger1999integrin"
+  ],
+  [
    "shinozaki1997fibrosis",
    "kehrl1986tcells"
   ],
@@ -16555,8 +18450,28 @@ window.MGA = {
    "shivashankar1997grafting"
   ],
   [
+   "shivashankar1998lithography",
+   "shivashankar1997grafting"
+  ],
+  [
    "shivashankar1999reca",
    "shivashankar1998backscattering"
+  ],
+  [
+   "shivashankar2011mechanosignaling",
+   "banerjee2006heterogeneity"
+  ],
+  [
+   "shivashankar2011mechanosignaling",
+   "bhattacharya2006histones"
+  ],
+  [
+   "shivashankar2011mechanosignaling",
+   "bhattacharya2009plasticity"
+  ],
+  [
+   "shivashankar2011mechanosignaling",
+   "engler2006elasticity"
   ],
   [
    "shivashankar2011mechanosignaling",
@@ -16575,8 +18490,16 @@ window.MGA = {
    "roopa2006fluidity"
   ],
   [
+   "shivashankar2011mechanosignaling",
+   "sinha2008compartments"
+  ],
+  [
    "shivashankar2019fatedecisions",
    "belyaeva2017hotspots"
+  ],
+  [
+   "shivashankar2019fatedecisions",
+   "engler2006elasticity"
   ],
   [
    "shivashankar2019fatedecisions",
@@ -16652,6 +18575,10 @@ window.MGA = {
   ],
   [
    "shivashankar2023mechanical",
+   "uhler2022integration"
+  ],
+  [
+   "shivashankar2023mechanical",
    "wang2017orientation"
   ],
   [
@@ -16669,6 +18596,34 @@ window.MGA = {
   [
    "sim2014insulin",
    "shuster1975collagen"
+  ],
+  [
+   "sinha2006anisotropy",
+   "sinha2004ribosome"
+  ],
+  [
+   "sinha2008compartments",
+   "banerjee2006heterogeneity"
+  ],
+  [
+   "sinha2008compartments",
+   "bhattacharya2006histones"
+  ],
+  [
+   "sinha2010factories",
+   "banerjee2006heterogeneity"
+  ],
+  [
+   "sinha2010factories",
+   "bhattacharya2006histones"
+  ],
+  [
+   "sinha2010factories",
+   "bhattacharya2009plasticity"
+  ],
+  [
+   "sinha2010factories",
+   "sinha2008compartments"
   ],
   [
    "soleboldo2020priming",
@@ -16691,8 +18646,16 @@ window.MGA = {
    "sanford1997tgfb2"
   ],
   [
+   "soni2003tracking",
+   "shivashankar1998backscattering"
+  ],
+  [
    "soni2004collective",
    "roopa2004nanotubulation"
+  ],
+  [
+   "soni2004collective",
+   "soni2003tracking"
   ],
   [
    "sornapudi2025rejuvenation",
@@ -16807,6 +18770,26 @@ window.MGA = {
    "ogston1973transport"
   ],
   [
+   "taipale1994ltbp",
+   "ignotz1986fibronectin"
+  ],
+  [
+   "taipale1994ltbp",
+   "lopezcasillas1993betaglycan"
+  ],
+  [
+   "taipale1994ltbp",
+   "paralkar1991collagen"
+  ],
+  [
+   "taipale1994ltbp",
+   "shull1992null"
+  ],
+  [
+   "taipale1994ltbp",
+   "yamaguchi1990decorin"
+  ],
+  [
    "takema1994facial",
    "cua1990elastic"
   ],
@@ -16832,6 +18815,18 @@ window.MGA = {
   ],
   [
    "talwar2013fluctuations",
+   "banerjee2006heterogeneity"
+  ],
+  [
+   "talwar2013fluctuations",
+   "bhattacharya2009plasticity"
+  ],
+  [
+   "talwar2013fluctuations",
+   "engler2006elasticity"
+  ],
+  [
+   "talwar2013fluctuations",
    "mazumder2007perturbation"
   ],
   [
@@ -16841,6 +18836,14 @@ window.MGA = {
   [
    "talwar2013fluctuations",
    "mazumder2010prestressed"
+  ],
+  [
+   "talwar2014heterogeneity",
+   "bhattacharya2009plasticity"
+  ],
+  [
+   "talwar2014heterogeneity",
+   "engler2006elasticity"
   ],
   [
    "talwar2014heterogeneity",
@@ -16900,6 +18903,10 @@ window.MGA = {
   ],
   [
    "toh2015lamin",
+   "bhattacharya2006histones"
+  ],
+  [
+   "toh2015lamin",
    "iyer2012mkl"
   ],
   [
@@ -16929,6 +18936,10 @@ window.MGA = {
   [
    "tsukahara2007wrinkles",
    "nouveaurichard2005ageing"
+  ],
+  [
+   "uhler2016reprogramming",
+   "engler2006elasticity"
   ],
   [
    "uhler2016reprogramming",
@@ -16977,6 +18988,10 @@ window.MGA = {
   [
    "uhler2016reprogramming",
    "toh2015lamin"
+  ],
+  [
+   "uhler2017intermingling",
+   "engler2006elasticity"
   ],
   [
    "uhler2017intermingling",
@@ -17033,6 +19048,14 @@ window.MGA = {
   [
    "uhler2017intermingling",
    "wang2017orientation"
+  ],
+  [
+   "uhler2017mechanotransduction",
+   "bhattacharya2009plasticity"
+  ],
+  [
+   "uhler2017mechanotransduction",
+   "engler2006elasticity"
   ],
   [
    "uhler2017mechanotransduction",
@@ -17224,6 +19247,10 @@ window.MGA = {
   ],
   [
    "uhler2021lung",
+   "belyaeva2021causal"
+  ],
+  [
+   "uhler2021lung",
    "damodaran2018condensation"
   ],
   [
@@ -17249,6 +19276,58 @@ window.MGA = {
   [
    "uhler2021lung",
    "wang2017orientation"
+  ],
+  [
+   "uhler2022integration",
+   "belyaeva2017hotspots"
+  ],
+  [
+   "uhler2022integration",
+   "belyaeva2021causal"
+  ],
+  [
+   "uhler2022integration",
+   "gupta2012packaging"
+  ],
+  [
+   "uhler2022integration",
+   "jain2013modular"
+  ],
+  [
+   "uhler2022integration",
+   "radhakrishnan2017machinelearning"
+  ],
+  [
+   "uhler2022integration",
+   "shivashankar2019fatedecisions"
+  ],
+  [
+   "uhler2022integration",
+   "uhler2017intermingling"
+  ],
+  [
+   "uhler2022integration",
+   "uhler2017mechanotransduction"
+  ],
+  [
+   "uhler2022integration",
+   "uhler2018mechanopathology"
+  ],
+  [
+   "uhler2022integration",
+   "uhler2020coronavirus"
+  ],
+  [
+   "uhler2022integration",
+   "uhler2021lung"
+  ],
+  [
+   "uhler2022integration",
+   "yang2020lineages"
+  ],
+  [
+   "uhler2022integration",
+   "yang2021translation"
   ],
   [
    "urban2023isoforms",
@@ -17296,6 +19375,10 @@ window.MGA = {
   ],
   [
    "venkatachalapathy2020primed",
+   "lee2014multipotency"
+  ],
+  [
+   "venkatachalapathy2020primed",
    "li2014coupling"
   ],
   [
@@ -17325,6 +19408,10 @@ window.MGA = {
   [
    "venkatachalapathy2021biomarkers",
    "alisafaei2019shuttling"
+  ],
+  [
+   "venkatachalapathy2021biomarkers",
+   "banerjee2006heterogeneity"
   ],
   [
    "venkatachalapathy2021biomarkers",
@@ -17369,6 +19456,10 @@ window.MGA = {
   [
    "verbaan2007arrays",
    "martanto2006microinfusion"
+  ],
+  [
+   "verrecchia2000tnf",
+   "nakao1997smad7"
   ],
   [
    "vierkotter2016extrinsic",
@@ -17508,6 +19599,10 @@ window.MGA = {
   ],
   [
    "wakefield1990halflife",
+   "lyons1988proteolytic"
+  ],
+  [
+   "wakefield1990halflife",
    "roberts1986fibrosis"
   ],
   [
@@ -17516,7 +19611,23 @@ window.MGA = {
   ],
   [
    "wang2014superresolution",
+   "bhattacharya2006histones"
+  ],
+  [
+   "wang2014superresolution",
    "hameed2009stability"
+  ],
+  [
+   "wang2016geometry",
+   "banerjee2006heterogeneity"
+  ],
+  [
+   "wang2016geometry",
+   "bhattacharya2009plasticity"
+  ],
+  [
+   "wang2016geometry",
+   "engler2006elasticity"
   ],
   [
    "wang2016geometry",
@@ -17541,6 +19652,10 @@ window.MGA = {
   [
    "wang2016geometry",
    "low2014yaptaz"
+  ],
+  [
+   "wang2016geometry",
+   "maharana2012compartments"
   ],
   [
    "wang2016geometry",
@@ -17592,6 +19707,14 @@ window.MGA = {
   ],
   [
    "wang2017differentiation",
+   "banerjee2006heterogeneity"
+  ],
+  [
+   "wang2017differentiation",
+   "bhattacharya2009plasticity"
+  ],
+  [
+   "wang2017differentiation",
    "iyer2012transcription"
   ],
   [
@@ -17605,6 +19728,10 @@ window.MGA = {
   [
    "wang2017differentiation",
    "li2014coupling"
+  ],
+  [
+   "wang2017differentiation",
+   "maharana2012compartments"
   ],
   [
    "wang2017differentiation",
@@ -17633,6 +19760,10 @@ window.MGA = {
   [
    "wang2017differentiation",
    "wang2017contacts"
+  ],
+  [
+   "wang2017orientation",
+   "engler2006elasticity"
   ],
   [
    "wang2017orientation",
@@ -17665,6 +19796,10 @@ window.MGA = {
   [
    "wang2017orientation",
    "wang2014superresolution"
+  ],
+  [
+   "wang2017phosphoinositides",
+   "kumar2014atr"
   ],
   [
    "wang2023density",
@@ -17711,6 +19846,30 @@ window.MGA = {
    "lin2002ultrathick"
   ],
   [
+   "wipff2007contraction",
+   "arora1999compliance"
+  ],
+  [
+   "wipff2007contraction",
+   "hinz2001tension"
+  ],
+  [
+   "wipff2007contraction",
+   "mu2002integrin"
+  ],
+  [
+   "wipff2007contraction",
+   "munger1999integrin"
+  ],
+  [
+   "wipff2007contraction",
+   "raghunath1998ltbp"
+  ],
+  [
+   "wipff2007contraction",
+   "serini1998eda"
+  ],
+  [
    "wrana1994receptor",
    "cheifetz1990isoforms"
   ],
@@ -17749,6 +19908,10 @@ window.MGA = {
   [
    "yang2020lineages",
    "venkatachalapathy2020primed"
+  ],
+  [
+   "yang2021translation",
+   "gupta2012packaging"
   ],
   [
    "yang2021translation",
@@ -17851,6 +20014,22 @@ window.MGA = {
    "zhang2022graph"
   ],
   [
+   "zhang2026embedding",
+   "challa2023liquidbiopsy"
+  ],
+  [
+   "zhang2026embedding",
+   "yang2021translation"
+  ],
+  [
+   "zhang2026embedding",
+   "zhang2022graph"
+  ],
+  [
+   "zhang2026embedding",
+   "zhang2024representation"
+  ],
+  [
    "zhou2012dpp",
    "kicheva2007dpp"
   ],
@@ -17861,6 +20040,10 @@ window.MGA = {
   [
    "zi2011dynamics",
    "kavsak2000smurf2"
+  ],
+  [
+   "zi2011dynamics",
+   "nakao1997smad7"
   ],
   [
    "zou2021atlas",
@@ -18203,6 +20386,28 @@ window.MGA = {
    "pre": []
   },
   {
+   "id": "lyons1988proteolytic.1",
+   "paper": "lyons1988proteolytic",
+   "n": 1,
+   "text": "In medium conditioned by fibroblastic NRK-49F and AKR-MCA cells, little or no active TGF-β was detected untreated. Extremes of pH (1.5 or 12) activated it significantly; mild acid (pH 4.5) yielded only 20–30% of the receptor-binding competition achieved by pH 1.5. Plasmin and cathepsin D generated the 25-kD active form; plasmin treatment gave activity quantitatively similar to mild acid, as measured by radioreceptor and soft agar assays.",
+   "where": "Abstract; Results, Figs. 1 and 2",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "lyons1988proteolytic.2",
+   "paper": "lyons1988proteolytic",
+   "n": 2,
+   "text": "The authors suggest that the fibroblast-conditioned medium contains at least two pools of latent TGF-β: one activated by mild pH change and/or plasmin, and one resistant to both that requires strong acid or alkali. Plasmin was used at 0.01 to 3.0 U/ml for 2 h at 37°C.",
+   "where": "Abstract; Materials and Methods; Results",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "interpretation",
+   "pre": []
+  },
+  {
    "id": "montesano1988contraction.1",
    "paper": "montesano1988contraction",
    "n": 1,
@@ -18492,10 +20697,10 @@ window.MGA = {
    "id": "paralkar1991collagen.1",
    "paper": "paralkar1991collagen",
    "n": 1,
-   "text": "Radiolabelled TGF-β bound to collagen IV with greater affinity than to the other extracellular matrix macromolecules tested. Laminin and fibronectin did not interfere, and TGF-β2 competed with TGF-β1. The abstract gives no affinity constant.",
-   "where": "Abstract; Results (PDF pp. 1–4)",
+   "text": "Radiolabelled TGF-β bound to collagen IV with greater affinity than to the other extracellular matrix macromolecules tested. Laminin and fibronectin did not interfere, and TGF-β2 competed with TGF-β1. A Scatchard plot gave a dissociation constant of 19 pM for the binding of TGF-β1 to collagen IV.",
+   "where": "Abstract; Results, Fig. 1 and Table 2 (PDF pp. 1–4; the 19 pM checked on the rendered page, journal p. 305)",
    "status": "full text",
-   "checked": "2026-12-02",
+   "checked": "2026-12-03",
    "kind": "finding",
    "pre": []
   },
@@ -18610,6 +20815,17 @@ window.MGA = {
    "pre": []
   },
   {
+   "id": "schultzcherry1993thrombospondin.1",
+   "paper": "schultzcherry1993thrombospondin",
+   "n": 1,
+   "text": "Thrombospondin stripped of associated TGF-β (sTSP) activated the latent TGF-β secreted by bovine aortic endothelial (BAE) cells, maximally by 1–2 h at 0.4 µg/ml (0.9 nM). The activation was not dependent on serum factors, was not a general property of extracellular matrix molecules, was blocked by a monoclonal antibody specific for sTSP and by neutralizing antibodies to TGF-β, and could occur in the absence of cells, with similar kinetics and levels in conditioned medium incubated with sTSP after it was removed from the cells.",
+   "where": "Abstract",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
    "id": "seidenari1994echography.1",
    "paper": "seidenari1994echography",
    "n": 1,
@@ -18637,6 +20853,17 @@ window.MGA = {
    "n": 1,
    "text": "Dermal fibroblasts of young and elderly donors (26, 29, 65, 89, 90 and 92 years): with one young exception, 10 ng/ml TGF-β1 for 44 hours raised secreted type I collagen and SPARC 1.6- to 5.5-fold and their mRNAs 2.0- to 6.2-fold; the dose response (0.1-10 ng/ml) was as vigorous in aged as in young cells, and collagen gel contraction was stimulated to a similar degree in all donors.",
    "where": "Abstract; Results, Figs. 1–4 (PDF pp. 1–4)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "taipale1994ltbp.1",
+   "paper": "taipale1994ltbp",
+   "n": 1,
+   "text": "LTBP, TGF-β1 and its propeptide (LAP) associate with the extracellular matrix of cultured fibroblasts and of HT-1080 fibrosarcoma cells. Plasmin releases both LTBP and TGF-β1 from the matrix in a concomitant, time- and dose-dependent way; comparison of molecular weights suggested that plasmin cleaves LTBP from the high-molecular-weight fibroblast form.",
+   "where": "Abstract",
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
@@ -18857,6 +21084,39 @@ window.MGA = {
    "n": 1,
    "text": "The two horizontal vascular plexuses of skin sit 1–1.5 mm below the surface and at the dermal–subcutaneous junction. No measurement of capillary clearance resolved against depth was found; published decay lengths are one value per permeant over the whole dermis (P11).",
    "where": "Abstract; Introduction (PDF pp. 1–2)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "nakao1997smad.1",
+   "paper": "nakao1997smad",
+   "n": 1,
+   "text": "Smad2 and Smad3 interacted with the kinase-deficient type I receptor after it was phosphorylated by the type II receptor kinase, and TGF-β1 induced their phosphorylation in Mv1Lu mink lung epithelial cells (similar results in HSC4 cells). After receptor activation they interacted with Smad4 in transfected COS cells and with one another; Smads 2, 3 and 4 accumulated in the nucleus upon TGF-β1 treatment in Mv1Lu cells and acted synergistically on the TGF-β-inducible plasminogen activator inhibitor-1 promoter.",
+   "where": "Abstract; Results",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "nakao1997smad.2",
+   "paper": "nakao1997smad",
+   "n": 2,
+   "text": "Smad4 was constitutively phosphorylated in Mv1Lu cells, the level remaining unchanged upon TGF-β1 stimulation. Dominant-negative Smad3 (truncated at the C-terminus) inhibited the synergistic transcriptional response of Smad2 and Smad4 on a TGF-β-inducible reporter. The authors conclude that TGF-β induces heteromeric complexes of Smads 2, 3 and 4 and their concomitant translocation to the nucleus, which is required for efficient TGF-β signal transduction.",
+   "where": "Abstract; Results, Fig. 8B; Discussion",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "nakao1997smad7.1",
+   "paper": "nakao1997smad7",
+   "n": 1,
+   "text": "In Mv1Lu cells, Smad7 mRNA was induced fourfold more after 30 min of TGF-β stimulation, also in the presence of cycloheximide. Smad7 associates stably with the TGF-β receptor complex but is not phosphorylated upon TGF-β stimulation, and it inhibits TGF-β-mediated phosphorylation of Smad2 and Smad3. Transfection of Smad7 blocks TGF-β responses in mammalian cells, and injection of Smad7 RNA into Xenopus embryos blocks activin/TGF-β signalling. The authors suggest that Smad7 may participate in a negative feedback loop to control TGF-β responses.",
+   "where": "Abstract; Results, Fig. 5a, b",
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
@@ -19096,6 +21356,17 @@ window.MGA = {
    ]
   },
   {
+   "id": "shivashankar1998lithography.1",
+   "paper": "shivashankar1998lithography",
+   "n": 1,
+   "text": "A diffraction-limited near-infrared laser spot (830 nm, maximum power 150 mW) focused through a microscope objective on a 50 Å gold film partly melts and ablates the gold; moving the spot etches a stable pattern at submicron resolution, along which submicron particles coated with avidin or single-stranded DNA oligomers aggregate and recognise their partner biomolecules specifically, a route to biomolecular networks, biochip microfabrication and bioelectronic circuitry.",
+   "where": "Abstract; Results, Fig. 1–4 (PDF pp. 2–4, Appl. Phys. Lett. 73:417–419)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "method",
+   "pre": []
+  },
+  {
    "id": "serini1998eda.1",
    "paper": "serini1998eda",
    "n": 1,
@@ -19116,6 +21387,194 @@ window.MGA = {
    "checked": "2026-12-02",
    "kind": "finding",
    "pre": []
+  },
+  {
+   "id": "raghunath1998ltbp.2",
+   "paper": "raghunath1998ltbp",
+   "n": 2,
+   "text": "The anti-LTBP-1 antiserum Ab39 does not cross-react with fibrillin. On nonreducing immunoblots of fibroblast-conditioned medium, Ab39 recognized a broad band of about 200 kDa and not fibrillin, whereas the anti-fibrillin-1 monoclonal MoAb69 recognized only a single band of about 320 kDa. Ab39 radioimmunoprecipitated the same 200 kDa band from the medium of metabolically labelled fibroblasts without co-precipitating fibrillin.",
+   "where": "Results, 'Ab39 against LTBP-1 does not cross-react with fibrillin', Fig. 1a, b (PDF p. 2, journal p. 560)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "method",
+   "pre": []
+  },
+  {
+   "id": "raghunath1998ltbp.3",
+   "paper": "raghunath1998ltbp",
+   "n": 3,
+   "text": "In normal adult human skin, LTBP-1 is on both the papillary and the reticular part of the cutaneous microfibrillar apparatus: it colocalizes almost completely with fibrillin, the major component of that apparatus, in confocal immunofluorescence of cryosections. LTBP-1 is also present in the walls of some blood vessels and in smooth muscle cells of the arrector pili muscles, where fibrillin was not identified (data not shown).",
+   "where": "Results, 'LTBP-1 is present on elastic microfibrils of normal and regenerating skin', Fig. 2a, b (PDF pp. 2–3, journal pp. 560–561)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "raghunath1998ltbp.4",
+   "paper": "raghunath1998ltbp",
+   "n": 4,
+   "text": "In skin regenerating from cultured keratinocyte autografts (biopsies from 1 wk to 24 mo after transplantation), LTBP-1 and fibrillin colocalize extensively on the same ECM structures from which the microfibrillar apparatus is gradually reconstituted: from the first fusiform fibrils 7 d after grafting, through 1 mo and 17 mo, to a near-normal appearance 17–24 mo after grafting.",
+   "where": "Results, 'LTBP-1 is present on elastic microfibrils of normal and regenerating skin', Fig. 2c–f; Methods, tissue specimens (PDF pp. 1–3, journal pp. 559–561)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "raghunath1998ltbp.5",
+   "paper": "raghunath1998ltbp",
+   "n": 5,
+   "text": "Latent TGF-β1, like LTBP-1, is already present during the earliest stages of the de novo formation of the microfibrillar apparatus in regenerating skin, on fusiform, randomly oriented microfibrils that later coalesce into the typical candelabra-like structures of the papillary dermis. The TGF-β1 precursor (β-LAP) colocalizes extensively with the microfibrillar elements throughout the whole process, shown at 7 d, 1 mo, 17 mo and 24 mo after grafting.",
+   "where": "Abstract; Results, 'The regenerating microfibrillar apparatus can store latent TGF-β1', Fig. 5 (PDF pp. 1–2 and 4, journal pp. 559–560 and 562)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "raghunath1998ltbp.6",
+   "paper": "raghunath1998ltbp",
+   "n": 6,
+   "text": "In normal skin the TGF-β1 precursor (anti-β-LAP) colocalizes with fibrillin on individual microfibrillar bundles. A triple immunofluorescence of the human papillary dermis with antibodies to fibrillin, LTBP-1 and the TGF-β1 propeptide (LAP) localizes LTBP-1 and latent TGF-β1 to the same individual fibrillin-containing microfibrils.",
+   "where": "Results, 'The TGF-β1 precursor is present on elastic microfibrils', Fig. 3a, b, d (PDF pp. 2–3, journal pp. 560–561)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "raghunath1998ltbp.7",
+   "paper": "raghunath1998ltbp",
+   "n": 7,
+   "text": "In the suspensory ligament of the cynomolgus monkey and human eye lens, the ciliary zonule fibres, which are composed solely of microfibrils, stain for both fibrillin and the TGF-β1 precursor, but LTBP-1 could not be detected on the zonule fibres of the monkey eye.",
+   "where": "Results, 'The TGF-β1 precursor is present on elastic microfibrils', Fig. 3c and Fig. 4 (PDF pp. 2–3, journal pp. 560–561)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "raghunath1998ltbp.8",
+   "paper": "raghunath1998ltbp",
+   "n": 8,
+   "text": "Latent TGF-β1 also occurs where fibrillin does not: some blood vessels and the arrector pili muscles in regenerating skin are positive for the TGF-β1 precursor only (Fig. 5e, f), and in the epidermis the precursor is found in the cytoplasm of keratinocyte layers, predominantly in the stratum granulosum and occasionally in the basal and suprabasal layers. LTBP-1 was not observed in normal epidermis and only occasionally in the neoepidermis of regenerating skin.",
+   "where": "Results, 'The regenerating microfibrillar apparatus can store latent TGF-β1', Figs. 3 and 5; Discussion (PDF pp. 2 and 4, journal pp. 560 and 562)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "raghunath1998ltbp.9",
+   "paper": "raghunath1998ltbp",
+   "n": 9,
+   "text": "Treating cryosections of normal human skin with 0.1 U/ml human plasmin for 1 h at 37 °C led to a substantial reduction of the fibrillar staining for the latent TGF-β1 precursor on the microfibrillar apparatus and on smooth muscle. Fibrillin immunostaining appeared unchanged and partially slightly enhanced, so plasmin did not visibly damage the microfibrillar apparatus.",
+   "where": "Results, 'Plasmin removes latent TGF-β1 from elastic microfibrils', Fig. 6 (PDF pp. 2 and 4, journal pp. 560 and 562)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "raghunath1998ltbp.10",
+   "paper": "raghunath1998ltbp",
+   "n": 10,
+   "text": "LTBP-1 is a structural ECM protein involved in the formation of the cutaneous microfibrillar apparatus and, from its distribution and reasonable sequence homologies, qualifies as a new member of the fibrillin family of ECM proteins. It has a dual role: it is a component of the fibrillin microfibrils of the skin and it targets latent TGF-β1 to them. The microfibrillar apparatus, a force-bearing element and scaffold for elastin deposition in the dermis, is therefore also an important repository for latent TGF-β in the skin.",
+   "where": "Abstract; Discussion (PDF pp. 1, 4–5, journal pp. 559, 562–563)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "interpretation",
+   "pre": [
+    {
+     "id": "raghunath1998ltbp.3",
+     "where": "Results: LTBP-1 colocalizes with fibrillin on the skin microfibrils"
+    },
+    {
+     "id": "raghunath1998ltbp.4",
+     "where": "Results: LTBP-1 is on the microfibrils throughout their regeneration"
+    },
+    {
+     "id": "raghunath1998ltbp.6",
+     "where": "Results: LTBP-1 and latent TGF-β1 on the same microfibrils"
+    }
+   ]
+  },
+  {
+   "id": "raghunath1998ltbp.11",
+   "paper": "raghunath1998ltbp",
+   "n": 11,
+   "text": "Because latent TGF-β1 was associated with fibrillin microfibrils as soon as they were discernible during regeneration, even very small aggregates of fibrillin microfibrils can store latent TGF-β1 via LTBP-1 without yet being part of a large supramolecular structure. The authors conclude that this would allow storage of latent TGF-β also during embryogenesis.",
+   "where": "Discussion (PDF p. 4, journal p. 562)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "interpretation",
+   "pre": [
+    {
+     "id": "raghunath1998ltbp.4",
+     "where": "Results: LTBP-1 on the first fusiform fibrils"
+    },
+    {
+     "id": "raghunath1998ltbp.5",
+     "where": "Results: latent TGF-β1 on the first fusiform fibrils"
+    }
+   ]
+  },
+  {
+   "id": "raghunath1998ltbp.12",
+   "paper": "raghunath1998ltbp",
+   "n": 12,
+   "text": "Latent TGF-β1 but not LTBP-1 on the ciliary zonules of the eye highlights compositional differences between microfibrillar assemblies of different tissues and suggests another LTBP that targets latent TGF-β to these structures. The authors cannot rule out a direct interaction of latent TGF-β with fibrillin itself and think LTBP-1 probably plays a skin-specific role in targeting latent TGF-β.",
+   "where": "Discussion (PDF p. 4, journal p. 562)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "interpretation",
+   "pre": [
+    {
+     "id": "raghunath1998ltbp.7",
+     "where": "Results: latent TGF-β1 but not LTBP-1 on zonule fibres"
+    }
+   ]
+  },
+  {
+   "id": "raghunath1998ltbp.13",
+   "paper": "raghunath1998ltbp",
+   "n": 13,
+   "text": "The removal of latent TGF-β1 from the microfibrillar apparatus by plasmin is in keeping with the earlier release of LTBP-bound TGF-β from the ECM of cultured fibroblasts by plasmin, and with the view that the most likely physiological route of activation is proteolytic cleavage of LAP by plasmin or other proteases. Because the authors saw no significant reduction of the LTBP-1 signal after plasmin (unpublished), they speculate that Ab39 preferentially recognizes the aminoterminal part of LTBP-1, which stays associated with the microfibrils after plasmin treatment.",
+   "where": "Discussion (PDF p. 5, journal p. 563)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "interpretation",
+   "pre": [
+    {
+     "id": "taipale1994ltbp.1",
+     "where": "Discussion: 'This is in keeping with our findings' (Taipale et al, 1994: LTBP complexed to TGF-β is released from the ECM of cultured fibroblasts by plasmin)"
+    },
+    {
+     "id": "raghunath1998ltbp.9",
+     "where": "Results: plasmin removes latent TGF-β1 from the microfibrils"
+    }
+   ]
+  },
+  {
+   "id": "raghunath1998ltbp.14",
+   "paper": "raghunath1998ltbp",
+   "n": 14,
+   "text": "Model of the authors: sequestration of latent TGF-β in large ECM pools, as shown here, is proposed to be a prerequisite for activation by cell-surface-associated plasmin. It is conceivable that a migrating or sedentary cell receives local and repetitive doses of active TGF-β derived from microfibrils upon focal cell-surface proteolysis, in conjunction with focal contacts to the ECM via integrin receptors. Fibrillin-1 facilitates cell contacts through an RGD sequence recognized by αvβ3 integrin of dermal fibroblasts.",
+   "where": "Discussion (PDF p. 5, journal p. 563)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "interpretation",
+   "pre": [
+    {
+     "id": "raghunath1998ltbp.10",
+     "where": "Discussion: the microfibrillar apparatus as a repository for latent TGF-β"
+    },
+    {
+     "id": "raghunath1998ltbp.13",
+     "where": "Discussion: plasmin as the likely physiological route of activation"
+    }
+   ]
   },
   {
    "id": "amsden1998hydrogels.1",
@@ -19702,6 +22161,17 @@ window.MGA = {
    "pre": []
   },
   {
+   "id": "mu2002integrin.1",
+   "paper": "mu2002integrin",
+   "n": 1,
+   "text": "The latent domain of TGF-β1 carries an integrin-binding motif (RGD). The small latent complex binds the integrin αvβ8, expressed by normal epithelial and neuronal cells in vivo, which leads to the membrane type 1 MMP (MT1-MMP)–dependent release of active TGF-β, with autocrine and paracrine effects on cell growth and matrix production.",
+   "where": "Abstract",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
    "id": "sato2002p38.1",
    "paper": "sato2002p38",
    "n": 1,
@@ -19927,6 +22397,17 @@ window.MGA = {
    "pre": []
   },
   {
+   "id": "soni2003tracking.1",
+   "paper": "soni2003tracking",
+   "n": 1,
+   "text": "The fluctuation of an optically trapped micron-size bead, and the motility of fluorescent bacteria in a confocal volume, detect correlated motion of swimming Escherichia coli: dynamic correlation is evident at very low volume fractions (0.01), and its magnitude depends strongly on interbacterial distances and their coupling modes, so long-range ordering can arise in randomly moving self-propelled particles in three dimensions.",
+   "where": "Abstract; Results (PDF pp. 1–4, Biophys. J. 84:2634–2637)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
    "id": "thannickal2003fak.1",
    "paper": "thannickal2003fak",
    "n": 1,
@@ -20053,6 +22534,17 @@ window.MGA = {
    "n": 1,
    "text": "Twelve volunteers, 99mTc-human immunoglobulin or nanocolloid. The depot disappearance rate constant k was approximately three times higher after intradermal than after subcutaneous injection. After intradermal IgG the cardiac blood-pool signal rose about five times faster over the first 60 min.",
    "where": "Abstract; Methods; Results (PDF pp. 1–8)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "banerjee2004operator.1",
+   "paper": "banerjee2004operator",
+   "n": 1,
+   "text": "In an unregulated synthetic gene circuit, single bacterial cells show a crossover from a log-normal to a normal distribution of expressed protein during the cell cycle and an unusual linear dependence of the standard deviation on the mean expression level; with negative-feedback circuits bimodality appears as the cell cycle progresses. The authors suggest such long-tail and bimodal distributions could serve as selection mechanisms in developmental switches and for assigning cell identity.",
+   "where": "Abstract; Results, Fig. 4–8 (PDF pp. 1, 3–8, Biophys. J. 86:3052–3059)",
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
@@ -20287,11 +22779,99 @@ window.MGA = {
    "pre": []
   },
   {
+   "id": "sinha2006anisotropy.1",
+   "paper": "sinha2006anisotropy",
+   "n": 1,
+   "text": "Fluorescence anisotropy measured one molecule at a time in a confocal volume (correlation time about 10 ms) captures the heterogeneity of biomolecular conformations through their hydrodynamic volume. For mRNA, salt lowers the mean anisotropy: NaCl reduces the hydrodynamic volume by 47.5 % and MgCl2 compacts it by 30.6 %, and the distributions show that mRNA samples a broad range of conformations.",
+   "where": "Abstract; Results, Fig. 2–3 (PDF pp. 2–4, Appl. Phys. Lett. 88:103901)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "method",
+   "pre": []
+  },
+  {
    "id": "serpero2006polyp.1",
    "paper": "serpero2006polyp",
    "n": 1,
    "text": "Nasal-polyp fibroblasts stimulated with 1, 10 and 20 ng/mL TGF-β1 or TGF-β2: α-SMA rose significantly only at the two highest doses, while 1 ng/mL TGF-β1 already raised proliferation.",
    "where": "Abstract; Results, Figs. 1–4 (PDF pp. 1, 3–5)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "engler2006elasticity.1",
+   "paper": "engler2006elasticity",
+   "n": 1,
+   "text": "Naive mesenchymal stem cells (MSCs) on collagen-coated polyacrylamide gels specify their lineage by matrix elasticity: soft matrices that mimic brain (0.1–1 kPa) are neurogenic, stiffer matrices that mimic muscle (8–17 kPa) are myogenic, and comparatively rigid matrices that mimic crosslinked collagen of bone osteoid (25–40 kPa) are osteogenic, as shown by branched, spindle and polygonal cell shapes and by lineage markers.",
+   "where": "Summary; Results, \"Cell Morphology Suggests Lineage Specification Is Directed by Matrix Stiffness…\", Fig. 1–2 (PDF pp. 2–3)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "engler2006elasticity.2",
+   "paper": "engler2006elasticity",
+   "n": 2,
+   "text": "Inhibition of nonmuscle myosin II with blebbistatin blocks the elasticity-directed lineage specification of MSCs without strongly perturbing many other aspects of cell function and shape (added at plating it blocks branching, elongation and spreading on any substrate; added 24 h after plating it does not reverse the shape of cells already spread on muscle-like gels).",
+   "where": "Summary; Results, Fig. 1B and lineage-marker figures (PDF pp. 3–7)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "engler2006elasticity.3",
+   "paper": "engler2006elasticity",
+   "n": 3,
+   "text": "During the initial week in culture lineage can be reprogrammed by soluble induction factors, but after several weeks the cells commit to the lineage specified by matrix elasticity, consistent with the elasticity-insensitive commitment of differentiated cell types; the authors suggest implications for the physical effects of the in vivo microenvironment and for stem-cell therapy.",
+   "where": "Summary; Results, reprogramming and commitment (PDF pp. 1, 3, 5 and 10)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "interpretation",
+   "pre": []
+  },
+  {
+   "id": "banerjee2006heterogeneity.1",
+   "paper": "banerjee2006heterogeneity",
+   "n": 1,
+   "text": "Steady-state fluorescence anisotropy imaging and polarisation modulation microscopy of EGFP-tagged core (H2B) and linker (H1.1) histones in single live cells show a graded spatial heterogeneity of chromatin compaction and a distinct positional ordering of core and linker histones. The anisotropy of an internal nuclear region has a bimodal distribution (euchromatin, then heterochromatin peak); H2B-EGFP shows a narrow standard deviation of anisotropy (a 6.8 % deviation), and the lower standard deviation for linker histones is consistent with their dynamic exchange between binding sites.",
+   "where": "Abstract; Results, Fig. 1 and 3–4 (PDF pp. 2–4, journal pp. 2298–2300)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "banerjee2006heterogeneity.2",
+   "paper": "banerjee2006heterogeneity",
+   "n": 2,
+   "text": "The heterogeneity is maintained by active processes and perturbed during cell death (and high salt, 600 mM NaCl, removes the bands); with the cell cycle the distribution of compaction heterogeneity changes continually, is maximal at the M–G1 transition where it is bimodal, and a histone deacetylase inhibitor (trichostatin-A, 150 ng/ml for 4 h) lowers the heterogeneity and transiently exposes heterochromatin.",
+   "where": "Abstract; Results, Fig. 1, 5–6 (PDF pp. 2–7)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "bhattacharya2006histones.1",
+   "paper": "bhattacharya2006histones",
+   "n": 1,
+   "text": "Fluorescence correlation and recovery measurements on single living HeLa cells show that the free fraction of core-particle histones exists as multimers in the nucleus whereas linker histones are monomeric; the multimeric state of core histones is ATP dependent and invariant between mammalian and polytene chromosomes. In polytene nuclei H2B-EGFP correlation times of 368 ± 68 ms and 863 ± 217 ms (diffusion constants 15.8 ± 3.2 and 6.8 ± 1.3 μm²/s) were read as the monomeric and the multimeric fraction.",
+   "where": "Abstract; Results, FCS of H2B-EGFP, Fig. 2 (PDF pp. 4–5, journal pp. 2329–2330)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "bhattacharya2006histones.2",
+   "paper": "bhattacharya2006histones",
+   "n": 2,
+   "text": "Linker histone H1.1-EGFP shows two diffusion timescales in FCS, a fast 3D-diffusive component (D = 19.5 ± 3.5 μm²/s) and a slow one (D = 0.3 ± 0.1 μm²/s) attributed to transient binding to and unbinding from chromatin through the tail domain; under chromatin condensation in apoptosis the free multimeric core-histone fraction becomes immobile and linker-histone mobility is only partly reduced.",
+   "where": "Abstract; Results, Fig. 5–8 (PDF pp. 5–10, journal pp. 2330–2335)",
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
@@ -20482,6 +23062,17 @@ window.MGA = {
    "pre": []
   },
   {
+   "id": "nagapriya2007thermal.1",
+   "paper": "nagapriya2007thermal",
+   "n": 1,
+   "text": "Thermal fluctuations during thermal denaturation of linker histone H1 were measured with a nanocalorimeter set-up sensitive to fluctuations of about 1 part per billion. Denaturation of H1 is not a simple process: it consists of cooling jumps (energy-absorbing jumps), followed by slow dynamics, followed by heating jumps (bursts of energy release); the reference 100 bp double-stranded DNA melts at about 360 K.",
+   "where": "Abstract; Data and Results, Fig. 2–3 (PDF pp. 1–3, J. Nanosci. Nanotechnol. 7:2125–2128)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
    "id": "tsukahara2007wrinkles.1",
    "paper": "tsukahara2007wrinkles",
    "n": 1,
@@ -20563,6 +23154,39 @@ window.MGA = {
    "pre": []
   },
   {
+   "id": "vijayalakshmi2007sin.1",
+   "paper": "vijayalakshmi2007sin",
+   "n": 1,
+   "text": "Energy minimisation of a homology-modelled human mononucleosome with core mutations, tail substitutions, histone variants (such as H2A.Z and H3.3) and orthologs shows that SIN (SWI-independent) mutant nucleosomes keep the overall nucleosome structure (rms deviations of the modelled complexes 0.1 to 0.7 Å) but alter protein–DNA and core-histone interactions; the destabilisation of the human nucleosome by core mutations follows the instability trends validated experimentally in yeast.",
+   "where": "Abstract; Results, energy comparisons (PDF pp. 1–11, J. Biomol. Struct. Dyn. 25:207–218)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "model",
+   "pre": []
+  },
+  {
+   "id": "rao2007trichostatin.1",
+   "paper": "rao2007trichostatin",
+   "n": 1,
+   "text": "Trichostatin-A (TSA), a histone deacetylase inhibitor, increases the euchromatin fraction of HeLa cells, accompanied by a significant increase in nuclear volume and altered chromatin compaction in fluorescence anisotropy maps (48 h of treatment with 100 ng/ml also caused apoptosis in about 30 % of the cells, which were excluded from the analysis).",
+   "where": "Abstract; Results, \"TSA results in increased nuclear volume and altered chromatin compaction states\" (PDF p. 2)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "rao2007trichostatin.2",
+   "paper": "rao2007trichostatin",
+   "n": 2,
+   "text": "TSA changes core and linker histones differently: their mobility measured by FRAP and FCS changes differentially, TSA raises linker-histone transcription differentially and increases phosphorylation of linker histones along with the expected core-histone acetylation, so feedback responses to changed chromatin configuration impinge selectively on linker-histone mobility and expression.",
+   "where": "Abstract; Results, Fig. 2–5 (PDF pp. 3–6, journal pp. 265–268)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
    "id": "rolfe2007fetal.1",
    "paper": "rolfe2007fetal",
    "n": 1,
@@ -20604,6 +23228,28 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "interpretation",
+   "pre": []
+  },
+  {
+   "id": "wipff2007contraction.1",
+   "paper": "wipff2007contraction",
+   "n": 1,
+   "text": "Myofibroblast contraction activates TGF-β1 directly from self-generated stores in the extracellular matrix, and so does contraction of myofibroblast cytoskeletons prepared with Triton X-100. The release is inhibited by antagonising integrins or by reducing ECM compliance and is independent of protease activity; stretching myofibroblast-derived ECM in the presence of mechanically apposing stress fibres immediately activates latent TGF-β1. In myofibroblast-populated wounds, Smad2/3 activation is higher in stressed than in relaxed tissue despite similar levels of total TGF-β1 and its receptor.",
+   "where": "Abstract",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "wipff2007contraction.2",
+   "paper": "wipff2007contraction",
+   "n": 2,
+   "text": "Activation of latent TGF-β1 by myofibroblast contraction requires a threshold of ECM resistance. On silicone substrates of 5–47 kPa, basal activation increased about 1.5-fold between 5 kPa (compliance of a normal dermis) and 47 kPa (fibrotic and late wound granulation tissue). Thrombin-induced contraction enhanced activation approximately twofold on 9–47 kPa substrates but had no effect on 5 kPa soft substrates; substrate compliance only mildly reduced total TGF-β1 production, assessed by heating the myofibroblast-derived ECM to 80°C.",
+   "where": "Results, Fig. 6 A and B",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
    "pre": []
   },
   {
@@ -20844,6 +23490,28 @@ window.MGA = {
    "pre": []
   },
   {
+   "id": "sinha2008compartments.1",
+   "paper": "sinha2008compartments",
+   "n": 1,
+   "text": "Fluorescent UTP enriches transiently in transcription compartments (TCs) of living cells; they partially colocalise with active RNA polymerase II, and fluorescence-anisotropy maps show a more open chromatin structure at the TCs.",
+   "where": "Abstract; Results, Fig. 1–2 (PDF pp. 2–4, journal pp. 5433–5435)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "sinha2008compartments.2",
+   "paper": "sinha2008compartments",
+   "n": 2,
+   "text": "Live-cell time-lapse tracking sorts TC mobility into three classes, subdiffusive (about 59 % of TCs), normal diffusive (about 23 %) and superdiffusive; a candidate gene locus, repressed or activated, moves in a restricted way coupled to TC movement, and TC mobility depends on chromatin organisation, temperature and ATP (it is affected by small-molecule chromatin modulators and ATP depletion).",
+   "where": "Abstract; Results, Fig. 3–6 (PDF pp. 4–7, journal pp. 5435–5438)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
    "id": "shiwen2009tak1.1",
    "paper": "shiwen2009tak1",
    "n": 1,
@@ -20862,6 +23530,28 @@ window.MGA = {
    "where": "Abstract; Methods; Results 3.1–3.4",
    "status": "full text",
    "checked": "2026-11-18",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "bhattacharya2009plasticity.1",
+   "paper": "bhattacharya2009plasticity",
+   "n": 1,
+   "text": "Live-cell confocal tracking of the nuclear lamina shows a more flexible nuclear architecture in mouse embryonic stem (ES) cells than in primary mouse embryonic fibroblasts (PMEF): FRAP of Lamin-B1-EGFP recovers more in ES nuclei (about 20 % in 200 s). ES cells and PMEF also differ in histone and heterochromatin-binding proteins, correlated with their distinct epigenetic signatures (immunofluorescence).",
+   "where": "Abstract; Results, \"Undifferentiated mouse ES cells show significant fluidity in their lamin scaffolds…\", Fig. 1 (PDF p. 2, journal p. 3833)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "bhattacharya2009plasticity.2",
+   "paper": "bhattacharya2009plasticity",
+   "n": 2,
+   "text": "In the developing Drosophila embryo, core histones are highly mobile before cellularisation and exchange actively with the pool in the yolk; this hyperdynamic mobility decreases as cellularisation and differentiation set in (FRAP, FCS and fluorescence anisotropy), a transition from a plastic to a frozen chromatin assembly synchronous with cellular differentiation.",
+   "where": "Abstract; Results, Drosophila embryogenesis, Fig. 5–7 (PDF pp. 5–7)",
+   "status": "full text",
+   "checked": "2026-12-02",
    "kind": "finding",
    "pre": []
   },
@@ -21117,6 +23807,28 @@ window.MGA = {
    "pre": []
   },
   {
+   "id": "sinha2010factories.1",
+   "paper": "sinha2010factories",
+   "n": 1,
+   "text": "Methods chapter: live-cell fluorescence techniques — FRAP and fluorescence correlation spectroscopy for chromatin-protein dynamics, fluorescence anisotropy imaging for higher-order chromosome compaction, imaging of nuclear plasticity (including fly lines) and single-particle tracking of fluorescent-UTP-labelled transcription factories and tagged gene loci — and the analysis of their tracks, to probe the spatio-temporal organisation of nuclear function.",
+   "where": "Abstract; Sections II–V (PDF pp. 1–23, Methods in Cell Biology 98:57–78)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "method",
+   "pre": []
+  },
+  {
+   "id": "sinha2010factories.2",
+   "paper": "sinha2010factories",
+   "n": 2,
+   "text": "Review of the group's findings by these methods: regulatory proteins, nuclear bodies and chromatin assembly are highly dynamic in the nucleus of primary cells and through differentiation programs, and the interphase nucleus is an active organelle whose information control is compartmentalised, for example at the scale of inter-chromosome territories and nuclear bodies.",
+   "where": "Abstract; Sections I and VI",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "review",
+   "pre": []
+  },
+  {
    "id": "quan2010aged.1",
    "paper": "quan2010aged",
    "n": 1,
@@ -21330,9 +24042,9 @@ window.MGA = {
    "paper": "muizzuddin2010barrier",
    "n": 1,
    "text": "Muizzuddin 2010: barrier properties by tape stripping and TEWL on the face and ventral forearm of African American, Caucasian and East Asian panelists: \"East Asian and to some extent Caucasian skin was characterized by low maturation and relatively weak skin barrier. African American skin was characterized by low ceramide levels and high protein cohesion in the uppermost layers of the stratum corneum.\" No thickness.",
-   "where": "full text filed, only the Abstract was read",
+   "where": "Abstract (PDF p. 1); the quoted sentence and the sites and methods (face and ventral forearm, tape stripping, TEWL) found in the full text",
    "status": "full text",
-   "checked": "2026-11-18",
+   "checked": "2026-12-03",
    "kind": "finding",
    "pre": []
   },
@@ -21414,6 +24126,28 @@ window.MGA = {
    "pre": []
   },
   {
+   "id": "meghana2011polarization.1",
+   "paper": "meghana2011polarization",
+   "n": 1,
+   "text": "In the Drosophila amnioserosa, a subcellular cytoplasmic laser perturbation of a central cell (pulse energy 1.7–2 nJ, plasma membrane kept intact) releases prestress and triggers delamination: the cell's apical area first expands, then reduces exponentially until extrusion about 10 min after induction; natural delamination shows an abrupt area decrease at rates similar to the slow phase (0.06 ± 0.006 μm² s⁻¹, n = 15) without the preceding expansion.",
+   "where": "Results, \"Subcellular Cytoplasmic Laser Perturbation Releases Prestress and Triggers Cell Delamination\", Fig. 1 (PDF pp. 1–2)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "meghana2011polarization.2",
+   "paper": "meghana2011polarization",
+   "n": 2,
+   "text": "The first observable change after perturbation (< 60 s) is a flow of myosin in the neighbouring cells toward each interface with the delaminating cell, enriching it in the apical plane; the resulting active stresses, which depend on integrin adhesion, drive delamination. The authors read the patterns as asters of active force dipoles and delamination as mechanical yielding when these stresses exceed a threshold, and suggest that differences in adhesion, cytoskeletal and external stresses underlie differences in spatial pattern.",
+   "where": "Abstract and Results, Fig. 2–4 (PDF pp. 1, 3–6)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "interpretation",
+   "pre": []
+  },
+  {
    "id": "song2011fgf2.1",
    "paper": "song2011fgf2",
    "n": 1,
@@ -21452,6 +24186,28 @@ window.MGA = {
    "n": 1,
    "text": "In HaCaT keratinocytes, short-term Smad2 phosphorylation is graded (apparent Hill coefficient about 0.8), whereas long-term Smad2 phosphorylation (about 4.5), long-term PAI-1 expression and the growth-inhibitory response (about 4.3) are switch-like to a small change in TGF-β levels.",
    "where": "Abstract; Results, Figs. 5 and 7 (PDF pp. 1, 4, 9)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "shi2011latent.1",
+   "paper": "shi2011latent",
+   "n": 1,
+   "text": "TGF-β is stored in the extracellular matrix as a latent complex with its prodomain, which is held there by latent TGF-β binding proteins. Activation of TGF-β1 requires the binding of an αv integrin to an RGD sequence in the prodomain and force exerted on this domain; complex formation between αvβ6 integrin and the prodomain is insufficient for release. The prodomain shields the growth factor from recognition by receptors and alters its conformation.",
+   "where": "Abstract",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "shi2011latent.2",
+   "paper": "shi2011latent",
+   "n": 2,
+   "text": "Crystals of dimeric porcine proTGF-β1 reveal a ring-shaped complex and a novel fold for the prodomain. Force-dependent activation requires unfastening of a ‘straitjacket’ that encircles each growth-factor monomer at a position that can be locked by a disulphide bond. Sequences of all 33 TGF-β family members indicate a similar prodomain fold.",
+   "where": "Abstract",
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
@@ -21842,6 +24598,61 @@ window.MGA = {
    "where": "decimal point printed \"Æ\", normalised in `check_claims.py`",
    "status": "full text",
    "checked": "2026-11-17",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "gupta2012packaging.1",
+   "paper": "gupta2012packaging",
+   "n": 1,
+   "text": "Confocal imaging of DNA in mouse T cells from bone marrow, thymus and spleen shows that heterogeneous DNA-packaging patterns emerge in mature T cells after they leave the thymus: a central DNA pattern dominates immature precursors in the thymus, whereas naïve and memory cells in circulation show both central and peripheral patterns. The nuclear boundary fluctuates differently along the development (live imaging of H2B-EGFP).",
+   "where": "Abstract; Results, Fig. 1–2 a–b (PDF pp. 1–2, journal pp. e43718 ff.)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "gupta2012packaging.2",
+   "paper": "gupta2012packaging",
+   "n": 2,
+   "text": "Naïve T cells with a central DNA pattern are mechanically more pliable under compressive load in vitro, transmigrate more in vivo, and activate faster: 70 % of cells with a central pattern up-regulated the early activation marker CD69 at both 1 and 3 h after stimulation with anti-CD3–anti-CD28 beads.",
+   "where": "Abstract; Results, Fig. 2 a and transmigration assays, Fig. 4–5 (PDF pp. 2–6)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "gupta2012packaging.3",
+   "paper": "gupta2012packaging",
+   "n": 3,
+   "text": "T-cell activation redistributes DNA to a central pattern and enlarges the nucleus, and the heterogeneity of DNA patterns recovers in cells driven into quiescence in culture, which the authors take as an internal regulatory mechanism of chromatin reorganisation and a component of plasticity in nuclear organisation.",
+   "where": "Abstract; Results, activation and quiescence (PDF pp. 3–7)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "interpretation",
+   "pre": []
+  },
+  {
+   "id": "maharana2012compartments.1",
+   "paper": "maharana2012compartments",
+   "n": 1,
+   "text": "Uridine-5′-triphosphate (UTP)-enriched transcription compartments (TCs) in living cells fall into two fractions: one colocalised with phosphorylated RNA polymerase II and the other nascent aggregates. The colocalised fraction decreased on inhibition of transcription initiation or elongation, and fluorescence anisotropy and photobleaching suggest that TCs are functional aggregates of nascent transcripts assembled in a transcription-dependent manner.",
+   "where": "Abstract; Results, Fig. 1–3 (PDF pp. 1–6, journal pp. 851–856)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "maharana2012compartments.2",
+   "paper": "maharana2012compartments",
+   "n": 2,
+   "text": "Time-lapse imaging shows TCs pause and move within interchromosome territories. Perturbing a nucleoskeletal protein (lamin B1 knock-down, about 77 % at 75 nM siRNA) or the cytoskeleton reduced the active mobility of TCs, inhibitors of transcription enhanced their mobile fraction, and high-temporal-resolution imaging showed stepping dynamics regulated by the nucleoskeleton and chromatin modifications.",
+   "where": "Abstract; Results, Fig. 4–7 (PDF pp. 2 and 5–8)",
+   "status": "full text",
+   "checked": "2026-12-02",
    "kind": "finding",
    "pre": []
   },
@@ -22296,9 +25107,9 @@ window.MGA = {
    "paper": "fantasia2013elastin",
    "n": 1,
    "text": "Fantasia 2013: in Caucasian subjects \"tropoelastin expression and elastin fibers in photoprotected skin was substantially less than in age-matched African American skin\"; in the photoexposed skin of African Americans tropoelastin was similar to the photoprotected, i.e. photoexposure did not affect their elastin fibres to the same extent; TGF-β1 in the medium of African American fibroblasts and TGF-β mRNA in their skin were higher, and TGF-β1 induced more elastin mRNA in their fibroblasts. A biochemical difference, no thickness.",
-   "where": "full text filed, only the Abstract was read",
+   "where": "Abstract (PDF p. 1); Discussion (PDF p. 6): the quoted sentence, the photoexposure statement and the TGF-β findings found in the full text",
    "status": "full text",
-   "checked": "2026-11-18",
+   "checked": "2026-12-03",
    "kind": "finding",
    "pre": []
   },
@@ -22582,6 +25393,28 @@ window.MGA = {
    "pre": []
   },
   {
+   "id": "garg2014apoptotic.1",
+   "paper": "garg2014apoptotic",
+   "n": 1,
+   "text": "In T-effectors, which depend on cytokines for survival, leptomycin B (an inhibitor of nuclear export) protected from apoptosis after cytokine withdrawal, implying a nuclear intermediate. The linker histone H1.2 localises to the cytoplasm by a mechanism sensitive to leptomycin B and activates apoptotic signalling that ends in nuclear and mitochondrial damage.",
+   "where": "Abstract; Results (PDF pp. 1–3, Int. J. Cell Biol. 2014:674753)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "garg2014apoptotic.2",
+   "paper": "garg2014apoptotic",
+   "n": 2,
+   "text": "H1.2 is found in a complex with the proapoptotic mitochondrial protein Bak, and its subcellular localisation is regulated by Jun-N-terminal kinase (JNK), an intermediate of the apoptotic cascade; the authors conclude that metabolic stress may favour H1.2 activity at the mitochondrion, so that it acts as a molecular switch for T-effector apoptosis.",
+   "where": "Abstract; Results (PDF pp. 6–11)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "interpretation",
+   "pre": []
+  },
+  {
    "id": "sim2014insulin.1",
    "paper": "sim2014insulin",
    "n": 1,
@@ -22747,6 +25580,28 @@ window.MGA = {
     "system": "PMEFs with Lifeact and H2B-EGFP on micropatterns",
     "readout": "time-lapse apical indentations and centroid tracking of ASFs and HC foci"
    },
+   "pre": []
+  },
+  {
+   "id": "garg2014ctd.1",
+   "paper": "garg2014ctd",
+   "n": 1,
+   "text": "Several members of the linker-histone family (H1.1, H1.2, H1.3) modify apoptotic cascades initiated by the Bcl-2 protein Bak and make cells resistant to its endogenous antagonist Bcl-xL; H1.1 and H1.3 have apoptogenic capabilities equivalent to those documented for H1.2.",
+   "where": "Abstract; Results (PDF pp. 1–3, Cell Death Dis. 5:e1058)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "garg2014ctd.2",
+   "paper": "garg2014ctd",
+   "n": 2,
+   "text": "Deletion mutants of H1.2 and site-directed mutagenesis of H1.1 and H1.2 implicate the C-terminal domain; protein kinase-Cβ1 represses the apoptogenic activity of H1.1/H1.3 (chemical inhibitors, dominant-negative constructs, RNA interference); a recombinant H1.2 C-terminal tail attenuated Bcl-xL inhibition of Bak-induced apoptosis, so the C-terminal domain is necessary and sufficient for the apoptogenic function.",
+   "where": "Abstract; Results (PDF pp. 4–9)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
    "pre": []
   },
   {
@@ -23190,6 +26045,28 @@ window.MGA = {
    "where": "full text (the location is not recorded in the register row)",
    "status": "full text",
    "checked": "2026-11-06",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "lee2014multipotency.1",
+   "paper": "lee2014multipotency",
+   "n": 1,
+   "text": "Multivariate biophysical analysis of bone-marrow mesenchymal stromal cells from 10 donors (5 adult, 5 fetal) in identical culture shows subpopulations that surface-antigen markers do not separate. Cell size is necessary but insufficient as a predictor of multipotency: adult and fetal subpopulations of sufficiently low mean diameter (D < 20 μm), low stiffness (E < 375 Pa) and high nuclear fluctuations (NF > 1.2 %) consistently showed multipotency in vitro and in vivo (bone and muscle regeneration), while all others committed to the osteogenic lineage.",
+   "where": "Abstract; Results, Fig. 1–3 (PDF pp. 1–5, journal pp. E4409–E4413)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "lee2014multipotency.2",
+   "paper": "lee2014multipotency",
+   "n": 2,
+   "text": "Cells seeded at one per well from the small, soft, high-nuclear-fluctuation subpopulations formed significantly more colony-forming units (52 ± 3.2 %) than the other three subpopulation categories (P < 0.05; n = 3 replicate experiments), and proliferated faster, which the authors take as a minimal and sufficient set of biophysical markers of multipotency among those tested.",
+   "where": "Results, Fig. 3 Q–R (PDF p. 6, journal p. E4414)",
+   "status": "full text",
+   "checked": "2026-12-02",
    "kind": "finding",
    "pre": []
   },
@@ -23808,6 +26685,39 @@ window.MGA = {
    "where": "Tables 1–2 read on the page images, PDF pp. 3–4",
    "status": "full text",
    "checked": "2026-11-18",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "shao2015mdia2.1",
+   "paper": "shao2015mdia2",
+   "n": 1,
+   "text": "The formin mDia2 localises to the cytoplasmic side of the nuclear envelope: full-length EGFP-mDia2 at the nuclear rim (1.41 ± 0.16, normalised to nearby cytoplasm) was about 40 % above mDia1 (0.98 ± 0.11) and an mDia2 variant lacking the N-terminal nuclear localisation signal (ΔN, 1.03 ± 0.28); endogenous mDia2 also lies at the rim, and after digitonin permeabilisation, which leaves the nucleus closed, mDia2 was still visible at the rim while intranuclear RNA polymerase I was not.",
+   "where": "Abstract; Results, Fig. 1 D and Fig. 2 A–C (PDF pp. 1–2, journal pp. 1569–1570)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "shao2015mdia2.2",
+   "paper": "shao2015mdia2",
+   "n": 2,
+   "text": "The nuclear-rim localisation depends on the N-terminal nuclear localisation sequence and on importin β: at the rim mDia2 co-localises with nuclear pore complexes and importin β in super-resolution images, interacts with importin β by immunoprecipitation, and silencing importin β attenuates its accumulation at the rim.",
+   "where": "Abstract; Results, Fig. 3–5 (PDF pp. 3–5, journal pp. 1571–1573)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "shao2015mdia2.3",
+   "paper": "shao2015mdia2",
+   "n": 3,
+   "text": "mDia2 is not involved in the assembly of the perinuclear actin rim that Ca2+ entry triggers through inverted formin 2 (INF2): abolishing mDia2 at the nuclear rim by importin β silencing had no effect on the Ca2+-triggered actin assembly at the nuclear rim.",
+   "where": "Abstract; Results (PDF pp. 4–6)",
+   "status": "full text",
+   "checked": "2026-12-02",
    "kind": "finding",
    "pre": []
   },
@@ -25215,6 +28125,28 @@ window.MGA = {
    "pre": []
   },
   {
+   "id": "michelini2017lncrna.1",
+   "paper": "michelini2017lncrna",
+   "n": 1,
+   "text": "Active DNA-damage-response RNAs (DDRNAs) localise to their damaged homologous genomic sites in a transcription-dependent manner. After damage, RNA polymerase II binds the MRE11/RAD50/NBS1 complex, is recruited to double-strand breaks and synthesises damage-induced long non-coding RNAs (dilncRNAs) from and towards the DNA ends; the dilncRNAs act both as DDRNA precursors and by recruiting DDRNAs through RNA:RNA pairing.",
+   "where": "Abstract; Results (PDF pp. 1–9, Nat. Cell Biol. 19:1400–1411)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "michelini2017lncrna.2",
+   "paper": "michelini2017lncrna",
+   "n": 2,
+   "text": "Together dilncRNAs and DDRNAs fuel DDR focus formation and associate with 53BP1; inhibiting RNA polymerase II (α-amanitin) prevents DDRNA recruitment, DDR activation and DNA repair.",
+   "where": "Abstract; Results, Fig. 3–6 (PDF pp. 3–9)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
    "id": "radhakrishnan2017machinelearning.1",
    "paper": "radhakrishnan2017machinelearning",
    "n": 1,
@@ -25327,6 +28259,28 @@ window.MGA = {
     "system": "cells under shear, tension or compression in tissues",
     "readout": "review of nuclear-mechanics and genome-organization studies"
    },
+   "pre": []
+  },
+  {
+   "id": "wang2017phosphoinositides.1",
+   "paper": "wang2017phosphoinositides",
+   "n": 1,
+   "text": "Phosphoinositides (PPIs) accumulate at DNA damage sites: PPI-binding domains rapidly (< 1 s) accumulate there with local PPI enrichment. Sequestering specific PPIs with nuclear-targeted PH domains inhibits recruitment of ATR and reduces activation of Chk1, while the ATM and DNA-PKcs repair pathways are unaffected.",
+   "where": "Abstract; Results (PDF pp. 1–5)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "wang2017phosphoinositides.2",
+   "paper": "wang2017phosphoinositides",
+   "n": 2,
+   "text": "Accumulation of PIP3 in complex with the nuclear receptor SF1 at damage sites requires phosphorylation by inositol polyphosphate multikinase (IPMK) and promotes nuclear actin assembly, which is required for ATR recruitment; the suppressed ATR recruitment and activation was confirmed with latrunculin A and wortmannin and by IPMK or SF1 depletion, so nuclear PPI metabolism mediates an early damage response that specifically recruits ATR.",
+   "where": "Abstract; Results (PDF pp. 3, 7–13)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
    "pre": []
   },
   {
@@ -25465,13 +28419,35 @@ window.MGA = {
    "pre": []
   },
   {
+   "id": "krishnan2018runx3.1",
+   "paper": "krishnan2018runx3",
+   "n": 1,
+   "text": "TGFβ promotes genomic instability, as DNA double-strand breaks, in cancer cells that lack the tumour suppressor RUNX3: loss of RUNX3 lowers transcription of the redox regulator heme oxygenase-1 (HMOX1), so oxidative DNA damage rises, genomic integrity is disrupted and cells enter senescence with inflammatory cytokine expression and the senescence-associated secretory phenotype (SASP).",
+   "where": "Abstract; Results (PDF pp. 1–2, 6–11)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "krishnan2018runx3.2",
+   "paper": "krishnan2018runx3",
+   "n": 2,
+   "text": "Tumours with a TGFβ gene-expression signature and RUNX3 loss show higher genomic instability, which the authors read as RUNX3 forming an antioxidant barrier against TGFβ-dependent genomic instability and tumour progression and as a cooperation between cancer-cell-extrinsic TGFβ signalling and cancer-cell-intrinsic RUNX3 inactivation.",
+   "where": "Abstract and Discussion",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "interpretation",
+   "pre": []
+  },
+  {
    "id": "strasen2018variability.1",
    "paper": "strasen2018variability",
    "n": 1,
-   "text": "The response of a single cell to a given TGF-β dose is determined cell specifically by the levels of defined signalling proteins. The abstract gives no size for the cell-to-cell spread.",
-   "where": "Abstract; Discussion (PDF pp. 1, 12–13)",
+   "text": "The response of a single cell to a given TGF-β dose is determined cell specifically by the levels of defined signalling proteins. The paper gives no measured size for the cell-to-cell spread; its model lets the signalling-protein concentrations vary 0.5- to twofold around the initial value, taken as the typical cell-to-cell variation of intracellular proteins.",
+   "where": "Abstract; Results, model fit (PDF p. 9); Discussion (PDF pp. 1, 12–13)",
    "status": "full text",
-   "checked": "2026-12-02",
+   "checked": "2026-12-03",
    "kind": "finding",
    "pre": []
   },
@@ -26095,6 +29071,17 @@ window.MGA = {
     "system": "micropatterned mouse fibroblasts with HDAC3 siRNA",
     "readout": "heterochromatin-condensation percentages after CF versus control siRNA"
    },
+   "pre": []
+  },
+  {
+   "id": "fleischer2018transcriptome.1",
+   "paper": "fleischer2018transcriptome",
+   "n": 1,
+   "text": "An ensemble machine-learning method trained on genome-wide RNA-seq of human dermal fibroblasts from 133 people aged 1 to 94 years predicted age to a median error of 4 years, outperforming previous methods. Tested on 10 patients with Hutchinson–Gilford progeria (ages 2 to 8 years, mean 5.5 ± 2.4 years) against 12 age-matched healthy controls (mean 5.0 ± 2.8 years), it was the only method of those compared that predicted accelerated aging.",
+   "where": "Abstract; Results",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "method",
    "pre": []
   },
   {
@@ -26855,10 +29842,9 @@ window.MGA = {
     "system": "young-to-old human dermal fibroblasts",
     "readout": "WGCNA of RNA-seq; STRING functional networks"
    },
-   "pre": [],
-   "builds_on_external": [
+   "pre": [
     {
-     "id": "fleischer2018transcriptome",
+     "id": "fleischer2018transcriptome.1",
      "where": "Fig. 1 legend: the RNA-seq data (GSE113957, ref. 5, Fleischer et al., 2018) come from 143 dermal fibroblasts of 133 healthy individuals and 10 HGPS patients"
     }
    ]
@@ -26963,6 +29949,28 @@ window.MGA = {
     "system": "human naive CD4+ T cells",
     "readout": "integrated RNA-seq and chromatin-image autoencoder"
    },
+   "pre": []
+  },
+  {
+   "id": "belyaeva2021causal.1",
+   "paper": "belyaeva2021causal",
+   "n": 1,
+   "text": "Integrating bulk RNA-seq of SARS-CoV-2-infected lung epithelium and of the aging lung identified 219 genes that intersect the infection and aging pathways and change concordantly (most genes are up- or down-regulated with both); the association in the direction of regulation is statistically significant (p < 2.2 × 10−16, one-sided Fisher's exact test), supporting an interplay between the host response and aging.",
+   "where": "Results, Fig. 2 e–f and Supplementary Fig. 4a (PDF pp. 3–4)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "belyaeva2021causal.2",
+   "paper": "belyaeva2021causal",
+   "n": 2,
+   "text": "A causal framework combining large-scale transcriptional drug screens with these RNA-seq data, plus proteomic and structural data, identifies druggable protein targets; serine/threonine and tyrosine kinases emerge as candidate targets that intersect the SARS-CoV-2 and aging pathways. Overparameterised autoencoders gave better reconstruction and better alignment of drug signatures between cell types, and the authors state that the candidates need validation by in vitro experiments and clinical trials.",
+   "where": "Abstract; Results (PDF pp. 1, 5–8)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "method",
    "pre": []
   },
   {
@@ -27178,6 +30186,28 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "uhler2022integration.1",
+   "paper": "uhler2022integration",
+   "n": 1,
+   "text": "Review: experimental single-cell data are an incomplete, destructive picture (some measurements, time points or perturbations are missing), which poses translation and counterfactual problems. The article surveys multidomain alignment and translation in machine learning — generative modelling, optimal transport and causal inference — and how these were tailored to single-cell biology, with examples from the authors' own work.",
+   "where": "Abstract; Sections on alignment and translation (PDF pp. 1–19, Proc. IEEE)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "review",
+   "pre": []
+  },
+  {
+   "id": "uhler2022integration.2",
+   "paper": "uhler2022integration",
+   "n": 2,
+   "text": "Review: how a cell interacts with its neighbours affects both its architecture (imaged) and its gene expression, and how DNA is packed in the nucleus is central to gene-expression control, with key regulatory genes of a cell type often spatially clustered; the authors close with open problems and the view that biology may be among the greatest beneficiaries of, and sources of inspiration for, machine learning.",
+   "where": "Introduction (PDF pp. 1–2) and closing perspective",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "review",
    "pre": []
   },
   {
@@ -27447,6 +30477,28 @@ window.MGA = {
     "system": "fibroblasts on fibronectin micropatterns",
     "readout": "Oct4 and Lef1 nuclear intensity over days 4–10"
    },
+   "pre": []
+  },
+  {
+   "id": "das2022enzymatic.1",
+   "paper": "das2022enzymatic",
+   "n": 1,
+   "text": "A polymer-physics model that follows the mechanistic scheme of Topoisomerase-II (an enzyme resolving topological constraints, letting chromatin segments cross each other) phase-separates simulated interphase chromatin into euchromatic and heterochromatic regions, with a characteristic wall-like organisation of the euchromatic regions; without Topo-II the chromatin only microphase-separates in response to heterochromatin affinity.",
+   "where": "Abstract; Results, Fig. 1 and 3 (PDF pp. 1, 4–7)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "model",
+   "pre": []
+  },
+  {
+   "id": "das2022enzymatic.2",
+   "paper": "das2022enzymatic",
+   "n": 2,
+   "text": "The phase separation is induced by the ability of euchromatic regions to cross each other: partial absence of self-avoiding interaction can phase-separate a system into self-avoiding and non-self-avoiding parts (shown by a mean-field argument). In a bidisperse extension motivated by experiments (euchromatin and heterochromatin marks as clusters of different sizes) the characteristic features survive even under non-localised enzyme action, highlighting the role of enzymatic activity in chromatin organisation.",
+   "where": "Abstract; Results, mean-field argument and bidisperse model (PDF pp. 6–13)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "model",
    "pre": []
   },
   {
@@ -28211,6 +31263,22 @@ window.MGA = {
    "pre": []
   },
   {
+   "id": "das2024linkandpass.1",
+   "paper": "das2024linkandpass",
+   "n": 1,
+   "text": "Simulations and a versatile effective model of an inclusion (a subnuclear compartment) in a chromatin medium sort the inclusion's fluctuating dynamics into three distinct modes. Transient-link-and-pass activity (the ATP-dependent action of enzymes such as Topoisomerase-II that transiently link and pass two chromatin segments) speeds up the inclusion dynamics by acting on a slow mode tied to chromatin remodelling, that is, the size and shape of the chromatin meshes.",
+   "where": "Abstract; Results (PDF pp. 1, 4–5, Phys. Rev. Lett. 132, 058401)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "model",
+   "pre": [
+    {
+     "id": "das2022enzymatic.1",
+     "where": "Introduction, p. 1: the earlier study showed that transient-link-and-pass activity of enzymes like Topoisomerase-II affects the microphase-separation structure of heterochromatin and euchromatin (ref. 13)"
+    }
+   ]
+  },
+  {
    "id": "roy2024implanting.1",
    "paper": "roy2024implanting",
    "n": 1,
@@ -28472,10 +31540,9 @@ window.MGA = {
     "system": "cultured human skin fibroblasts from 133 donors (Fleischer et al., 2018)",
     "readout": "bulk RNA-seq, LASSO (λ = 1), hierarchical clustering"
    },
-   "pre": [],
-   "builds_on_external": [
+   "pre": [
     {
-     "id": "fleischer2018transcriptome",
+     "id": "fleischer2018transcriptome.1",
      "where": "Results 2.1 and Methods 4.1: the bulk RNA-seq of skin fibroblasts is the dataset of Fleischer et al., 2018"
     }
    ]
@@ -29268,6 +32335,28 @@ window.MGA = {
    "pre": []
   },
   {
+   "id": "goswami2025yielding.1",
+   "paper": "goswami2025yielding",
+   "n": 1,
+   "text": "Simulations of N = 1,000 self-propelled particles in two dimensions (density 1.2, reduced temperature 10^-3, periodic boundaries) show that the fluidisation transition of a dense active assembly broadly resembles yielding in amorphous solids, and in detail the yielding under cyclic shear for large but finite persistence times: driving-induced annealing, a strong dependence on the initial state, a divergence of timescales to reach steady states and a discontinuous onset of diffusive motion.",
+   "where": "Abstract; Results (PDF pp. 1–2, Nature Physics 21:817–824)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "model",
+   "pre": []
+  },
+  {
+   "id": "goswami2025yielding.2",
+   "paper": "goswami2025yielding",
+   "n": 2,
+   "text": "The transition depends strongly on the persistence time and on the nature of the confinement; the authors point to implications for biological assemblies in confined geometries, including epigenetic cell-state transitions (cytoskeleton and cell nucleus as examples of such assemblies).",
+   "where": "Abstract; Results, confinement (PDF pp. 1, 6–8)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "interpretation",
+   "pre": []
+  },
+  {
    "id": "mitra2025decompaction.1",
    "paper": "mitra2025decompaction",
    "n": 1,
@@ -29966,6 +33055,28 @@ window.MGA = {
    "where": "Results, first section",
    "status": "full text",
    "checked": "2026-11-21",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "zhang2026embedding.1",
+   "paper": "zhang2026embedding",
+   "n": 1,
+   "text": "APOLLO, an autoencoder with a partially overlapping latent space learned by latent optimisation, automatically learns partial information sharing between modalities and keeps shared and modality-specific information apart. It was tested on simulated data and four paired single-cell datasets: SHARE-seq (scRNA-seq with scATAC-seq), CITE-seq (scRNA-seq with protein abundance) and two multiplexed imaging datasets.",
+   "where": "Abstract; Results (PDF pp. 1, 3, 5, 9–11, Nature Computational Science)",
+   "status": "full text",
+   "checked": "2026-12-02",
+   "kind": "method",
+   "pre": []
+  },
+  {
+   "id": "zhang2026embedding.2",
+   "paper": "zhang2026embedding",
+   "n": 2,
+   "text": "APOLLO predicts missing modalities such as unmeasured protein stains and shows which modality or cellular compartment is linked with a phenotype, such as the variability of protein localisation across single cells; the authors present it as a more interpretable and holistic view of cell state.",
+   "where": "Abstract; Results, imaging applications (PDF pp. 10–14)",
+   "status": "full text",
+   "checked": "2026-12-02",
    "kind": "finding",
    "pre": []
   },
@@ -30861,491 +33972,7 @@ window.MGA = {
    "pre": []
   }
  ],
- "external": [
-  {
-   "key": "lyons1988proteolytic",
-   "first": "Lyons",
-   "authors": [
-    [
-     "Lyons",
-     "R M"
-    ],
-    [
-     "Keski-Oja",
-     "J"
-    ],
-    [
-     "Moses",
-     "H L"
-    ]
-   ],
-   "year": 1988,
-   "title": "Proteolytic activation of latent transforming growth factor-beta from fibroblast-conditioned medium.",
-   "venue": "The Journal of cell biology",
-   "doi": "10.1083/jcb.106.5.1659",
-   "why": "plasmin and acid activate latent TGF-β from fibroblast-conditioned medium (TGF-β activation)",
-   "claims": [
-    {
-     "id": "lyons1988proteolytic.1",
-     "paper": "lyons1988proteolytic",
-     "n": 1,
-     "text": "In medium conditioned by fibroblastic NRK-49F and AKR-MCA cells, little or no active TGF-β was detected untreated. Extremes of pH (1.5 or 12) activated it significantly; mild acid (pH 4.5) yielded only 20–30% of the receptor-binding competition achieved by pH 1.5. Plasmin and cathepsin D generated the 25-kD active form; plasmin treatment gave activity quantitatively similar to mild acid, as measured by radioreceptor and soft agar assays.",
-     "where": "Abstract; Results, Figs. 1 and 2",
-     "status": "full text",
-     "checked": "2026-12-02",
-     "kind": "finding"
-    },
-    {
-     "id": "lyons1988proteolytic.2",
-     "paper": "lyons1988proteolytic",
-     "n": 2,
-     "text": "The authors suggest that the fibroblast-conditioned medium contains at least two pools of latent TGF-β: one activated by mild pH change and/or plasmin, and one resistant to both that requires strong acid or alkali. Plasmin was used at 0.01 to 3.0 U/ml for 2 h at 37°C.",
-     "where": "Abstract; Materials and Methods; Results",
-     "status": "full text",
-     "checked": "2026-12-02",
-     "kind": "interpretation"
-    }
-   ]
-  },
-  {
-   "key": "schultzcherry1993thrombospondin",
-   "first": "Schultz-Cherry",
-   "authors": [
-    [
-     "Schultz-Cherry",
-     "S."
-    ]
-   ],
-   "year": 1993,
-   "title": "Thrombospondin causes activation of latent transforming growth factor- beta secreted by endothelial cells by a novel mechanism [published erratum appears in J Cell Biol 1993 Sep;122(5):following 1143]",
-   "venue": "The Journal of Cell Biology",
-   "doi": "10.1083/jcb.122.4.923",
-   "why": "thrombospondin activates latent TGF-β (TGF-β activation)",
-   "claims": [
-    {
-     "id": "schultzcherry1993thrombospondin.1",
-     "paper": "schultzcherry1993thrombospondin",
-     "n": 1,
-     "text": "Thrombospondin stripped of associated TGF-β (sTSP) activated the latent TGF-β secreted by bovine aortic endothelial (BAE) cells, maximally by 1–2 h at 0.4 µg/ml (0.9 nM). The activation was not dependent on serum factors, was not a general property of extracellular matrix molecules, was blocked by a monoclonal antibody specific for sTSP and by neutralizing antibodies to TGF-β, and could occur in the absence of cells, with similar kinetics and levels in conditioned medium incubated with sTSP after it was removed from the cells.",
-     "where": "Abstract",
-     "status": "full text",
-     "checked": "2026-12-02",
-     "kind": "finding"
-    }
-   ]
-  },
-  {
-   "key": "taipale1994ltbp",
-   "first": "Taipale",
-   "authors": [
-    [
-     "Taipale",
-     "J"
-    ],
-    [
-     "Miyazono",
-     "K"
-    ],
-    [
-     "Heldin",
-     "CH"
-    ],
-    [
-     "Keski-Oja",
-     "J"
-    ]
-   ],
-   "year": 1994,
-   "title": "Latent transforming growth factor-beta 1 associates to fibroblast extracellular matrix via latent TGF-beta binding protein",
-   "venue": "The Journal of cell biology",
-   "doi": "10.1083/jcb.124.1.171",
-   "why": "LTBP and latent TGF-β in the matrix of cultured fibroblasts, released by plasmin (TGF-β storage)",
-   "claims": [
-    {
-     "id": "taipale1994ltbp.1",
-     "paper": "taipale1994ltbp",
-     "n": 1,
-     "text": "LTBP, TGF-β1 and its propeptide (LAP) associate with the extracellular matrix of cultured fibroblasts and of HT-1080 fibrosarcoma cells. Plasmin releases both LTBP and TGF-β1 from the matrix in a concomitant, time- and dose-dependent way; comparison of molecular weights suggested that plasmin cleaves LTBP from the high-molecular-weight fibroblast form.",
-     "where": "Abstract",
-     "status": "full text",
-     "checked": "2026-12-02",
-     "kind": "finding"
-    }
-   ]
-  },
-  {
-   "key": "nakao1997smad",
-   "first": "Nakao",
-   "authors": [
-    [
-     "Nakao",
-     "Atsuhito"
-    ],
-    [
-     "Imamura",
-     "Takeshi"
-    ],
-    [
-     "Souchelnytskyi",
-     "Serhiy"
-    ],
-    [
-     "Kawabata",
-     "Masahiro"
-    ],
-    [
-     "Ishisaki",
-     "Akira"
-    ],
-    [
-     "Oeda",
-     "Eiichi"
-    ],
-    [
-     "Tamaki",
-     "Kiyoshi"
-    ],
-    [
-     "Hanai",
-     "Jun‐ichi"
-    ],
-    [
-     "Heldin",
-     "Carl‐Henrik"
-    ],
-    [
-     "Miyazono",
-     "Kohei"
-    ],
-    [
-     "ten Dijke",
-     "Peter"
-    ]
-   ],
-   "year": 1997,
-   "title": "TGF‐β receptor‐mediated signalling through Smad2, Smad3 and Smad4",
-   "venue": "The EMBO Journal",
-   "doi": "10.1093/emboj/16.17.5353",
-   "why": "how TGF-β receptors pass the signal on through Smad2, Smad3 and Smad4 (TGF-β signalling)",
-   "claims": [
-    {
-     "id": "nakao1997smad.1",
-     "paper": "nakao1997smad",
-     "n": 1,
-     "text": "Smad2 and Smad3 interacted with the kinase-deficient type I receptor after it was phosphorylated by the type II receptor kinase, and TGF-β1 induced their phosphorylation in Mv1Lu mink lung epithelial cells (similar results in HSC4 cells). After receptor activation they interacted with Smad4 in transfected COS cells and with one another; Smads 2, 3 and 4 accumulated in the nucleus upon TGF-β1 treatment in Mv1Lu cells and acted synergistically on the TGF-β-inducible plasminogen activator inhibitor-1 promoter.",
-     "where": "Abstract; Results",
-     "status": "full text",
-     "checked": "2026-12-02",
-     "kind": "finding"
-    },
-    {
-     "id": "nakao1997smad.2",
-     "paper": "nakao1997smad",
-     "n": 2,
-     "text": "Smad4 was constitutively phosphorylated in Mv1Lu cells, the level remaining unchanged upon TGF-β1 stimulation. Dominant-negative Smad3 (truncated at the C-terminus) inhibited the synergistic transcriptional response of Smad2 and Smad4 on a TGF-β-inducible reporter. The authors conclude that TGF-β induces heteromeric complexes of Smads 2, 3 and 4 and their concomitant translocation to the nucleus, which is required for efficient TGF-β signal transduction.",
-     "where": "Abstract; Results, Fig. 8B; Discussion",
-     "status": "full text",
-     "checked": "2026-12-02",
-     "kind": "finding"
-    }
-   ]
-  },
-  {
-   "key": "nakao1997smad7",
-   "first": "Nakao",
-   "authors": [
-    [
-     "Nakao",
-     "Atsuhito"
-    ],
-    [
-     "Afrakhte",
-     "Mozhgan"
-    ],
-    [
-     "Morn",
-     "Anita"
-    ],
-    [
-     "Nakayama",
-     "Takuya"
-    ],
-    [
-     "Christian",
-     "Jan L."
-    ],
-    [
-     "Heuchel",
-     "Rainer"
-    ],
-    [
-     "Itoh",
-     "Susumu"
-    ],
-    [
-     "Kawabata",
-     "Masahiro"
-    ],
-    [
-     "Heldin",
-     "Nils-Erik"
-    ],
-    [
-     "Heldin",
-     "Carl-Henrik"
-    ],
-    [
-     "Dijke",
-     "Peter ten"
-    ]
-   ],
-   "year": 1997,
-   "title": "Identification of Smad7, a TGFβ-inducible antagonist of TGF-β signalling",
-   "venue": "Nature",
-   "doi": "10.1038/39369",
-   "why": "Smad7 as a TGF-β-induced inhibitor of that signal (TGF-β signalling)",
-   "claims": [
-    {
-     "id": "nakao1997smad7.1",
-     "paper": "nakao1997smad7",
-     "n": 1,
-     "text": "In Mv1Lu cells, Smad7 mRNA was induced fourfold more after 30 min of TGF-β stimulation, also in the presence of cycloheximide. Smad7 associates stably with the TGF-β receptor complex but is not phosphorylated upon TGF-β stimulation, and it inhibits TGF-β-mediated phosphorylation of Smad2 and Smad3. Transfection of Smad7 blocks TGF-β responses in mammalian cells, and injection of Smad7 RNA into Xenopus embryos blocks activin/TGF-β signalling. The authors suggest that Smad7 may participate in a negative feedback loop to control TGF-β responses.",
-     "where": "Abstract; Results, Fig. 5a, b",
-     "status": "full text",
-     "checked": "2026-12-02",
-     "kind": "finding"
-    }
-   ]
-  },
-  {
-   "key": "mu2002integrin",
-   "first": "Mu",
-   "authors": [
-    [
-     "Mu",
-     "Dezhi"
-    ],
-    [
-     "Cambier",
-     "Stephanie"
-    ],
-    [
-     "Fjellbirkeland",
-     "Lars"
-    ],
-    [
-     "Baron",
-     "Jody L."
-    ],
-    [
-     "Munger",
-     "John S."
-    ],
-    [
-     "Kawakatsu",
-     "Hisaaki"
-    ],
-    [
-     "Sheppard",
-     "Dean"
-    ],
-    [
-     "Broaddus",
-     "V. Courtney"
-    ],
-    [
-     "Nishimura",
-     "Stephen L."
-    ]
-   ],
-   "year": 2002,
-   "title": "The integrin αvβ8 mediates epithelial homeostasis through MT1-MMP–dependent activation of TGF-β1",
-   "venue": "The Journal of Cell Biology",
-   "doi": "10.1083/jcb.200109100",
-   "why": "activation of TGF-β by integrin αvβ8 and MT1-MMP (TGF-β activation)",
-   "claims": [
-    {
-     "id": "mu2002integrin.1",
-     "paper": "mu2002integrin",
-     "n": 1,
-     "text": "The latent domain of TGF-β1 carries an integrin-binding motif (RGD). The small latent complex binds the integrin αvβ8, expressed by normal epithelial and neuronal cells in vivo, which leads to the membrane type 1 MMP (MT1-MMP)–dependent release of active TGF-β, with autocrine and paracrine effects on cell growth and matrix production.",
-     "where": "Abstract",
-     "status": "full text",
-     "checked": "2026-12-02",
-     "kind": "finding"
-    }
-   ]
-  },
-  {
-   "key": "wipff2007contraction",
-   "first": "Wipff",
-   "authors": [
-    [
-     "Wipff",
-     "Pierre-Jean"
-    ],
-    [
-     "Rifkin",
-     "Daniel B."
-    ],
-    [
-     "Meister",
-     "Jean-Jacques"
-    ],
-    [
-     "Hinz",
-     "Boris"
-    ]
-   ],
-   "year": 2007,
-   "title": "Myofibroblast contraction activates latent TGF-β1 from the extracellular matrix",
-   "venue": "The Journal of Cell Biology",
-   "doi": "10.1083/jcb.200704042",
-   "why": "myofibroblast contraction releases TGF-β1 stored in the matrix (TGF-β activation under tension)",
-   "claims": [
-    {
-     "id": "wipff2007contraction.1",
-     "paper": "wipff2007contraction",
-     "n": 1,
-     "text": "Myofibroblast contraction activates TGF-β1 directly from self-generated stores in the extracellular matrix, and so does contraction of myofibroblast cytoskeletons prepared with Triton X-100. The release is inhibited by antagonising integrins or by reducing ECM compliance and is independent of protease activity; stretching myofibroblast-derived ECM in the presence of mechanically apposing stress fibres immediately activates latent TGF-β1. In myofibroblast-populated wounds, Smad2/3 activation is higher in stressed than in relaxed tissue despite similar levels of total TGF-β1 and its receptor.",
-     "where": "Abstract",
-     "status": "full text",
-     "checked": "2026-12-02",
-     "kind": "finding"
-    },
-    {
-     "id": "wipff2007contraction.2",
-     "paper": "wipff2007contraction",
-     "n": 2,
-     "text": "Activation of latent TGF-β1 by myofibroblast contraction requires a threshold of ECM resistance. On silicone substrates of 5–47 kPa, basal activation increased about 1.5-fold between 5 kPa (compliance of a normal dermis) and 47 kPa (fibrotic and late wound granulation tissue). Thrombin-induced contraction enhanced activation approximately twofold on 9–47 kPa substrates but had no effect on 5 kPa soft substrates; substrate compliance only mildly reduced total TGF-β1 production, assessed by heating the myofibroblast-derived ECM to 80°C.",
-     "where": "Results, Fig. 6 A and B",
-     "status": "full text",
-     "checked": "2026-12-02",
-     "kind": "finding"
-    }
-   ]
-  },
-  {
-   "key": "shi2011latent",
-   "first": "Shi",
-   "authors": [
-    [
-     "Shi",
-     "Minlong"
-    ],
-    [
-     "Zhu",
-     "Jianghai"
-    ],
-    [
-     "Wang",
-     "Rui"
-    ],
-    [
-     "Chen",
-     "Xing"
-    ],
-    [
-     "Mi",
-     "Lizhi"
-    ],
-    [
-     "Walz",
-     "Thomas"
-    ],
-    [
-     "Springer",
-     "Timothy A."
-    ]
-   ],
-   "year": 2011,
-   "title": "Latent TGF-β structure and activation",
-   "venue": "Nature",
-   "doi": "10.1038/nature10152",
-   "why": "structure of latent TGF-β and the force needed to activate it (TGF-β activation)",
-   "claims": [
-    {
-     "id": "shi2011latent.1",
-     "paper": "shi2011latent",
-     "n": 1,
-     "text": "TGF-β is stored in the extracellular matrix as a latent complex with its prodomain, which is held there by latent TGF-β binding proteins. Activation of TGF-β1 requires the binding of an αv integrin to an RGD sequence in the prodomain and force exerted on this domain; complex formation between αvβ6 integrin and the prodomain is insufficient for release. The prodomain shields the growth factor from recognition by receptors and alters its conformation.",
-     "where": "Abstract",
-     "status": "full text",
-     "checked": "2026-12-02",
-     "kind": "finding"
-    },
-    {
-     "id": "shi2011latent.2",
-     "paper": "shi2011latent",
-     "n": 2,
-     "text": "Crystals of dimeric porcine proTGF-β1 reveal a ring-shaped complex and a novel fold for the prodomain. Force-dependent activation requires unfastening of a ‘straitjacket’ that encircles each growth-factor monomer at a position that can be locked by a disulphide bond. Sequences of all 33 TGF-β family members indicate a similar prodomain fold.",
-     "where": "Abstract",
-     "status": "full text",
-     "checked": "2026-12-02",
-     "kind": "finding"
-    }
-   ]
-  },
-  {
-   "key": "fleischer2018transcriptome",
-   "first": "Fleischer",
-   "authors": [
-    [
-     "Fleischer",
-     "Jason G."
-    ],
-    [
-     "Schulte",
-     "Roberta"
-    ],
-    [
-     "Tsai",
-     "Hsiao H."
-    ],
-    [
-     "Tyagi",
-     "Swati"
-    ],
-    [
-     "Ibarra",
-     "Arkaitz"
-    ],
-    [
-     "Shokhirev",
-     "Maxim N."
-    ],
-    [
-     "Huang",
-     "Ling"
-    ],
-    [
-     "Hetzer",
-     "Martin W."
-    ],
-    [
-     "Navlakha",
-     "Saket"
-    ]
-   ],
-   "year": 2018,
-   "title": "Predicting age from the transcriptome of human dermal fibroblasts",
-   "venue": "Genome Biology",
-   "doi": "10.1186/s13059-018-1599-6",
-   "why": "RNA-seq of dermal fibroblasts from 133 donors, the dataset that braunger2024aging and lee2020modules analyse (ageing transcriptomics, outside mechano-genomics)",
-   "claims": [
-    {
-     "id": "fleischer2018transcriptome.1",
-     "paper": "fleischer2018transcriptome",
-     "n": 1,
-     "text": "An ensemble machine-learning method trained on genome-wide RNA-seq of human dermal fibroblasts from 133 people aged 1 to 94 years predicted age to a median error of 4 years, outperforming previous methods. Tested on 10 patients with Hutchinson–Gilford progeria (ages 2 to 8 years, mean 5.5 ± 2.4 years) against 12 age-matched healthy controls (mean 5.0 ± 2.8 years), it was the only method of those compared that predicted accelerated aging.",
-     "where": "Abstract; Results",
-     "status": "full text",
-     "checked": "2026-12-02",
-     "kind": "method"
-    }
-   ]
-  }
- ],
+ "external": [],
  "vocab": {
   "levels": [
    {
