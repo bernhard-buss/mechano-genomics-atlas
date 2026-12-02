@@ -174,17 +174,20 @@ for (const v of views) {
     checked++;
   }
 }
-// The real data holds one top-level field (mechano-genomics, whose children keep their old ids) and, later, its siblings
-// with papers or without: a sibling domain "sk" with a few papers, a field of it without any, a top-level field
-// without any. Fields are found by their parents, a field without papers has no sector, and while only one
-// top-level field has papers the whole atlas is cut from it, as when it is opened.
+// The real data holds mechano-genomics (whose children keep their old ids) and, since the papers of the thesis register
+// were drawn, its sibling domains (skin, tgfb, …) with papers, and may hold top-level fields without any. This adds a
+// further sibling domain "sk" with a few papers, a field of it without any, and a top-level field without any.
+// Fields are found by their parents, a field without papers has no sector, the whole atlas has a sector for every
+// top-level field with papers, and while only one top-level field has papers the whole atlas is cut from it.
 {
   const mg = D.fields.find(f => !f.parent).id;
   const tops1 = layout(D, { root: null }, "papers").sectors.filter(s => s.depth === 0).map(s => s.id).sort().join();
   const mains = D.fields.filter(f => f.parent === mg).map(f => f.id).sort().join();
-  if (D.fields.filter(f => !f.parent).length === 1 && tops1 !== mains) fail(`one top-level field: the whole atlas has sectors ${tops1}, wanted ${mains}`);
+  const populated = D.fields.filter(f => !f.parent && D.papers.some(p => within(p.field, f.id))).map(f => f.id);
+  if (populated.length === 1 && tops1 !== mains) fail(`one top-level field: the whole atlas has sectors ${tops1}, wanted ${mains}`);
+  if (populated.length > 1 && tops1 !== [...populated].sort().join()) fail(`${populated.length} top-level fields: the whole atlas has sectors ${tops1}, wanted ${populated}`);
   if (D.fields.filter(f => f.parent === mg).some(f => !within(f.id, mg))) fail("a main field is not within the top-level field");
-  const mgPapers = D.papers.length, some = D.papers.slice(0, 4);
+  const mgPapers = D.papers.filter(p => within(p.field, mg)).length, some = D.papers.slice(0, 4);
   const G = { ...D, fields: [...D.fields, { id: "sk", label: "Skin", short: "Skin", parent: null, colour: "#916130", order: D.fields.length },
       { id: "sk/a", label: "A", short: "A", parent: "sk", colour: "#916130", order: D.fields.length + 1 },
       { id: "sk/empty", label: "Empty", short: "Empty", parent: "sk", colour: "#916130", order: D.fields.length + 2 },
@@ -192,10 +195,10 @@ for (const v of views) {
     papers: [...D.papers, ...some.map(p => ({ ...p, key: `sk:${p.key}`, field: "sk/a" }))] };
   const inG = inside(G.fields);
   const all = layout(G, { root: null }, "papers"), tops = all.sectors.filter(s => s.depth === 0).map(s => s.id).sort().join();
-  if (tops !== [mg, "sk"].sort().join()) fail(`two populated top-level fields: sectors ${tops}`);
-  if (all.nodes.size !== mgPapers + some.length) fail(`the whole atlas shows ${all.nodes.size} papers`);
+  if (tops !== [...populated, "sk"].sort().join()) fail(`two populated top-level fields: sectors ${tops}`);
+  if (all.nodes.size !== D.papers.length + some.length) fail(`the whole atlas shows ${all.nodes.size} papers`);
   if (all.sectors.some(s => s.id === "sk/empty" || s.id === "nothing")) fail("a field without papers has a sector");
-  for (const root of [mg, "sk"]) {
+  for (const root of [...populated, "sk"]) {
     const L = layout(G, { root }, "papers");
     if (!L || [...L.nodes.keys()].some(k => !inG(G.papers.find(p => p.key === k).field, root))) fail(`${root}: shows a paper of another top-level field`);
   }

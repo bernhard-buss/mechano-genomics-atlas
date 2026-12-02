@@ -24,7 +24,7 @@ status, date, kind, modelled form, prerequisites); the fields and the vocabulary
 and `external`, the papers outside the atlas (authors, title, venue, year, DOI, a
 line on why each is there, their checked claims), which are never map nodes, with the
 `builds_on_external` and `background` links to them on papers and claims.
-No abstracts, no notes, no lab data.
+The claims of every paper are exported once they are checked against its full text; only the thesis's own claims and the thesis itself stay private. No abstracts, no notes, no lab data.
 
 `node tests/data.mjs` checks the rules the viewer relies on.
 
