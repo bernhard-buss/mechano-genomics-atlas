@@ -17,7 +17,7 @@ const scripts = [...html.matchAll(/<script(?![^>]*\bsrc=)[^>]*>([\s\S]*?)<\/scri
 let failures = 0;
 const fail = msg => { console.error("✗ " + msg); failures++; };
 
-function run(screen) {
+function run(screen, opts = {}) {
   const queue = [];
   let now = 0, seq = 0;
   const camel = s => s.replace(/-([a-z])/g, (_, c) => c.toUpperCase());
@@ -99,7 +99,7 @@ function run(screen) {
   const ctx = {
     document, location, console: console_, URLSearchParams, URL, Promise, Math, JSON, Date,
     navigator: { clipboard: { writeText: () => Promise.resolve() } },
-    localStorage: { getItem: k => (store.has(k) ? store.get(k) : null), setItem: (k, v) => store.set(k, String(v)) },
+    localStorage: { getItem: k => (store.has(k) ? store.get(k) : null), setItem: (k, v) => store.set(k, String(v)), removeItem: k => store.delete(k) },
     history: {
       get state() { return hist[hi].state; },
       pushState(s, _, url) { hist.splice(hi + 1); hist.push({ state: s, url }); hi++; setUrl(url); },
@@ -135,6 +135,7 @@ function run(screen) {
   };
   return (async () => {
     vm.runInContext(dataJs, ctx, { filename: "data/atlas.js" });
+    if (opts.start) ctx.MGA.start = opts.start;            // the data may name the field the atlas opens on
     for (const [i, s] of scripts.entries()) vm.runInContext(s, ctx, { filename: `index.html#script${i}` });
     await drain();
     const M = ctx.__mga;
@@ -171,6 +172,13 @@ function run(screen) {
       if (theme() !== "light" || store.get("mga_theme") !== "light" || btn.attrs.get("aria-pressed") !== "false") fail(`${screen}: the switch does not turn the page light again (${theme()})`);
     }
 
+    // the logo and the title are one real link to the page's own bare address
+    {
+      if (!/<a class="home" id="home" href="[^"]*"[^>]*>\s*<svg[\s\S]*?<\/svg>\s*<h1>Mechano-Genomics Atlas<\/h1>\s*<\/a>/.test(html)) fail(`${screen}: the logo and the title are not one link with id home`);
+      if (byId.get("home").attrs.get("href") !== location.pathname) fail(`${screen}: the home link does not lead to the page's own address (${byId.get("home").attrs.get("href")})`);
+    }
+    if (opts.start) return startScenario(opts.start, { M, D, st, byId, drain, ctx, store, location, screen, hist, setUrl });
+
     // the atlas opens as a field view: every paper, nothing at the centre, the oldest nearest it
     if (st().view.focus || st().view.root || M.frame().centre) fail(`${screen}: the atlas opens with ${JSON.stringify(st().view)}`);
     if (M.frame().nodes.size !== D.papers.length || M.frame().earlier) fail(`${screen}: the whole atlas does not show every paper on rings`);
@@ -206,9 +214,9 @@ function run(screen) {
     if (!/^mechano-genomics-atlas-\d{4}-\d{2}-\d{2}\.png$/.test(M.pictureName())) fail(`${screen}: the picture of the whole atlas is named ${M.pictureName()}`);
     if (M.pictureCaption() !== `Mechano-Genomics Atlas v${M.version}`) fail(`${screen}: the foot line of the whole atlas says ${M.pictureCaption()}`);
 
-    // one click on a dot selects its paper, a second unselects it, a double click centres it: it and all
-    // later work that builds on it, older only its references. One click on the background unselects; a
-    // double click in a sector opens its field, outside the disc goes one level up.
+    // The click rules (no double clicks): a click on a dot selects its paper, a click on the selected one centres
+    // it (it and all later work that builds on it, older only its references). A click on the background inside
+    // the disc unselects; outside the disc it keeps the selection and goes up one level. A field opens by its name.
     // The browser aims pointerup at the map once the map has captured the pointer (0.1.0 lost the click).
     const mapEl = byId.get("map");
     const dotOf = key => byId.get("g-dots").children.find(g => g.attrs.get("data-id") === key)?.children[0];
@@ -217,7 +225,7 @@ function run(screen) {
       mapEl.fire("pointerup", { target: mapEl, pointerId: 1, clientX: x, clientY: y });
     };
     const outside = () => press(mapEl, 2, H - 2);        // the corner of the map, well outside the disc
-    const twice = t => { press(t); press(t); };
+    const inside = () => { const d = M.disc(); press(mapEl, d.x, d.y); };   // the middle of the disc: no dot, no sector name
     const key = "mazumder2010prestressed";
     press(dotOf(key)); await drain();
     if (st().sel !== key || st().view.focus) fail(`${screen}: a click on a dot does not select its paper, or centres it (${JSON.stringify(st())})`);
@@ -227,25 +235,35 @@ function run(screen) {
     now += 1000;
     mapEl.fire("pointerover", { target: dotOf(key), pointerType: "mouse" });
     press(dotOf(key)); await drain();
-    if (st().sel) fail(`${screen}: a second click on the selected paper does not unselect it`);
-    // with the mouse still on it, unselecting clears its lines and every highlight, the names' too
+    if (st().view.focus !== key || st().sel !== key || M.frame().centre !== key) fail(`${screen}: a second click on the selected paper does not centre it, selected (${JSON.stringify(st())})`);
+    // a click on the centred, selected paper changes nothing
+    const was = JSON.stringify(st());
+    press(dotOf(key)); await drain();
+    if (JSON.stringify(st()) !== was) fail(`${screen}: a click on the centred selection changes the view (${JSON.stringify(st())})`);
+    // a click on the background inside the disc unselects; the centre stays; no highlights, no lines
     const lit = () => {
       const dots = byId.get("g-dots").children.flatMap(g => g.children).filter(d => d.classList && ["on", "sel", "rel", "hov"].some(c => d.classList.contains(c))).length;
       const chips = byId.get("g-chips").children.filter(g => ["sel", "rel", "hov"].some(c => g.classList.contains(c))).length;
       return { lines: byId.get("g-edges").children.length, dots, chips };
     };
+    mapEl.fire("pointerover", { target: mapEl, pointerType: "mouse" });
+    now += 1000;
+    inside(); await drain();
+    if (st().sel || st().view.focus !== key) fail(`${screen}: a click inside the disc does not just unselect (${JSON.stringify(st())})`);
     const cleared = lit();
     if (cleared.lines || cleared.dots || cleared.chips) fail(`${screen}: unselecting a paper leaves highlights (${JSON.stringify(cleared)})`);
-    mapEl.fire("pointerover", { target: mapEl, pointerType: "mouse" }); await drain();
-    if (lit().lines) fail(`${screen}: lines come back after unselecting`);
+    // in the whole atlas: select, then a click inside the disc (a sector, the middle) unselects and opens nothing
+    M.fullAtlas(); await drain();
     now += 1000;
     press(dotOf(key)); await drain();
     now += 1000;
-    outside(); await drain();
-    if (st().sel || st().view.root) fail(`${screen}: one click on the background does not just unselect (${JSON.stringify(st())})`);
+    inside(); await drain();
+    if (st().sel || st().view.root || st().view.focus) fail(`${screen}: one click on the background does not just unselect (${JSON.stringify(st())})`);
     now += 1000;
-    press(dotOf(key)); press(dotOf(key)); await drain();
-    if (st().view.focus !== key || st().sel !== key || M.frame().centre !== key) fail(`${screen}: a double click on a dot does not centre its paper (${JSON.stringify(st().view)})`);
+    press(dotOf(key)); await drain();
+    now += 1000;
+    press(dotOf(key)); await drain();
+    if (st().view.focus !== key || st().sel !== key || M.frame().centre !== key) fail(`${screen}: selecting, then clicking a dot again does not centre its paper (${JSON.stringify(st().view)})`);
     if (!M.pictureName().includes(key) || !/centred on Mazumder 2010/.test(M.pictureCaption())) fail(`${screen}: the picture of a centred paper: ${M.pictureName()}, ${M.pictureCaption()}`);
     // the × in the path is only beside a selection that is not centred: beside the centre it would read as "leave"
     if (byId.get("path").innerHTML.includes('data-act="unselect"')) fail(`${screen}: an × beside the centred paper in the path`);
@@ -345,25 +363,42 @@ function run(screen) {
     M.drill("mechanotransduction"); await drain();
     if (byId.get("vtitle").textContent !== D.fields.find(f => f.id === "mechanotransduction").label) fail(`${screen}: the title of a field is not its full name (${byId.get("vtitle").textContent})`);
     if (st().sel !== key || !M.frame().nodes.get(key)?.outside || !M.frame().earlier) fail(`${screen}: a selected paper of another field is not in the band: ${JSON.stringify(st())}`);
-    // a double click on it there centres it again
+    // a second click on it there centres it again
     now += 1000;
-    press(dotOf(key)); press(dotOf(key)); await drain();
-    if (st().view.focus !== key) fail(`${screen}: a double click on the selection in the band does not centre it (${JSON.stringify(st().view)})`);
-    // with a paper centred, a click on the band goes to its field
+    press(dotOf(key)); await drain();
+    if (st().view.focus !== key) fail(`${screen}: a click on the selection in the band does not centre it (${JSON.stringify(st().view)})`);
+    // with a paper centred, a click on the band is a click inside the disc: it unselects, it goes nowhere
     if (!/<circle id="earlier"[^>]*data-earlier/.test(html)) fail(`${screen}: the band #earlier has no data-earlier`);
     byId.get("earlier").setAttribute("data-earlier", "");
     now += 1000;
-    press(byId.get("earlier")); press(byId.get("earlier")); await drain();
-    if (st().view.focus || st().view.root !== fieldOf(key) || st().sel !== key) fail(`${screen}: a double click on the band of a centred paper does not go to its field with it selected (${JSON.stringify(st())})`);
-    // a double click outside the disc goes one level up: from the centred paper to its field, then to the parent
-    M.focus(key); await drain();
+    press(byId.get("earlier")); await drain();
+    if (st().view.focus !== key || st().sel) fail(`${screen}: a click on the band of a centred paper does not just unselect (${JSON.stringify(st())})`);
+    M.select(key); await drain();
+    // a click outside the disc goes up one level and keeps the selection: from the centred paper to its field,
+    // then to the parent, at last to the whole atlas, where it does nothing
     now += 1000;
-    outside(); outside(); await drain();
-    if (st().view.focus || st().view.root !== fieldOf(key) || st().sel !== key) fail(`${screen}: a double click outside the disc of a centred paper does not go to its field with it selected (${JSON.stringify(st())})`);
+    outside(); await drain();
+    if (st().view.focus || st().view.root !== fieldOf(key) || st().sel !== key) fail(`${screen}: a click outside the disc of a centred paper does not go to its field with it selected (${JSON.stringify(st())})`);
     now += 1000;
-    outside(); outside(); await drain();
-    if (st().view.root !== fieldOf(key).split("/").slice(0, -1).join("/") || st().sel !== key) fail(`${screen}: a double click outside the disc of a field does not go to its parent, the selection kept (${JSON.stringify(st())})`);
-    // one click inside a sector unselects, a double click opens its field
+    outside(); await drain();
+    if (st().view.root !== fieldOf(key).split("/").slice(0, -1).join("/") || st().sel !== key) fail(`${screen}: a click outside the disc of a field does not go to its parent, the selection kept (${JSON.stringify(st())})`);
+    while (st().view.root) { now += 1000; outside(); await drain(); }
+    const top = JSON.stringify(st());
+    now += 1000;
+    outside(); await drain();
+    if (JSON.stringify(st()) !== top || st().sel !== key) fail(`${screen}: a click outside the disc of the whole atlas changes something (${JSON.stringify(st())})`);
+    // a centred claim: outside goes to its paper, the claim kept where it is shown; back returns
+    {
+      const cc = D.claims.find(c => c.pre.length);
+      M.focus(cc.id); await drain();
+      now += 1000;
+      outside(); await drain();
+      if (st().view.focus !== cc.paper) fail(`${screen}: a click outside the disc of a centred claim does not go to its paper (${JSON.stringify(st().view)})`);
+      ctx.history.back(); await drain();
+      if (st().view.focus !== cc.id) fail(`${screen}: back from the outside click does not return to the claim (${JSON.stringify(st().view)})`);
+      M.fullAtlas(); M.setMode("papers"); await drain();
+    }
+    // a click inside a sector only unselects; it does not open the field
     M.fullAtlas(); M.select(key); await drain();
     const sector = byId.get("g-sectors").children[0], wedge = sector && sector.children[0];
     now += 1000;
@@ -371,10 +406,9 @@ function run(screen) {
     if (st().view.root || st().sel) fail(`${screen}: one click inside a sector should only unselect (${JSON.stringify(st())})`);
     M.select(key); await drain();
     now += 1000;
-    twice(wedge); await drain();
-    if (!sector || st().view.root !== sector.attrs.get("data-field")) fail(`${screen}: a double click inside a sector does not open its field (${st().view.root})`);
-    if (st().sel !== key) fail(`${screen}: a double click inside a sector drops the selection (${st().sel})`);
-    M.focus(key); M.fullAtlas(); await drain();
+    press(wedge); press(wedge); await drain();
+    if (st().view.root || st().view.focus || st().sel) fail(`${screen}: clicking a sector opens it, or centres something (${JSON.stringify(st())})`);
+    M.fullAtlas(); await drain();
     // a field's name on the rim opens that field; the selection stays
     const label = byId.get("g-flabels").children.find(e => e.attrs.get("data-flabel") === "nucleus");
     if (!label) fail(`${screen}: no name of the field nucleus on the rim`);
@@ -591,6 +625,49 @@ function run(screen) {
       if (rising.length) fail(`desktop: lists in the panel of ${rising.length} papers or claims do not run outward in time (e.g. ${rising[0]})`);
     }
     // every paper and claim, centred, renders its panel
+    // the reset link: a plain click puts everything back as on a fresh visit; other clicks are the browser's own
+    {
+      const home = byId.get("home");
+      const plain = { button: 0, metaKey: false, ctrlKey: false, shiftKey: false, altKey: false };
+      const key = "mazumder2010prestressed";
+      const dirty = async () => {
+        M.setMode("claims"); M.setList(true); M.setDepth(3); M.setSort("title"); M.setLevel("chromatin");
+        byId.get("themebtn").fire("click"); await drain();
+        M.showExternal(Object.keys(D.external || {})[0] || (D.external || [])[0]?.id); await drain();
+        M.setList(false); M.select(key); M.drill("nucleus"); await drain();
+        document.fire("keydown", { key: "?" });
+      };
+      await dirty(); await drain();
+      if (!store.has("mga_theme") || !store.has("mga_mode")) fail(`${screen}: the reset test did not make settings to clear`);
+      // with a modifier or the middle button the link is left alone: not prevented, nothing reset, so the browser opens it in a new tab
+      for (const mod of [{ button: 1 }, { ctrlKey: true }, { metaKey: true }, { shiftKey: true }, { altKey: true }]) {
+        let prevented = false;
+        const before = JSON.stringify(st()) + store.size;
+        home.fire("click", { ...plain, ...mod, preventDefault() { prevented = true; } }); await drain();
+        if (prevented || JSON.stringify(st()) + store.size !== before) fail(`${screen}: the home link with ${JSON.stringify(mod)} is not left to the browser`);
+      }
+      let prevented = false;
+      const histLen = hist.length;
+      home.fire("click", { ...plain, preventDefault() { prevented = true; } }); await drain();
+      if (!prevented) fail(`${screen}: a plain click on the home link is not taken over`);
+      const r = st();
+      if (r.sel || r.ext || r.view.root || r.view.focus || r.mode !== "papers" || r.list || r.level || r.depth !== 1 || r.order !== "date-desc" || r.z.k !== 1 || r.z.px || r.z.py) fail(`${screen}: the reset leaves the state ${JSON.stringify(r)}`);
+      for (const k of ["mga_mode", "mga_list", "mga_sort", "mga_depth", "mga_theme"]) if (store.has(k)) fail(`${screen}: the reset keeps the setting ${k}`);
+      if (document.documentElement.attrs.get("data-theme") !== "light" || byId.get("themebtn").attrs.get("aria-pressed") !== "false") fail(`${screen}: after the reset the theme does not follow the system (${document.documentElement.attrs.get("data-theme")})`);
+      if (location.search !== "?v=papers&m=map&d=1") fail(`${screen}: after the reset the address is ${location.search}`);
+      if (hist.length !== histLen + 1) fail(`${screen}: the reset does not add one history step`);
+      if (!/Back at the start/.test(byId.get("live")?.textContent || "")) fail(`${screen}: the reset is not announced`);
+      if (byId.get("help").open || byId.get("q").value) fail(`${screen}: the reset leaves help or the search open`);
+      if (!/home/.test(JSON.stringify(M.helpTargets()))) fail(`${screen}: no help entry for the home link`);
+      ctx.history.back(); await drain();
+      if (!st().view.root && !st().sel) fail(`${screen}: back from the reset does not return to where it was`);
+      // at the start already: a click only keeps the start (no step is added)
+      M.select(null); M.fullAtlas(); await drain(); home.fire("click", { ...plain, preventDefault() {} }); await drain();
+      const n = hist.length;
+      home.fire("click", { ...plain, preventDefault() {} }); await drain();
+      if (hist.length !== n || st().view.root || st().sel) fail(`${screen}: a reset at the start adds a step or moves (${hist.length} ${n})`);
+      M.fullAtlas(); await drain();
+    }
     for (const pp of D.papers) M.focus(pp.key);
     for (const c of D.claims) M.focus(c.id);
     await drain();
@@ -599,7 +676,30 @@ function run(screen) {
   })().catch(e => fail(`${screen}: ${e.stack || e}`));
 }
 
+// The data may name the field the atlas opens on (D.start): a bare address opens it, "Atlas" in the path and any
+// address with settings but no field keep meaning every top-level field, the logo and the title return to it.
+async function startScenario(start, { M, D, st, byId, drain, ctx, store, location, screen, hist }) {
+  const title = () => byId.get("vtitle").textContent, path = () => byId.get("path").innerHTML;
+  if (st().view.root !== start || st().view.focus || st().sel) fail(`${screen}+start: a bare address does not open on ${start} (${JSON.stringify(st().view)})`);
+  if (!path().includes("Atlas") || title() !== D.fields.find(f => f.id === start).label) fail(`${screen}+start: the path or title of the start field (${title()})`);
+  location.search = "";
+  if (M.readUrl().view.root !== start) fail(`${screen}+start: readUrl of a bare address is not the start`);
+  location.search = "?v=papers&m=map&d=1";
+  if (M.readUrl().view.root !== null) fail(`${screen}+start: an address with settings but no field is not the whole atlas`);
+  location.search = `?f=${encodeURIComponent(start)}&v=papers`;
+  if (M.readUrl().view.root !== start) fail(`${screen}+start: f=${start} is not read`);
+  M.fullAtlas(); await drain();
+  if (st().view.root) fail(`${screen}+start: Atlas does not go to the whole atlas (${JSON.stringify(st().view)})`);
+  if (!/^\?v=papers/.test(location.search)) fail(`${screen}+start: the whole atlas is not an explicit address (${location.search})`);
+  M.drill("nucleus"); M.select("mazumder2010prestressed"); await drain();
+  byId.get("home").fire("click", { button: 0, preventDefault() {} }); await drain();
+  if (st().view.root !== start || st().sel || st().view.focus) fail(`${screen}+start: the home link does not return to ${start} (${JSON.stringify(st().view)})`);
+  return `${screen}+start (${start}): ok`;
+}
+
 const done = [];
 for (const screen of ["desktop", "phone", "sideways"]) done.push(await run(screen));
+done.push(await run("desktop", { start: "nucleus" }));
+done.push(await run("phone", { start: "mechanotransduction" }));
 if (failures) process.exitCode = 1;
 else console.log("smoke OK: " + done.join("; "));

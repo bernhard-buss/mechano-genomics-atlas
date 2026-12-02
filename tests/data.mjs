@@ -30,6 +30,9 @@ D.fields.forEach((f, i) => {
   if (f.parent && (!fields.has(f.parent) || !f.id.startsWith(f.parent + "/"))) fail(`field ${f.id}: parent ${f.parent}`);
 });
 
+// the field the viewer opens on (optional, additive; absent = the whole atlas)
+if ("start" in D && !fields.has(D.start)) fail(`start ${D.start} is not a field`);
+
 // papers: unique, in a known field, oldest first, the centre first
 const papers = new Map(D.papers.map(p => [p.key, p]));
 if (papers.size !== D.papers.length) fail("duplicate paper keys");

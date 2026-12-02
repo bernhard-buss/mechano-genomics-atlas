@@ -27,3 +27,5 @@ line on why each is there, their checked claims), which are never map nodes, wit
 No abstracts, no notes, no lab data.
 
 `node tests/data.mjs` checks the rules the viewer relies on.
+
+Optional top-level `start` (a field id): the field the viewer opens on at a bare address; absent, the whole atlas (additive, `schema` stays 1).

@@ -433,3 +433,17 @@ A public, read-only browser for Shivashankar-group papers and the papers they bu
 > and regarding the comparable background information, we could add a section in the panel where we reference them even though they are not referenced by the paper or claims themselves, navigatable as well, without appearing in the atlas. would that work for you?
 
 *Works outside the atlas open in the panel only: what a paper or claim builds on there, and a separate background section; neither is on the map or counted.*
+
+## 0.8.0
+
+**59.** *(relayed through the assistant, not verbatim)*
+
+> Click behaviour: a second click on the selected paper or claim centres it, smooth; no double clicks at all; clicking inside the circle unselects, clicking outside keeps the selection and goes back; a field opens only through its label. Prepare the viewer as a general atlas: global root with several top-level fields as siblings, starting focused on Mechano-Genomics; the Atlas crumb goes to the global root.
+
+*A click on the selected one centres it; double clicks are gone; outside the disc goes back, inside unselects; fields open by their name; the atlas can open on one top-level field (`start`).*
+
+**60.** *(relayed through the assistant, not verbatim)*
+
+> Make the logo and the title "Mechano-Genomics Atlas" clickable and a full reset: clear the selection and any outside entry, root focus on Mechano-Genomics, view, mode and depth back to their defaults as if freshly opened, theme back to the system's; also "and links to 1, etc.".
+
+*The logo and the title are a link to the start; a plain click resets everything including the kept settings (read as: the link leads to the default address state); a middle click opens it in a new tab.*

@@ -2,6 +2,12 @@
 
 Newest version first. Each entry says what you can do or see differently.
 
+## 0.8.0 — 2026-12-02
+
+- **Clicks, without double clicks.** A click selects a paper or claim; a click on the selected one centres it, with all later work that builds on it. A click on the background inside the disc unselects; a click outside the disc keeps the selection and goes back one level (claim → paper → field → parent field; nothing further at the whole atlas). A field now opens only by its name on the rim (or in the path or the panel): a click in its sector just unselects. Double clicks and double taps are gone; taps work the same way.
+- **The logo and the title are a link to the start.** A plain click puts the page back as if freshly opened: nothing selected, no outside entry open, the start view with papers on the map, link depth 1, no search, and the settings this browser kept cleared, so light or dark follows your system again. It is an ordinary link, so a middle click or open in a new tab opens the start without changing the page you are on.
+- **Ready for several fields.** The path's **Atlas** shows every top-level field side by side, and the atlas can open on one of them (the data say which); with the data as they are, it opens on the whole atlas, as before.
+
 ## 0.7.0 — 2026-12-02
 
 - **Works outside the atlas, in the details.** A paper or claim can now show what it builds on beyond the atlas (work it cites that is not in it) and **background** (related work it does not cite). Both sit in the panel, never on the map, and are not counted among the atlas's papers or claims. Click one to open its entry in the panel: title, authors, DOI, the claims of it that were checked, and the papers and claims of the atlas that cite it or show it as background. The link at the top of the panel, ×, Esc and the browser's back return step by step, and the address (`x=`) holds the entry. They are marked *not on the map* (dashed) and *background* (dotted), so a citation is never mistaken for context. First entries: the dermal-fibroblast RNA-seq study that two ageing papers analyse, and eight papers on how TGF-β is stored, activated and signals, as background to the fibroblast chromatin paper.

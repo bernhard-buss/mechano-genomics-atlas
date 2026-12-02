@@ -5,7 +5,7 @@ claims they make. The papers sit on a disc by publication date, the oldest
 nearest the centre and later ones further out, with a ring for every year;
 sectors follow the research fields and branch into sub-fields. Click a paper
 for its details, its claims and lines to the papers it cites and that cite it;
-double-click it to centre it, with all later work that builds on it, in every
+click it again to centre it, with all later work that builds on it, in every
 field. A switch shows the claims themselves on the map, with the chain of
 earlier claims each builds on. Work outside the atlas that a paper or claim cites,
 and related background it does not cite, open in the panel without being drawn on

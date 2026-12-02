@@ -128,4 +128,48 @@ for (const v of views) {
     checked++;
   }
 }
+// Several top-level fields as siblings (the global atlas): the real data wrapped in a field "mg", with a clone of it
+// as a sibling field "alt" (its own papers, citations and claims, none across). The global view shows both side by
+// side, each paper in the sector of its own top-level field; a field or a paper shows nothing of the other.
+{
+  const wrap = (pre, label, colour) => ({
+    fields: [{ id: pre, label, short: label, parent: null, colour, order: 0 },
+      ...D.fields.map(f => ({ ...f, id: `${pre}/${f.id}`, parent: f.parent ? `${pre}/${f.parent}` : pre }))],
+    papers: D.papers.map(p => ({ ...p, key: `${pre}:${p.key}`, field: `${pre}/${p.field}` })),
+    cites: D.cites.map(([a, b]) => [`${pre}:${a}`, `${pre}:${b}`]),
+    claims: D.claims.map(c => ({ ...c, id: c.id.replace(/^[^.]+/, k => `${pre}:${k}`), paper: `${pre}:${c.paper}`, pre: c.pre.map(q => ({ ...q, id: q.id.replace(/^[^.]+/, k => `${pre}:${k}`) })) })),
+  });
+  const a = wrap("mg", "Mechano-Genomics", "#0072B2"), b = wrap("alt", "Another field", "#D55E00");
+  const G = { ...D, centre: `mg:${D.centre}`, fields: [...a.fields, ...b.fields.map(f => ({ ...f, order: f.order + a.fields.length }))],
+    papers: [...a.papers, ...b.papers], cites: [...a.cites, ...b.cites], claims: [...a.claims, ...b.claims], external: [], start: "mg" };
+  const top = f => f.split("/")[0];
+  const gviews = [{ name: "global root", root: null }, { name: "mg", root: "mg" }, { name: "alt", root: "alt" }, { name: "alt/nucleus", root: "alt/nucleus" },
+    { name: "centred on an mg paper", focus: "mg:mazumder2010prestressed" }, { name: "centred on an alt paper", focus: "alt:mazumder2010prestressed" }];
+  for (const v of gviews) for (const mode of ["papers", "claims"]) {
+    const L = layout(G, v, mode), tag = `global: ${v.name} (${mode})`, shown = [...L.nodes.keys()];
+    const ser = x => JSON.stringify(x, (k, val) => val instanceof Map ? [...val] : val);
+    if (ser(L) !== ser(layout(G, v, mode))) fail(`${tag}: two layouts of the same view differ`);
+    if (!v.focus) {
+      const want = G.papers.filter(p => within(p.field, v.root)).map(p => p.key);
+      if (shown.length !== want.length || want.some(k => !L.nodes.has(k))) fail(`${tag}: shows ${shown.length} papers, wanted ${want.length}`);
+    } else {
+      const other = v.focus.startsWith("mg:") ? "alt:" : "mg:";
+      if (shown.some(k => k.startsWith(other))) fail(`${tag}: shows a paper of the sibling field`);
+      if (!L.nodes.has(v.focus) || L.centre !== v.focus) fail(`${tag}: the centred paper is not at the centre`);
+    }
+    if (v.root === "mg" && shown.some(k => k.startsWith("alt:"))) fail(`${tag}: shows a paper of the sibling field`);
+    if (v.root === "alt/nucleus" && shown.some(k => !within(G.papers.find(p => p.key === k).field, "alt/nucleus"))) fail(`${tag}: shows a paper outside the field`);
+    if (!v.root && !v.focus) {
+      const tops = L.sectors.filter(s => s.depth === 0).sort((x, y) => x.a0 - y.a0);
+      if (tops.map(s => s.id).sort().join() !== "alt,mg") fail(`${tag}: top-level sectors ${tops.map(s => s.id)}`);
+      for (let i = 1; i < tops.length; i++) if (tops[i].a0 < tops[i - 1].a1 - 1e-9) fail(`${tag}: sectors overlap`);
+      for (const [k, n] of L.nodes) {
+        const sec = tops.find(s => s.id === top(G.papers.find(p => p.key === k).field));
+        if (!(n.theta >= sec.a0 - 1e-9 && n.theta <= sec.a1 + 1e-9)) fail(`${tag}: ${k} lies outside its top-level sector`);
+      }
+      if (mode === "claims" && L.claims.size !== G.claims.length) fail(`${tag}: ${L.claims.size} claims shown of ${G.claims.length}`);
+    }
+    checked++;
+  }
+}
 if (!process.exitCode) console.log(`layout OK: ${checked} views (papers and claims), ${D.papers.length} papers, ${D.claims.length} claims`);

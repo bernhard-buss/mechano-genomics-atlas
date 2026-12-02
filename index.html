@@ -53,6 +53,9 @@ a{color:var(--accent)}
   padding-left:max(12px,env(safe-area-inset-left));padding-right:max(12px,env(safe-area-inset-right));
   background:var(--card);border-bottom:1px solid var(--rule);position:relative;z-index:30}
 .brand{display:flex;align-items:center;gap:8px;min-width:0;margin-right:auto}
+.brand .home{display:flex;align-items:center;gap:8px;min-width:0;color:inherit;text-decoration:none;border-radius:6px}
+.brand .home:hover h1{text-decoration:underline}
+.brand .home:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 .brand svg{flex:none}
 .brand h1{font-size:16px;line-height:1.2;margin:0;font-weight:650;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .verchip{display:inline-flex;align-items:center;gap:4px;font-size:11.5px;text-decoration:none;color:var(--soft);border:1px solid var(--rule);
@@ -376,8 +379,7 @@ kbd{font:11.5px ui-monospace,Menlo,monospace;border:1px solid var(--rule);border
 <body data-sheet="peek">
 <header id="top">
   <div class="brand">
-    <svg width="26" height="26" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="14.5" fill="none" stroke="currentColor" stroke-opacity=".35"/><circle cx="16" cy="16" r="9.5" fill="none" stroke="currentColor" stroke-opacity=".35"/><path d="M16 1.5V16L27 6.5" fill="none" stroke="#009E73" stroke-width="2"/><circle cx="16" cy="16" r="3" fill="#0072B2"/><circle cx="23.5" cy="9" r="2.2" fill="#E69F00"/><circle cx="9" cy="24" r="2.2" fill="#CC79A7"/></svg>
-    <h1>Mechano-Genomics Atlas</h1>
+    <a class="home" id="home" href="./" title="Back to the start: the default view, settings cleared"><svg width="26" height="26" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="14.5" fill="none" stroke="currentColor" stroke-opacity=".35"/><circle cx="16" cy="16" r="9.5" fill="none" stroke="currentColor" stroke-opacity=".35"/><path d="M16 1.5V16L27 6.5" fill="none" stroke="#009E73" stroke-width="2"/><circle cx="16" cy="16" r="3" fill="#0072B2"/><circle cx="23.5" cy="9" r="2.2" fill="#E69F00"/><circle cx="9" cy="24" r="2.2" fill="#CC79A7"/></svg><h1>Mechano-Genomics Atlas</h1></a>
     <a class="verchip" href="#help/changelog" data-help="changelog" title="What is new (Help › Changelog)"><span id="ver"></span><span id="vernew" hidden>new</span></a>
   </div>
   <div class="search">
@@ -468,7 +470,7 @@ kbd{font:11.5px ui-monospace,Menlo,monospace;border:1px solid var(--rule);border
 <script src="data/atlas.js"></script>
 <script>
 "use strict";
-const VERSION = "0.7.0";
+const VERSION = "0.8.0";
 
 // >>> layout
 // Pure functions: the same data and view give the same picture (tests/layout.mjs runs this block).
@@ -641,6 +643,7 @@ const SVGNS = "http://www.w3.org/2000/svg";
 const store = {
   get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
   set(k, v) { try { localStorage.setItem(k, v); } catch (e) { /* private mode */ } },
+  remove(k) { try { localStorage.removeItem(k); } catch (e) { /* private mode */ } },
 };
 const esc = s => String(s == null ? "" : s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 const svgEl = (tag, attrs, parent) => {
@@ -769,6 +772,10 @@ for (const h of [...D.papers, ...D.claims]) {
   for (const e of h.background || []) addUse("background", h.key || h.id, e);
 }
 
+// The field the atlas opens on (D.start, a field id; none = the whole atlas, as before). The root view, the
+// "Atlas" in the path, shows every top-level field as a sibling; a bare address opens START.
+const START = D.start && F.has(D.start) ? D.start : null;
+
 // ---------- state ----------
 const S = {
   view: { root: null, focus: null }, mode: "papers", list: false, sortDir: "desc", sel: null, ext: null, level: null, cur: null, hover: null, depth: 1,
@@ -835,7 +842,7 @@ function textWidth(s, px, weight) {
 
 function sectorEl(id) {
   if (pool.sector.has(id)) return pool.sector.get(id);
-  const g = svgEl("g", { "data-field": id }, G.sectors);      // a double click in the sector opens the field
+  const g = svgEl("g", { "data-field": id }, G.sectors);      // a click in the sector (inside the disc) unselects; only its name opens the field
   const el = {
     g, fill: svgEl("path", { class: "wedge" }, g),
     l0: svgEl("line", { class: "sline" }, g), l1: svgEl("line", { class: "sline" }, g),
@@ -899,7 +906,7 @@ function fit() {
 // the title: the open field, for a centred paper the lowest field that holds all it shows, else the atlas
 function renderTitle() {
   const L = S.layout, fid = !L ? null : S.view.focus ? L.base : S.view.root;
-  const title = fid ? F.get(fid).label : "Mechano-Genomics";
+  const title = fid ? F.get(fid).label : START ? "Atlas" : "Mechano-Genomics";
   const t = $("vtitle");
   if (t.hidden !== (S.list || S.H < 420)) { fit(); if (S.frame) draw(); }   // list opened from the address, or back
   if (t.textContent === title) return;
@@ -1065,8 +1072,9 @@ function setHover(id) {
 }
 // what the card in the corner of the map says about the paper or claim under the mouse
 function hoverCard(id) {
-  const hint = id === S.sel ? "Selected · click again to unselect · double-click to centre"
-    : id === S.view.focus ? "At the centre · click to select" : "Click to select · double-click to centre";
+  const hint = id === S.view.focus && id === S.sel ? "Selected, at the centre"
+    : id === S.sel ? "Selected · click again to centre it"
+    : id === S.view.focus ? "At the centre · click to select" : "Click to select";
   if (isClaim(id)) {
     const c = C.get(id), p = P.get(c.paper);
     return `<div class="hc-h"><span class="sw" style="--c:${colour(p.field)}"></span><b>${esc(clabel(id))}</b> · ${esc(c.status)} · ${esc(c.kind)}</div>
@@ -1305,7 +1313,7 @@ function go(view, o = {}) {
 }
 // is a paper or claim drawn in a layout (a claim also counts through its paper, in the papers view)
 const shown = (id, L = S.layout) => isClaim(id) ? L.claims.has(id) || (!L.claims.size && L.nodes.has(C.get(id).paper)) : L.nodes.has(id);
-// centre a paper or a claim (a double click): it and everything that builds on it (a claim switches to the claims view)
+// centre a paper or a claim (a second click on the selection): it and everything that builds on it (a claim switches to the claims view)
 function focus(id) {
   if (!P.has(id) && !C.has(id)) return;
   if (id === S.view.focus) { if (S.sel !== id) select(id); else if (S.ext) closeExternal(); openPanel("open"); return; }
@@ -1319,9 +1327,9 @@ function drill(fid) {
   go({ root: fid, focus: null, sel: S.sel }, { push: true, say: `Showing ${F.get(fid).label}.` });
 }
 // up: from a claim to its paper, from a paper to its field, from a field to its parent
-function up() {
+function up(o = {}) {
   const f = S.view.focus;
-  if (f && isClaim(f)) return go({ root: null, focus: C.get(f).paper }, { push: true, say: `Centred on ${plabel(C.get(f).paper)}.` });
+  if (f && isClaim(f)) return go({ root: null, focus: C.get(f).paper, ...(o.keep ? { sel: S.sel } : {}) }, { push: true, say: `Centred on ${plabel(C.get(f).paper)}.` });
   if (f) return drill(P.get(f).field);
   if (!S.view.root) return;
   const parent = F.get(S.view.root).parent;
@@ -1403,7 +1411,7 @@ function zoomButton(f) {
   if (REDUCED.matches) { S.z = z1; redraw(); } else animateTo(S.layout, z1);
 }
 const pointers = new Map();
-let drag = null, pinch = null, moved = false, downAt = null, downId = null, lastTap = { t: 0, id: null }, hoverMuted = null;
+let drag = null, pinch = null, moved = false, downAt = null, downId = null;
 const map = G.map;
 const localXY = e => { const b = map.getBoundingClientRect(); return [e.clientX - b.left, e.clientY - b.top]; };
 // what lies under the pointer is read at pointerdown: once the map captures the pointer,
@@ -1461,38 +1469,26 @@ map.addEventListener("pointerup", e => {
   if (wasMoved || pointers.size) return;
   const hit = downId;
   downId = null;
-  if (hit && hit.label) return drill(hit.label);                        // a field's name: one click opens it
-  // A paper or claim: one click selects it, a click on the selected one unselects it, a double click
-  // (two within 350 ms) centres it. The background: one click unselects; a double click in a sector opens
-  // that field, in the band of a centred paper goes to its field, outside the disc goes one level up.
-  const id = hit && hit.id ? hit.id : null, now = performance.now();
-  const target = id || (hit && hit.field ? "field:" + hit.field : hit && hit.earlier ? "earlier" : hit && hit.outside ? "outside" : "middle");
-  const first = lastTap, twice = first.id === target && now - first.t < 350;
-  lastTap = twice ? { t: 0, id: null } : { t: now, id: target, sel: S.sel };
+  if (hit && hit.label) return drill(hit.label);                        // a field's name: one click opens it (the only way in)
+  // A paper or claim: a click selects it; a click on the selected one centres it (focus). The background:
+  // inside the disc (a sector, the band of earlier papers, the middle, a gap) it unselects; outside the disc
+  // it keeps the selection and goes up one level (up). There are no double clicks.
+  const id = hit && hit.id ? hit.id : null;
   if (id) {
-    if (twice) return focus(id);
     if (id !== S.sel || S.ext) return select(id);          // (with an outside entry open, a click on the selection shows its details again)
-    // a click on the selection unselects it; its hover lines stay off until the pointer leaves it, or the
-    // click would seem to do nothing
-    hoverMuted = id;
-    unselect();
-    return setHover(null);
+    if (id === S.view.focus) return;                       // already at the centre
+    return focus(id);
   }
-  if (!twice) return unselect();
-  // The first click of a double click on the background unselected; the selection carries over to the
-  // field or level it opens, as through the path or the arrow ↑.
-  const keep = () => { if (first.sel && !S.sel) S.sel = first.sel; };
-  if (hit && hit.field) { keep(); return drill(hit.field); }
-  if (hit && (hit.outside || hit.earlier && S.view.focus) && (S.view.focus || S.view.root)) { keep(); return up(); }
+  if (hit && hit.outside) { if (S.view.focus || S.view.root) up({ keep: true }); return; }
+  unselect();
 });
 map.addEventListener("pointercancel", endPointer);
 map.addEventListener("pointerover", e => {
   if (e.pointerType && e.pointerType !== "mouse" || pointers.size) return;
-  const t = e.target && e.target.closest ? e.target.closest("[data-id]") : null, id = t ? t.getAttribute("data-id") : null;
-  if (id !== hoverMuted) hoverMuted = null;
-  setHover(hoverMuted ? null : id);
+  const t = e.target && e.target.closest ? e.target.closest("[data-id]") : null;
+  setHover(t ? t.getAttribute("data-id") : null);
 });
-map.addEventListener("pointerleave", () => { hoverMuted = null; setHover(null); });
+map.addEventListener("pointerleave", () => setHover(null));
 map.addEventListener("wheel", e => {
   e.preventDefault();
   const [x, y] = localXY(e);
@@ -1654,7 +1650,7 @@ function buildsHtml(id) {
   const d = keys.filter(k => direct.has(k)), i = keys.filter(k => !direct.has(k));
   const fields = new Set(keys.map(k => P.get(k).field.split("/")[0])).size;
   return `<h3>Building on it (${keys.length}) ${help}</h3>
-    <p class="lead">All later papers of the atlas that build on it, in ${fields} field${fields === 1 ? "" : "s"}${focused ? "" : `; <button type="button" class="cid" data-act="focus" data-id="${esc(id)}">centre it</button> (or double-click it) to see them all on the map`}.</p>
+    <p class="lead">All later papers of the atlas that build on it, in ${fields} field${fields === 1 ? "" : "s"}${focused ? "" : `; <button type="button" class="cid" data-act="focus" data-id="${esc(id)}">centre it</button> (or click it again once selected) to see them all on the map`}.</p>
     ${d.length ? `<p class="lead">Citing it directly (${d.length}; dashed lines, they leave it outward):</p><ul class="plist later">${d.map(paperItem).join("")}</ul>` : ""}
     ${i.length ? `<p class="lead">Through other papers (${i.length}${focused ? "; dotted lines" : ""}):</p><ul class="plist later">${i.map(paperItem).join("")}</ul>` : ""}`;
 }
@@ -1766,12 +1762,12 @@ function overviewPanel() {
   const oldest = inView[0];
   const where = root ? `<b>${esc(F.get(root).label)}</b>` : "the whole atlas";
   return `<div class="ph"><span class="fpath">${root ? fieldCrumb(root) : "All fields"}</span><button type="button" class="ib xclose ov" data-act="close" aria-label="Close">×</button></div>
-    <div class="peekline"><div class="pt"><b>${inView.length} papers</b>${nClaims ? `, ${nClaims} claims` : ""} · ${root ? esc(shortOf(root)) : "the whole atlas"}. Tap a paper to select it, double-tap to centre it.</div>
+    <div class="peekline"><div class="pt"><b>${inView.length} papers</b>${nClaims ? `, ${nClaims} claims` : ""} · ${root ? esc(shortOf(root)) : "the whole atlas"}. Tap a paper to select it, tap it again to centre it.</div>
       <div class="pa"><button type="button" class="btn" data-act="expand">About this view ▴</button></div></div>
     <h2>${root ? esc(F.get(root).label) : "The atlas"}</h2>
     <p class="lead">This view shows ${where}: ${inView.length} paper${inView.length === 1 ? "" : "s"} by date, the oldest
       (<button type="button" class="cid" data-act="select" data-id="${esc(oldest)}">${esc(plabel(oldest))}</button>) nearest the centre.
-      Click a paper to select it (its details and lines), again or on the background to unselect it; double-click it to centre it: the map then shows it with all later work that builds on it, in every field. Double-click in a sector to show that field, outside the disc to go one level up.
+      Click a paper to select it (its details and lines), click it again to centre it: the map then shows it with all later work that builds on it, in every field. Click the background inside the disc to unselect; click outside the disc to go back one level, keeping the selection. A field opens by its name on the rim.
       <a class="hl" href="#help/start/what" data-help="start/what">ⓘ</a></p>
     ${legend.length ? `<h3>${root ? "Sub-fields" : "Fields"} <a class="hl" href="#help/map/sectors" data-help="map/sectors">ⓘ</a></h3>
       <ul class="legend">${legend.map(([f, n]) => `<li><button type="button" data-act="drill" data-field="${esc(f)}"><span class="sw" style="--c:${colour(f)}"></span><span class="t">${esc(F.get(f).label)}</span><span class="n">${n}</span></button></li>`).join("")}</ul>` : ""}
@@ -1874,7 +1870,33 @@ $("crumbs").addEventListener("click", e => {
   else if (b.getAttribute("data-act") === "nolevel") setLevel(null);
   else if (b.getAttribute("data-act") === "unselect") unselect();
 });
-$("upbtn").addEventListener("click", up);
+$("upbtn").addEventListener("click", () => up());
+// The logo and the title are a real link to the start (its address is the page's own, bare: a new tab or window
+// opens the start). A plain click does the same in place, as if the page were opened fresh: nothing selected, no
+// outside entry, the start field (D.start; none: the whole atlas) with the papers view, the map, link depth 1, the
+// list's start order, no level and no search; the settings kept in this browser (view, map or list, order, depth and
+// light or dark) are cleared, so the theme follows the system again.
+function resetAll() {
+  for (const k of ["mga_mode", "mga_list", "mga_sort", "mga_depth", "mga_theme"]) store.remove(k);
+  S.theme = null;
+  applyTheme();
+  const wasList = S.list;
+  S.level = null; S.list = false; S.sort = "date"; S.sortDir = "desc"; S.depth = 1;
+  $("dval").textContent = 1; $("dminus").disabled = true; $("dplus").disabled = DEPTH_MAX <= 1;
+  $("list").hidden = true; $("zoombar").hidden = $("depthbar").hidden = false;
+  $("q").value = ""; $("results").hidden = true; $("q").setAttribute("aria-expanded", "false");
+  closeHelp();
+  if (wasList) fit();
+  const same = !S.sel && !S.ext && !S.view.focus && (S.view.root || null) === START && S.mode === "papers" && !wasList;
+  S.mode = "papers";
+  if (same) { computeHighlights(); animateTo(S.layout, { k: 1, px: 0, py: 0 }); syncUrl(); refreshUi(); say("Back at the start."); return; }
+  go({ root: START, focus: null }, { push: true, mode: "papers", say: "Back at the start." });
+}
+$("home").addEventListener("click", e => {
+  if (e.defaultPrevented || e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;   // new tab or window: the link itself
+  e.preventDefault();
+  resetAll();
+});
 $("dminus").addEventListener("click", () => setDepth(S.depth - 1));
 $("dplus").addEventListener("click", () => setDepth(S.depth + 1));
 $("backbtn").addEventListener("click", () => history.back());
@@ -2167,7 +2189,8 @@ function readUrl() {
   // settings: the address overrides what this browser keeps
   const v = q.get("v"), m = q.get("m"), t = q.get("t");
   const claims = !!(focus && isClaim(focus)) || (v === "claims" || v === "papers" ? v === "claims" : store.get("mga_mode") === "claims");
-  const view = { root: !focus && f && F.has(f) ? f : null, focus };
+  const bare = location.search === "";                       // a fresh visit: the start field; any state in the address is explicit
+  const view = { root: !focus && f && F.has(f) ? f : !focus && bare ? START : null, focus };
   if (!focus || q.has("s")) view.sel = ok(s);
   return { view, mode: claims ? "claims" : "papers", ext: x && X.has(x) ? x : null,
            level: lv && LEVEL.has(lv) ? lv : null,
@@ -2199,23 +2222,25 @@ const HELP = [
       The oldest, ${n("oldest")}, lies nearest the centre; the later ones lie further out by their publication date, with a ring for each year.
       The disc is cut into sectors by research field, with sub-fields further out (${hl("map/sectors", "fields")}).
       A dot's colour is its main field, and its size grows with the number of papers of the atlas that cite it (a claim's, with the claims that build on it).</p>
-      <p>There are two kinds of view. A <b>field</b> (or the whole atlas) shows all its papers. A click on a paper selects it; a double click puts it at the centre, with all later work that builds on it in every field around it (${hl("start/recentre", "fields and papers")}). The panel shows its details and its claims: short statements of what it found, each checked against the paper (${hl("claims/what", "claims")}).</p>`],
+      <p>There are two kinds of view. A <b>field</b> (or the whole atlas) shows all its papers. A click on a paper selects it; a second click on it puts it at the centre, with all later work that builds on it in every field around it (${hl("start/recentre", "fields and papers")}). The panel shows its details and its claims: short statements of what it found, each checked against the paper (${hl("claims/what", "claims")}).</p>`],
     ["navigate", "Move and zoom", () => `<p>Drag the map to move it; zoom with the mouse wheel, a two-finger pinch on a trackpad or a touch screen, or the <b>+</b> and <b>−</b> buttons (on a large screen; on a phone or a short window, pinch).
       The round button under them (or the key <kbd>0</kbd>) puts the whole disc back in view; it is always there.</p>
       <p>The further you zoom in, the more names appear, then the year beside each name, then a label on every year ring and the names of the sub-fields (${hl("map/labels", "labels")}).</p>`],
     ["select", "Select a paper", () => `<p>Click or tap a dot or a name to select the paper: it is highlighted with its lines, and the panel (beside the map on a large screen, over it on a tablet, a sheet from the bottom on a phone) shows the title, the authors, the journal, the date and links to the DOI, PubMed and OpenAlex, the field, its claims, the later papers of the atlas that build on it and the papers it builds on. These lists, like those of claims, run outward in time from it: what it builds on newest first, what builds on it oldest first. Every paper in them can be selected too, and each step you take this way can be taken back: the link at the top of the panel (‹ and the name you came from) returns to it, step by step, scrolled to where you left it, as do ‹ at the top of the map and the browser's back.</p>
       <table><tr><td>the mouse on it</td><td>its title and lines, in a card in the lower-left corner of the map</td></tr>
       <tr><td>one click</td><td>select it</td></tr>
-      <tr><td>a click on it again, on the background, or (unless it is the centred paper) the × beside it in the path at the top</td><td>unselect it</td></tr>
-      <tr><td>a double click</td><td>centre it, with all that builds on it (${hl("start/recentre", "fields and papers")})</td></tr>
-      <tr><td>a click on a field's name on the rim</td><td>show that field</td></tr>
-      <tr><td>a double click in a sector</td><td>show that field</td></tr>
-      <tr><td>a double click outside the disc</td><td>go one level up</td></tr></table>
+      <tr><td>a click on it again</td><td>centre it, with all that builds on it (${hl("start/recentre", "fields and papers")})</td></tr>
+      <tr><td>a click on the background inside the disc, or (unless it is the centred paper) the × beside it in the path at the top</td><td>unselect it</td></tr>
+      <tr><td>a click outside the disc</td><td>go back one level (a claim → its paper → its field → the parent field), the selection kept</td></tr>
+      <tr><td>a click on a field's name on the rim</td><td>show that field (a click in its sector only unselects)</td></tr></table>
+      <p>There are no double clicks: on a touch screen the same taps do the same.</p>
       <p>On a phone the sheet stays a single line until you open it with <b>Details ▴</b> (${hl("views/screens", "on a phone")}).</p>`],
+    ["home", "Back to the start", () => `<p>The logo and the title <b>Mechano-Genomics Atlas</b> at the top left are a link to the start. A plain click puts the page back as if you had just opened it: nothing selected, no entry outside the atlas open, the start view (${START ? `the field <b>${esc(F.get(START).label)}</b>` : "the whole atlas"}) as papers on the map, the link depth at 1, no level and no search, and the settings this browser kept (papers or claims, map or list, the list's order, the link depth, light or dark) cleared, so light or dark follows your system again. A step is added to the browser's history, so back returns to where you were.</p>
+      <p>It is an ordinary link to the page's own address, so a middle click, a right click (open in a new tab) or a click with Ctrl or ⌘ opens the start in a new tab or window without changing this one. <b>Atlas</b> in the path goes to the view of every top-level field and keeps your selection and settings.</p>`],
     ["recentre", "Fields and papers, back and up", () => `<p>The map shows either a <b>field</b> or a <b>paper</b>.</p>
-      <p>A <b>field</b> (or the whole atlas, which is where the atlas opens) shows all its papers by date, its oldest nearest the centre, with nothing at the centre itself. Open a field by its name on the rim, in the path at the top or in the panel.</p>
-      <p>A <b>paper</b> is centred when you double-click it (or use <b>⊙ Centre it</b> in the panel): it moves to the centre, and the map shows all later work that builds on it, directly or through other papers, in every field, each in its own field's sector; older than it only what it depends on directly, the papers it cites, in the band marked <i>earlier</i> (${hl("map/across", "building on it")}, ${hl("map/earlier", "earlier")}). The movement is smooth, not a cut. In the claims view a claim is centred the same way. The centred paper is selected at first; click it or the background to unselect it, and it stays at the centre without its lines.</p>
-      <p>The path at the top says where you are: <b>Atlas</b> › field › sub-field, then the centred paper (and claim). Click a field in it to see that field: the paper stays selected there, on its rings if it belongs to the field, otherwise in the band near the centre marked <i>outside the field</i>; a double click (or its name in the path) centres it again, the × beside it unselects it. The arrow <b>↑</b> (key <kbd>U</kbd>) goes up one step (claim → paper → field → parent field), <b>‹</b> (or the browser's back) returns to the view before.</p>`],
+      <p>A <b>field</b> (or the whole atlas${START ? "" : ", which is where the atlas opens"}) shows all its papers by date, its oldest nearest the centre, with nothing at the centre itself. Open a field by its name on the rim (a click in its sector does not open it), in the path at the top or in the panel.</p>
+      <p>A <b>paper</b> is centred when you click it a second time, once selected (or use <b>⊙ Centre it</b> in the panel): it moves to the centre, and the map shows all later work that builds on it, directly or through other papers, in every field, each in its own field's sector; older than it only what it depends on directly, the papers it cites, in the band marked <i>earlier</i> (${hl("map/across", "building on it")}, ${hl("map/earlier", "earlier")}). The movement is smooth, not a cut. In the claims view a claim is centred the same way. The centred paper is selected at first; click the background inside the disc (or the path's ×) to unselect it, and it stays at the centre without its lines.</p>
+      <p>The path at the top says where you are: <b>Atlas</b> › field › sub-field, then the centred paper (and claim). <b>Atlas</b> shows every top-level field side by side; the logo and the title at the top left are a link back to the start (${hl("start/home", "back to the start")}). Click a field in it to see that field: the paper stays selected there, on its rings if it belongs to the field, otherwise in the band near the centre marked <i>outside the field</i>; a click on it again (or its name in the path) centres it again, the × beside it unselects it. A click outside the disc does the same as the arrow ↑ and keeps the selection. The arrow <b>↑</b> (key <kbd>U</kbd>) goes up one step (claim → paper → field → parent field), <b>‹</b> (or the browser's back) returns to the view before.</p>`],
     ["search", "Search", () => `<p>The search box finds papers by author (any author's family name), words of the title, the journal, the year or the key, and claims by their text.
       <kbd>/</kbd> puts the cursor there; arrow keys and <kbd>Enter</kbd> pick a result, which is then selected (and comes into view: in a field in the band near the centre, from a centred paper in the whole atlas). In the list, the search filters the rows.</p>`],
     ["list", "The list", () => `<p><b>List</b> shows the papers of the current view (or its claims, in the claims view) as a table, sorted by date, author or field. By date it starts newest first, by author A to Z, by field in the order of the map; the arrow beside them (or a second click on the same one) turns the order round. Your order is kept in this browser and in the address while the list is shown (<code>o=date-desc</code>). It is the way into the atlas without the map, by keyboard or with a screen reader; a row selects that paper (or claim).</p>`],
@@ -2249,7 +2274,7 @@ const HELP = [
     ["sectors", "Sectors: fields", () => `<p>The disc is cut by research field: ${n("mainFields")} main fields around the centre, split into ${n("subFields")} sub-fields further out, like a tree.
       A sector's angle is in proportion to its number of papers, and a sub-field's border starts at the date of its first paper, so a line of work visibly branches off when it began.
       The order of the fields is fixed, so the same data always give the same picture. Each paper belongs to one field, its main one.</p>
-      <p>Click a field's name on the rim of the disc (or in the panel, or in the path at the top), or double-click in its sector, to show that field, its oldest paper nearest the centre; a double click outside the disc goes back up one level. The tree of fields is a first draft (${hl("papers/fields", "how it was made")}).</p>`],
+      <p>Click a field's name on the rim of the disc (or in the panel, or in the path at the top) to show that field, its oldest paper nearest the centre; a click outside the disc goes back up one level. The tree of fields is a first draft (${hl("papers/fields", "how it was made")}).</p>`],
     ["placement", "Where in its sector", () => `<p>Inside its sector, the papers of one field are spread by a fixed rule (steps of the golden ratio, in date order), so that papers of the same year do not pile up and the picture is the same each time.
       Where a paper lies across its sector means nothing; only its distance (date) and its sector (field) do.</p>`],
     ["labels", "Names and labels", () => `<p>A name is shown only where it fits without covering another. The centre and the selected paper come first, then the papers of a highlighted chain, then those cited most often by other papers of the atlas: the larger the dot, the likelier its name shows, also above or below it where the side is taken. Names stay inside the disc, clear of the field names on its rim: one that does not fit on one side of its dot goes to the other. Where dots overlap, the larger lies on top.
@@ -2257,7 +2282,7 @@ const HELP = [
       <p>Every field and sub-field is named along the rim: in full where it fits, else by its short name, a little smaller if need be. Where even that does not fit, zoom in. Above the disc, the name of what it shows: <i>Mechano-Genomics</i> for the whole atlas, else the field in full (for a centred paper, the field that holds all it shows). On a short screen, such as a phone on its side, that name is left out to give the map its height; the path at the top still says where you are.</p>`],
     ["earlier", "The band marked earlier", () => `<p>With a paper at the centre, the rings start at its date. Older than it, the map shows only what it depends on directly: the papers of the atlas it cites (in the claims view, the claims it builds on). They lie in a thin band around the centre marked <i>earlier</i>, by date within the band, and the panel lists them. Older papers that it does not cite are not shown.</p>
       <p>In a field, the same band holds a paper still selected from before that does not belong to the field, marked <i>outside the field</i>, placed toward the papers of the field it is linked with.</p>
-      <p>They are papers like any other: click to select, double-click to centre them. A double click on the band itself, beside its papers, goes to the field of the centred paper.</p>`],
+      <p>They are papers like any other: click to select, click again to centre them. A click on the band itself, beside its papers, unselects, as anywhere inside the disc; the field of the centred paper is one click outside the disc (or ↑) away.</p>`],
     ["across", "All that builds on a paper", () => `<p>A centred paper shows all later work that builds on it, in whatever field: the papers that cite it, the papers that cite those, and so on. Each keeps its own field's sector (with its sub-fields), so the circle shows how far the paper's influence reaches. The sectors share the circle in proportion to the papers they show, so a much-cited paper's own field can be the smaller part.</p>
       <p>Its lines show the papers that cite it directly (dashed), and with a higher link depth (${hl("map/edges", "lines")}), fainter, the papers citing those; point at any paper to see its own lines. In the claims view a centred claim shows the claims that build on it the same way. To see a field on its own, click the field in the path at the top.</p>`],
     ["edges", "Lines between papers", () => `<p>For the selected paper, lines join it to the papers of the atlas it cites (solid) and to the later papers that cite it (dashed). Solid or dashed says on which side of the paper a line lies.</p>
@@ -2477,6 +2502,7 @@ DARK.addEventListener && DARK.addEventListener("change", applyTheme);     // fol
   else $("vernew").hidden = seen === VERSION;
   buildHelp();
   applyScreen();
+  $("home").setAttribute("href", location.pathname);        // the bare address of this page, wherever it is served
   const st = readUrl();
   S.theme = st.theme;
   applyTheme();
@@ -2497,7 +2523,7 @@ DARK.addEventListener && DARK.addEventListener("change", applyTheme);     // fol
 window.__mga = {
   version: VERSION, data: D, layout: (v, m) => LAYOUT.layout(D, v, m || S.mode),
   state: () => ({ view: { ...S.view }, mode: S.mode, sel: S.sel, ext: S.ext, level: S.level, list: S.list, order: `${S.sort}-${S.sortDir}`, depth: S.depth, depthMax: DEPTH_MAX, z: { ...S.z }, query: stateQuery() }),
-  frame: () => S.frame, showExternal, closeExternal, select, focus, drill, up, fullAtlas, setMode, setList, setLevel, moveCursor, setHover, setDepth, setSort, pictureSvg, pictureName, pictureCaption, disc: () => ({ x: S.cx + S.z.px, y: S.cy + S.z.py, r: R * sc() }), search: searchAll,
+  frame: () => S.frame, resetAll, showExternal, closeExternal, select, focus, drill, up, fullAtlas, setMode, setList, setLevel, moveCursor, setHover, setDepth, setSort, pictureSvg, pictureName, pictureCaption, disc: () => ({ x: S.cx + S.z.px, y: S.cy + S.z.py, r: R * sc() }), search: searchAll,
   openHelp, closeHelp, helpTargets, stateQuery, readUrl, labels: () => [...pool.chip].filter(([, e]) => e.g.getAttribute("display") !== "none").map(([id]) => id),
 };
 </script>

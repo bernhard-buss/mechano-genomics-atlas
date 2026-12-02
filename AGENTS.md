@@ -112,24 +112,28 @@ Paul Scherrer Institute).
   (`stepsFrom`): the most steps any paper or claim needs until every line of
   its chain is drawn, so at the top of the control a centred paper has a line
   to every paper on the map; never type it. The lines are those of the hovered paper (`S.hover`, mouse only,
-  `setHover`; not a paper just unselected by a click on it, until the pointer
-  leaves it: `hoverMuted`), else of the selection; `drawEdges` sets the
+  `setHover`), else of the selection; `drawEdges` sets the
   classes of dots and names alike; the hovered paper is outlined and
   `#hovercard` (lower-left corner of the map, `hoverCard()`) gives its title,
   journal, field and citation counts (a claim: its text).
   `tests/smoke.mjs` checks both ends of every line around a centred paper and
   a centred claim.
-- **Navigation**: one click selects (`select(id)`: details, lines, highlight;
-  the view stays; one not on the map comes in: in a field in the band, from a
-  centred paper in the whole atlas), a click on the selection again, on the
-  background or on the × in the path unselects (`unselect`; the × stands only
-  beside a selection that is not the centre, where it would read as "leave"),
-  a double click (two within 350 ms on the same target) centres
-  (`focus(id)`). A double click in a sector opens its field, in the band of a
-  centred paper goes to its field, outside the disc's rim goes `up()`; its
-  first click has unselected, so the double click puts the selection back
-  first (`lastTap.sel`), as the path and ↑ keep it. One click on a field's
-  name on the rim opens the field. `drill(field)` and `fullAtlas()` show a field and keep the
+- **Navigation** (no double clicks or double taps anywhere: there is no
+  `dblclick` handler and no timing between clicks, so a tap does the same as a
+  click; keep it so): one click selects (`select(id)`: details, lines,
+  highlight; the view stays; one not on the map comes in: in a field in the
+  band, from a centred paper in the whole atlas); a click on the selected paper
+  or claim again centres it (`focus(id)`, the animated re-centring; on the
+  centred, selected one it does nothing). Inside the disc (radius `R`: the
+  sectors, the band, the middle, the gaps) a click on the background unselects
+  (`unselect`), as does the × in the path (it stands only beside a selection
+  that is not the centre, where it would read as "leave"). A click outside the
+  disc goes back one level, `up({ keep: true })`, the selection kept (nothing
+  at the whole atlas). A field opens only by its name on the rim
+  (`data-flabel`), in the path or in the panel; a click in its sector only
+  unselects. The hit zones are decided in the `pointerup` handler:
+  label → `drill`, dot → select or centre, `outside` → up, else unselect.
+  `drill(field)` and `fullAtlas()` show a field and keep the
   selection (`S.sel`); `up()` steps claim → paper → field → parent field. Each
   of these view changes pushes a history entry (`history.state.mga` counts
   them for the back button); selection, the papers/claims switch and levels
@@ -213,6 +217,21 @@ Paul Scherrer Institute).
   small script in `<head>` sets it before the first paint, `applyTheme()`
   keeps it in step. Never hard-code a colour outside the tokens, except the
   field colours, which come from the data.
+- **Start and reset**: `D.start` (optional, a field id, `start:` in the
+  private `fields.yaml`; additive, `schema` stays 1) is the field a *bare*
+  address (`location.search === ""`) opens on, and `START` in the page is it
+  when it names a field, else null (the whole atlas, as before). Any address
+  with a query is explicit: without `f=` or `c=` it is the whole atlas, so old
+  links keep their meaning. The path's **Atlas** (`fullAtlas()`) always goes to
+  the global root, which shows every top-level field side by side. The logo and
+  the title are one real anchor `#home` whose `href` is the page's own
+  `location.pathname` (set at boot): a middle click, a modified click or "open
+  in a new tab" is the browser's own; a plain left click calls `resetAll()`:
+  selection, outside entry, help and search cleared; `START` with the papers
+  view, the map, depth 1, the start order, no level, zoom 1; the stored
+  `mga_mode`, `mga_list`, `mga_sort`, `mga_depth` and `mga_theme` removed, so the
+  theme follows the system (`mga_seen_version` and `mga_help_topic` stay); one
+  history step is added unless already at that state.
 - **Storage** (`store`, prefix `mga_`): `mga_seen_version` (the "new" marker
   shows only after an upgrade), `mga_help_topic`, the settings `mga_mode`,
   `mga_list`, `mga_sort`, `mga_depth`, `mga_theme` (`light` or `dark`, only once the
@@ -234,7 +253,7 @@ Paul Scherrer Institute).
   address and date on the right); saved as a PNG named by `pictureName`. The
   overlays (path, Links, zoom buttons, hover card) are left out.
 - **Test hook** `window.__mga`: `version`, `data`, `layout(view, mode)`,
-  `state()`, `frame()`, `select`, `focus`, `drill`, `up`, `fullAtlas`,
+  `state()`, `frame()`, `select`, `focus`, `drill`, `up`, `fullAtlas`, `resetAll`,
   `setMode`, `setList`, `setLevel`, `setHover`, `setDepth`, `setSort`,
   `moveCursor`, `search`, `openHelp`, `closeHelp`, `helpTargets`,
   `stateQuery`, `readUrl`, `pictureSvg`, `pictureName`, `pictureCaption`,
