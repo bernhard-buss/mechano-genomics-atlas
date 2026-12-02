@@ -824,9 +824,14 @@ const xplabel = k => `${XP.get(k).first} ${XTAG.get(k)}`;
 const xlabel = id => XC.has(id) ? `${xplabel(XC.get(id).paper)} · ${XC.get(id).n}` : xplabel(id);
 const extUsers = new Map();      // external paper key → [{ kind: "builds" | "background", by: paper or claim id, target: id, text }]
 const addUse = (kind, by, e) => push(extUsers, xPaperOf(e.id), { kind, by, target: e.id, text: kind === "builds" ? e.where : e.why });
+// background may also name a paper or claim of the atlas (editorial context between two nodes of the map): those open
+// on the map (data-act="select"), the others in the panel
+const isExt = id => X.has(id);
+const dYear = id => P.get(P.has(id) ? id : C.get(id).paper).year;       // the year of a drawn paper or claim
+const dNewestFirst = (x, y) => dYear(y.id) - dYear(x.id);
 for (const h of [...D.papers, ...D.claims]) {
   for (const e of h.builds_on_external || []) addUse("builds", h.key || h.id, e);
-  for (const e of h.background || []) addUse("background", h.key || h.id, e);
+  for (const e of (h.background || []).filter(e => isExt(e.id))) addUse("background", h.key || h.id, e);
 }
 
 // The field the atlas opens on (D.start, a field id; none = the whole atlas, as before). The root view, the
@@ -1652,12 +1657,15 @@ function claimCard(c, o = {}) {
 // in the panel only. The marks differ: dashed for a citation, dotted for background.
 const extHelp = `<a class="hl" href="#help/claims/outside" data-help="claims/outside">ⓘ</a>`;
 function extRefsHtml(h) {
-  const b = [...(h.builds_on_external || [])].sort((x, y) => xNewestFirst(x.id, y.id)), g = [...(h.background || [])].sort((x, y) => xNewestFirst(x.id, y.id));
+  const b = [...(h.builds_on_external || [])].sort((x, y) => xNewestFirst(x.id, y.id)), all = h.background || [];
+  const g = all.filter(e => isExt(e.id)).sort((x, y) => xNewestFirst(x.id, y.id)), gd = all.filter(e => !isExt(e.id)).sort(dNewestFirst);
   const btn = id => `<button type="button" data-act="ext" data-id="${esc(id)}">${esc(xlabel(id))}</button>`;
+  const dbtn = id => `<button type="button" data-act="select" data-id="${esc(id)}">${esc(P.has(id) ? plabel(id) : clabel(id))}</button>`;
   return (b.length ? `<ul class="refs"><li class="w">Builds on, outside the atlas ${extHelp}</li>` +
       b.map(q => `<li>${btn(q.id)} <span class="xtag" title="Not a dot on the map: it opens in this panel">not on the map</span> <span class="w">— cited at ${esc(q.where)}</span></li>`).join("") + "</ul>" : "") +
-    (g.length ? `<ul class="refs"><li class="w">Background, not cited by it ${extHelp}</li>` +
-      g.map(q => `<li>${btn(q.id)} <span class="btag" title="Related work the paper does not cite; not on the map">background</span> <span class="w">— ${esc(q.why)}</span></li>`).join("") + "</ul>" : "");
+    (g.length + gd.length ? `<ul class="refs"><li class="w">Background, not cited by it ${extHelp}</li>` +
+      g.map(q => `<li>${btn(q.id)} <span class="btag" title="Related work the paper does not cite; not on the map">background</span> <span class="w">— ${esc(q.why)}</span></li>`).join("") +
+      gd.map(q => `<li>${dbtn(q.id)} <span class="btag" title="Related work of the atlas that the paper does not cite">background</span> <span class="w">— ${esc(q.why)}</span></li>`).join("") + "</ul>" : "");
 }
 const extItem = (id, note, bg) => {
   const c = XC.get(id), e = XP.get(xPaperOf(id));
@@ -1665,13 +1673,21 @@ const extItem = (id, note, bg) => {
 };
 // the sections of a paper: what it builds on outside the atlas, and its background
 function extSections(h) {
-  const b = [...(h.builds_on_external || [])].sort((x, y) => xNewestFirst(x.id, y.id)), g = [...(h.background || [])].sort((x, y) => xNewestFirst(x.id, y.id));
+  const b = [...(h.builds_on_external || [])].sort((x, y) => xNewestFirst(x.id, y.id)), all = h.background || [];
+  const g = all.filter(e => isExt(e.id)).sort((x, y) => xNewestFirst(x.id, y.id)), gd = all.filter(e => !isExt(e.id)).sort(dNewestFirst);
+  const dItem = q => {
+    const isP = P.has(q.id), fld = P.get(isP ? q.id : C.get(q.id).paper).field;
+    return `<li><button type="button" data-act="select" data-id="${esc(q.id)}"><span class="sw" style="--c:${colour(fld)}"></span><span class="t"><b>${esc(isP ? plabel(q.id) : clabel(q.id))}</b> · ${esc(isP ? P.get(q.id).title : C.get(q.id).text)}<span class="xnote"><span class="btag">background</span> ${esc(q.why)}</span></span></button></li>`;
+  };
   return (b.length ? `<h3>Builds on, outside the atlas (${b.length}) ${extHelp}</h3>
       <p class="lead">Work it cites that is not in the atlas: not on the map, shown here only. Click one to open it in this panel.</p>
       <ul class="plist">${b.map(q => extItem(q.id, "cited at " + q.where)).join("")}</ul>` : "") +
     (g.length ? `<h3>Background (${g.length}) ${extHelp}</h3>
       <p class="lead">Related work it does not cite, added by the atlas as context: not on the map, shown here only. Click one to open it in this panel.</p>
-      <ul class="plist">${g.map(q => extItem(q.id, q.why, true)).join("")}</ul>` : "");
+      <ul class="plist">${g.map(q => extItem(q.id, q.why, true)).join("")}</ul>` : "") +
+    (gd.length ? `<h3>Background (${gd.length}) ${extHelp}</h3>
+      <p class="lead">Related work of the atlas that it does not cite, added as context. Click one to select it on the map.</p>
+      <ul class="plist">${gd.map(dItem).join("")}</ul>` : "");
 }
 const paperItem = k => `<li><button type="button" data-act="select" data-id="${esc(k)}"><span class="sw" style="--c:${colour(P.get(k).field)}"></span><span class="t">${esc(plabel(k))} · ${esc(P.get(k).title)}</span></button></li>`;
 const claimItem = id => `<li><button type="button" data-act="select" data-id="${esc(id)}"><span class="sw" style="--c:${colour(P.get(C.get(id).paper).field)}"></span><span class="t"><b>${esc(clabel(id))}</b> · ${esc(C.get(id).text)}</span></button></li>`;

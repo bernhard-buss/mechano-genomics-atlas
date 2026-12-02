@@ -107,20 +107,22 @@ for (const e of D.external) {
   }
 }
 const known = id => ext.has(id) || extClaims.has(id);
-const paperKey = id => (ext.has(id) ? id : extClaims.get(id)?.paper);
+const drawn = id => papers.has(id) || claims.has(id);            // background may also name a paper or claim of the atlas
+const paperKey = id => (ext.has(id) ? id : extClaims.has(id) ? extClaims.get(id).paper : papers.has(id) ? id : claims.get(id)?.paper);
 for (const h of [...D.papers, ...D.claims]) {
   const who = h.key || h.id, own = papers.get(h.paper || h.key);
   for (const [what, field] of [["builds_on_external", "where"], ["background", "why"]]) {
     for (const e of h[what] || []) {
-      if (!known(e.id)) { fail(`${who}: ${what} ${e.id} is not an external paper or claim on the page`); continue; }
+      if (!known(e.id) && !(what === "background" && drawn(e.id))) { fail(`${who}: ${what} ${e.id} is not an external paper or claim on the page`); continue; }
       if (!e[field]) fail(`${who}: ${what} ${e.id} has no ${field}`);
+      if (what === "background" && !known(e.id) && paperKey(e.id) === (h.paper || h.key)) fail(`${who}: background ${e.id} is a work of the same paper`);
       if (what === "builds_on_external" && ext.get(paperKey(e.id)).year > own.year) fail(`${who}: builds on ${e.id}, from a later paper`);
     }
   }
 }
 // background is what the paper does not cite
 for (const p of D.papers) {
-  const cited = new Set([p, ...D.claims.filter(c => c.paper === p.key)].flatMap(h => (h.builds_on_external || []).map(e => paperKey(e.id))));
+  const cited = new Set([p, ...D.claims.filter(c => c.paper === p.key)].flatMap(h => [...(h.builds_on_external || []), ...(h.pre || [])].map(e => paperKey(e.id))));
   for (const h of [p, ...D.claims.filter(c => c.paper === p.key)]) for (const e of h.background || []) if (cited.has(paperKey(e.id))) fail(`${h.key || h.id}: background ${e.id} is also cited by ${p.key}`);
 }
 
