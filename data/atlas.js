@@ -5903,6 +5903,35 @@ window.MGA = {
    "role": "other"
   },
   {
+   "key": "weiss2007fibroblasts",
+   "first": "Weiss",
+   "authors": [
+    [
+     "Weiss",
+     "ROBERT A."
+    ],
+    [
+     "Weiss",
+     "MARGARET A."
+    ],
+    [
+     "Beasley",
+     "KAREN L."
+    ],
+    [
+     "Munavalli",
+     "GIRISH"
+    ]
+   ],
+   "year": 2007,
+   "month": 3,
+   "title": "Autologous Cultured Fibroblast Injection for Facial Contour Deformities: A Prospective, Placebo-Controlled, Phase III Clinical Trial",
+   "venue": "Dermatologic Surgery",
+   "doi": "10.1111/j.1524-4725.2007.33060.x",
+   "field": "delivery/cell-therapy",
+   "role": "other"
+  },
+  {
    "key": "soni2007unfolding",
    "first": "Soni",
    "authors": [
@@ -6948,6 +6977,65 @@ window.MGA = {
    "pmid": "19624427",
    "openalex": "W2093106510",
    "field": "skin/ethnicity",
+   "role": "other"
+  },
+  {
+   "key": "kern2009fibroblasts",
+   "first": "Kern",
+   "authors": [
+    [
+     "Kern",
+     "Johannes S"
+    ],
+    [
+     "Loeckermann",
+     "Stefan"
+    ],
+    [
+     "Fritsch",
+     "Anja"
+    ],
+    [
+     "Hausser",
+     "Ingrid"
+    ],
+    [
+     "Roth",
+     "Wera"
+    ],
+    [
+     "Magin",
+     "Thomas M"
+    ],
+    [
+     "Mack",
+     "Claudia"
+    ],
+    [
+     "Müller",
+     "Marcel L"
+    ],
+    [
+     "Paul",
+     "Oliver"
+    ],
+    [
+     "Ruther",
+     "Patrick"
+    ],
+    [
+     "Bruckner-Tuderman",
+     "Leena"
+    ]
+   ],
+   "year": 2009,
+   "month": 9,
+   "title": "Mechanisms of Fibroblast Cell Therapy for Dystrophic Epidermolysis Bullosa: High Stability of Collagen VII Favors Long-term Skin Integrity",
+   "venue": "Molecular Therapy",
+   "doi": "10.1038/mt.2009.144",
+   "pmid": "19568221",
+   "openalex": "W1980369120",
+   "field": "delivery/cell-therapy",
    "role": "other"
   },
   {
@@ -8162,6 +8250,45 @@ window.MGA = {
    "role": "group"
   },
   {
+   "key": "kirsner2012spray",
+   "first": "Kirsner",
+   "authors": [
+    [
+     "Kirsner",
+     "Robert S"
+    ],
+    [
+     "Marston",
+     "William A"
+    ],
+    [
+     "Snyder",
+     "Robert J"
+    ],
+    [
+     "Lee",
+     "Tommy D"
+    ],
+    [
+     "Cargill",
+     "D Innes"
+    ],
+    [
+     "Slade",
+     "Herbert B"
+    ]
+   ],
+   "year": 2012,
+   "month": 9,
+   "title": "Spray-applied cell therapy with human allogeneic fibroblasts and keratinocytes for the treatment of chronic venous leg ulcers: a phase 2, multicentre, double-blind, randomised, placebo-controlled trial",
+   "venue": "The Lancet",
+   "doi": "10.1016/s0140-6736(12)60644-8",
+   "pmid": "22863328",
+   "openalex": "W2101215929",
+   "field": "delivery/cell-therapy",
+   "role": "other"
+  },
+  {
    "key": "maharana2012compartments",
    "first": "Maharana",
    "authors": [
@@ -8526,6 +8653,45 @@ window.MGA = {
    "pmid": "23516352",
    "openalex": "W2272546316",
    "field": "computational",
+   "role": "other"
+  },
+  {
+   "key": "raphael2013depth",
+   "first": "Raphael",
+   "authors": [
+    [
+     "Raphael",
+     "Anthony P."
+    ],
+    [
+     "Meliga",
+     "Stefano C."
+    ],
+    [
+     "Chen",
+     "Xianfeng"
+    ],
+    [
+     "Fernando",
+     "Germain J.P."
+    ],
+    [
+     "Flaim",
+     "Christopher"
+    ],
+    [
+     "Kendall",
+     "Mark A.F."
+    ]
+   ],
+   "year": 2013,
+   "month": 3,
+   "title": "Depth-resolved characterization of diffusion properties within and across minimally-perturbed skin layers",
+   "venue": "Journal of Controlled Release",
+   "doi": "10.1016/j.jconrel.2012.12.010",
+   "pmid": "23266447",
+   "openalex": "W1967642964",
+   "field": "transport/skin",
    "role": "other"
   },
   {
@@ -12711,6 +12877,45 @@ window.MGA = {
    "role": "group"
   },
   {
+   "key": "tsuboi2020dsc",
+   "first": "Tsuboi",
+   "authors": [
+    [
+     "Tsuboi",
+     "Ryoji"
+    ],
+    [
+     "Niiyama",
+     "Shiro"
+    ],
+    [
+     "Irisawa",
+     "Ryokichi"
+    ],
+    [
+     "Harada",
+     "Kazutoshi"
+    ],
+    [
+     "Nakazawa",
+     "Yosuke"
+    ],
+    [
+     "Kishimoto",
+     "Jiro"
+    ]
+   ],
+   "year": 2020,
+   "month": 7,
+   "title": "Autologous cell–based therapy for male and female pattern hair loss using dermal sheath cup cells: A randomized placebo-controlled double-blinded dose-finding clinical study",
+   "venue": "Journal of the American Academy of Dermatology",
+   "doi": "10.1016/j.jaad.2020.02.033",
+   "pmid": "32147390",
+   "openalex": "W3009464153",
+   "field": "delivery/cell-therapy",
+   "role": "other"
+  },
+  {
    "key": "cordeiro2020templates",
    "first": "Cordeiro",
    "authors": [
@@ -16698,6 +16903,10 @@ window.MGA = {
    "tucker1984binding"
   ],
   [
+   "kern2009fibroblasts",
+   "wong2008rdeb"
+  ],
+  [
    "klingberg2014prestress",
    "hinz2001tension"
   ],
@@ -17859,6 +18068,10 @@ window.MGA = {
   ],
   [
    "petrof2013erosions",
+   "kirsner2012spray"
+  ],
+  [
+   "petrof2013erosions",
    "wong2008rdeb"
   ],
   [
@@ -18166,8 +18379,16 @@ window.MGA = {
    "martanto2006microinfusion"
   ],
   [
+   "romgens2015diffusion",
+   "raphael2013depth"
+  ],
+  [
    "romgens2016compartment",
    "kretsos2008dermis"
+  ],
+  [
+   "romgens2016compartment",
+   "raphael2013depth"
   ],
   [
    "romgens2016compartment",
@@ -19824,6 +20045,10 @@ window.MGA = {
   [
    "wang2025ultrasound",
    "wang2023density"
+  ],
+  [
+   "wei2018microneedle",
+   "raphael2013depth"
   ],
   [
    "wei2018microneedle",
@@ -23019,6 +23244,28 @@ window.MGA = {
    "pre": []
   },
   {
+   "id": "weiss2007fibroblasts.1",
+   "paper": "weiss2007fibroblasts",
+   "n": 1,
+   "text": "Double-blind randomised phase III trial (N = 215) of autologous cultured living fibroblasts (20 million/mL, three doses at 1- to 2-week intervals) against placebo (transport medium without cells) for facial contour defects such as rhytids and acne scars; efficacy assessed at 1, 2, 4, 6, 9 and 12 months.",
+   "where": "Abstract; Methods (PDF pp. 1–2, Dermatol. Surg. 33:263–268)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "weiss2007fibroblasts.2",
+   "paper": "weiss2007fibroblasts",
+   "n": 2,
+   "text": "Living fibroblasts gave significantly greater improvement than placebo, with the difference significant at 6 months (p < .0001); the responder rate rose to 77.3 % at 2 months against about 34.3 % for placebo, and at 9 and 12 months treated patients kept benefit with response rates of 75.0 % and 81.6 %. No serious treatment-related adverse events were reported.",
+   "where": "Abstract; Results (PDF pp. 1 and 3)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "finding",
+   "pre": []
+  },
+  {
    "id": "soni2007unfolding.1",
    "paper": "soni2007unfolding",
    "n": 1,
@@ -23751,6 +23998,28 @@ window.MGA = {
    "where": "Results and Figs 5–11 read on the page images, PDF pp. 4–5",
    "status": "full text",
    "checked": "2026-11-18",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "kern2009fibroblasts.1",
+   "paper": "kern2009fibroblasts",
+   "n": 1,
+   "text": "In a mouse model of recessive dystrophic epidermolysis bullosa (RDEB, loss of collagen VII), intradermal injection of wild-type fibroblasts in more than 50 mice raised collagen VII at the dermal–epidermal junction 3.5- to 4.7-fold. Biosynthesis lasted under 28 days, yet collagen VII stayed stable and improved skin integrity and resistance to mechanical forces for at least 100 days (digital 3D-skin shear sensor).",
+   "where": "Abstract; Results (PDF pp. 1, 4–5, Mol. Ther. 17)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "kern2009fibroblasts.2",
+   "paper": "kern2009fibroblasts",
+   "n": 2,
+   "text": "Species-specific antibodies, collagen VII-deficient fibroblasts, gene expression analyses and cytokine arrays show the injected fibroblasts are the major source of the newly deposited collagen VII. Apart from transitory mild inflammation no adverse effects were seen: the cells stayed within 10 mm of the injection site and did not proliferate, form tumours or cause fibrosis.",
+   "where": "Abstract; Results (PDF pp. 1–2, 6–8)",
+   "status": "full text",
+   "checked": "2026-12-03",
    "kind": "finding",
    "pre": []
   },
@@ -24635,6 +24904,28 @@ window.MGA = {
    "pre": []
   },
   {
+   "id": "kirsner2012spray.1",
+   "paper": "kirsner2012spray",
+   "n": 1,
+   "text": "Phase 2, multicentre, double-blind, randomised, placebo-controlled trial of spray-applied growth-arrested allogeneic neonatal keratinocytes and fibroblasts (HP802-247) on chronic venous leg ulcers (28 centres; five arms of 45, 44, 43, 46 and 50 patients; all required visits completed by 205 patients; four-layer compression for all). Primary endpoint: mean percentage change in wound area at 12 weeks.",
+   "where": "Summary, Methods and Findings (PDF p. 1, Lancet 380, 2012)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "kirsner2012spray.2",
+   "paper": "kirsner2012spray",
+   "n": 2,
+   "text": "Active treatment gave a significantly greater mean reduction of wound area than vehicle (p = 0.0446); the dose of 0.5 × 10^6 cells/mL every 14 days showed the largest improvement over vehicle (15.98 %, 95 % CI 5.56–26.41, p = 0.0028). Adverse events were much the same across groups, with only new skin ulcers and cellulitis in more than 5 % of patients, so the authors name this as the optimum dose.",
+   "where": "Summary, Findings and Interpretation (PDF p. 1)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "finding",
+   "pre": []
+  },
+  {
    "id": "maharana2012compartments.1",
    "paper": "maharana2012compartments",
    "n": 1,
@@ -25089,6 +25380,28 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "method",
+   "pre": []
+  },
+  {
+   "id": "raphael2013depth.1",
+   "paper": "raphael2013depth",
+   "n": 1,
+   "text": "A depth-resolved method gives the diffusion properties of heterogeneous skin: fluorescent probes (70 kDa and 2 MDa rhodamine-dextrans) are deposited precisely in minimally perturbed in vivo mouse skin layers by coated projections (nanopatch) and followed by 3D confocal imaging and image processing, and the local diffusivity is plotted against skin depth.",
+   "where": "Abstract; Methods and Results, Fig. 1–2 (PDF pp. 1–3, J. Control. Release 2013)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "method",
+   "pre": []
+  },
+  {
+   "id": "raphael2013depth.2",
+   "paper": "raphael2013depth",
+   "n": 2,
+   "text": "The diffusivity of the delivered macromolecules is low within the packed cellular arrangement of the epidermis and rises gradually through the dermis by about an order of magnitude, as the pores of the fibrillar network enlarge from the papillary to the reticular dermis; the authors note the use for controlled delivery of drugs (e.g. vaccines) to specific sites such as antigen-presenting cells.",
+   "where": "Abstract; Results (PDF pp. 1 and 5)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "finding",
    "pre": []
   },
   {
@@ -29813,6 +30126,28 @@ window.MGA = {
      "where": "Main text: \"mechanical stimulus, such as compressive load, which could be experienced in ageing tissues, leads to differential gene expression depending on the mechanical state of cells 7\" (Damodaran et al. 2018 is ref. 7)."
     }
    ]
+  },
+  {
+   "id": "tsuboi2020dsc.1",
+   "paper": "tsuboi2020dsc",
+   "n": 1,
+   "text": "Randomised, placebo-controlled, double-blinded, dose-finding 12-month study of autologous dermal sheath cup (DSC) cells, cultured from occipital hair follicles, for male and female pattern hair loss: 65 participants (50 men and 15 women aged 33 to 64 years) received single injections of three cell doses or placebo in four randomised scalp regions.",
+   "where": "Abstract; Methods and Results, participant characteristics (PDF pp. 1–3, J. Am. Acad. Dermatol. 83:109–116)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "tsuboi2020dsc.2",
+   "paper": "tsuboi2020dsc",
+   "n": 2,
+   "text": "Total hair density and cumulative hair diameter at the lowest-dose site (the lowest dose tested) were significantly higher than at the placebo site after 6 and 9 months; men and women improved similarly and there were no serious adverse events. The authors note that no lower cell numbers were tested and that the effect was temporary until 9 months.",
+   "where": "Abstract; Results (PDF pp. 1, 4–6)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "finding",
+   "pre": []
   },
   {
    "id": "cordeiro2020templates.1",
