@@ -2,6 +2,10 @@
 
 Newest version first. Each entry says what you can do or see differently.
 
+## Unreleased
+
+- **Arrows stop short of the circles.** In a modelled claim's chain, the arrow between two level circles now leaves the source circle 1 px outside its edge and its arrowhead stops 1 px short of the target circle, so the head no longer touches it. The arrow is aimed along the line to the circles' centres at both ends, still as a curved arc with its label above it, and for a claim whose cause and effect sit at the same level the loop leaves and re-enters the circle along such lines too.
+
 ## 0.8.0 — 2026-12-02
 
 - **Clicks, without double clicks.** A click selects a paper or claim; a click on the selected one centres it, with all later work that builds on it. A click on the background inside the disc unselects; a click outside the disc keeps the selection and goes back one level (claim → paper → field → parent field; nothing further at the whole atlas). A field now opens only by its name on the rim (or in the path or the panel): a click in its sector just unselects. Double clicks and double taps are gone; taps work the same way.

@@ -645,6 +645,54 @@ const store = {
   set(k, v) { try { localStorage.setItem(k, v); } catch (e) { /* private mode */ } },
   remove(k) { try { localStorage.removeItem(k); } catch (e) { /* private mode */ } },
 };
+// >>> arrows
+// The arrow between two level circles of a modelled claim (pure; tests/layout.mjs runs this block). It is aimed
+// at the circles' centres: it leaves the source circle along the ray from its centre, 1px outside the circle's
+// edge, and its arrowhead points along the ray to the target's centre, its tip 1px outside the target circle's
+// edge, so the head never touches the circle. The arc between is a quadratic curve that bows upward (a circle to
+// itself: a cubic loop), whose end tangents are those rays.
+const ARROW = (() => {
+  const STROKE = 1.6;                     // the arrow's stroke width (css .model .arr)
+  const EDGE = 0.75, GAP = 1;             // half the circle's stroke (css .model .lvl circle), and the clear space left
+  const TIP = (8 - 6) * 7 * STROKE / 8;   // how far the tip of the marker (viewBox 8, refX 6, markerWidth 7 stroke widths) lies beyond the path's end
+  const f = v => Math.round(v * 100) / 100;
+  const at = (c, ang, r) => [c[0] + r * Math.cos(ang), c[1] + r * Math.sin(ang)];
+  const cross = (u, v) => u[0] * v[1] - u[1] * v[0];
+  // from circle A (centre [x, y], radius) to circle B; lift: how high the arc rises above the chord (its look)
+  function between(A, ra, B, rb, lift) {
+    const ex = (r) => r + EDGE + GAP;
+    let d, p0, p3, tip, pts;
+    if (A[0] === B[0] && A[1] === B[1]) {
+      const al = 35 * Math.PI / 180, k = 28, R = ex(ra);
+      const up = a => [Math.sin(a), -Math.cos(a)];
+      const u0 = up(-al), u1 = up(al);
+      p0 = [A[0] + R * u0[0], A[1] + R * u0[1]];
+      tip = [A[0] + R * u1[0], A[1] + R * u1[1]];                          // the head points back at the centre
+      p3 = [tip[0] + TIP * u1[0], tip[1] + TIP * u1[1]];
+      const c1 = [p0[0] + k * u0[0], p0[1] + k * u0[1]], c2 = [p3[0] + k * u1[0], p3[1] + k * u1[1]];
+      d = `M${f(p0[0])} ${f(p0[1])}C${f(c1[0])} ${f(c1[1])} ${f(c2[0])} ${f(c2[1])} ${f(p3[0])} ${f(p3[1])}`;
+      pts = t => [0, 1].map(i => (1 - t) ** 3 * p0[i] + 3 * (1 - t) ** 2 * t * c1[i] + 3 * (1 - t) * t * t * c2[i] + t ** 3 * p3[i]);
+    } else {
+      const beta = Math.atan2(B[1] - A[1], B[0] - A[0]), sgn = B[0] > A[0] ? 1 : -1, span = Math.hypot(B[0] - A[0], B[1] - A[1]);
+      const th = Math.atan(4 * lift / span);                               // the slope of the arc's ends: it rises `lift` above the chord
+      const as = beta - sgn * th, ae = beta + sgn * th;
+      const s = [Math.cos(as), Math.sin(as)], e = [Math.cos(ae), Math.sin(ae)];
+      p0 = at(A, as, ex(ra));
+      tip = at(B, ae, -ex(rb));
+      p3 = [tip[0] - TIP * e[0], tip[1] - TIP * e[1]];
+      const t = cross([p3[0] - p0[0], p3[1] - p0[1]], e) / cross(s, e);
+      const c = [p0[0] + t * s[0], p0[1] + t * s[1]];
+      d = `M${f(p0[0])} ${f(p0[1])}Q${f(c[0])} ${f(c[1])} ${f(p3[0])} ${f(p3[1])}`;
+      pts = u => [0, 1].map(i => (1 - u) ** 2 * p0[i] + 2 * (1 - u) * u * c[i] + u * u * p3[i]);
+    }
+    let apex = Infinity;
+    for (let i = 0; i <= 40; i++) apex = Math.min(apex, pts(i / 40)[1]);
+    return { d, start: p0, end: p3, tip, apex, tipLength: TIP };
+  }
+  return { between, TIP, EDGE, GAP, STROKE };
+})();
+// <<< arrows
+
 const esc = s => String(s == null ? "" : s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 const svgEl = (tag, attrs, parent) => {
   const e = document.createElementNS(SVGNS, tag);
@@ -1540,11 +1588,11 @@ function modelSvg(c) {
   if (!m.measures) {
     const a = x(LEVEL.get(m.from.level).i), b = x(LEVEL.get(m.to.level).i);
     const lift = 10 + Math.min(18, Math.abs(b - a) / 8);
-    const d = a === b ? `M${a - 5} ${Y - 7}C${a - 16} ${Y - 30} ${a + 16} ${Y - 30} ${a + 5} ${Y - 7}` : `M${a} ${Y - 7}Q${(a + b) / 2} ${Y - 7 - lift * 2} ${b} ${Y - 7}`;
-    s += `<path class="arr" d="${d}" marker-end="url(#ah)"/>`;
+    const ar = ARROW.between([a, Y], 5.5, [b, Y], 5.5, lift);              // both ends are drawn "on", radius 5.5
+    s += `<path class="arr" d="${ar.d}" marker-end="url(#ah)"/>`;
     // the label sits clear of the arrow: its baseline above the arrow's apex by half the stroke, the
     // descenders of the label and a pixel of gap; the drawing grows upward where a high arrow needs it
-    const apex = a === b ? Y - 24.25 : Y - 7 - lift, ly = apex - 4;
+    const ly = ar.apex - 4;
     top = Math.min(0, Math.floor(ly - 10));
     s += `<text class="eff" x="${(a + b) / 2}" y="${ly}" text-anchor="middle">${esc(EFFECT.get(m.effect) ? m.effect : m.effect)}</text>`;
   } else s += `<text class="eff" x="${x(LEVEL.get(m.measures.level).i)}" y="12" text-anchor="middle">measures</text>`;
