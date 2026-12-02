@@ -426,3 +426,10 @@ A public, read-only browser for Shivashankar-group papers and the papers they bu
 > record all prompts in prompt-history.md (use all of this chat history, if they built / edited the software)
 
 *This file.*
+
+**58.**
+
+> ok we should find a way to model references outside of mechano-genomics in the atlas, be it just by showing it in the panel as reference and claim builds on, and navigatable and just showing it in panel. can you add that?
+> and regarding the comparable background information, we could add a section in the panel where we reference them even though they are not referenced by the paper or claims themselves, navigatable as well, without appearing in the atlas. would that work for you?
+
+*Works outside the atlas open in the panel only: what a paper or claim builds on there, and a separate background section; neither is on the map or counted.*

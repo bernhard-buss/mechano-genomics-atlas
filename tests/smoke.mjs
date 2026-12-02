@@ -506,6 +506,60 @@ function run(screen) {
       if (pb.scrollTop !== 345) fail(`${screen}: back, the panel is not scrolled to where it was left (${pb.scrollTop})`);
       M.select(null); await drain();
     }
+    // works outside the atlas: opened in the panel only (builds on, background), never on the map, with a way back
+    {
+      const pb = byId.get("pbody");
+      const panelClick = (act, id) => { const t = new El("button"); t.setAttribute("data-act", act); if (id) t.setAttribute("data-id", id); pb.fire("click", { target: t }); };
+      const LIAO = "liao2026chromatin", NAK = "nakao1997smad", BR = "braunger2024aging", FL = "fleischer2018transcriptome";
+      const extIds = D.external.flatMap(e => [e.key, ...e.claims.map(c => c.id)]);
+      const drawn = new Set(D.papers.map(q => q.key));
+      if (!D.external.length || D.external.some(e => drawn.has(e.key))) fail(`${screen}: external papers missing or also drawn`);
+      const nodes = M.layout({ root: null, focus: null }, "papers").nodes;
+      if (D.external.some(e => nodes.has(e.key))) fail(`${screen}: an external paper is a node of the map`);
+      M.fullAtlas(); await drain();
+      M.select(LIAO); await drain();
+      if (!/Background \(\d+\)/.test(pb.innerHTML) || /Builds on, outside the atlas/.test(pb.innerHTML) || !pb.innerHTML.includes(`data-act="ext" data-id="${NAK}"`)) fail(`${screen}: the panel of ${LIAO} lacks its background section (or shows one as a citation)`);
+      pb.scrollTop = 211;
+      panelClick("ext", NAK); await drain();
+      if (st().ext !== NAK || st().sel !== LIAO) fail(`${screen}: opening ${NAK} changed the selection on the map (${st().sel}, ${st().ext})`);
+      if (!st().query.includes(`x=${NAK}`) || ctx.history.state.from !== LIAO || !pb.innerHTML.includes('data-act="back"') || !pb.innerHTML.includes("outside the atlas")) fail(`${screen}: the entry of ${NAK} lacks its address, back link or mark`);
+      if (!pb.innerHTML.includes('data-act="select" data-id="liao2026chromatin.3"') || !pb.innerHTML.includes("Background to (")) fail(`${screen}: the entry of ${NAK} does not name the atlas claims it is background to`);
+      panelClick("ext", `${NAK}.1`); await drain();
+      if (st().ext !== `${NAK}.1` || !pb.innerHTML.includes(`Claim ${/Nakao 1997a/.test(pb.innerHTML) ? "Nakao 1997a" : "Nakao 1997"} · 1`)) fail(`${screen}: the outside claim ${NAK}.1 does not open`);
+      panelClick("select", "liao2026chromatin.3"); await drain();
+      if (st().sel !== "liao2026chromatin.3" || st().ext || st().query.includes("x=") || ctx.history.state.from !== `${NAK}.1`) fail(`${screen}: from an outside entry to a claim of the atlas (${st().sel}, ${st().ext})`);
+      if (!pb.innerHTML.includes("Background, not cited by it")) fail(`${screen}: the claim card lacks its background list`);
+      panelClick("back"); await drain();
+      if (st().ext !== `${NAK}.1`) fail(`${screen}: back from the claim does not return to the outside entry (${st().ext})`);
+      panelClick("back"); await drain();
+      if (st().ext !== NAK || st().sel !== LIAO) fail(`${screen}: back to ${NAK} (${st().ext}, ${st().sel})`);
+      if (pb.scrollTop !== 0) fail(`${screen}: the outside entry opens scrolled (${pb.scrollTop})`);
+      panelClick("xclose"); await drain();
+      if (st().ext || st().sel !== LIAO || pb.scrollTop !== 211 || st().query.includes("x=")) fail(`${screen}: closing the entry does not return to ${LIAO} as it was (${st().ext}, ${st().sel}, ${pb.scrollTop})`);
+      // a citation is marked differently from background, and its entry lists who cites it
+      M.select(`${BR}.1`); await drain();
+      if (!pb.innerHTML.includes("Builds on, outside the atlas") || !pb.innerHTML.includes("not on the map") || /class="btag"/.test(pb.innerHTML)) fail(`${screen}: ${BR}.1 shows its outside citation wrongly`);
+      panelClick("ext", FL); await drain();
+      if (!pb.innerHTML.includes("Built on by, in the atlas") || !pb.innerHTML.includes(`data-id="${BR}.1"`) || !pb.innerHTML.includes('data-id="lee2020modules.1"')) fail(`${screen}: the entry of ${FL} does not list who builds on it`);
+      panelClick("ext", `${FL}.1`); await drain();           // its claim: the citations of the paper as a whole are listed there too
+      if (!pb.innerHTML.includes("the paper as a whole")) fail(`${screen}: the outside claim ${FL}.1 does not list the citations of its paper`);
+      panelClick("back"); await drain();
+      document.fire("keydown", { key: "Escape" }); await drain();
+      if (st().ext || st().sel !== `${BR}.1`) fail(`${screen}: Escape does not close the outside entry (${st().ext}, ${st().sel})`);
+      // an address with an entry opens it; an unknown one is ignored; a selection on the map closes it
+      location.search = `?x=${NAK}&v=papers&m=map`;
+      if (M.readUrl().ext !== NAK) fail(`${screen}: the address x=${NAK} is not read`);
+      location.search = "?x=nobody1999nothing";
+      if (M.readUrl().ext !== null) fail(`${screen}: an unknown x= is not ignored`);
+      location.search = "";
+      M.select(LIAO); await drain();
+      M.showExternal(NAK); await drain();
+      M.select(LIAO); await drain();
+      if (st().ext) fail(`${screen}: selecting on the map leaves the outside entry open`);
+      // every outside entry renders (the stub fails on "undefined" or NaN), and none is on the map
+      for (const id of extIds) { M.showExternal(id); await drain(); if (st().ext !== id) fail(`${screen}: ${id} does not open`); }
+      M.select(null); await drain();
+    }
     // the chain drawing of a claim: the label of its arrow sits clear of the arrow, its baseline above the
     // arrow's apex by half the stroke, the descenders and a pixel of gap
     if (screen === "desktop") {
@@ -525,7 +579,7 @@ function run(screen) {
     // the lists in the panel run outward in time: what a paper or claim builds on newest first, what builds
     // on it (class later) oldest first
     if (screen === "desktop") {
-      const yearOf = id => { const c = D.claims.find(x => x.id === id); return D.papers.find(pp => pp.key === (c ? c.paper : id)).year; };
+      const yearOf = id => { const c = D.claims.find(x => x.id === id) || D.external.flatMap(e => e.claims).find(x => x.id === id); return [...D.papers, ...D.external].find(pp => pp.key === (c ? c.paper : id)).year; };
       let rising = [];
       for (const id of [...D.papers.map(pp => pp.key), ...D.claims.map(c => c.id)]) {
         M.focus(id);

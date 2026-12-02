@@ -20,7 +20,10 @@ the same source.
 What leaves the private repository: for each paper, its key, authors, title, venue,
 year and month, DOI, PubMed and OpenAlex ids, and field; the citations between corpus
 papers; claims checked against the full text or the abstract (text, location,
-status, date, kind, modelled form, prerequisites); the fields and the vocabulary.
+status, date, kind, modelled form, prerequisites); the fields and the vocabulary;
+and `external`, the papers outside the atlas (authors, title, venue, year, DOI, a
+line on why each is there, their checked claims), which are never map nodes, with the
+`builds_on_external` and `background` links to them on papers and claims.
 No abstracts, no notes, no lab data.
 
 `node tests/data.mjs` checks the rules the viewer relies on.

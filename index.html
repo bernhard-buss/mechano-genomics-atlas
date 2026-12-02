@@ -262,6 +262,12 @@ a{color:var(--accent)}
 .plist button:hover .t{color:var(--accent);text-decoration:underline}
 .plist .t{flex:1;min-width:0}
 .plist .n{color:var(--soft);font-size:12px;font-variant-numeric:tabular-nums}
+/* outside the atlas: no dot on the map, so a hollow dashed mark; background is dotted, a citation dashed */
+.sw.ext{background:none;border:1.5px dashed var(--soft);box-sizing:border-box}
+.xtag,.btag{font-size:11px;border-radius:999px;padding:1px 8px;white-space:nowrap;border:1px dashed var(--soft);color:var(--soft)}
+.btag{border-style:dotted}
+.xnote{display:block;font-size:12px;color:var(--soft);margin-top:1px}
+.claim.xclaim{border-style:dashed}
 .legend{list-style:none;padding:0;margin:0}
 .legend li button{display:flex;align-items:center;gap:8px;width:100%;border:0;background:none;padding:5px 4px;border-radius:7px;cursor:pointer;text-align:left}
 .legend li button:hover{background:var(--accent-2)}
@@ -462,7 +468,7 @@ kbd{font:11.5px ui-monospace,Menlo,monospace;border:1px solid var(--rule);border
 <script src="data/atlas.js"></script>
 <script>
 "use strict";
-const VERSION = "0.6.0";
+const VERSION = "0.7.0";
 
 // >>> layout
 // Pure functions: the same data and view give the same picture (tests/layout.mjs runs this block).
@@ -737,9 +743,35 @@ const oldestIn = fid => ORDER.find(k => within(P.get(k).field, fid));
 const isClaim = id => C.has(id);
 const paperOf = id => isClaim(id) ? C.get(id).paper : id;
 
+// ---------- outside the atlas ----------
+// Works that are no dot on the map (D.external): a paper or claim of the atlas builds on them (builds_on_external:
+// it cites them, at the place given) or lists them as background (background: it does not cite them). They open
+// in the panel only, never on the map, and are counted nowhere (D.papers and D.claims are the corpus).
+const EXT = D.external || [];
+const X = new Map(), XC = new Map(), XP = new Map(EXT.map(e => [e.key, e]));      // paper or claim id → record; claims; papers
+for (const e of EXT) { X.set(e.key, e); for (const c of e.claims) { X.set(c.id, c); XC.set(c.id, c); } }
+const xPaperOf = id => XC.has(id) ? XC.get(id).paper : id;
+const XORDER = [...EXT].sort((a, b) => a.year - b.year || (a.key < b.key ? -1 : 1)).map(e => e.key);
+const XRANK = new Map(XORDER.map((k, i) => [k, i]));
+const xNewestFirst = (a, b) => XRANK.get(xPaperOf(b)) - XRANK.get(xPaperOf(a)) || (XC.has(a) && XC.has(b) ? XC.get(a).n - XC.get(b).n : 0);
+const XTAG = new Map();
+{
+  const groups = new Map();
+  for (const k of XORDER) push(groups, XP.get(k).first + "|" + XP.get(k).year, k);
+  for (const keys of groups.values()) keys.forEach((k, i) => XTAG.set(k, XP.get(k).year + (keys.length > 1 ? "abcdefghij"[i] : "")));
+}
+const xplabel = k => `${XP.get(k).first} ${XTAG.get(k)}`;
+const xlabel = id => XC.has(id) ? `${xplabel(XC.get(id).paper)} · ${XC.get(id).n}` : xplabel(id);
+const extUsers = new Map();      // external paper key → [{ kind: "builds" | "background", by: paper or claim id, target: id, text }]
+const addUse = (kind, by, e) => push(extUsers, xPaperOf(e.id), { kind, by, target: e.id, text: kind === "builds" ? e.where : e.why });
+for (const h of [...D.papers, ...D.claims]) {
+  for (const e of h.builds_on_external || []) addUse("builds", h.key || h.id, e);
+  for (const e of h.background || []) addUse("background", h.key || h.id, e);
+}
+
 // ---------- state ----------
 const S = {
-  view: { root: null, focus: null }, mode: "papers", list: false, sortDir: "desc", sel: null, level: null, cur: null, hover: null, depth: 1,
+  view: { root: null, focus: null }, mode: "papers", list: false, sortDir: "desc", sel: null, ext: null, level: null, cur: null, hover: null, depth: 1,
   z: { k: 1, px: 0, py: 0 }, layout: null, frame: null, anim: null, s0: 1, cx: 0, cy: 0, W: 0, H: 0,
   sort: "date", hist: 0, links: true, theme: null,
 };
@@ -1261,6 +1293,7 @@ function go(view, o = {}) {
   S.view = { root: L.root, focus: L.focus };
   // the selection: given, or kept from before in a field view, or the newly centred paper
   S.sel = "sel" in view && L.focus ? (view.sel && shown(view.sel, L) ? view.sel : null) : L.focus || L.sel || null;
+  S.ext = o.ext && X.has(o.ext) ? o.ext : null;          // an entry outside the atlas, open in the panel (only a step back to one keeps it)
   S.layout = L;
   S.hover = null;
   $("hovercard").hidden = true;
@@ -1275,7 +1308,7 @@ const shown = (id, L = S.layout) => isClaim(id) ? L.claims.has(id) || (!L.claims
 // centre a paper or a claim (a double click): it and everything that builds on it (a claim switches to the claims view)
 function focus(id) {
   if (!P.has(id) && !C.has(id)) return;
-  if (id === S.view.focus) { if (S.sel !== id) select(id); openPanel("open"); return; }
+  if (id === S.view.focus) { if (S.sel !== id) select(id); else if (S.ext) closeExternal(); openPanel("open"); return; }
   const claim = isClaim(id);
   go({ root: null, focus: id }, { push: true, mode: claim ? "claims" : undefined,
     say: `Centred on ${claim ? "claim " + clabel(id) : plabel(id)}, with the later work that builds on it.` });
@@ -1312,8 +1345,9 @@ function select(id, o = {}) {
     if (S.view.focus) go({ root: null, focus: null, sel: id }, { push: true, say: `${isClaim(id) ? clabel(id) : plabel(id)}, in the whole atlas.` });
     else go({ root: S.view.root, focus: null, sel: id }, { keepZoom: true, push: !!o.push });
   } else {
-    const step = o.push && id !== S.sel;     // a step made in the panel: its own history entry, to come back to
+    const step = o.push && (id !== S.sel || S.ext);     // a step made in the panel: its own history entry, to come back to
     S.sel = id;
+    S.ext = null;
     computeHighlights();
     draw();
     if (step) pushUrl(); else syncUrl();
@@ -1330,6 +1364,7 @@ function openDetails() {
 }
 function unselect() {
   if (!S.sel) return;
+  S.ext = null;
   if (S.layout.outside) return go({ root: S.view.root, focus: null, sel: null }, { keepZoom: true, say: "Nothing selected." });
   S.sel = null;
   computeHighlights();
@@ -1436,7 +1471,7 @@ map.addEventListener("pointerup", e => {
   lastTap = twice ? { t: 0, id: null } : { t: now, id: target, sel: S.sel };
   if (id) {
     if (twice) return focus(id);
-    if (id !== S.sel) return select(id);
+    if (id !== S.sel || S.ext) return select(id);          // (with an outside entry open, a click on the selection shows its details again)
     // a click on the selection unselects it; its hover lines stay off until the pointer leaves it, or the
     // click would seem to do nothing
     hoverMuted = id;
@@ -1555,8 +1590,33 @@ function claimCard(c, o = {}) {
     <p class="ct">${esc(c.text)}</p>
     ${o.compact ? "" : `<div class="model">${modelSvg(c)}</div>${mw}`}
     <p class="where">Read in ${esc(c.where)} · checked ${esc(c.checked || "")}</p>
-    ${o.compact ? "" : pre + postHtml}
+    ${o.compact ? "" : pre + postHtml + extRefsHtml(c)}
   </article>`;
+}
+// what a claim builds on outside the atlas (cited at the place given) and its background (not cited); each opens
+// in the panel only. The marks differ: dashed for a citation, dotted for background.
+const extHelp = `<a class="hl" href="#help/claims/outside" data-help="claims/outside">ⓘ</a>`;
+function extRefsHtml(h) {
+  const b = [...(h.builds_on_external || [])].sort((x, y) => xNewestFirst(x.id, y.id)), g = [...(h.background || [])].sort((x, y) => xNewestFirst(x.id, y.id));
+  const btn = id => `<button type="button" data-act="ext" data-id="${esc(id)}">${esc(xlabel(id))}</button>`;
+  return (b.length ? `<ul class="refs"><li class="w">Builds on, outside the atlas ${extHelp}</li>` +
+      b.map(q => `<li>${btn(q.id)} <span class="xtag" title="Not a dot on the map: it opens in this panel">not on the map</span> <span class="w">— cited at ${esc(q.where)}</span></li>`).join("") + "</ul>" : "") +
+    (g.length ? `<ul class="refs"><li class="w">Background, not cited by it ${extHelp}</li>` +
+      g.map(q => `<li>${btn(q.id)} <span class="btag" title="Related work the paper does not cite; not on the map">background</span> <span class="w">— ${esc(q.why)}</span></li>`).join("") + "</ul>" : "");
+}
+const extItem = (id, note, bg) => {
+  const c = XC.get(id), e = XP.get(xPaperOf(id));
+  return `<li><button type="button" data-act="ext" data-id="${esc(id)}"><span class="sw ext"></span><span class="t"><b>${esc(xlabel(id))}</b> · ${esc(c ? c.text : e.title)}<span class="xnote">${bg ? `<span class="btag">background</span> ` : ""}${esc(note)}</span></span></button></li>`;
+};
+// the sections of a paper: what it builds on outside the atlas, and its background
+function extSections(h) {
+  const b = [...(h.builds_on_external || [])].sort((x, y) => xNewestFirst(x.id, y.id)), g = [...(h.background || [])].sort((x, y) => xNewestFirst(x.id, y.id));
+  return (b.length ? `<h3>Builds on, outside the atlas (${b.length}) ${extHelp}</h3>
+      <p class="lead">Work it cites that is not in the atlas: not on the map, shown here only. Click one to open it in this panel.</p>
+      <ul class="plist">${b.map(q => extItem(q.id, "cited at " + q.where)).join("")}</ul>` : "") +
+    (g.length ? `<h3>Background (${g.length}) ${extHelp}</h3>
+      <p class="lead">Related work it does not cite, added by the atlas as context: not on the map, shown here only. Click one to open it in this panel.</p>
+      <ul class="plist">${g.map(q => extItem(q.id, q.why, true)).join("")}</ul>` : "");
 }
 const paperItem = k => `<li><button type="button" data-act="select" data-id="${esc(k)}"><span class="sw" style="--c:${colour(P.get(k).field)}"></span><span class="t">${esc(plabel(k))} · ${esc(P.get(k).title)}</span></button></li>`;
 const claimItem = id => `<li><button type="button" data-act="select" data-id="${esc(id)}"><span class="sw" style="--c:${colour(P.get(C.get(id).paper).field)}"></span><span class="t"><b>${esc(clabel(id))}</b> · ${esc(C.get(id).text)}</span></button></li>`;
@@ -1622,7 +1682,8 @@ function paperPanel(key) {
     <h3>Claims (${cs.length}) <a class="hl" href="#help/claims/what" data-help="claims/what">ⓘ</a></h3>
     ${cs.length ? cs.map(c => claimCard(c, { compact: false })).join("") : `<p class="lead">No claims of this paper have been checked yet.</p>`}
     ${buildsHtml(key)}
-    ${dependsHtml(key)}`;
+    ${dependsHtml(key)}
+    ${extSections(p)}`;
 }
 function claimPanel(id) {
   const c = C.get(id), p = P.get(c.paper);
@@ -1636,6 +1697,64 @@ function claimPanel(id) {
     ${claimCard(c)}
     ${sideBySide}
     ${buildsHtml(id)}`;
+}
+const xClaimCard = c => `<article class="claim xclaim${c.id === S.ext ? " on" : ""}">
+    <header><button type="button" class="cid" data-act="ext" data-id="${esc(c.id)}">${esc(xlabel(c.id))}</button>${statusBadge(c)}
+      <a class="kind" href="#help/claims/kinds" data-help="claims/kinds">${esc(c.kind)}</a><span class="xtag" title="Not a dot on the map">outside the atlas</span></header>
+    <p class="ct">${esc(c.text)}</p>
+    <p class="where">Read in ${esc(c.where)} · checked ${esc(c.checked || "")}</p>
+  </article>`;
+// the papers and claims of the atlas that cite an outside work (at the place given) or list it as background
+function usedByHtml(id) {
+  const uses = (extUsers.get(xPaperOf(id)) || []).filter(u => !XC.has(id) || u.target === id || u.target === xPaperOf(id));
+  const row = u => {
+    const claim = isClaim(u.by), more = u.target === id ? "" : XC.has(u.target) ? ` · on its claim ${XC.get(u.target).n}` : " · the paper as a whole";
+    return `<li><button type="button" data-act="select" data-id="${esc(u.by)}"><span class="sw" style="--c:${colour(P.get(paperOf(u.by)).field)}"></span><span class="t"><b>${esc(claim ? clabel(u.by) : plabel(u.by))}</b> · ${esc(claim ? C.get(u.by).text : P.get(u.by).title)}<span class="xnote">${esc((u.kind === "builds" ? "cited at " : "") + u.text + more)}</span></span></button></li>`;
+  };
+  const b = uses.filter(u => u.kind === "builds").sort((x, y) => oldestFirst(x.by, y.by)), g = uses.filter(u => u.kind === "background").sort((x, y) => oldestFirst(x.by, y.by));
+  return (b.length ? `<h3>Built on by, in the atlas (${b.length})</h3><p class="lead">Papers and claims of the atlas that cite it, at the place given. Click one to select it on the map.</p><ul class="plist later">${b.map(row).join("")}</ul>` : "") +
+    (g.length ? `<h3>Background to (${g.length})</h3><p class="lead">Papers and claims of the atlas it is shown with as background: they do not cite it.</p><ul class="plist later">${g.map(row).join("")}</ul>` : "") +
+    (!uses.length ? `<p class="lead">No paper or claim of the atlas builds on it or lists it as background.</p>` : "");
+}
+function externalPanel(id) {
+  const c = XC.get(id), e = XP.get(xPaperOf(id)), label = xlabel(id);
+  const close = `<button type="button" class="ib xclose" data-act="xclose" aria-label="Close this entry" title="Close this entry">×</button>`;
+  const head = `<div class="ph"><span class="fpath"><span class="xtag" title="Not a dot on the map">outside the atlas · not on the map</span></span>${close}</div>
+    <div class="peekline"><div class="pt"><b>${esc(label)}</b> · ${esc(c ? c.text : e.title)}</div>
+      <div class="pa"><button type="button" class="btn primary" data-act="expand">Details ▴</button><button type="button" class="ib" data-act="xclose" aria-label="Close this entry">×</button></div></div>`;
+  const note = `<p class="note"><b>Outside the atlas.</b> It is no dot on the map and is not counted in the corpus; it is shown here because a paper or claim of the atlas builds on it or lists it as background. ${extHelp}</p>`;
+  if (c) return `${head}${note}
+    <h2>Claim ${esc(label)}</h2>
+    <p class="meta">of <button type="button" class="cid" data-act="ext" data-id="${esc(e.key)}">${esc(xplabel(e.key))}</button>, <i>${esc(e.title)}</i></p>
+    ${xClaimCard(c)}${usedByHtml(id)}`;
+  const au = e.authors.map(a => esc((a[1] ? a[1] + " " : "") + a[0]));
+  const auHtml = au.length > 8 ? au.slice(0, 6).join(", ") + `, <button type="button" data-act="authors">and ${au.length - 6} more</button>` : au.join(", ");
+  return `${head}${note}
+    <h2>${esc(e.title)}</h2>
+    <p class="au" data-authors="${esc(au.join(", "))}">${auHtml}</p>
+    <p class="meta"><i>${esc(e.venue)}</i> · ${esc(e.year)}</p>
+    <div class="links">${e.doi ? `<a href="https://doi.org/${esc(e.doi)}" target="_blank" rel="noopener">DOI ↗</a>` : ""}</div>
+    <p class="lead">Why it is here: ${esc(e.why)}.</p>
+    <h3>Claims (${e.claims.length}) <a class="hl" href="#help/claims/what" data-help="claims/what">ⓘ</a></h3>
+    ${e.claims.length ? e.claims.map(xClaimCard).join("") : `<p class="lead">No claims of this paper have been checked yet.</p>`}
+    ${usedByHtml(id)}`;
+}
+// open an entry outside the atlas in the panel; the map and the selection stay as they were
+function showExternal(id) {
+  if (!X.has(id) || id === S.ext) return;
+  S.ext = id;
+  pushUrl();
+  refreshUi();
+  say(`${xlabel(id)}: outside the atlas, shown in the panel only.`);
+  if (!DESK.matches && !PHONE.matches) openPanel("open");
+}
+// close it: the step back to where it was opened (made in the panel), or, opened from an address, just the entry
+function closeExternal() {
+  if (!S.ext) return;
+  if (history.state && typeof history.state.from === "string") return history.back();
+  S.ext = null;
+  syncUrl();
+  refreshUi();
 }
 function overviewPanel() {
   const L = S.layout, root = S.view.root;
@@ -1664,14 +1783,14 @@ function overviewPanel() {
 function renderPanel() {
   const body = $("pbody");
   const id = S.sel || S.view.focus;     // with nothing selected, a centred paper's own details
-  body.innerHTML = backLink() + (!id ? overviewPanel() : isClaim(id) ? claimPanel(id) : paperPanel(id));
+  body.innerHTML = backLink() + (S.ext ? externalPanel(S.ext) : !id ? overviewPanel() : isClaim(id) ? claimPanel(id) : paperPanel(id));
   body.scrollTop = 0;
 }
 // back to the paper or claim the panel came from, where the step was made in the panel
 function backLink() {
   const st = history.state, f = st && typeof st.from === "string" ? st.from : null;
   if (f === null) return "";
-  const name = P.has(f) ? plabel(f) : C.has(f) ? `claim ${clabel(f)}` : "";
+  const name = P.has(f) ? plabel(f) : C.has(f) ? `claim ${clabel(f)}` : XC.has(f) ? `claim ${xlabel(f)}` : X.has(f) ? xlabel(f) : "";
   return `<button type="button" class="pback" data-act="back" title="${name ? `Back to ${esc(name)}` : "Back"} (or the browser's back)">‹ ${name ? esc(name) : "Back"}</button>`;
 }
 $("pbody").addEventListener("click", e => {
@@ -1679,12 +1798,14 @@ $("pbody").addEventListener("click", e => {
   if (!t) return;
   const act = t.getAttribute("data-act");
   if (act === "back") return history.back();
-  if (act === "select" || act === "focus" || act === "drill") {
+  if (act === "xclose") return closeExternal();
+  if (act === "select" || act === "focus" || act === "drill" || act === "ext") {
     // the step this click leaves, for the panel's back link, and how far the panel was scrolled there
     history.replaceState({ ...(history.state || {}), scroll: $("pbody").scrollTop }, "");
-    panelFrom = S.sel || S.view.focus || "";
+    panelFrom = S.ext || S.sel || S.view.focus || "";
     try {
-      if (act === "select") select(t.getAttribute("data-id"), { push: true });
+      if (act === "ext") showExternal(t.getAttribute("data-id"));
+      else if (act === "select") select(t.getAttribute("data-id"), { push: true });
       else if (act === "focus") focus(t.getAttribute("data-id"));
       else drill(t.getAttribute("data-field"));
     } finally { panelFrom = null; }
@@ -2012,6 +2133,7 @@ function stateQuery(all) {
     if (S.sel) q.set("s", S.sel);
   }
   if (S.level) q.set("lv", S.level);
+  if (S.ext) q.set("x", S.ext);                              // an entry outside the atlas open in the panel
   q.set("v", S.mode);
   q.set("m", S.list ? "list" : "map");
   q.set("d", String(S.depth));
@@ -2039,7 +2161,7 @@ function pushUrl() {
 }
 function readUrl() {
   const q = new URLSearchParams(location.search);
-  const f = q.get("f"), c = q.get("c"), s = q.get("s"), lv = q.get("lv"), d = Math.round(+q.get("d"));
+  const f = q.get("f"), c = q.get("c"), s = q.get("s"), lv = q.get("lv"), x = q.get("x"), d = Math.round(+q.get("d"));
   const ok = id => id && (P.has(id) || C.has(id)) ? id : null;
   const focus = ok(c);
   // settings: the address overrides what this browser keeps
@@ -2047,7 +2169,7 @@ function readUrl() {
   const claims = !!(focus && isClaim(focus)) || (v === "claims" || v === "papers" ? v === "claims" : store.get("mga_mode") === "claims");
   const view = { root: !focus && f && F.has(f) ? f : null, focus };
   if (!focus || q.has("s")) view.sel = ok(s);
-  return { view, mode: claims ? "claims" : "papers",
+  return { view, mode: claims ? "claims" : "papers", ext: x && X.has(x) ? x : null,
            level: lv && LEVEL.has(lv) ? lv : null,
            list: m === "list" || m === "map" ? m === "list" : store.get("mga_list") === "list",
            depth: d >= 1 ? Math.min(d, DEPTH_MAX) : null,       // depth and theme: read on opening, not on back and forward
@@ -2061,7 +2183,7 @@ window.addEventListener("popstate", () => {
   $("list").hidden = !S.list;
   // back to another selection in the same view keeps the zoom; another view starts from the whole disc
   const same = (st.view.root || null) === (S.view.root || null) && (st.view.focus || null) === (S.view.focus || null) && st.mode === S.mode;
-  go(st.view, { mode: st.mode, keepZoom: same });
+  go(st.view, { mode: st.mode, keepZoom: same, ext: st.ext });
   // the panel as it was left: scrolled to the same place
   const y = history.state && history.state.scroll;
   if (typeof y === "number") $("pbody").scrollTop = y;
@@ -2144,7 +2266,7 @@ const HELP = [
   ] },
   { topic: "papers", title: "Papers and sources", entries: [
     ["corpus", "Which papers", () => `<p>The corpus is the set of the Shivashankar group's papers in mechano-genomics, from the 1997 single-molecule work on: ${n("papers")} papers, ${n("span")}.
-      Doctoral theses and an author correction are not drawn. Papers of other groups will come in only where a checked claim builds on them.</p>`],
+      Doctoral theses and an author correction are not drawn. Papers of other groups will come in only where a checked claim builds on them. Works outside the atlas can be opened from the panel without being drawn (${hl("claims/outside", "outside the atlas")}).</p>`],
     ["biblio", "Where the details come from", () => `<p>Authors, title, journal, year and month come from Crossref, by each paper's DOI; PubMed and OpenAlex numbers and the citations inside the atlas from OpenAlex. Nothing bibliographic is typed by hand, except where Crossref lists no authors and they were read from the paper.</p>
       <p>Abstracts are not shown: most belong to their publishers. The links lead to the paper (DOI), PubMed and OpenAlex.</p>`],
     ["fields", "The tree of fields", () => `<p>The fields and the field of each paper are a <b>first draft</b> of 2026-12-01, proposed from the titles of the papers and still to be reviewed. Names, borders and assignments may change.</p>`],
@@ -2167,6 +2289,10 @@ const HELP = [
       <p>Click a level in the drawing to highlight every claim at that level on the map.</p>`],
     ["prereq", "Prerequisites and chains", () => `<p>A claim can build on earlier claims of the atlas: its prerequisites. A link is drawn only where the paper cites the earlier paper at that point, and the place of that citation is given. A prerequisite is always from an earlier paper or one of the same year. A claim without one is a <i>root claim</i>.</p>
       <p>Double-clicking a claim centres it, as for a paper: around it the later claims that build on it, and in the band marked <i>earlier</i> the claims it builds on. Its lines go to the claims it builds on (solid) and those building on it (dashed), and with a higher link depth further along the chain, fainter. As for papers, each line leaves the earlier claim outward and enters the later one from the inside (${hl("map/edges", "lines")}).</p>`],
+    ["outside", "Outside the atlas: references and background", () => `<p>Some works matter for what a paper or claim says but are not in the atlas. They can be opened <b>in the panel only</b>: they are no dots on the map and are not counted in the corpus (${n("external")} so far).</p>
+      <table><tr><td><b>Builds on, outside the atlas</b></td><td>the paper or claim cites the work, at the place given, as with a prerequisite, but the work is outside the corpus. Marked <span class="xtag">not on the map</span>.</td></tr>
+      <tr><td><b>Background</b></td><td>related work that the paper or claim does <i>not</i> cite, added by the atlas as context, with a line on why. Marked <span class="btag">background</span>. It is editorial context, never a dependency.</td></tr></table>
+      <p>Click one to open its entry: title, authors, DOI, the claims of it that were checked (with the same badges), and the papers and claims of the atlas that cite it or show it as background. The link at the top of the panel (‹ and the name you came from), the × and the browser's back return step by step, and the address (<code>x=</code>) holds the entry.</p>`],
     ["compare", "Comparing claims", () => `<p>For each claim, the atlas is to say in a few words what is new against the claims it builds on, what they share, and what contradicts. These comparisons are not written yet. Until they are, the panel shows the texts of the claim and of its prerequisites side by side, unchanged.</p>
       <p>When they come, each comparison will say whether it was written by hand or generated by a model, and whether it was checked; a contradiction will be shown only where a paper states it, with the place, or marked as our own reading.</p>`],
   ] },
@@ -2196,6 +2322,7 @@ function computeNumbers() {
   const ys = D.papers.map(p => p.year);
   N.papers = D.papers.length;
   N.claims = D.claims.length;
+  N.external = EXT.length;
   N.claimPapers = new Set(D.claims.map(c => c.paper)).size;
   N.cites = D.cites.length;
   N.span = `${Math.min(...ys)}–${Math.max(...ys)}`;
@@ -2308,6 +2435,7 @@ document.addEventListener("keydown", e => {
     if ($("help").open) return;
     if (!$("results").hidden) { $("results").hidden = true; return; }
     if (PHONE.matches && document.body.dataset.sheet === "full") return setSheet("peek");
+    if (S.ext) return closeExternal();
     if (S.sel) unselect(); else if (S.view.focus) up(); else closePanel();
     return;
   }
@@ -2360,16 +2488,16 @@ DARK.addEventListener && DARK.addEventListener("change", applyTheme);     // fol
   $("list").hidden = !S.list;
   $("zoombar").hidden = $("depthbar").hidden = S.list;
   if (!history.state || typeof history.state.mga !== "number") history.replaceState({ mga: 0 }, "", location.href);
-  go(st.view, {});
-  if (S.sel && !DESK.matches && !PHONE.matches) openPanel("open");
+  go(st.view, { ext: st.ext });
+  if ((S.sel || S.ext) && !DESK.matches && !PHONE.matches) openPanel("open");
   openFromHash();
 })();
 
 // test hook
 window.__mga = {
   version: VERSION, data: D, layout: (v, m) => LAYOUT.layout(D, v, m || S.mode),
-  state: () => ({ view: { ...S.view }, mode: S.mode, sel: S.sel, level: S.level, list: S.list, order: `${S.sort}-${S.sortDir}`, depth: S.depth, depthMax: DEPTH_MAX, z: { ...S.z }, query: stateQuery() }),
-  frame: () => S.frame, select, focus, drill, up, fullAtlas, setMode, setList, setLevel, moveCursor, setHover, setDepth, setSort, pictureSvg, pictureName, pictureCaption, disc: () => ({ x: S.cx + S.z.px, y: S.cy + S.z.py, r: R * sc() }), search: searchAll,
+  state: () => ({ view: { ...S.view }, mode: S.mode, sel: S.sel, ext: S.ext, level: S.level, list: S.list, order: `${S.sort}-${S.sortDir}`, depth: S.depth, depthMax: DEPTH_MAX, z: { ...S.z }, query: stateQuery() }),
+  frame: () => S.frame, showExternal, closeExternal, select, focus, drill, up, fullAtlas, setMode, setList, setLevel, moveCursor, setHover, setDepth, setSort, pictureSvg, pictureName, pictureCaption, disc: () => ({ x: S.cx + S.z.px, y: S.cy + S.z.py, r: R * sc() }), search: searchAll,
   openHelp, closeHelp, helpTargets, stateQuery, readUrl, labels: () => [...pool.chip].filter(([, e]) => e.g.getAttribute("display") !== "none").map(([id]) => id),
 };
 </script>

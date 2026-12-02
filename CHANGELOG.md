@@ -2,6 +2,10 @@
 
 Newest version first. Each entry says what you can do or see differently.
 
+## 0.7.0 — 2026-12-02
+
+- **Works outside the atlas, in the details.** A paper or claim can now show what it builds on beyond the atlas (work it cites that is not in it) and **background** (related work it does not cite). Both sit in the panel, never on the map, and are not counted among the atlas's papers or claims. Click one to open its entry in the panel: title, authors, DOI, the claims of it that were checked, and the papers and claims of the atlas that cite it or show it as background. The link at the top of the panel, ×, Esc and the browser's back return step by step, and the address (`x=`) holds the entry. They are marked *not on the map* (dashed) and *background* (dotted), so a citation is never mistaken for context. First entries: the dermal-fibroblast RNA-seq study that two ageing papers analyse, and eight papers on how TGF-β is stored, activated and signals, as background to the fibroblast chromatin paper.
+
 ## 0.6.0 — 2026-12-01
 
 - **Back to where you came from, in the details.** When you go from one paper or claim to another through the lists in the panel (what it builds on, what builds on it, a claim's earlier and later claims), a link at the top of the panel, ‹ and the name you came from, takes you back, step by step, with the panel scrolled to exactly where you left it. ‹ at the top of the map and the browser's back do the same; going back within the same view keeps your zoom.

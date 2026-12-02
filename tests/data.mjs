@@ -18,7 +18,7 @@ vm.runInNewContext(read("atlas.js"), ctx);
 if (JSON.stringify(ctx.window.MGA) !== JSON.stringify(D)) fail("data/atlas.js and data/atlas.json differ");
 
 if (D.schema !== 1) fail(`schema ${D.schema}, the viewer reads 1`);
-for (const k of ["centre", "fields", "papers", "cites", "claims", "vocab"]) if (!(k in D)) fail(`no ${k}`);
+for (const k of ["centre", "fields", "papers", "cites", "claims", "external", "vocab"]) if (!(k in D)) fail(`no ${k}`);
 
 // fields: a tree, depth first, every field coloured and with a short name
 const fields = new Map(D.fields.map(f => [f.id, f]));
@@ -82,6 +82,44 @@ const visit = id => {
 };
 for (const id of claims.keys()) if (!state.get(id) && visit(id)) break;
 
+// outside the atlas: papers that are no node of the map (no field, no role), with their checked claims; what the
+// papers and claims of the atlas build on there (cited, with the place) and their background (a reason) point at them
+const ext = new Map(D.external.map(e => [e.key, e]));
+if (ext.size !== D.external.length) fail("duplicate external keys");
+const extClaims = new Map();
+for (const e of D.external) {
+  if (papers.has(e.key)) fail(`external ${e.key}: also a drawn paper`);
+  if (!e.first || !e.title || !e.why || !Array.isArray(e.authors) || !e.authors.length || !Number.isInteger(e.year)) fail(`external ${e.key}: first author, authors, title, year or reason missing`);
+  if (/[{}\\]/.test(e.title)) fail(`external ${e.key}: TeX left in the title`);
+  for (const k of ["field", "role", "abstract"]) if (k in e) fail(`external ${e.key}: has ${k}`);
+  for (const c of e.claims) {
+    if (c.id !== `${e.key}.${c.n}` || c.paper !== e.key) fail(`external claim ${c.id}: id or paper`);
+    if (claims.has(c.id) || extClaims.has(c.id)) fail(`external claim ${c.id}: duplicate id`);
+    extClaims.set(c.id, c);
+    if (!["full text", "abstract", "placeholder"].includes(c.status)) fail(`external claim ${c.id}: status ${c.status}`);
+    if (c.status !== "placeholder" && !/^\d{4}-\d{2}-\d{2}$/.test(c.checked || "")) fail(`external claim ${c.id}: no date checked`);
+    if (!c.text || !c.where || !kinds.has(c.kind)) fail(`external claim ${c.id}: text, location or kind`);
+    for (const k of ["pre", "model", "builds_on_external", "background", "note"]) if (k in c) fail(`external claim ${c.id}: has ${k}`);
+  }
+}
+const known = id => ext.has(id) || extClaims.has(id);
+const paperKey = id => (ext.has(id) ? id : extClaims.get(id)?.paper);
+for (const h of [...D.papers, ...D.claims]) {
+  const who = h.key || h.id, own = papers.get(h.paper || h.key);
+  for (const [what, field] of [["builds_on_external", "where"], ["background", "why"]]) {
+    for (const e of h[what] || []) {
+      if (!known(e.id)) { fail(`${who}: ${what} ${e.id} is not an external paper or claim on the page`); continue; }
+      if (!e[field]) fail(`${who}: ${what} ${e.id} has no ${field}`);
+      if (what === "builds_on_external" && ext.get(paperKey(e.id)).year > own.year) fail(`${who}: builds on ${e.id}, from a later paper`);
+    }
+  }
+}
+// background is what the paper does not cite
+for (const p of D.papers) {
+  const cited = new Set([p, ...D.claims.filter(c => c.paper === p.key)].flatMap(h => (h.builds_on_external || []).map(e => paperKey(e.id))));
+  for (const h of [p, ...D.claims.filter(c => c.paper === p.key)]) for (const e of h.background || []) if (cited.has(paperKey(e.id))) fail(`${h.key || h.id}: background ${e.id} is also cited by ${p.key}`);
+}
+
 if (!process.exitCode) {
-  console.log(`data OK: ${D.papers.length} papers, ${D.fields.length} fields, ${D.claims.length} claims, ${D.cites.length} citations`);
+  console.log(`data OK: ${D.papers.length} papers, ${D.fields.length} fields, ${D.claims.length} claims, ${D.cites.length} citations; outside the atlas: ${D.external.length} papers, ${extClaims.size} claims`);
 }

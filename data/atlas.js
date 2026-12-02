@@ -2939,7 +2939,13 @@ window.MGA = {
    "pmid": "38062919",
    "openalex": "W4389483151",
    "field": "cell-state/ageing",
-   "role": "group"
+   "role": "group",
+   "builds_on_external": [
+    {
+     "id": "fleischer2018transcriptome",
+     "where": "Results 2.1 (bulk RNA-seq of skin fibroblasts from individuals between 1 and 96 years, Fleischer et al., 2018) and Methods 4.1 (the RNA-seq data were retrieved from that study)"
+    }
+   ]
   },
   {
    "key": "zhang2024representation",
@@ -3337,7 +3343,41 @@ window.MGA = {
    "pmid": "41886372",
    "openalex": "W7140393546",
    "field": "cell-state/ageing",
-   "role": "group"
+   "role": "group",
+   "background": [
+    {
+     "id": "nakao1997smad",
+     "why": "how TGF-β receptors pass the signal on through Smad2, Smad3 and Smad4, the pSmad2/3 readout of claim 3"
+    },
+    {
+     "id": "nakao1997smad7",
+     "why": "Smad7, a TGF-β-induced inhibitor of Smad2/3 phosphorylation"
+    },
+    {
+     "id": "shi2011latent",
+     "why": "latent TGF-β is activated by force on its prodomain, context for TGF-β in a tensed matrix"
+    },
+    {
+     "id": "wipff2007contraction",
+     "why": "contraction of myofibroblasts releases TGF-β1 from the matrix, and Smad2/3 activation is higher in stressed tissue"
+    },
+    {
+     "id": "mu2002integrin",
+     "why": "another route of TGF-β activation, through integrin αvβ8 and MT1-MMP"
+    },
+    {
+     "id": "lyons1988proteolytic",
+     "why": "plasmin and acid activate latent TGF-β from fibroblast-conditioned medium"
+    },
+    {
+     "id": "taipale1994ltbp",
+     "why": "LTBP and latent TGF-β sit in the matrix of cultured fibroblasts; plasmin releases both"
+    },
+    {
+     "id": "schultzcherry1993thrombospondin",
+     "why": "thrombospondin activates latent TGF-β"
+    }
+   ]
   },
   {
    "key": "karavelioglu2026secretomes",
@@ -10658,7 +10698,13 @@ window.MGA = {
     "system": "young-to-old human dermal fibroblasts",
     "readout": "WGCNA of RNA-seq; STRING functional networks"
    },
-   "pre": []
+   "pre": [],
+   "builds_on_external": [
+    {
+     "id": "fleischer2018transcriptome",
+     "where": "Fig. 1 legend: the RNA-seq data (GSE113957, ref. 5, Fleischer et al., 2018) come from 143 dermal fibroblasts of 133 healthy individuals and 10 HGPS patients"
+    }
+   ]
   },
   {
    "id": "lee2020modules.2",
@@ -11989,7 +12035,13 @@ window.MGA = {
     "system": "cultured human skin fibroblasts from 133 donors (Fleischer et al., 2018)",
     "readout": "bulk RNA-seq, LASSO (λ = 1), hierarchical clustering"
    },
-   "pre": []
+   "pre": [],
+   "builds_on_external": [
+    {
+     "id": "fleischer2018transcriptome",
+     "where": "Results 2.1 and Methods 4.1: the bulk RNA-seq of skin fibroblasts is the dataset of Fleischer et al., 2018"
+    }
+   ]
   },
   {
    "id": "braunger2024aging.2",
@@ -13465,7 +13517,21 @@ window.MGA = {
     "system": "human dermal fibroblasts (10 y and 75 y), 3D collagen gels, in vitro",
     "readout": "pSmad2/3, aSMA, F-actin, COL1A1, FN1 immunofluorescence; bulk RNA-seq"
    },
-   "pre": []
+   "pre": [],
+   "background": [
+    {
+     "id": "nakao1997smad.1",
+     "why": "TGF-β-induced phosphorylation of Smad2 and Smad3 and their nuclear accumulation in epithelial cells, the signalling step this claim reads out as nuclear pSmad2/3"
+    },
+    {
+     "id": "wipff2007contraction.1",
+     "why": "Smad2/3 activation was higher in stressed than in relaxed wound tissue, tension and Smad2/3 activation as in the tensed matrix here"
+    },
+    {
+     "id": "shi2011latent.1",
+     "why": "force-dependent activation of latent TGF-β1 through an αv integrin"
+    }
+   ]
   },
   {
    "id": "liao2026chromatin.4",
@@ -13489,7 +13555,13 @@ window.MGA = {
     "system": "human dermal fibroblasts (10 y and 75 y), tensed 3D collagen gels, in vitro",
     "readout": "bulk RNA-seq, pathway-enrichment network"
    },
-   "pre": []
+   "pre": [],
+   "background": [
+    {
+     "id": "taipale1994ltbp.1",
+     "why": "LTBP and TGF-β1 are held in the extracellular matrix of cultured fibroblasts; this claim lists LTBP2 among genes raised by TGF-β only in young cells"
+    }
+   ]
   },
   {
    "id": "liao2026chromatin.5",
@@ -14075,6 +14147,491 @@ window.MGA = {
     "readout": "leave-one-patient-out attention-based MIL"
    },
    "pre": []
+  }
+ ],
+ "external": [
+  {
+   "key": "lyons1988proteolytic",
+   "first": "Lyons",
+   "authors": [
+    [
+     "Lyons",
+     "R M"
+    ],
+    [
+     "Keski-Oja",
+     "J"
+    ],
+    [
+     "Moses",
+     "H L"
+    ]
+   ],
+   "year": 1988,
+   "title": "Proteolytic activation of latent transforming growth factor-beta from fibroblast-conditioned medium.",
+   "venue": "The Journal of cell biology",
+   "doi": "10.1083/jcb.106.5.1659",
+   "why": "plasmin and acid activate latent TGF-β from fibroblast-conditioned medium (TGF-β activation)",
+   "claims": [
+    {
+     "id": "lyons1988proteolytic.1",
+     "paper": "lyons1988proteolytic",
+     "n": 1,
+     "text": "In medium conditioned by fibroblastic NRK-49F and AKR-MCA cells, little or no active TGF-β was detected untreated. Extremes of pH (1.5 or 12) activated it significantly; mild acid (pH 4.5) yielded only 20–30% of the receptor-binding competition achieved by pH 1.5. Plasmin and cathepsin D generated the 25-kD active form; plasmin treatment gave activity quantitatively similar to mild acid, as measured by radioreceptor and soft agar assays.",
+     "where": "Abstract; Results, Figs. 1 and 2",
+     "status": "full text",
+     "checked": "2026-12-02",
+     "kind": "finding"
+    },
+    {
+     "id": "lyons1988proteolytic.2",
+     "paper": "lyons1988proteolytic",
+     "n": 2,
+     "text": "The authors suggest that the fibroblast-conditioned medium contains at least two pools of latent TGF-β: one activated by mild pH change and/or plasmin, and one resistant to both that requires strong acid or alkali. Plasmin was used at 0.01 to 3.0 U/ml for 2 h at 37°C.",
+     "where": "Abstract; Materials and Methods; Results",
+     "status": "full text",
+     "checked": "2026-12-02",
+     "kind": "interpretation"
+    }
+   ]
+  },
+  {
+   "key": "schultzcherry1993thrombospondin",
+   "first": "Schultz-Cherry",
+   "authors": [
+    [
+     "Schultz-Cherry",
+     "S."
+    ]
+   ],
+   "year": 1993,
+   "title": "Thrombospondin causes activation of latent transforming growth factor- beta secreted by endothelial cells by a novel mechanism [published erratum appears in J Cell Biol 1993 Sep;122(5):following 1143]",
+   "venue": "The Journal of Cell Biology",
+   "doi": "10.1083/jcb.122.4.923",
+   "why": "thrombospondin activates latent TGF-β (TGF-β activation)",
+   "claims": [
+    {
+     "id": "schultzcherry1993thrombospondin.1",
+     "paper": "schultzcherry1993thrombospondin",
+     "n": 1,
+     "text": "Thrombospondin stripped of associated TGF-β (sTSP) activated the latent TGF-β secreted by bovine aortic endothelial (BAE) cells, maximally by 1–2 h at 0.4 µg/ml (0.9 nM). The activation was not dependent on serum factors, was not a general property of extracellular matrix molecules, was blocked by a monoclonal antibody specific for sTSP and by neutralizing antibodies to TGF-β, and could occur in the absence of cells, with similar kinetics and levels in conditioned medium incubated with sTSP after it was removed from the cells.",
+     "where": "Abstract",
+     "status": "full text",
+     "checked": "2026-12-02",
+     "kind": "finding"
+    }
+   ]
+  },
+  {
+   "key": "taipale1994ltbp",
+   "first": "Taipale",
+   "authors": [
+    [
+     "Taipale",
+     "J"
+    ],
+    [
+     "Miyazono",
+     "K"
+    ],
+    [
+     "Heldin",
+     "CH"
+    ],
+    [
+     "Keski-Oja",
+     "J"
+    ]
+   ],
+   "year": 1994,
+   "title": "Latent transforming growth factor-beta 1 associates to fibroblast extracellular matrix via latent TGF-beta binding protein",
+   "venue": "The Journal of cell biology",
+   "doi": "10.1083/jcb.124.1.171",
+   "why": "LTBP and latent TGF-β in the matrix of cultured fibroblasts, released by plasmin (TGF-β storage)",
+   "claims": [
+    {
+     "id": "taipale1994ltbp.1",
+     "paper": "taipale1994ltbp",
+     "n": 1,
+     "text": "LTBP, TGF-β1 and its propeptide (LAP) associate with the extracellular matrix of cultured fibroblasts and of HT-1080 fibrosarcoma cells. Plasmin releases both LTBP and TGF-β1 from the matrix in a concomitant, time- and dose-dependent way; comparison of molecular weights suggested that plasmin cleaves LTBP from the high-molecular-weight fibroblast form.",
+     "where": "Abstract",
+     "status": "full text",
+     "checked": "2026-12-02",
+     "kind": "finding"
+    }
+   ]
+  },
+  {
+   "key": "nakao1997smad",
+   "first": "Nakao",
+   "authors": [
+    [
+     "Nakao",
+     "Atsuhito"
+    ],
+    [
+     "Imamura",
+     "Takeshi"
+    ],
+    [
+     "Souchelnytskyi",
+     "Serhiy"
+    ],
+    [
+     "Kawabata",
+     "Masahiro"
+    ],
+    [
+     "Ishisaki",
+     "Akira"
+    ],
+    [
+     "Oeda",
+     "Eiichi"
+    ],
+    [
+     "Tamaki",
+     "Kiyoshi"
+    ],
+    [
+     "Hanai",
+     "Jun‐ichi"
+    ],
+    [
+     "Heldin",
+     "Carl‐Henrik"
+    ],
+    [
+     "Miyazono",
+     "Kohei"
+    ],
+    [
+     "ten Dijke",
+     "Peter"
+    ]
+   ],
+   "year": 1997,
+   "title": "TGF‐β receptor‐mediated signalling through Smad2, Smad3 and Smad4",
+   "venue": "The EMBO Journal",
+   "doi": "10.1093/emboj/16.17.5353",
+   "why": "how TGF-β receptors pass the signal on through Smad2, Smad3 and Smad4 (TGF-β signalling)",
+   "claims": [
+    {
+     "id": "nakao1997smad.1",
+     "paper": "nakao1997smad",
+     "n": 1,
+     "text": "Smad2 and Smad3 interacted with the kinase-deficient type I receptor after it was phosphorylated by the type II receptor kinase, and TGF-β1 induced their phosphorylation in Mv1Lu mink lung epithelial cells (similar results in HSC4 cells). After receptor activation they interacted with Smad4 in transfected COS cells and with one another; Smads 2, 3 and 4 accumulated in the nucleus upon TGF-β1 treatment in Mv1Lu cells and acted synergistically on the TGF-β-inducible plasminogen activator inhibitor-1 promoter.",
+     "where": "Abstract; Results",
+     "status": "full text",
+     "checked": "2026-12-02",
+     "kind": "finding"
+    },
+    {
+     "id": "nakao1997smad.2",
+     "paper": "nakao1997smad",
+     "n": 2,
+     "text": "Smad4 was constitutively phosphorylated in Mv1Lu cells, the level remaining unchanged upon TGF-β1 stimulation. Dominant-negative Smad3 (truncated at the C-terminus) inhibited the synergistic transcriptional response of Smad2 and Smad4 on a TGF-β-inducible reporter. The authors conclude that TGF-β induces heteromeric complexes of Smads 2, 3 and 4 and their concomitant translocation to the nucleus, which is required for efficient TGF-β signal transduction.",
+     "where": "Abstract; Results, Fig. 8B; Discussion",
+     "status": "full text",
+     "checked": "2026-12-02",
+     "kind": "finding"
+    }
+   ]
+  },
+  {
+   "key": "nakao1997smad7",
+   "first": "Nakao",
+   "authors": [
+    [
+     "Nakao",
+     "Atsuhito"
+    ],
+    [
+     "Afrakhte",
+     "Mozhgan"
+    ],
+    [
+     "Morn",
+     "Anita"
+    ],
+    [
+     "Nakayama",
+     "Takuya"
+    ],
+    [
+     "Christian",
+     "Jan L."
+    ],
+    [
+     "Heuchel",
+     "Rainer"
+    ],
+    [
+     "Itoh",
+     "Susumu"
+    ],
+    [
+     "Kawabata",
+     "Masahiro"
+    ],
+    [
+     "Heldin",
+     "Nils-Erik"
+    ],
+    [
+     "Heldin",
+     "Carl-Henrik"
+    ],
+    [
+     "Dijke",
+     "Peter ten"
+    ]
+   ],
+   "year": 1997,
+   "title": "Identification of Smad7, a TGFβ-inducible antagonist of TGF-β signalling",
+   "venue": "Nature",
+   "doi": "10.1038/39369",
+   "why": "Smad7 as a TGF-β-induced inhibitor of that signal (TGF-β signalling)",
+   "claims": [
+    {
+     "id": "nakao1997smad7.1",
+     "paper": "nakao1997smad7",
+     "n": 1,
+     "text": "In Mv1Lu cells, Smad7 mRNA was induced fourfold more after 30 min of TGF-β stimulation, also in the presence of cycloheximide. Smad7 associates stably with the TGF-β receptor complex but is not phosphorylated upon TGF-β stimulation, and it inhibits TGF-β-mediated phosphorylation of Smad2 and Smad3. Transfection of Smad7 blocks TGF-β responses in mammalian cells, and injection of Smad7 RNA into Xenopus embryos blocks activin/TGF-β signalling. The authors suggest that Smad7 may participate in a negative feedback loop to control TGF-β responses.",
+     "where": "Abstract; Results, Fig. 5a, b",
+     "status": "full text",
+     "checked": "2026-12-02",
+     "kind": "finding"
+    }
+   ]
+  },
+  {
+   "key": "mu2002integrin",
+   "first": "Mu",
+   "authors": [
+    [
+     "Mu",
+     "Dezhi"
+    ],
+    [
+     "Cambier",
+     "Stephanie"
+    ],
+    [
+     "Fjellbirkeland",
+     "Lars"
+    ],
+    [
+     "Baron",
+     "Jody L."
+    ],
+    [
+     "Munger",
+     "John S."
+    ],
+    [
+     "Kawakatsu",
+     "Hisaaki"
+    ],
+    [
+     "Sheppard",
+     "Dean"
+    ],
+    [
+     "Broaddus",
+     "V. Courtney"
+    ],
+    [
+     "Nishimura",
+     "Stephen L."
+    ]
+   ],
+   "year": 2002,
+   "title": "The integrin αvβ8 mediates epithelial homeostasis through MT1-MMP–dependent activation of TGF-β1",
+   "venue": "The Journal of Cell Biology",
+   "doi": "10.1083/jcb.200109100",
+   "why": "activation of TGF-β by integrin αvβ8 and MT1-MMP (TGF-β activation)",
+   "claims": [
+    {
+     "id": "mu2002integrin.1",
+     "paper": "mu2002integrin",
+     "n": 1,
+     "text": "The latent domain of TGF-β1 carries an integrin-binding motif (RGD). The small latent complex binds the integrin αvβ8, expressed by normal epithelial and neuronal cells in vivo, which leads to the membrane type 1 MMP (MT1-MMP)–dependent release of active TGF-β, with autocrine and paracrine effects on cell growth and matrix production.",
+     "where": "Abstract",
+     "status": "full text",
+     "checked": "2026-12-02",
+     "kind": "finding"
+    }
+   ]
+  },
+  {
+   "key": "wipff2007contraction",
+   "first": "Wipff",
+   "authors": [
+    [
+     "Wipff",
+     "Pierre-Jean"
+    ],
+    [
+     "Rifkin",
+     "Daniel B."
+    ],
+    [
+     "Meister",
+     "Jean-Jacques"
+    ],
+    [
+     "Hinz",
+     "Boris"
+    ]
+   ],
+   "year": 2007,
+   "title": "Myofibroblast contraction activates latent TGF-β1 from the extracellular matrix",
+   "venue": "The Journal of Cell Biology",
+   "doi": "10.1083/jcb.200704042",
+   "why": "myofibroblast contraction releases TGF-β1 stored in the matrix (TGF-β activation under tension)",
+   "claims": [
+    {
+     "id": "wipff2007contraction.1",
+     "paper": "wipff2007contraction",
+     "n": 1,
+     "text": "Myofibroblast contraction activates TGF-β1 directly from self-generated stores in the extracellular matrix, and so does contraction of myofibroblast cytoskeletons prepared with Triton X-100. The release is inhibited by antagonising integrins or by reducing ECM compliance and is independent of protease activity; stretching myofibroblast-derived ECM in the presence of mechanically apposing stress fibres immediately activates latent TGF-β1. In myofibroblast-populated wounds, Smad2/3 activation is higher in stressed than in relaxed tissue despite similar levels of total TGF-β1 and its receptor.",
+     "where": "Abstract",
+     "status": "full text",
+     "checked": "2026-12-02",
+     "kind": "finding"
+    },
+    {
+     "id": "wipff2007contraction.2",
+     "paper": "wipff2007contraction",
+     "n": 2,
+     "text": "Activation of latent TGF-β1 by myofibroblast contraction requires a threshold of ECM resistance. On silicone substrates of 5–47 kPa, basal activation increased about 1.5-fold between 5 kPa (compliance of a normal dermis) and 47 kPa (fibrotic and late wound granulation tissue). Thrombin-induced contraction enhanced activation approximately twofold on 9–47 kPa substrates but had no effect on 5 kPa soft substrates; substrate compliance only mildly reduced total TGF-β1 production, assessed by heating the myofibroblast-derived ECM to 80°C.",
+     "where": "Results, Fig. 6 A and B",
+     "status": "full text",
+     "checked": "2026-12-02",
+     "kind": "finding"
+    }
+   ]
+  },
+  {
+   "key": "shi2011latent",
+   "first": "Shi",
+   "authors": [
+    [
+     "Shi",
+     "Minlong"
+    ],
+    [
+     "Zhu",
+     "Jianghai"
+    ],
+    [
+     "Wang",
+     "Rui"
+    ],
+    [
+     "Chen",
+     "Xing"
+    ],
+    [
+     "Mi",
+     "Lizhi"
+    ],
+    [
+     "Walz",
+     "Thomas"
+    ],
+    [
+     "Springer",
+     "Timothy A."
+    ]
+   ],
+   "year": 2011,
+   "title": "Latent TGF-β structure and activation",
+   "venue": "Nature",
+   "doi": "10.1038/nature10152",
+   "why": "structure of latent TGF-β and the force needed to activate it (TGF-β activation)",
+   "claims": [
+    {
+     "id": "shi2011latent.1",
+     "paper": "shi2011latent",
+     "n": 1,
+     "text": "TGF-β is stored in the extracellular matrix as a latent complex with its prodomain, which is held there by latent TGF-β binding proteins. Activation of TGF-β1 requires the binding of an αv integrin to an RGD sequence in the prodomain and force exerted on this domain; complex formation between αvβ6 integrin and the prodomain is insufficient for release. The prodomain shields the growth factor from recognition by receptors and alters its conformation.",
+     "where": "Abstract",
+     "status": "full text",
+     "checked": "2026-12-02",
+     "kind": "finding"
+    },
+    {
+     "id": "shi2011latent.2",
+     "paper": "shi2011latent",
+     "n": 2,
+     "text": "Crystals of dimeric porcine proTGF-β1 reveal a ring-shaped complex and a novel fold for the prodomain. Force-dependent activation requires unfastening of a ‘straitjacket’ that encircles each growth-factor monomer at a position that can be locked by a disulphide bond. Sequences of all 33 TGF-β family members indicate a similar prodomain fold.",
+     "where": "Abstract",
+     "status": "full text",
+     "checked": "2026-12-02",
+     "kind": "finding"
+    }
+   ]
+  },
+  {
+   "key": "fleischer2018transcriptome",
+   "first": "Fleischer",
+   "authors": [
+    [
+     "Fleischer",
+     "Jason G."
+    ],
+    [
+     "Schulte",
+     "Roberta"
+    ],
+    [
+     "Tsai",
+     "Hsiao H."
+    ],
+    [
+     "Tyagi",
+     "Swati"
+    ],
+    [
+     "Ibarra",
+     "Arkaitz"
+    ],
+    [
+     "Shokhirev",
+     "Maxim N."
+    ],
+    [
+     "Huang",
+     "Ling"
+    ],
+    [
+     "Hetzer",
+     "Martin W."
+    ],
+    [
+     "Navlakha",
+     "Saket"
+    ]
+   ],
+   "year": 2018,
+   "title": "Predicting age from the transcriptome of human dermal fibroblasts",
+   "venue": "Genome Biology",
+   "doi": "10.1186/s13059-018-1599-6",
+   "why": "RNA-seq of dermal fibroblasts from 133 donors, the dataset that braunger2024aging and lee2020modules analyse (ageing transcriptomics, outside mechano-genomics)",
+   "claims": [
+    {
+     "id": "fleischer2018transcriptome.1",
+     "paper": "fleischer2018transcriptome",
+     "n": 1,
+     "text": "An ensemble machine-learning method trained on genome-wide RNA-seq of human dermal fibroblasts from 133 people aged 1 to 94 years predicted age to a median error of 4 years, outperforming previous methods. Tested on 10 patients with Hutchinson–Gilford progeria (ages 2 to 8 years, mean 5.5 ± 2.4 years) against 12 age-matched healthy controls (mean 5.0 ± 2.8 years), it was the only method of those compared that predicted accelerated aging.",
+     "where": "Abstract; Results",
+     "status": "full text",
+     "checked": "2026-12-02",
+     "kind": "method"
+    }
+   ]
   }
  ],
  "vocab": {

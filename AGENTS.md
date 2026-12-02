@@ -140,10 +140,22 @@ Paul Scherrer Institute).
   how far the panel was scrolled (`history.state.scroll`), restored on
   `popstate`. Back within the same view keeps the zoom. The arrow keys move a keyboard cursor (`S.cur`,
   `moveCursor`), `Enter` selects what it is on, `C` centres it.
+- **Works outside the atlas are panel-only** (`D.external`; the `// outside the
+  atlas` block: `X`, `XC`, `XP`, `extUsers`, `xlabel`). A paper or claim may carry
+  `builds_on_external` (cited, with `where`) and `background` (not cited, with `why`);
+  `extRefsHtml` (claim cards) and `extSections` (paper panel) list them, each opening
+  an entry in the panel (`data-act="ext"` → `showExternal`, `S.ext`, `externalPanel`,
+  `usedByHtml`, `closeExternal`). They are never nodes: the layout, the lists, the
+  search, `D.papers` / `D.claims` and every count ignore them, and a selection on the
+  map, a view change or `go()` closes the entry (`S.ext` is kept only by a step back
+  to it, `popstate`/`readUrl`). The step into one is a history entry whose `from` is
+  where it was opened, so ‹, ×, Esc and the browser's back return. Marks: dashed
+  `.xtag` "not on the map" for a citation, dotted `.btag` "background" for context,
+  `.sw.ext` a hollow dot. Never mix the two; background is editorial, not a dependency.
 - **The address holds the view** (`stateQuery`, `syncUrl`, `pushUrl`,
   `readUrl`): `c` the centred paper or claim, or `f` the field; `s` what is
   selected (with `c` only when it is not the centred one, `s=` for nothing);
-  `lv` level; a `#help/topic/entry` hash is kept. The settings `v`
+  `x` an entry outside the atlas open in the panel; `lv` level; a `#help/topic/entry` hash is kept. The settings `v`
   (papers/claims), `m` (map/list), `o` (the list's order: `date-desc` at the
   start, `setSort`; written while the list is shown), `d` (link depth) and
   `t` (light/dark) are kept in this browser when the reader changes them
