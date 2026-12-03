@@ -53,3 +53,9 @@ is about (hand-checked, at most 5), and `marks`; per paper: `marks: {title?, gap
 `start,end,index;…`: where a term's first mention in that text begins and ends (UTF-16 offsets, as JavaScript
 counts) and the term's index in `glossary.terms`. Optional in a claim's `model`: `from.term` and `to.term`, the term
 of that slot. The patterns the export finds the marks with stay private.
+
+The viewer's term filter and term comparison need no further field: a claim carries a term by its `terms`, by a mark
+in its text, or by the `term` of a slot of its `model`; a paper carries it by those of its claims and by the marks of
+its title, gap and aim; a term includes its narrower terms through `broader`. The filter and the comparison are
+computed in the page from these fields and kept in the address (`tf` the terms, `tn=0` without the narrower terms,
+`cp=1` the comparison open in the panel).
