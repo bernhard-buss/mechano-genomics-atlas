@@ -1,8 +1,10 @@
 # Prompt history
 
 The prompts that built and edited the Mechano-Genomics Atlas (this viewer and its `atlas/` source in the private
-repository `dermal-rejuvenation`), in the order they were given to Claude Code on 2026-12-01, quoted as typed.
-Under each, in italics, what came of it. Prompts that only committed, pushed or asked a question without changing
+repository `dermal-rejuvenation`), in the order they were given, quoted as typed.
+Under each, in italics, what came of it. Prompts 1–58 were given to Claude Code on 2026-12-01; from 59 on they
+come from the Neo ETHZ chat (a few, marked as such, were relayed from a voice call and are not verbatim).
+Prompts that only committed, pushed or asked a question without changing
 the software are left out (*Commit*, *Push*, *Not yet* and the like); a few quick follow-ups stand without a note,
 as they belong to the prompt before. Screenshots that came with a prompt are not included.
 
@@ -447,3 +449,195 @@ A public, read-only browser for Shivashankar-group papers and the papers they bu
 > Make the logo and the title "Mechano-Genomics Atlas" clickable and a full reset: clear the selection and any outside entry, root focus on Mechano-Genomics, view, mode and depth back to their defaults as if freshly opened, theme back to the system's; also "and links to 1, etc.".
 
 *The logo and the title are a link to the start; a plain click resets everything including the kept settings (read as: the link leads to the default address state); a middle click opens it in a new tab.*
+
+## 0.9.0
+
+**61.** *(given between 59 and 60)*
+
+> in parallel, I want you to align the pre existing claims we extracted for the thesis and dermal-rejuvenation, so we can have one corpus and atlas data that can be used in both applications. identify the steps necessary so we don't break its current usages, maybe keep the keys, and plan the migration. we then also need to analyse the dependencies between papers and claims for all of them.
+
+*The thesis register and the atlas share one corpus: the YAML under `atlas/` is the source, and the old ids still resolve.*
+
+**62.**
+
+> commit I approve all migration decisions. then: 1. domain level: B 2. membership by topic 3. yes separate field 4. skin: use what makes sense, do research 5. yes, for now exclude. 6. order ok, download we will handle separately (you will try first yourself)
+
+*Existing field ids kept; papers join a field by topic; DNA damage is its own field; skin sub-fields taken from the literature; eight papers left out for the time being, the FDA insert among them.*
+
+**63.**
+
+> slightly improve the arrow geometry, by having 1 px distance to target, and also start from and aim to center of circles (but start/end 1px outside)
+
+*In a modelled claim's chain, the arrows start and end 1 px outside the circles, aimed at their centres.*
+
+**64.**
+
+> what? two fields of the same name? dna-damage. DNA damage is separate, with 5 papers.
+
+*DNA damage stays a field of its own, with its five papers.*
+
+**65.**
+
+> ok resolve the circular claim as suggested. 27 legacy overlapping claims: reconcile! keep dermal references from software and slides working, while ensuring we have all claims properly modelled. what's the issue with own-claims citing several papers? how to resolve 4: five rows added? and regarding 2: four rows have no paper: find out where they come from
+
+*Overlapping legacy claims reconciled, without breaking the dermal, slide or thesis references.*
+
+**66.**
+
+> why can a claim not reference multiple claims in multiple papers? that's what a derived / concluding claim is all about! how else should we model that??
+
+*A claim can name several earlier claims, in more than one paper.*
+
+**67.**
+
+> links to 1 = link depth to default of 1 undo the commits and leave them in working tree so the agent working on it can finish yes apply the new laims what S4, sponsor, trade-press row, what is that all about?? why do we have the G18... aliases? what purpose do they serve? are they their own claims from their own paper? just happen to be parallel and comparable with another papers claim? we should extract each papers claims independent if they are already in another, but then we can link if they are comparable, not as dependency though. or what is the case here? read the framework papers
+
+*Each paper's claims are extracted on their own, even when another paper already says something comparable; those are linked as comparable, not as a prerequisite. New claims applied; link depth back to 1.*
+
+**68.**
+
+> ok yes I would like you to clean up the redundancies of G18 etc. but if they are referenced from our work, you need to update and ensure nothing breaks (dermal, slides, thesis, docs, atlas). only if you have a case try to download and import yourself, hand me what you cant in browser tabs yes get H4 done properly
+
+*The G18-style aliases cleaned up, and every reference to them in the dermal model, the slides, the thesis and the atlas updated.*
+
+**69.**
+
+> always check OCR by eye: look at them. fix legacy review
+
+*Legacy review fixed; digits and wording in scanned papers checked against the page images.*
+
+**70.**
+
+> lets drop the FDA part
+
+*The FDA LAVIV insert left out of the atlas.*
+
+**71.**
+
+> it is ok to resolve to our own work in progress thesis claims; they should be modelled along the other claims but kept out of atlas until published
+
+*Own thesis claims are modelled with the rest, but kept out of the atlas until they are published.*
+
+**72.**
+
+> why are they kept out of the export by design? we said we want to now add all to the atlas, except our own thesis claims and the thesis itself
+
+*Every paper of the bibliography is drawn, except the thesis and its own claims.*
+
+**73.**
+
+> what about the 9 external papers? how can they sit outside now that atlas was meant to show all, in sibling fields of mechano-genomics
+
+*The nine papers that had sat only in the panel are now on the map, in sibling fields of Mechano-Genomics; nothing is outside the atlas any more.*
+
+**74.**
+
+> found an important claim: Raghunath 1998 · 1 can you check if there are more claims to extract from that paper, and if any other paper references it or its claims
+
+*Further claims extracted from Raghunath 1998, and the papers that build on them linked.*
+
+**75.**
+
+> also re-verify all claims that say abstract in full text
+
+*Claims that had been read only in the abstract were re-read in the full text.*
+
+**76.**
+
+> parse these papers, identify them, and check which ones we have already, and which ones we need to find and download; do what you can, or open tabs for me. once we have all pdfs, wire them in, model them, extract the claims, and assign fields. finally, add to atlas.
+
+*Further papers identified, claimed, placed in fields and drawn.*
+
+**77.**
+
+> merge as you suggest ok fix, or flag as unresolved for later separate claims that mix finding and interpretation where applicable in these judgment calls, improve note ok
+
+*Duplicate claims of one paper merged (the old address still opens the one they became); a claim that mixed a finding with the authors' interpretation split in two.*
+
+**78.**
+
+> wait stop, lets leave the claim as the paper says, and comment / note what is wrong and correct it
+
+*Where a paper itself is wrong, the claim still says what the paper says, and a comment marked *Caveat* under it says what is wrong.*
+
+**79.**
+
+> Suggest how to resolve: Nine register claims: ids don't match the source_claims beside them. One is a real mismatch: K50 points at wang2025ultrasound.3, but the source is tan1982ultrasound. I reported them and left them as they are. The new duplicate check flags six more possible pairs that I didn't touch: arnalforne .2/.5, lagarrigue .1/.2, roy2024 .1/.10, raghunath .1/.6, garg .1/.2 and afarani .6/.8. docs/claims.md still lists T129, T130, L9 and K3 as separate rows. I'll turn them into pointers if you want.
+
+*The mismatched register ids and the pairs that only look alike were resolved or marked; distinct claims kept separate. The last of this landed in 0.9.1.*
+
+**80.**
+
+> when we make updates in data atlas, such as new papers, new claims, or refined, reference updates etc. that is not functional, but content related, lets update the patch version and mention it in changelog so users are aware of new data additions or changes. group it, dont just list all papers and claims.... new additions in fields ... (cite papers if not too many, otherwise just the biggest)
+
+*A content-only change (new papers, claims, refinements) bumps the patch version and adds a grouped changelog entry; a new feature bumps the minor version.*
+
+## 0.9.2
+
+**81.**
+
+> a colleague suggested to add to each paper description a section goal/aim/gap describing the main research gap that the authors set out to close. formulate it meaningfully (name of section), and go through the newest papers first (to 2020), and extract that information; it could be a new model entry for each paper. then export to atlas and make it visually appear at the top of the paper, below its description, but before the references and claims. Also: is it allowed to show figures of the papers? like if for each paper we extract and show the top paper figure (and optionally even for each claim, or for important claims, that have a figure, and that was not already used in the overall description of paper, or in another claim). so we could model that and store images, and then organize / visualize them in the paper / claim details panel (but avoiding repeating same figure in same panel display). makes sense? we could also do that for the newest papers first (down to 2020).
+
+*Figures of papers from 2020 on, shown in the details, without repeating the same figure in one panel. A Gap and aim section on each paper followed in 0.10.0.*
+
+**82.**
+
+> and we would have to make figures clickable and show fullscreen (and easy to close/go back) because many have details and small font, so we need to keep original good resolution.
+
+*A click on a figure opens it over the whole window at the original resolution, and is easy to close or go back from.*
+
+**83.** *(relayed through the assistant, not verbatim)*
+
+> Extract figures for all papers, but show them from 2020 on. Under a CC BY, CC BY-SA or CC0 licence, show the image in the details (and in the lightbox); otherwise a clickable deep link to the figure on the publisher's page, with no image stored. Show the caption in both cases, in the preview and in the large view.
+
+*Images only where the licence allows it; otherwise a publisher link and the caption.*
+
+**84.** *(relayed through the assistant, not verbatim)*
+
+> Star and unstar papers and claims only with a toggle in the details header (empty or filled), kept in this browser. On the map the star is an extra marker on top of the paper or claim symbol: a golden ring, and a small star after the label, both display-only. Starred labels win when names would overlap. A "★ Starred only" toggle on the map shows only the starred items.
+
+*The ☆ in the details header is the only control; the map shows a golden ring and a small ★ after the label; starred names win collisions; a ★ Starred only toggle sits at the lower left of the map.*
+
+**85.** *(relayed through the assistant, not verbatim)*
+
+> A slim toolbar at the top: Back on the left (it also closes a figure); on the right a history toggle, search, and the other global controls. The starred-only filter sits on the map, not in the toolbar or the details.
+
+*Back at the left of the header; search and the other global controls on the right; the starred-only filter stays on the map.*
+
+## 0.9.3
+
+**86.**
+
+> no lets put recently viewed in the search drop down when it is empty and clicked
+
+*Recently viewed (the last ten papers and claims) opens under the empty search box when it is clicked, focused, or `/` is pressed; the history toggle in the header is gone.*
+
+## 0.9.4
+
+**87.**
+
+> fix the sporadic deploy failure. and cover the test gap
+
+*The Pages deploy waits for the built site before publishing, so it no longer fails just after a successful build; the keyboard of the recently viewed list is tested.*
+
+## 0.10.0
+
+**88.**
+
+> push cleanup defer commit defer? decisions Gap and Aim always (infer) CC-BY image, otherwise deeplink versioning? patch? what do you mean yes, go research glossary, make a proposal with the terms, and how to include it in our model, and how to do UX in atlas features use minor, data patch dropdown is good enough
+
+*Gap and aim is required on every paper, inferred and labelled when the authors do not state it; a figure is an image only under CC BY, otherwise a deep link. New features bump the minor version, data-only changes the patch. A glossary was researched, proposed and then built (0.11.0; the modelled claims were hand-tagged in 0.11.2). The recently viewed dropdown was kept.*
+
+## 0.10.1–0.11.3
+
+**89.**
+
+> continue with gap and aim down to 1997
+
+*Gap and aim filled in for every paper from 1997 to 2026, in batches (0.10.1–0.11.3).*
+
+**90.**
+
+> re-review the items to check, handle me only those that you can't decide
+
+*The flagged items of the first batch re-read against the full texts; three that had been marked inferred were in fact stated (0.10.2), and nothing else needed a decision.*
