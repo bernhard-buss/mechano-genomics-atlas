@@ -2,6 +2,12 @@
 
 Newest version first. Each entry says what you can do or see differently.
 
+## 0.10.2 — 2026-12-03
+
+Data:
+
+- **Gap and aim, second reading.** The papers from 2025 and 2026 were read again for their gap and aim. Three that had been marked *inferred* do name their gap after all and are now shown as stated, with the gap as they put it; one text was made closer to its paper. One paper stays *inferred*.
+
 ## 0.10.1 — 2026-12-03
 
 Data:

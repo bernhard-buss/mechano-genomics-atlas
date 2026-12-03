@@ -16996,9 +16996,9 @@
    "field": "physics/active",
    "role": "group",
    "gap_aim": {
-    "gap": "Dense assemblies of self-propelled particles, a model for the cytoskeleton and the nucleus, turn from solid- like to fluid under activity, and how this transition relates to the yielding of amorphous solids, and what confinement does to it, was not worked out.",
-    "aim": "To simulate a model glass of active particles with persistent active forces, in bulk and in confinement, and compare its fluidization with yielding under cyclic shear.",
-    "basis": "inferred"
+    "gap": "The likeness between active forces and shear had been explored for active glasses whose force directions stay fixed, but in living assemblies such as the cytoskeleton and chromatin in the nucleus the directions change over a persistence time, and confinement is expected to matter.",
+    "aim": "To simulate dense active glasses with finite persistence times, in bulk and in confinement, and test how their fluidization compares with yielding under cyclic shear.",
+    "basis": "stated"
    }
   },
   {
@@ -17363,9 +17363,9 @@
    "field": "tgfb/in-vivo",
    "role": "other",
    "gap_aim": {
-    "gap": "The TGF-β/Smad pathway drives fibrosis in many organs, and its many layers of regulation and their roles in different tissues needed to be brought together to guide antifibrotic treatment.",
-    "aim": "To review the TGF-β1/Smad signalling pathway, its regulation and its mechanisms in fibrotic diseases of different organs, and the treatments that target it.",
-    "basis": "inferred"
+    "gap": "Fibrotic diseases often end in organ failure while effective treatments remain few, and how the TGF-β1/Smad pathway drives fibrosis, alike or differently across organs, needed to be brought together.",
+    "aim": "To review the TGF-β1/Smad signalling pathway and its mechanisms in fibrotic diseases of different organs, compare its actions across them, and discuss treatments that target it, current challenges and future directions.",
+    "basis": "stated"
    }
   },
   {
@@ -17407,9 +17407,9 @@
    "field": "skin/thickness",
    "role": "other",
    "gap_aim": {
-    "gap": "Split-thickness grafts from the scalp must reach the right depth for hair to regrow, so surgeons need to know how thick the scalp skin is, and how that changes with age and sex was not settled.",
+    "gap": "A split-thickness graft from the scalp must be taken at the right depth so that no hair is carried over, so the thickness of the scalp skin has to be known before surgery, yet recent ultrasound studies measuring it are scarce.",
     "aim": "To measure scalp skin thickness by ultrasound in 102 Korean patients before grafting and by histometry in 61 of them, and relate it to age and sex.",
-    "basis": "inferred"
+    "basis": "stated"
    }
   },
   {
@@ -18382,7 +18382,7 @@
    "field": "skin/ethnicity",
    "role": "other",
    "gap_aim": {
-    "gap": "Skin of colour ages along a different path from lighter skin, with pigment changes more prominent than wrinkles, yet its ageing is studied less, the evidence mixes phototypes, and clinicians often lack training for it.",
+    "gap": "Skin of colour ages along a different path from lighter skin, with wrinkles appearing later and pigment changes weighing more, yet its ageing is studied less, the evidence mixes phototypes, and clinicians often lack training for it.",
     "aim": "To review, for Fitzpatrick types III–VI, the clinical and histological features, the mechanisms of intrinsic ageing and photoageing, and the options for prevention and treatment, including protection from visible light.",
     "basis": "stated"
    }
