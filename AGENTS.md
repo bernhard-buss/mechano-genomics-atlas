@@ -53,7 +53,7 @@ Paul Scherrer Institute).
   release. Changelog entries (newest first, `## Unreleased` or
   `## x.y.z — YYYY-MM-DD`) say what the user can do or see differently, not
   how it was built.
-- Check after changes: `node tests/page.mjs && node tests/data.mjs && node tests/layout.mjs && node tests/smoke.mjs`;
+- Check after changes: `node tests/page.mjs && node tests/data.mjs && node tests/layout.mjs && node tests/groups.mjs && node tests/smoke.mjs`;
   serve the folder (`.claude/static_server.js`, port 8767, git-ignored, with a
   `.claude/launch.json` named "atlas") and look at it at desktop, tablet and
   phone sizes, a phone on its side too (e.g. 667 × 375), light and dark, with
@@ -144,10 +144,33 @@ Paul Scherrer Institute).
   how far the panel was scrolled (`history.state.scroll`), restored on
   `popstate`. Back within the same view keeps the zoom. The arrow keys move a keyboard cursor (`S.cur`,
   `moveCursor`), `Enter` selects what it is on, `C` centres it.
+- **The details of a paper or claim are in groups** (`groupsHtml`, `GCUR`, the
+  `// the groups of the details` block). Always visible and not sticky: the
+  header, title, authors, links, term chips, Gap and aim, the top figure (and,
+  in the claim panel, the claim card). Below it one row of links (`.gnav`) and
+  the groups, each a `<section class="grp" data-g>` with a header button
+  (`.gtoggle`, `aria-expanded`, `aria-controls`, the count in its text) over a
+  `.gbody` region that is `hidden` while closed: `claims` (open for one or two
+  claims), `later`, `depends`, `outside`, `background`, `figs` (paper), `fig`,
+  `depends`, `later`, `outside`, `background` (claim). The row is the only
+  sticky part of the panel and is the same at every width (no tabs, no rail,
+  no media query; it wraps): `position:sticky; top:calc(-1 * var(--pbt))`,
+  where `--pbt` is `#pbody`'s top padding. A group without content is left
+  out; the row shows only with two groups or more. Whether a group is open,
+  strongest first: this panel's own state (`GSTATE`: a header click, a jump,
+  Expand/Collapse all, a figure or claim revealed by `groupReveal`), the choice
+  kept in `localStorage` `mga_groups` (`paper.claims`, `claim.depends`, …; only
+  a header click is kept, read fresh each time), the group's default. A
+  toggle changes state in place (`groupSync`), it does not draw the panel
+  again. The long list of later work shows its first `GCAP` (20) rows until
+  *Show all* (`GALL`). ↑ ↓ Home End move between headers, Esc in a group goes
+  back to its header. `tests/groups.mjs` checks the CSS rules (one sticky
+  row, none at a media query), `tests/smoke.mjs` the behaviour; `__mga.groups()`
+  is the test hook.
 - **Works outside the atlas are panel-only** (`D.external`; the `// outside the
   atlas` block: `X`, `XC`, `XP`, `extUsers`, `xlabel`). A paper or claim may carry
   `builds_on_external` (cited, with `where`) and `background` (not cited, with `why`);
-  `extRefsHtml` (claim cards) and `extSections` (paper panel) list them, each opening
+  `extRefsHtml` (claim cards), `extRefsLists` (claim panel) and `extGroups` (paper panel) list them, each opening
   an entry in the panel (`data-act="ext"` → `showExternal`, `S.ext`, `externalPanel`,
   `usedByHtml`, `closeExternal`). They are never nodes: the layout, the lists, the
   search, `D.papers` / `D.claims` and every count ignore them, and a selection on the

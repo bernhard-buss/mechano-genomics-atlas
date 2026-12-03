@@ -33,7 +33,7 @@ exported from a private source (see [data/README.md](data/README.md)). Tests run
 with plain Node:
 
 ```bash
-node tests/page.mjs && node tests/data.mjs && node tests/layout.mjs && node tests/smoke.mjs
+node tests/page.mjs && node tests/data.mjs && node tests/layout.mjs && node tests/groups.mjs && node tests/smoke.mjs
 ```
 
 GitHub Actions runs them on every push and deploys the page to GitHub Pages

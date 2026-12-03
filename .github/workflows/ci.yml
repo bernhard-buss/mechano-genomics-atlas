@@ -5,6 +5,7 @@ name: CI and Pages
 #     and data/atlas.json parses (tests/page.mjs)
 #   - the generated data keep the rules the viewer relies on (tests/data.mjs)
 #   - the radial layout is deterministic and keeps its rules (tests/layout.mjs)
+#   - the details panel keeps its one sticky row of links and its groups (tests/groups.mjs)
 #   - the page script runs end to end under a stub DOM (tests/smoke.mjs)
 # On main, only if all pass: build the site artifact (job site), then deploy it
 # to GitHub Pages (job deploy).
@@ -46,6 +47,8 @@ jobs:
         run: node tests/data.mjs
       - name: Layout checks
         run: node tests/layout.mjs
+      - name: Details groups checks
+        run: node tests/groups.mjs
       - name: Smoke test
         run: node tests/smoke.mjs
 
