@@ -2,6 +2,12 @@
 
 Newest version first. Each entry says what you can do or see differently.
 
+## 0.11.5 — 2026-12-03
+
+Data:
+
+- **Four more glossary terms, and ordinary wording they were missing.** The glossary now has 105 terms. New: the interstitium (the fluid-filled space between cells), tight junctions, dermal adipose — kept distinct from the subcutis — and microfabrication (photolithography and SU-8). Underlining also follows the verb *diffuse*, rete pegs, phototype, wrinkles and sagging, UMAP, a soluble signal, and the plural *single cells*. "More diffuse" heterochromatin is not marked as diffusion; breast fat and dermal adipose are no longer marked as the subcutis.
+
 ## 0.11.4 — 2026-12-03
 
 Data:
