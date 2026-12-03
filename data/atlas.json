@@ -16818,7 +16818,12 @@
    "doi": "10.32364/2587-6821-2025-9-6-1",
    "openalex": "W4413691642",
    "field": "skin/epidermis",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "Although skin is easy to reach, its true thickness in living people had not been settled, and objective measurement in vivo remained a challenge.",
+    "aim": "To measure the thickness of the epidermis and the stratum corneum at different body sites in 46 healthy volunteers with optical coherence tomography, after calibrating the image pixels against sutures of known diameter.",
+    "basis": "stated"
+   }
   },
   {
    "key": "sornapudi2025rejuvenation",
@@ -16853,7 +16858,12 @@
    "pmid": "39630645",
    "openalex": "W4405024008",
    "field": "cell-state/ageing",
-   "role": "group"
+   "role": "group",
+   "gap_aim": {
+    "gap": "Aged cells can be reset towards a younger state, including by mechanical means, but the epigenetic changes behind such rejuvenation were poorly understood.",
+    "aim": "To compare the cytoskeleton, genome-wide chromatin contacts and transcription of young, aged and mechanically rejuvenated fibroblasts with immunofluorescence, RNA sequencing and Hi-C.",
+    "basis": "stated"
+   }
   },
   {
    "key": "bouchelkia2025quantification",
@@ -16876,7 +16886,12 @@
    "pmid": "40296941",
    "openalex": "W4408959537",
    "field": "skin/matrix",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "How collagen, elastic fibres and glycosaminoglycans of the facial dermis vary with age and section orientation was little studied; the matrix of facial skin was underexplored compared with that of body skin.",
+    "aim": "To stain and quantify collagen, elastic fibres and glycosaminoglycans in under-eye and forehead skin of 24 cadavers aged 59–87, comparing regions, ages, sexes and vertical and horizontal sections.",
+    "basis": "stated"
+   }
   },
   {
    "key": "tuna2025sarcopenia",
@@ -16903,7 +16918,12 @@
    "pmid": "40105969",
    "openalex": "W4408631843",
    "field": "skin/thickness",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "Studies disagree on whether skin thins with age, and the link between skin thickness and sarcopenia, common in older people, was unknown.",
+    "aim": "To measure skin thickness by ultrasound in adults with and without sarcopenia and test whether thinner skin goes with sarcopenia rather than with age itself, also considering sex and body mass index.",
+    "basis": "stated"
+   }
   },
   {
    "key": "gupta2025p65",
@@ -16942,7 +16962,12 @@
    "pmid": "39908115",
    "openalex": "W4407172232",
    "field": "mechanotransduction/force",
-   "role": "group"
+   "role": "group",
+   "gap_aim": {
+    "gap": "Therapies aimed at the stromal fibroblasts of tumours have largely failed, partly because the cross-talk between tumour signals such as TNFα and the altered mechanics of the tumour environment was poorly understood and mostly studied in 2D.",
+    "aim": "To build a 3D model in which TNFα-releasing cancer spheroids and fibroblasts share a collagen gel, add compressive stress, and follow p65 nuclear translocation and the response of the fibroblasts.",
+    "basis": "stated"
+   }
   },
   {
    "key": "goswami2025yielding",
@@ -16969,7 +16994,12 @@
    "pmid": "40386800",
    "openalex": "W4408995980",
    "field": "physics/active",
-   "role": "group"
+   "role": "group",
+   "gap_aim": {
+    "gap": "Dense assemblies of self-propelled particles, a model for the cytoskeleton and the nucleus, turn from solid- like to fluid under activity, and how this transition relates to the yielding of amorphous solids, and what confinement does to it, was not worked out.",
+    "aim": "To simulate a model glass of active particles with persistent active forces, in bulk and in confinement, and compare its fluidization with yielding under cyclic shear.",
+    "basis": "inferred"
+   }
   },
   {
    "key": "mitra2025decompaction",
@@ -17041,6 +17071,11 @@
    "openalex": "W4410229877",
    "field": "nucleus/structure",
    "role": "group",
+   "gap_aim": {
+    "gap": "Whether a short-term change in chromatin compaction alters how stiff the nucleus is and how the cell behaves was poorly defined.",
+    "aim": "To measure nuclear deformation on vertical nanopillars after drug-induced chromatin decompaction, confirm it with expansion microscopy, and test whether the effect reverses.",
+    "basis": "stated"
+   },
    "figures": [
     {
      "id": "mitra2025decompaction.f1",
@@ -17106,7 +17141,12 @@
    "pmid": "40518918",
    "openalex": "W4411355053",
    "field": "tgfb/responses",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "High levels of TGF-β1 are known to drive fibrosis in many tissues, but how its dose and timing shape the fibrotic phenotype in cell models of arthrofibrosis had not been described.",
+    "aim": "To vary the concentration and duration of TGF-β1 treatment of primary knee fibroblasts from knee-replacement patients and measure the fibrotic response against a standard reference dose.",
+    "basis": "stated"
+   }
   },
   {
    "key": "liu2025compressive",
@@ -17141,7 +17181,12 @@
    "pmid": "40080399",
    "openalex": "W4408403748",
    "field": "cell-state/ageing",
-   "role": "group"
+   "role": "group",
+   "gap_aim": {
+    "gap": "Aged fibroblasts show altered mechanotransduction, and how such cells can be activated or rejuvenated, and on what epigenetic basis, was a major open problem.",
+    "aim": "To apply sustained compressive force to fibroblasts from a 75-year-old donor in 3D collagen gels and follow their activation, chromatin and histone changes, migration and signalling, also in an aged skin model.",
+    "basis": "stated"
+   }
   },
   {
    "key": "paysan2025image2reg",
@@ -17176,7 +17221,12 @@
    "pmid": "40359941",
    "openalex": "W4410301875",
    "field": "learning",
-   "role": "group"
+   "role": "group",
+   "gap_aim": {
+    "gap": "Methods linking 3D genome organization to gene regulation used sequencing data but not chromatin images, no map existed between single-cell chromatin images and the regulatory relations of genes, and image-based drug- target prediction was limited to genes perturbed in the same cells.",
+    "aim": "To build Image2Reg, a machine-learning method that aligns chromatin images from perturbation screens with gene regulatory programs, so that perturbed genes, and the targets of drugs, can be predicted from chromatin images.",
+    "basis": "stated"
+   }
   },
   {
    "key": "wang2025ultrasound",
@@ -17215,7 +17265,12 @@
    "pmid": "40606357",
    "openalex": "W4411105640",
    "field": "skin/thickness",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "Surface imaging methods cannot see the deeper skin, and it was not established how skin thickness measured with very-high-frequency and with conventional high-frequency ultrasound probes compares in healthy adults.",
+    "aim": "To compare skin thickness measured with the two kinds of probe in healthy Chinese adults and to analyse how sex, age and body mass index relate to it.",
+    "basis": "inferred"
+   }
   },
   {
    "key": "li2025quantitative",
@@ -17258,7 +17313,12 @@
    "pmid": "40727367",
    "openalex": "W4411901814",
    "field": "skin/thickness",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "Skin ageing is mostly graded from surface texture without a common quantitative standard, optical imaging does not reach the deeper dermis, and ultrasound texture analysis has relied on processed grey-scale images rather than raw signals.",
+    "aim": "To test whether statistics of the raw high-frequency ultrasound signal (envelope amplitude, small-window entropy and Nakagami parameters) can quantify skin ageing at depths of 1 and 1.5 mm.",
+    "basis": "stated"
+   }
   },
   {
    "key": "chen2025tgfbsmad",
@@ -17301,7 +17361,12 @@
    "pmid": "40969268",
    "openalex": "W4413961296",
    "field": "tgfb/in-vivo",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "The TGF-β/Smad pathway drives fibrosis in many organs, and its many layers of regulation and their roles in different tissues needed to be brought together to guide antifibrotic treatment.",
+    "aim": "To review the TGF-β1/Smad signalling pathway, its regulation and its mechanisms in fibrotic diseases of different organs, and the treatments that target it.",
+    "basis": "inferred"
+   }
   },
   {
    "key": "sung2025scalp",
@@ -17340,7 +17405,12 @@
    "pmid": "40979905",
    "openalex": "W4411936798",
    "field": "skin/thickness",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "Split-thickness grafts from the scalp must reach the right depth for hair to regrow, so surgeons need to know how thick the scalp skin is, and how that changes with age and sex was not settled.",
+    "aim": "To measure scalp skin thickness by ultrasound in 102 Korean patients before grafting and by histometry in 61 of them, and relate it to age and sex.",
+    "basis": "inferred"
+   }
   },
   {
    "key": "viscomi2025menopause",
@@ -17367,7 +17437,12 @@
    "pmid": "40847905",
    "openalex": "W4413476918",
    "field": "skin/hormones",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "Menopause changes skin quality, but how hormonal shifts drive these changes and how hormones affect aesthetic treatments was poorly understood, with little clinical guidance or trial evidence for peri- and postmenopausal skin.",
+    "aim": "To review what is known about the effects of menopause, of the hormones involved and of hormone replacement on skin quality, and what this means for aesthetic treatment.",
+    "basis": "stated"
+   }
   },
   {
    "key": "guermazi2025imaging",
@@ -17390,7 +17465,12 @@
    "pmid": "41236250",
    "openalex": "W4415737052",
    "field": "skin/ethnicity",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "Skin imaging serves diagnosis and monitoring, but differences in melanin and structure make skin of colour harder to image, and standard protocols and validation studies for it were lacking.",
+    "aim": "To review optical, non-optical and hybrid skin imaging and artificial intelligence with a focus on skin of colour, to support equitable care across skin types.",
+    "basis": "stated"
+   }
   },
   {
    "key": "kemel2025fibers",
@@ -17441,7 +17521,12 @@
    "pmid": "41188308",
    "openalex": "W4415885236",
    "field": "skin/ethnicity",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "Optical methods for imaging dermal fibres trade off resolution, speed and depth, earlier work with line-field confocal OCT measured fibres only in 2D, and fibre differences with age, ethnicity and skincare had been little compared.",
+    "aim": "To develop automated 3D segmentation of dermal fibres in line-field confocal OCT images and use it on the cheekbone of Caucasian and Asian women to measure changes with age, ethnicity and an anti-ageing product.",
+    "basis": "stated"
+   }
   },
   {
    "key": "korzekwa2025face",
@@ -17488,7 +17573,12 @@
    "pmid": "41375703",
    "openalex": "W4416785697",
    "field": "skin/thickness",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "Practitioners treating the face need reliable values of regional skin thickness, but studies of the commonly treated facial zones were few and often limited in method, and familiar descriptions lacked quantitative precision.",
+    "aim": "To measure facial skin thickness at 38 sites in 45 patients with 75 MHz ultrasound, relate it to age, site and body measures, and build a map of facial skin thickness.",
+    "basis": "stated"
+   }
   },
   {
    "key": "liu2025regulators",
@@ -17516,6 +17606,11 @@
    "openalex": "W4416719218",
    "field": "cell-state/ageing",
    "role": "group",
+   "gap_aim": {
+    "gap": "Static mechanical load can activate aged fibroblasts, but the molecular mechanisms through which force switches on their transcriptional programs were unknown.",
+    "aim": "To build a pipeline that infers candidate transcription factors and tests pharmacological inhibitors of them, using the migration of aged fibroblasts in 3D culture under load as the readout.",
+    "basis": "stated"
+   },
    "figures": [
     {
      "id": "liu2025regulators.f1",
@@ -17584,7 +17679,12 @@
    "pmid": "41294814",
    "openalex": "W4416105114",
    "field": "transport/range",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "Radiation affects tissue beyond the irradiated tumour volume, through bystander and other non-targeted effects, which challenges the view of radiotherapy as a local treatment.",
+    "aim": "To review the molecular, cellular and clinical evidence on radiation bystander effects, the signals that spread them, their health consequences and possible countermeasures.",
+    "basis": "stated"
+   }
   },
   {
    "key": "bauer2026lymphatic",
@@ -17683,7 +17783,12 @@
    "pmid": "41186588",
    "openalex": "W4415901655",
    "field": "skin/hypodermis",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "Afferent lymphatic vessels serve immune defence and drainage, but those of human skin had been little studied.",
+    "aim": "To characterize the lymphatic vessels of human skin and subcutaneous fat with single-cell RNA sequencing of lymphatic endothelial cells and 3D light-sheet imaging of cleared skin biopsies.",
+    "basis": "stated"
+   }
   },
   {
    "key": "zhang2026embedding",
@@ -17711,6 +17816,11 @@
    "openalex": "W7131356262",
    "field": "learning",
    "role": "group",
+   "gap_aim": {
+    "gap": "Single-cell studies now measure several data types in the same cells, but the modalities are analysed apart or merged into one latent space that hides which information they share and which only one of them carries.",
+    "aim": "To build APOLLO, an autoencoder that learns a partly shared latent space, and test it on simulated data, paired sequencing and multiplexed imaging, including predicting unmeasured protein stains from chromatin images.",
+    "basis": "stated"
+   },
    "figures": [
     {
      "id": "zhang2026embedding.f1",
@@ -17761,6 +17871,11 @@
    "openalex": "W7138074356",
    "field": "disease/blood",
    "role": "group",
+   "gap_aim": {
+    "gap": "Changes in immune-cell subpopulations during the onset of type 2 diabetes are hard to follow in the clinic, because single-cell sequencing and proteomics are too costly and laborious for routine use.",
+    "aim": "To test whether imaging the chromatin of blood mononuclear cells, from 57 healthy, prediabetic and diabetic people, can track these alterations as a cheaper assay alongside existing tests.",
+    "basis": "stated"
+   },
    "figures": [
     {
      "id": "afarani2026pbmc.f1",
@@ -17871,7 +17986,12 @@
      "id": "schultzcherry1993thrombospondin",
      "why": "thrombospondin activates latent TGF-β"
     }
-   ]
+   ],
+   "gap_aim": {
+    "gap": "How ageing changes the way cells combine mechanical and biochemical cues, and why the same cues lead to different outcomes, was not understood.",
+    "aim": "To test whether 3D chromatin organization acts as a filter on these signals, by placing young and old human dermal fibroblasts in 3D collagen gels under matrix tension and/or TGF-β and following their chromatin and gene programs.",
+    "basis": "stated"
+   }
   },
   {
    "key": "cao2026photoaging",
@@ -17910,7 +18030,12 @@
    "pmid": "42344273",
    "openalex": "W7163990677",
    "field": "skin/ethnicity",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "Biopsies are the standard for judging skin ageing but are invasive, and reference values from reflectance confocal microscopy come mostly from Caucasian skin, so they may not hold for Chinese skin.",
+    "aim": "To set baseline confocal-microscopy measures of the face and forearm across three adult age groups of Chinese people, relate them to clinical ageing scores and sun exposure, and confirm them by histology.",
+    "basis": "stated"
+   }
   },
   {
    "key": "karavelioglu2026secretomes",
@@ -17942,6 +18067,11 @@
    "openalex": "W7166548542",
    "field": "disease/cancer",
    "role": "group",
+   "gap_aim": {
+    "gap": "Blood tests for cancer struggle because tumours release very little detectable material into the blood, and earlier sensing with patients' own blood cells depends on large differences between patients.",
+    "aim": "To use defined reporter cells whose chromatin images, read by AI, respond to blood-derived secretome, and find which cell type and conditions best separate cancer patients from healthy donors.",
+    "basis": "stated"
+   },
    "figures": [
     {
      "id": "karavelioglu2026secretomes.f1",
@@ -18017,7 +18147,12 @@
    "doi": "10.25259/ijdvl_2096_2025",
    "openalex": "W7223963703",
    "field": "skin/thickness",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "High-frequency ultrasound is increasingly used to measure ageing skin, but how valid, reproducible and clinically useful it is compared with other methods was unsettled.",
+    "aim": "To review systematically the studies that used high-frequency ultrasound to assess skin ageing, summarising what it shows and the limits of the methods used.",
+    "basis": "stated"
+   }
   },
   {
    "key": "cammarata2026adhesome",
@@ -18052,7 +18187,12 @@
    "pmid": "42956062",
    "openalex": "W4389488365",
    "field": "mechanotransduction/cytoskeleton",
-   "role": "group"
+   "role": "group",
+   "gap_aim": {
+    "gap": "Adhesion proteins cluster at the membrane to sense the matrix, but whether the genes that encode them are also organized together in the nucleus was not known.",
+    "aim": "To map where adhesome genes and the genes of their regulators sit in the 3D genome of fibroblasts, using Hi-C and RNA-seq, and to check their clustering with MERFISH and DNA-FISH.",
+    "basis": "stated"
+   }
   },
   {
    "key": "schluter2026trajectories",
@@ -18095,6 +18235,11 @@
    "openalex": "W7221677342",
    "field": "disease/blood",
    "role": "group",
+   "gap_aim": {
+    "gap": "Chromatin images of blood mononuclear cells had told cancer patients from healthy people, but it was open how these chromatin states change during and after radiation therapy and whether they can predict a patient's response.",
+    "aim": "To follow 150 patients with several cancer types through proton therapy, imaging the chromatin of their blood cells from before treatment until six months after it, and to relate the image-based state to outcome with a multiple-instance learning model.",
+    "basis": "stated"
+   },
    "figures": [
     {
      "id": "schluter2026trajectories.f1",
@@ -18169,6 +18314,11 @@
    "openalex": "W7203784825",
    "field": "skin/ethnicity",
    "role": "other",
+   "gap_aim": {
+    "gap": "Facial skin is mostly assessed with optical systems that see only the surface, laxity is graded on coarse clinical scales, ultrasound protocols are loosely described and operator-dependent, and no study had tied ultrasound measures to clinical scores.",
+    "aim": "To set up a multimodal ultrasound protocol (high-frequency imaging, microvascular imaging and shear-wave elastography) for thickness, stiffness and perfusion of the face in healthy Chinese women, compare regions and sides, and relate the measures to age and clinical assessments.",
+    "basis": "stated"
+   },
    "figures": [
     {
      "id": "liang2026chinese.f5",
@@ -18230,7 +18380,12 @@
    "pmid": "42627471",
    "openalex": "W7203955398",
    "field": "skin/ethnicity",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "Skin of colour ages along a different path from lighter skin, with pigment changes more prominent than wrinkles, yet its ageing is studied less, the evidence mixes phototypes, and clinicians often lack training for it.",
+    "aim": "To review, for Fitzpatrick types III–VI, the clinical and histological features, the mechanisms of intrinsic ageing and photoageing, and the options for prevention and treatment, including protection from visible light.",
+    "basis": "stated"
+   }
   }
  ],
  "cites": [

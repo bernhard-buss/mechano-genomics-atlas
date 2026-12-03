@@ -2,6 +2,12 @@
 
 Newest version first. Each entry says what you can do or see differently.
 
+## 0.10.1 — 2026-12-03
+
+Data:
+
+- **Gap and aim for the newest papers.** The 31 papers from 2025 and 2026 now show their *Gap and aim*: the imaging and ultrasound studies of ageing skin, the chromatin-imaging papers on blood cells and fibroblasts, the work on aged fibroblasts under mechanical load, and the reviews. 27 state their gap and aim themselves; for 4 it is read from the paper and marked *inferred*. Older papers follow, newest first.
+
 ## 0.10.0 — 2026-12-03
 
 Papers:
