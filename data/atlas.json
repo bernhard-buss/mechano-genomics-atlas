@@ -11880,7 +11880,12 @@
    "pmid": "27273751",
    "openalex": "W2411195799",
    "field": "skin/thickness",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "High-frequency ultrasound measures epidermal and dermal thickness directly on unmodified skin, and how thickness and echo density vary with sex, age and body site needs reference data.",
+    "aim": "To measure epidermal entrance echo thickness and dermal thickness and density at five body sites of 30 healthy volunteers in two age groups with 22 and 50 MHz ultrasound.",
+    "basis": "inferred"
+   }
   },
   {
    "key": "wang2017contacts",
@@ -11907,7 +11912,12 @@
    "pmid": "28186153",
    "openalex": "W2586800057",
    "field": "genome/intermingling",
-   "role": "group"
+   "role": "group",
+   "gap_aim": {
+    "gap": "Co-expressed genes are thought to form physical chromosomal contacts, but FISH shows only where genes lie, and direct nanoscale views of such contacts had not been achieved in the crowded nucleus.",
+    "aim": "To visualize transcription-dependent chromosomal contacts directly with super-resolution microscopy of open chromatin spreads from nuclei of cells in two mechanical states.",
+    "basis": "stated"
+   }
   },
   {
    "key": "vanmulder2017ultrasound",
@@ -11958,7 +11968,12 @@
    "pmid": "27496276",
    "openalex": "W2506030309",
    "field": "skin/thickness",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "Intradermal vaccination by the usual needle technique needs expertise, is not standardized, hurts and can leak, and the new intradermal devices being developed must deliver into skin layers of known thickness.",
+    "aim": "To measure epidermal and dermal thickness by high-frequency ultrasound at the ventral and dorsal forearm and the deltoid in adults aged 18 to 65.",
+    "basis": "inferred"
+   }
   },
   {
    "key": "jagielska2017oligodendrocyte",
@@ -12005,7 +12020,12 @@
    "pmid": "28473753",
    "openalex": "W2607757979",
    "field": "cell-state/differentiation",
-   "role": "group"
+   "role": "group",
+   "gap_aim": {
+    "gap": "Myelination by oligodendrocytes remains incompletely understood and remyelination is hard to stimulate in diseases such as multiple sclerosis, while the effect of mechanical strain on these cells was an open question.",
+    "aim": "To test whether tensile strains of physiological size, 10–15%, change the proliferation, differentiation and gene expression of oligodendrocyte progenitor cells.",
+    "basis": "stated"
+   }
   },
   {
    "key": "oyleryaniv2017niches",
@@ -12052,7 +12072,12 @@
    "pmid": "28389069",
    "openalex": "W2604869968",
    "field": "transport/range",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "Immune cells communicate through cytokines, but over what distance this communication happens in tissue was unclear.",
+    "aim": "To quantify, with theory and experiments in vitro and in vivo, how far cytokines such as IL-2 spread in tissue and how consuming cells shape their niches.",
+    "basis": "stated"
+   }
   },
   {
    "key": "mitra2017tnfa",
@@ -12091,7 +12116,12 @@
    "pmid": "28461498",
    "openalex": "W2611306826",
    "field": "mechanotransduction/geometry",
-   "role": "group"
+   "role": "group",
+   "gap_aim": {
+    "gap": "The separate roles of soluble and mechanical signals in regulating genomic programs were well studied, but how cells respond when both act together was not well understood.",
+    "aim": "To study in single cells on micropatterns how cell geometry alters TNFα-induced nuclear shuttling of transcription regulators and gene expression.",
+    "basis": "stated"
+   }
   },
   {
    "key": "radhakrishnan2017positioning",
@@ -12122,7 +12152,12 @@
    "pmid": "28494962",
    "openalex": "W2613940971",
    "field": "mechanotransduction/geometry",
-   "role": "group"
+   "role": "group",
+   "gap_aim": {
+    "gap": "Using the cell's own organelles as probes of its active interior had been little explored, and nuclear positioning and its dynamics in single cells under tissue-like boundary conditions had not been studied.",
+    "aim": "To use the nucleus as a probe of the active cytoplasm in cells confined to two micropatterned geometries, and see how the cytoskeleton and cytokines change its position and dynamics.",
+    "basis": "stated"
+   }
   },
   {
    "key": "ma2017basement",
@@ -12153,7 +12188,12 @@
    "pmid": "28697337",
    "openalex": "W2734881282",
    "field": "transport/morphogen",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "Mechanical constriction is thought to regulate the growth of the fly wing through Hippo signalling, but changing the constriction of an organ developing inside the body was too hard to test the idea definitively.",
+    "aim": "To deform the Drosophila wing disc by changing its basement membrane and test whether the changed compression affects Hippo signalling and growth, and how the membrane otherwise acts on growth.",
+    "basis": "stated"
+   }
   },
   {
    "key": "wang2017differentiation",
@@ -12196,7 +12236,12 @@
    "pmid": "28554525",
    "openalex": "W2618866472",
    "field": "genome/intermingling",
-   "role": "group"
+   "role": "group",
+   "gap_aim": {
+    "gap": "During stem cell differentiation the nucleus stiffens, chromatin compacts and chromosomes reposition and intermingle, changes that go with gene regulation and call for methods to measure them.",
+    "aim": "To summarize these biophysical changes and the imaging, molecular and computational methods to study chromosome intermingling and gene regulation during differentiation, with future directions.",
+    "basis": "inferred"
+   }
   },
   {
    "key": "wang2017orientation",
@@ -12227,7 +12272,12 @@
    "pmid": "28615317",
    "openalex": "W2732130203",
    "field": "genome/intermingling",
-   "role": "group"
+   "role": "group",
+   "gap_aim": {
+    "gap": "Matrix signals regulate transcription, but how they are integrated within the 3D architecture of the nucleus was unclear, and geometric models linking chromosome organization to gene expression were lacking.",
+    "aim": "To combine FISH on micropatterned fibroblasts of different shapes with ellipsoid packing models and relate cell geometry to where chromosome territories sit in 3D and to gene expression.",
+    "basis": "stated"
+   }
   },
   {
    "key": "belyaeva2017network",
@@ -12261,7 +12311,12 @@
    "doi": "10.1145/3107411.3108216",
    "openalex": "W2745454214",
    "field": "genome/intermingling",
-   "role": "group"
+   "role": "group",
+   "gap_aim": {
+    "gap": "Hi-C gives average contact frequencies between chromosomes, but deducing their spatial organization from these noisy, biased data remains a challenge.",
+    "aim": "To combine Hi-C with 1D genomic features such as gene expression in a network analysis that finds interacting chromosome regions, and validate them by FISH.",
+    "basis": "inferred"
+   }
   },
   {
    "key": "mizukoshi2016fibers",
@@ -12284,7 +12339,12 @@
    "pmid": "27868233",
    "openalex": "W2552888925",
    "field": "skin/matrix",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "Facial biopsies are hard to obtain, so age-related changes in the facial dermis were poorly understood, and in vivo confocal microscopy had not been used to measure the dermal fibrous structures quantitatively.",
+    "aim": "To extract features of dermal fibre-like structures from in vivo confocal images of the cheek of 90 healthy Japanese women by image analysis and measure how they change with age.",
+    "basis": "stated"
+   }
   },
   {
    "key": "pomreinke2017bmp",
@@ -12323,7 +12383,12 @@
    "pmid": "28857744",
    "openalex": "W2752387148",
    "field": "transport/morphogen",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "Several models explain how BMP and its inhibitor Chordin pattern the dorsal-ventral axis of vertebrate embryos, but they assume different diffusion and stability of the two proteins, and these biophysical assumptions had not been tested.",
+    "aim": "To measure in zebrafish embryos how fluorescent fusions of BMP2b and Chordin diffuse and how stable they are, and to use the measurements, with modelling, to test five major patterning models.",
+    "basis": "stated"
+   }
   },
   {
    "key": "langton2017dermal",
@@ -12362,7 +12427,12 @@
    "pmid": "28132410",
    "openalex": "W2581477681",
    "field": "skin/matrix",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "Understanding ageing and disease requires knowing the biomechanics of young healthy skin, and earlier comparisons between black African and white Northern European skin were inconclusive because their ages, sites and methods differed.",
+    "aim": "To compare the biomechanics and dermal matrix organization of buttock and dorsal forearm skin between black African or African-Caribbean and white Northern European people.",
+    "basis": "stated"
+   }
   },
   {
    "key": "uhler2017intermingling",
@@ -12385,7 +12455,12 @@
    "pmid": "28728836",
    "openalex": "W2735642371",
    "field": "genome/intermingling",
-   "role": "group"
+   "role": "group",
+   "gap_aim": {
+    "gap": "Signals from the environment reach a nucleus in which metres of DNA are packed into a few micrometres, so how the 3D arrangement of chromosomes integrates them is a central question.",
+    "aim": "To review modes of mechanotransduction to the nucleus and the role of chromosome intermingling regions, and to put forward that these regions are mechanical hotspots for genome regulation.",
+    "basis": "inferred"
+   }
   },
   {
    "key": "belyaeva2017hotspots",
@@ -12420,7 +12495,12 @@
    "pmid": "29229825",
    "openalex": "W2775063014",
    "field": "genome/intermingling",
-   "role": "group"
+   "role": "group",
+   "gap_aim": {
+    "gap": "Hi-C shows that chromosomes intermingle, but a systematic analysis linking 1D epigenetic marks with these 3D intermingling regions and their role in transcription was missing.",
+    "aim": "To develop a network analysis that combines Hi-C with functional genomic data to find clusters of interchromosomal interactions, and validate them experimentally.",
+    "basis": "stated"
+   }
   },
   {
    "key": "dolivo2017fgf2",
@@ -12447,7 +12527,12 @@
    "pmid": "28899582",
    "openalex": "W2750719762",
    "field": "tgfb/signalling",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "Basic fibroblast growth factor acts against fibrosis in the skin, but the mechanisms and signalling pathways by which it blocks the fibrotic, TGFβ-driven response remained incompletely understood.",
+    "aim": "To test which MAPK pathways mediate the effects of FGF2 on proliferation and myofibroblast activation of human dermal fibroblasts, using specific inhibitors.",
+    "basis": "stated"
+   }
   },
   {
    "key": "michelini2017lncrna",
@@ -12522,7 +12607,12 @@
    "pmid": "29180822",
    "openalex": "W2771049305",
    "field": "dna-damage",
-   "role": "group"
+   "role": "group",
+   "gap_aim": {
+    "gap": "Small non-coding RNAs made at DNA double-strand breaks are needed to activate the DNA damage response, but it was unclear whether they come from existing transcripts or from RNAs induced by the damage.",
+    "aim": "To show how these RNAs localize to their damaged sites and whether RNA polymerase II makes damage-induced long non-coding RNAs at the break that act as their precursors and recruit them.",
+    "basis": "stated"
+   }
   },
   {
    "key": "radhakrishnan2017machinelearning",
@@ -12557,7 +12647,12 @@
    "pmid": "29263424",
    "openalex": "W2775341659",
    "field": "disease/cancer",
-   "role": "group"
+   "role": "group",
+   "gap_aim": {
+    "gap": "Nuclear morphometry allows accurate late-stage cancer prognosis, but it is subjective and early diagnosis remains a major challenge, while mechanical changes of cells and nuclei appear to drive cancer onset.",
+    "aim": "To combine single-cell fluorescence imaging of nuclei with deep learning to tell normal from cancer cells and detect subtle early changes in nuclear morphometry.",
+    "basis": "stated"
+   }
   },
   {
    "key": "uhler2017mechanotransduction",
@@ -12580,7 +12675,12 @@
    "pmid": "29044247",
    "openalex": "W2766856423",
    "field": "genome",
-   "role": "group"
+   "role": "group",
+   "gap_aim": {
+    "gap": "Mechanical cues can change gene expression, but how they do so was far from clear, including how mechanical signals activate specific transcription factors.",
+    "aim": "To review how mechanical cues are passed to the nucleus and how they affect nuclear mechanics, 3D genome organization and transcription, using imaging, sequencing and modelling.",
+    "basis": "stated"
+   }
   },
   {
    "key": "wang2017phosphoinositides",
@@ -12623,7 +12723,12 @@
    "pmid": "29242514",
    "openalex": "W2774985751",
    "field": "dna-damage",
-   "role": "group"
+   "role": "group",
+   "gap_aim": {
+    "gap": "Phosphoinositide lipids are enriched in the nucleus and gather at DNA damage sites, but very little was known about how they interact with nuclear proteins and at what stage they act in the damage response.",
+    "aim": "To block specific nuclear phosphoinositides with nuclear-targeted PH domains and test their role in recruiting ATR and activating Chk1 after DNA damage.",
+    "basis": "stated"
+   }
   },
   {
    "key": "inforzato2018histomorphometry",
@@ -12669,7 +12774,12 @@
    "pmid": "30379224",
    "openalex": "W2898943629",
    "field": "skin/thickness",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "Women make up most of the patients who ask for skin treatments and cosmetic surgery, so the structure of their skin across Fitzpatrick phototypes matters for these procedures.",
+    "aim": "To measure the histomorphometry of skin from 30 women aged 30 to 45, during their reproductive period, according to their Fitzpatrick phototype.",
+    "basis": "inferred"
+   }
   },
   {
    "key": "kumar2018nuclear",
@@ -12702,7 +12812,12 @@
    "doi": "10.1016/b978-0-12-812952-4.00002-7",
    "openalex": "W2886368301",
    "field": "mechanotransduction/geometry",
-   "role": "group"
+   "role": "group",
+   "gap_aim": {
+    "gap": "The nucleus moves, rotates and changes shape under forces from the cytoskeleton, and cells in tissue sit in geometric constraints that alter these forces.",
+    "aim": "To discuss how cell geometry controls the translation, rotation, shape fluctuations and deformation of the nucleus, and what this means for the forces it receives.",
+    "basis": "inferred"
+   }
   },
   {
    "key": "monticelli2018stimulation",
@@ -12736,7 +12851,12 @@
    "pmid": "30129955",
    "openalex": "W2885153189",
    "field": "mechanotransduction/force",
-   "role": "group"
+   "role": "group",
+   "gap_aim": {
+    "gap": "Cells in the body feel complex, changing mechanical stimuli, but existing methods cannot reproduce them in vitro or apply controlled, local forces at several points of a cell at once.",
+    "aim": "To build an active culture substrate of magnetic micropillars that, driven by external magnetic fields, gives synchronous nanoscale stimuli at several points of the membrane, and use it to study force transmission to the nucleus.",
+    "basis": "stated"
+   }
   },
   {
    "key": "sapudom2018collagen",
@@ -12758,7 +12878,12 @@
    "pmid": "29999062",
    "openalex": "W2810114673",
    "field": "skin/matrix",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "Tumours are driven not only by mutations: the matrix around tumour cells strongly affects their growth, invasion and survival, which calls for in vitro models that mimic it.",
+    "aim": "To review the role of the extracellular matrix in tumour environments and collagen-based matrices that mimic them in vitro.",
+    "basis": "inferred"
+   }
   },
   {
    "key": "krishnan2018runx3",
@@ -12829,7 +12954,12 @@
    "pmid": "29074538",
    "openalex": "W2765431322",
    "field": "dna-damage",
-   "role": "group"
+   "role": "group",
+   "gap_aim": {
+    "gap": "TGFβ from the tumour environment promotes cancer, but whether it harms the genomic integrity of cancer cells, fuelling genomic instability from outside the cell, was unknown.",
+    "aim": "To test whether TGFβ causes oxidative DNA damage in cancer cells lacking the tumour suppressor RUNX3, and through which redox regulators.",
+    "basis": "stated"
+   }
   },
   {
    "key": "strasen2018variability",
@@ -12880,7 +13010,12 @@
    "pmid": "29371237",
    "openalex": "W2784772328",
    "field": "tgfb/signalling",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "How mammalian cells encode the strength of signals such as TGFβ and read it out remained poorly understood, which needs single-cell measurements of pathway dynamics combined with quantitative models.",
+    "aim": "To measure TGFβ pathway activation in thousands of single cells over time, compare their dynamics by dynamic time warping, and explain the differences between cells with mathematical models.",
+    "basis": "stated"
+   }
   },
   {
    "key": "ghaffarizadeh2018physicell",
@@ -12915,7 +13050,12 @@
    "pmid": "29474446",
    "openalex": "W2949797623",
    "field": "computational",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "Multicellular problems need simulators of both the biochemical environment and many interacting cells, but existing agent-based tools were closed source, limited to few simulation types, or hard to extend and run across platforms.",
+    "aim": "To build PhysiCell, an open-source, physics-based agent-based simulator that links cell phenotypes to many diffusing substrates and lets users extend or replace its functions.",
+    "basis": "stated"
+   }
   },
   {
    "key": "makhija2018strain",
@@ -12962,7 +13102,12 @@
    "pmid": "29559894",
    "openalex": "W2792044101",
    "field": "cell-state/differentiation",
-   "role": "group"
+   "role": "group",
+   "gap_aim": {
+    "gap": "Mechanical cues influence how glial progenitor cells differentiate, but studies in oligodendrocytes had focused on molecules, and the cell-level biophysical changes in their response remained largely unknown.",
+    "aim": "To compare, over the first 48 h of differentiation, the nuclear fluctuations, cytoskeleton and migration of oligodendrocyte progenitor cells given chemical cues alone or together with a static 10% tensile strain.",
+    "basis": "stated"
+   }
   },
   {
    "key": "rupprecht2018fluctuations",
@@ -12997,7 +13142,12 @@
    "pmid": "29547335",
    "openalex": "W2782017376",
    "field": "physics/active",
-   "role": "group"
+   "role": "group",
+   "gap_aim": {
+    "gap": "The cell nucleus fluctuates in its actomyosin surroundings, but the physiological role of such fluctuations remained unclear, and how active stress fluctuations act on an inclusion in a confined gel needed a model.",
+    "aim": "To model the active stress fluctuations felt by a rigid or elastic inclusion such as the nucleus in a confined viscous gel, including the effective attraction they cause towards the boundaries.",
+    "basis": "stated"
+   }
   },
   {
    "key": "vishen2018inclusion",
@@ -13032,7 +13182,12 @@
    "pmid": "29776019",
    "openalex": "W2596921958",
    "field": "physics/active",
-   "role": "group"
+   "role": "group",
+   "gap_aim": {
+    "gap": "Active gels such as the actomyosin cortex are confined in cells, but how their fluctuations generate forces at the boundaries had received little attention.",
+    "aim": "To model the stochastic positioning and shape of a point-like and of an extended, deformable inclusion in a confined, fluctuating one-dimensional active viscoelastic gel.",
+    "basis": "stated"
+   }
   },
   {
    "key": "uhler2018mechanopathology",
@@ -13055,7 +13210,12 @@
    "pmid": "29606315",
    "openalex": "W2791711748",
    "field": "disease",
-   "role": "group"
+   "role": "group",
+   "gap_aim": {
+    "gap": "Abnormal nuclear and chromatin organization marks many diseases, including cancer, so how the cell environment shapes the nucleus and the genome matters for diagnosis.",
+    "aim": "To review how the microenvironment regulates nuclear shape and the spatial organization of chromosomes and genes, how failing nuclear mechanotransduction leads to disease, and how nuclear morphometry with single-cell genomics could aid early cancer diagnosis.",
+    "basis": "inferred"
+   }
   },
   {
    "key": "vitral2018neonatal",
@@ -13094,7 +13254,12 @@
    "pmid": "29698511",
    "openalex": "W2800969268",
    "field": "skin/thickness",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "Gestational age at birth is often uncertain because obstetric ultrasound is not available everywhere and postnatal scores are imprecise, and the link between noninvasively measured skin thickness and neonatal age or nutrition had not been established.",
+    "aim": "To relate neonatal skin thickness, measured noninvasively, to the length of pregnancy, and to see how fetal growth profiles affect the thickness of the skin layers.",
+    "basis": "stated"
+   }
   },
   {
    "key": "roy2018confined",
@@ -13137,7 +13302,12 @@
    "pmid": "29735717",
    "openalex": "W2800578401",
    "field": "cell-state/reprogramming",
-   "role": "group"
+   "role": "group",
+   "gap_aim": {
+    "gap": "Added biochemical factors can turn somatic cells into pluripotent stem cells, but the role of mechanical signals in reprogramming had not been well documented.",
+    "aim": "To grow fibroblasts under lateral confinement for 10 days without added factors and follow their nuclear reprogramming towards stem-cell-like spheroids and the pathways activated.",
+    "basis": "stated"
+   }
   },
   {
    "key": "jokhun2018telomeres",
@@ -13164,7 +13334,12 @@
    "pmid": "30224051",
    "openalex": "W2889246498",
    "field": "mechanotransduction/cytoskeleton",
-   "role": "group"
+   "role": "group",
+   "gap_aim": {
+    "gap": "The cytoskeleton passes stresses to the nucleus, but the effect of its intrinsically fluctuating forces on the genome was less explored, and how extracellular signals regulate the mobility and stability of telomeres through actomyosin dynamics was unclear.",
+    "aim": "To study how actomyosin force fluctuations, tuned by extracellular physical and chemical signals, drive telomere and chromatin dynamics, and which nuclear proteins couple them.",
+    "basis": "stated"
+   }
   },
   {
    "key": "damodaran2018condensation",
@@ -13207,7 +13382,12 @@
    "pmid": "30256731",
    "openalex": "W2893938837",
    "field": "mechanotransduction/force",
-   "role": "group"
+   "role": "group",
+   "gap_aim": {
+    "gap": "Fibroblasts in connective tissue feel tension and compression, but how compressive forces, together with cell geometry, control chromatin condensation and gene expression had not been studied, and models coupling contractility and chromatin were lacking.",
+    "aim": "To apply static compression to geometrically defined mouse fibroblasts and follow, with experiments and a mechanochemical model, actomyosin contractility, HDAC3 shuttling, heterochromatin and transcription.",
+    "basis": "stated"
+   }
   },
   {
    "key": "fleischer2018transcriptome",
@@ -13258,7 +13438,12 @@
    "pmid": "30567591",
    "openalex": "W2905232298",
    "field": "senescence/fibroblasts",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "Biomarkers of ageing that could predict lifespan or judge interventions were needed, but earlier fibroblast transcriptome datasets covered few people (under 28) and only part of the lifespan.",
+    "aim": "To sequence RNA of skin fibroblasts from 133 donors between 1 and 94 years old, build an ensemble machine- learning method that predicts age from them, and test it on progeria patients.",
+    "basis": "stated"
+   }
   },
   {
    "key": "wei2018microneedle",
@@ -13313,7 +13498,12 @@
    "pmid": "30531828",
    "openalex": "W2902541860",
    "field": "transport/skin",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "Microneedle patches for vaccines and biomarker sampling depend on how macromolecules diffuse through the skin after delivery, which their clinical development needs to understand.",
+    "aim": "To measure, in space and time, how macromolecules of different sizes diffuse through each layer of human skin after delivery with a high-density microneedle patch, the Nanopatch.",
+    "basis": "inferred"
+   }
   },
   {
    "key": "czekalla2019epidermis",
@@ -13343,7 +13533,12 @@
    "pmid": "30909274",
    "openalex": "W2945322835",
    "field": "skin/epidermis",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "High-resolution images of the epidermis matter for understanding skin penetration, but the stratum corneum could not yet be shown and measured without artefacts.",
+    "aim": "To measure in vivo the thickness of the epidermis and the stratum corneum at five body sites of 20 healthy people with two-photon microscopy and optical coherence tomography, considering site, age and sex.",
+    "basis": "stated"
+   }
   },
   {
    "key": "rashed2019head",
@@ -13368,7 +13563,12 @@
    "doi": "10.1109/access.2019.2904743",
    "openalex": "W2922048200",
    "field": "skin/thickness",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "Computational human models for electromagnetic dosimetry are only a few millimetres fine, too coarse for the skin, whose importance is stressed by the standardization body, and few attempts had estimated skin thickness accurately.",
+    "aim": "To build a head model whose skin thickness is tuned to measured values, a method that also works with conventional models, and compute its effect on the induced electric field for uniform magnetic exposure and transcranial magnetic stimulation.",
+    "basis": "stated"
+   }
   },
   {
    "key": "haydont2019dermis",
@@ -13395,7 +13595,12 @@
    "pmid": "29548941",
    "openalex": "W2793032798",
    "field": "senescence/fibroblasts",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "Visible signs of skin ageing such as sagging and wrinkles matter socially and individually, which creates a strong demand for research on how the dermis changes with age.",
+    "aim": "To give an overview of what is known about how the dermis, its papillary and reticular fibroblasts and its matrix change from development through ageing.",
+    "basis": "inferred"
+   }
   },
   {
    "key": "chan2018asian",
@@ -13426,7 +13631,12 @@
    "pmid": "30039861",
    "openalex": "W2884092690",
    "field": "skin/ethnicity",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "Asian skin ages and responds differently from Caucasian skin, with pigment changes earlier and wrinkles later, and Asian patients are increasingly seen in clinics.",
+    "aim": "To review the characteristics of Asian skin, its pigment disorders and common diseases, and their laser, light and cosmetic treatment, to improve their management.",
+    "basis": "inferred"
+   }
   },
   {
    "key": "shivashankar2019fatedecisions",
@@ -13445,7 +13655,12 @@
    "pmid": "30554028",
    "openalex": "W2904523408",
    "field": "genome",
-   "role": "group"
+   "role": "group",
+   "gap_aim": {
+    "gap": "Somatic cells can be reprogrammed by forced expression of transcription factors, and cells in the body change state without them, but very little was known about how physical cues regulate reprogramming.",
+    "aim": "To review the evidence that cell architecture and mechanical cues regulate genome architecture, nuclear programs and cell-fate decisions, including reprogramming without exogenous factors.",
+    "basis": "stated"
+   }
   },
   {
    "key": "langton2019color",
@@ -13488,7 +13703,12 @@
    "pmid": "30404021",
    "openalex": "W2899429463",
    "field": "skin/ethnicity",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "Most skin-ageing research concerns lightly pigmented skin, and no comparative study of skin biomechanics with age had been done in skin of colour.",
+    "aim": "To measure the biomechanics and histology of intrinsically aged and photoaged skin of black African-American women, with a focus on elastic fibres.",
+    "basis": "stated"
+   }
   },
   {
    "key": "alisafaei2019shuttling",
@@ -13519,7 +13739,12 @@
    "pmid": "31209017",
    "openalex": "W2950733781",
    "field": "mechanotransduction/geometry",
-   "role": "group"
+   "role": "group",
+   "gap_aim": {
+    "gap": "Forces passed from the matrix through the cytoskeleton change the nucleus, but how the physical properties of the matrix shape the coupling of adhesions, cytoskeleton and nucleus, and the stresses that reach the nucleus, was largely unknown.",
+    "aim": "To build a 3D chemomechanical model of this coupling and use it, with experiments, to show how substrate shape, area and stiffness set nuclear architecture, mechanics and the shuttling of epigenetic factors.",
+    "basis": "stated"
+   }
   },
   {
    "key": "damodaran2019morphometrics",
@@ -13550,7 +13775,12 @@
    "pmid": "31314779",
    "openalex": "W2962137862",
    "field": "disease",
-   "role": "group"
+   "role": "group",
+   "gap_aim": {
+    "gap": "Cancer is graded by nuclear and chromatin features imaged with bulky, complex and expensive microscopes, which limits their use where infrastructure is lacking.",
+    "aim": "To develop a portable fluorescence microscope attached to a mobile phone that images nuclei and chromatin well enough to tell cancer cells from normal cells.",
+    "basis": "stated"
+   }
   },
   {
    "key": "venkatesh2019aging",
@@ -13577,7 +13807,12 @@
    "pmid": "31345323",
    "openalex": "W2940599872",
    "field": "skin/ethnicity",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "Skin of colour is becoming the norm in the United States while the population ages, yet data on how ethnic skin ages were scarce.",
+    "aim": "To bring together what is known about the structural and functional ageing of Caucasian, African American, East Asian and Hispanic skin.",
+    "basis": "stated"
+   }
   },
   {
    "key": "souza2019fetal",
@@ -13604,7 +13839,12 @@
    "pmid": "31119813",
    "openalex": "W2945865560",
    "field": "skin/thickness",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "The thin skin of preterm newborns cannot keep up homeostasis and heat regulation and is prone to infection, so knowing the thickness of skin and its layers around birth matters for care.",
+    "aim": "To review systematically the histological measurements of the thickness of the whole skin and its layers in the late fetal and neonatal period.",
+    "basis": "inferred"
+   }
   },
   {
    "key": "maiti2020mapping",
