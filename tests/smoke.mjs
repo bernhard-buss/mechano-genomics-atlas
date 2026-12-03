@@ -100,7 +100,8 @@ function run(screen, opts = {}) {
   const ctx = {
     document, location, console: console_, URLSearchParams, URL, Promise, Math, JSON, Date,
     navigator: { clipboard: { writeText: () => Promise.resolve() } },
-    localStorage: { getItem: k => (store.has(k) ? store.get(k) : null), setItem: (k, v) => store.set(k, String(v)), removeItem: k => store.delete(k) },
+    localStorage: opts.noStorage ? { getItem() { throw new Error("blocked"); }, setItem() { throw new Error("blocked"); }, removeItem() { throw new Error("blocked"); } }
+      : { getItem: k => (store.has(k) ? store.get(k) : null), setItem: (k, v) => store.set(k, String(v)), removeItem: k => store.delete(k) },
     history: {
       get state() { return hist[hi].state; },
       pushState(s, _, url) { hist.splice(hi + 1); hist.push({ state: s, url }); hi++; setUrl(url); },
@@ -138,6 +139,7 @@ function run(screen, opts = {}) {
     vm.runInContext(dataJs, ctx, { filename: "data/atlas.js" });
     if (opts.start) ctx.MGA.start = opts.start;            // the data may name the field the atlas opens on
     else delete ctx.MGA.start;                             // the plain runs open on the whole atlas, whatever the real data names
+    if (opts.stars) store.set("mga_stars", JSON.stringify(opts.stars));
     for (const [i, s] of scripts.entries()) vm.runInContext(s, ctx, { filename: `index.html#script${i}` });
     await drain();
     const M = ctx.__mga;
@@ -152,6 +154,7 @@ function run(screen, opts = {}) {
     // no prototype note and no talk of a pilot: the atlas holds every paper with its claims
     if (/prototype|pilot/i.test(html)) fail(`${screen}: the page still speaks of a prototype or a pilot`);
     if (!M.labels().length) fail(`${screen}: no names on the map`);
+    if (opts.stars || opts.noStorage) return starScenario(opts, { M, D, st, byId, drain, store, screen });
 
     // light or dark: the system's (light in this stub) until the switch in the header picks one, which then
     // holds in this browser, also on the next visit (the script in <head> applies it before the first paint)
@@ -740,12 +743,93 @@ function run(screen, opts = {}) {
       if (hist.length < n0) fail(`${screen}: the history shrank`);
       M.select(null); await drain();
     }
+    // starring: the ☆ in the panel's header is the only toggle (kept as mga_stars); the map adds a golden ring and a
+    // ★ after the name, both display only, beside the type symbol (dot or diamond), never instead of it; starred
+    // names win the collisions; "Starred only" sits on the map, not in the header, and keeps a starred claim's paper
+    {
+      const pbody = byId.get("pbody"), hdr = html.slice(html.indexOf('<header id="top">'), html.indexOf("</header>"));
+      if (!/id="backbtn"/.test(hdr) || hdr.indexOf('id="backbtn"') > hdr.indexOf('id="home"')) fail(`${screen}: Back is not at the left of the header`);
+      if (/staronly|Starred only/.test(hdr) || (html.match(/id="staronly"/g) || []).length !== 1 || !/<div id="starbar" class="overlay">/.test(html)) fail(`${screen}: the Starred-only toggle is not (only) on the map`);
+      if (/data-act="unstar"|Remove from favorites[^"]*"[^>]*class="star"/.test(html)) fail(`${screen}: the map's star has its own action`);
+      const c0 = D.claims[0], p0 = D.papers.find(pp => pp.key !== c0.paper && pp.year >= 2015).key;
+      const click = (id) => { const b = document.createElement("button"); b.setAttribute("data-act", "star"); b.setAttribute("data-id", id); pbody.fire("click", { target: b }); };
+      M.select(p0); await drain();
+      if (!pbody.innerHTML.includes(`data-act="star" data-id="${p0}" aria-pressed="false"`)) fail(`${screen}: no star toggle in the header of ${p0}`);
+      click(p0); await drain();
+      if (!M.stars().includes(p0) || !JSON.parse(store.get("mga_stars") || "[]").includes(p0)) fail(`${screen}: the toggle does not star ${p0} (or does not keep it)`);
+      if (!pbody.innerHTML.includes(`data-act="star" data-id="${p0}" aria-pressed="true"`)) fail(`${screen}: the toggle does not show ${p0} as starred`);
+      let fv = M.fav(p0);
+      if (!fv.ring || fv.dot !== "dot" && !/^dot\b/.test(fv.dot || "")) fail(`${screen}: ${p0} has no golden ring beside its dot (${JSON.stringify(fv)})`);
+      if (fv.chip && (!/\bfav\b/.test(fv.chip) || !/\bsel\b/.test(fv.chip) || !fv.star)) fail(`${screen}: the selected starred name lacks its ★ or one of its outlines (${fv.chip})`);
+      M.select(null); await drain();
+      fv = M.fav(p0);
+      if (screen !== "sideways" && (!fv.chip || !fv.star || !/\bfav\b/.test(fv.chip))) fail(`${screen}: the starred ${p0} has no name with ★ on the whole map (${JSON.stringify(fv)})`);
+      if (fv.chip && fv.width < fv.name.length * 7 + 12 + 10) fail(`${screen}: the name's box of ${p0} leaves no room for the ★ (${fv.width})`);
+      // the starred win: an unlabelled paper gets its name once starred
+      const off = [...M.frame().nodes.keys()].filter(k => !M.labels().includes(k) && M.frame().nodes.get(k).op > 0.5).slice(0, 6);
+      for (const k of off) M.toggleStar(k, true);
+      await drain();
+      if (screen !== "sideways" && off.length && !off.some(k => M.labels().includes(k))) fail(`${screen}: starring unlabelled papers does not give any of them a name`);
+      for (const k of off) M.toggleStar(k, false);
+      // claims: a diamond keeps its shape, with the ring beside it
+      M.toggleStar(c0.id, true); M.setMode("claims"); await drain();
+      fv = M.fav(c0.id);
+      if (M.frame().claims.has(c0.id) && (!fv.ring || !/\bcl\b/.test(fv.dot || ""))) fail(`${screen}: the starred claim ${c0.id} lost its diamond or has no ring (${JSON.stringify(fv)})`);
+      M.setMode("papers"); await drain();
+      // Starred only
+      M.setStarOnly(true); await drain();
+      const keys = [...M.frame().nodes.keys()].sort();
+      if (byId.get("staronly").getAttribute("aria-pressed") !== "true" || keys.join() !== [p0, c0.paper].sort().join()) fail(`${screen}: Starred only shows ${keys.length} papers, not the starred one and the paper of the starred claim (${keys.slice(0, 5)})`);
+      M.setMode("claims"); await drain();
+      if (!M.frame().claims.has(c0.id)) fail(`${screen}: Starred only (claims) does not show the starred claim`);
+      M.setMode("papers"); await drain();
+      // unstarring what is open keeps its panel; it leaves the map once let go
+      M.select(p0); await drain(); click(p0); await drain();
+      if (M.stars().includes(p0) || st().sel !== p0) fail(`${screen}: unstarring the open ${p0} under Starred only loses its panel (sel ${st().sel})`);
+      M.select(null); await drain();
+      if (M.frame().nodes.has(p0)) fail(`${screen}: the unstarred ${p0} stays on the Starred-only map`);
+      // the logo's reset turns the filter off and keeps the stars
+      byId.get("home").fire("click", { button: 0, preventDefault() {} }); await drain();
+      if (M.starOnly() || !M.stars().includes(c0.id)) fail(`${screen}: the reset does not turn Starred only off, or drops the stars`);
+      M.toggleStar(c0.id, false); await drain();
+      if (M.stars().length || !byId.get("staronly").disabled) fail(`${screen}: with nothing starred the filter is not disabled (${M.stars()})`);
+      // Back, left in the header: closes a figure, else a step back in the history of views
+      const img = D.papers.flatMap(pp => pp.figures || []).find(f => f.img);
+      M.openFig(img.id); await drain();
+      if (byId.get("backbtn").disabled) fail(`${screen}: Back is disabled while a figure is open`);
+      byId.get("backbtn").fire("click"); await drain();
+      if (byId.get("lightbox").open || location.hash) fail(`${screen}: Back does not close the figure`);
+      const h1 = hi_();
+      M.select(p0, { push: true }); await drain();
+      if (byId.get("backbtn").disabled) fail(`${screen}: Back is disabled after a step`);
+      byId.get("backbtn").fire("click"); await drain();
+      if (hi_() !== h1 || st().sel === p0) fail(`${screen}: Back does not step back (sel ${st().sel})`);
+    }
     for (const pp of D.papers) M.focus(pp.key);
     for (const c of D.claims) M.focus(c.id);
     await drain();
     M.select(null); await drain();
     return `${screen}: ${targets.length} help entries, ${D.papers.length} paper and ${D.claims.length} claim panels`;
   })().catch(e => fail(`${screen}: ${e.stack || e}`));
+}
+
+// Stars kept from an earlier visit: a merged claim's old id counts as the claim it went into, an id no longer in the
+// atlas is kept but not shown; without storage (private mode) the page runs and stars last as long as the page
+async function starScenario(opts, { M, D, st, byId, drain, store, screen }) {
+  if (opts.noStorage) {
+    const k = D.papers[0].key;
+    M.toggleStar(k); await drain();
+    if (!M.stars().includes(k)) fail(`${screen}+nostorage: starring without storage fails`);
+    return `${screen}+nostorage: ok`;
+  }
+  const [old, into] = Object.entries(D.same_as || {})[0] || [];
+  const s = M.stars();
+  if (old && (!s.includes(into) || s.includes(old))) fail(`${screen}+stars: the merged ${old} is not read as ${into} (${s})`);
+  if (s.includes("gone1999paper") || !s.includes(D.papers[0].key)) fail(`${screen}+stars: the kept stars are not read right (${s})`);
+  M.toggleStar(D.papers[1].key); await drain();
+  if (!JSON.parse(store.get("mga_stars")).includes("gone1999paper")) fail(`${screen}+stars: an id no longer in the atlas is dropped from the kept stars`);
+  if (byId.get("starn").textContent !== String(M.stars().length)) fail(`${screen}+stars: the count on the toggle is ${byId.get("starn").textContent}`);
+  return `${screen}+stars: ok`;
 }
 
 // The data may name the field the atlas opens on (D.start): a bare address opens it, "Atlas" in the path and any
@@ -772,6 +856,8 @@ async function startScenario(start, { M, D, st, byId, drain, ctx, store, locatio
 const done = [];
 for (const screen of ["desktop", "phone", "sideways"]) done.push(await run(screen));
 done.push(await run("desktop", { start: "nucleus" }));
+{ const d0 = JSON.parse(readFileSync(join(root, "data", "atlas.json"), "utf8")); done.push(await run("desktop", { stars: [...Object.keys(d0.same_as || {}).slice(0, 1), "gone1999paper", d0.papers[0].key] })); }
+done.push(await run("phone", { noStorage: true }));
 done.push(await run("phone", { start: "mechanotransduction" }));
 { const real = JSON.parse(readFileSync(join(root, "data", "atlas.json"), "utf8")).start; if (real) done.push(await run("desktop", { start: real })); }   // the start the data names itself
 if (failures) process.exitCode = 1;
