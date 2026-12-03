@@ -764,7 +764,7 @@ function run(screen, opts = {}) {
     // link card to the publisher in a new tab with its caption; one figure once per panel; the lightbox closes by Esc,
     // a click outside the image, its close button and the browser's back
     {
-      const ALLOWED = ["cc-by", "cc-by-sa", "cc0", "public-domain"];
+      const ALLOWED = ["cc-by", "cc-by-sa", "cc0", "public-domain", "cc-by-nc", "cc-by-nc-sa", "cc-by-nc-nd"];
       const figs = D.papers.flatMap(pp => (pp.figures || []).map(f => ({ ...f, paper: pp.key, year: pp.year })));
       if (!figs.some(f => f.img) || !figs.some(f => !f.img)) fail(`${screen}: the data have no image or no link figure to test`);
       for (const f of figs) {
@@ -784,6 +784,25 @@ function run(screen, opts = {}) {
         for (const f of figs.filter(x => x.paper === key && !x.img && x.caption)) if (!ph.includes(f.caption.replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/'/g, "&#39;").replace(/</g, "&lt;"))) fail(`${screen}: the caption of the link figure ${f.id} is not under its card`);
         const top = figs.find(x => x.paper === key && x.role === "top"), iTop = top ? ph.indexOf(`data-id="${top.id}"`) : -1;
         if (top && !(ph.indexOf('<div class="links">') < iTop && iTop < ph.indexOf('class="grp" data-g="claims"'))) fail(`${screen}: the top figure of ${key} is not between the links and the claims`);
+      }
+      // all rights reserved and unknown stay link cards; a non-commercial image shows its credit with the licence
+      // linked to its deed, the link to the paper and the non-commercial notice (decision of 2026-12-04)
+      for (const lic of ["all rights reserved", "unknown"]) {
+        const f = figs.find(x => x.licence === lic);
+        if (!f) continue;
+        const h_ = M.paperPanel(f.paper);
+        if (f.img || !h_.includes(`class="fph" data-act="fig" data-id="${f.id}"`) || h_.includes(`src="data/figures/${f.id}`)) fail(`${screen}: ${f.id} (${lic}) is not a link card`);
+      }
+      for (const lic of ["cc-by-nc", "cc-by-nc-sa", "cc-by-nc-nd"]) {
+        const f = figs.find(x => x.licence === lic && x.img && x.role === "top");
+        if (!f) { fail(`${screen}: no ${lic} top figure shown as an image`); continue; }
+        const h_ = M.paperPanel(f.paper), i_ = h_.indexOf(`data-id="${f.id}"`), fig_ = h_.slice(i_, h_.indexOf("</figure>", i_));
+        if (!fig_.includes(`<img src="${f.thumb}"`)) fail(`${screen}: ${f.id} (${lic}) is not shown as an image`);
+        if (!fig_.includes(`href="${f.licence_url}"`) || !/class="flic"/.test(fig_)) fail(`${screen}: ${f.id} (${lic}) lacks its licence linked to the deed`);
+        if (!fig_.includes(`href="${f.link}"`)) fail(`${screen}: ${f.id} (${lic}) lacks the link to the paper`);
+        if (!/Non-commercial use only/.test(fig_)) fail(`${screen}: ${f.id} (${lic}) lacks the non-commercial notice`);
+        if (lic === "cc-by-nc-sa" && !/stay under CC BY-NC-SA/.test(fig_)) fail(`${screen}: ${f.id} lacks the share-alike note`);
+        if (lic === "cc-by-nc-nd" && (f.thumb !== f.img || !/shown unmodified/.test(fig_))) fail(`${screen}: ${f.id} is not the unmodified original`);
       }
       const multi = figs.find(f => f.claims.length > 1);
       if (multi && !/shown above/.test(M.paperPanel(multi.paper))) fail(`${screen}: ${multi.id} serves ${multi.claims.length} claims but no "shown above" chip`);

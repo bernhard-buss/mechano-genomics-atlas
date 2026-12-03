@@ -146,7 +146,12 @@ for (const p of D.papers) {
 // figures (optional per paper, additive): any year. A label is as printed (Fig. 3, Fig. 31.1, Fig. 2-1, Fig. II). An image (img, thumb) only under an allowed licence
 // and not third-party material; any other figure has no image, only a link to the publisher (https, new tab in the
 // viewer). A caption is ours (own) or the published one (verbatim, only with an image), or there is none.
-const ALLOWED = new Set(["cc-by", "cc-by-sa", "cc0", "public-domain"]);
+// figure licences shown as images (decision of 2026-12-04: the site is non-commercial, so the NC licences too);
+// all rights reserved, unknown and CC BY-ND always stay link cards
+const ALLOWED = new Set(["cc-by", "cc-by-sa", "cc0", "public-domain", "cc-by-nc", "cc-by-nc-sa", "cc-by-nc-nd"]);
+const NEVER_SHOWN = new Set(["all rights reserved", "unknown", "cc-by-nd"]);
+const LIC_NAME = { "cc-by": "CC BY", "cc-by-sa": "CC BY-SA", "cc-by-nc": "CC BY-NC", "cc-by-nc-sa": "CC BY-NC-SA", "cc-by-nc-nd": "CC BY-NC-ND" };
+const nByLicence = {};
 const figIds = new Set(), figFiles = new Set();
 let nImg = 0, nLink = 0;
 for (const p of D.papers) {
@@ -167,13 +172,21 @@ for (const p of D.papers) {
       nImg++;
       if (!ALLOWED.has(f.licence) || f.third_party) fail(`figure ${f.id}: an image under ${f.licence}${f.third_party ? ", third-party" : ""}`);
       if (!(Number.isInteger(f.w) && Number.isInteger(f.h) && f.attribution && f.thumb)) fail(`figure ${f.id}: an image needs w, h, attribution and thumb`);
+      if (NEVER_SHOWN.has(f.licence)) fail(`figure ${f.id}: ${f.licence} is never shown as an image`);
+      if (!/^https:\/\/creativecommons\.org\/(licenses|publicdomain)\//.test(f.licence_url || "")) fail(`figure ${f.id}: an image needs licence_url (the Creative Commons deed), not ${f.licence_url}`);
+      if (/^cc-by-nc/.test(f.licence)) {
+        nByLicence[f.licence] = (nByLicence[f.licence] || 0) + 1;
+        const m = String(f.attribution).match(/CC BY(?:-[A-Z-]+)? (\d\.\d)$/);
+        if (!m || !f.attribution.endsWith(`${LIC_NAME[f.licence]} ${m[1]}`) || f.licence_url !== `https://creativecommons.org/licenses/${f.licence.slice(3)}/${m[1]}/`) fail(`figure ${f.id}: a ${LIC_NAME[f.licence]} image credits its licence with the version, linked to that deed (${f.attribution} / ${f.licence_url})`);
+      }
+      if (f.licence === "cc-by-nc-nd" && f.thumb !== f.img) fail(`figure ${f.id}: a no-derivatives image has no thumbnail of its own (thumb is the original)`);
       for (const k of ["img", "thumb"]) {
         if (!/^data\/figures\/[\w.-]+$/.test(f[k] || "") || !existsSync(join(root, f[k]))) fail(`figure ${f.id}: no file ${f[k]}`);
         figFiles.add((f[k] || "").replace("data/figures/", ""));
       }
     } else {
       nLink++;
-      for (const k of ["thumb", "w", "h", "attribution"]) if (k in f) fail(`figure ${f.id}: ${k} without an image`);
+      for (const k of ["thumb", "w", "h", "attribution", "licence_url"]) if (k in f) fail(`figure ${f.id}: ${k} without an image`);
     }
   }
 }

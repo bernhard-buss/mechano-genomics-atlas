@@ -2,6 +2,17 @@
 
 Newest version first. Each entry says what you can do or see differently.
 
+## 0.14.0 — 2026-12-04
+
+What you see:
+
+- **Figures under non-commercial licences are now shown as images.** The atlas is a non-commercial site, so figures licensed CC BY-NC, CC BY-NC-SA or CC BY-NC-ND appear as previews like the CC BY ones, not as cards. A CC BY-NC-ND figure is the original image, unmodified and uncropped, only scaled by the page. All rights reserved, an unknown licence and CC BY-ND stay cards that open the publisher.
+- **A fuller credit under every image.** Authors, journal, year and figure; the licence, linked to its terms; the link to the paper; and for a non-commercial licence the note *Non-commercial use only* (share-alike: adaptations stay under CC BY-NC-SA; no derivatives: shown unmodified). The Figures help topic, *Sources and licences* in the glossary and the README say so.
+
+Data:
+
+- **80 more figures shown as images** (256 in all, up from 176): 14 under CC BY-NC, 40 under CC BY-NC-SA and 26 under CC BY-NC-ND. *Mechano-genomics, chromatin:* the group's papers in PNAS and Molecular Biology of the Cell, among them Roy 2018 (confined growth), Damodaran 2018 and Sornapudi 2025 (mechanical rejuvenation). *Growth factors, TGF-β:* receptor, activation and matrix studies of 1975 to 1995 in the Journal of Cell Biology and JEM (Wakefield 1987, Lyons 1988, Taipale 1994). *Skin structure and ageing:* imaging and histology studies such as Assi 2024, Langton 2017 and Haydont 2019. Most come from the PMC open-access set, the rest from the published PDFs. 13 figures under these licences stay cards for now, where no original image could be had or the licence could not be confirmed.
+
 ## 0.13.7 — 2026-12-04
 
 Data:

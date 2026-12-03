@@ -27,6 +27,17 @@ Paul Scherrer Institute).
 - **Public values only.** This repository may hold bibliographic data,
   hand-checked claims, and figure images only where the licence allows them here.
   Lab data never go here, and PDFs never go here.
+- **Figure licences (decision of 2026-12-04).** The atlas is a non-commercial
+  public site, so a figure image is shown under CC BY, CC BY-SA, CC0, public
+  domain, CC BY-NC, CC BY-NC-SA or CC BY-NC-ND, read for the published
+  version and never for third-party material. All rights reserved, unknown
+  and CC BY-ND stay link cards. A CC BY-NC-ND image is the original file,
+  unmodified and uncropped, with no thumbnail of its own (`thumb` is the
+  original; the page scales it). Every shown figure carries a visible credit:
+  authors, journal, year and figure, the licence linked to its deed
+  (`licence_url`), the link to the paper, and for a non-commercial licence the
+  notice "Non-commercial use only" (share-alike: the licence stays CC
+  BY-NC-SA). `tests/data.mjs` and `tests/smoke.mjs` check this.
 - **Every factual statement has a checked source.** Never state a value, DOI,
   finding or claim text from memory. Check each claim against its abstract or
   full text before it is shown on the page, and record the source location

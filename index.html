@@ -250,6 +250,7 @@ a{color:var(--accent)}
 .fig .fimg img{display:block;width:100%;height:auto}
 .fig figcaption{font-size:12.5px;padding:7px 10px 9px;line-height:1.45}
 .fatt{display:block;color:var(--soft);font-size:11.5px;margin-top:3px}
+.fatt .fnc{font-style:italic}
 .fig.flink{border-style:dashed}
 .fig .fph{display:flex;width:100%;gap:10px;align-items:center;padding:10px;border:0;background:var(--bg);color:inherit;text-align:left;cursor:zoom-in;font-size:12.5px}
 .fig .fph:hover b{color:var(--accent)}
@@ -672,7 +673,7 @@ body.tfon #hovercard{bottom:calc(54px + var(--tbh,60px))}
 <script src="data/atlas.js"></script>
 <script>
 "use strict";
-const VERSION = "0.13.7";
+const VERSION = "0.14.0";
 
 // >>> layout
 // Pure functions: the same data and view give the same picture (tests/layout.mjs runs this block).
@@ -2179,7 +2180,21 @@ const LICENCE = { "cc-by": "CC BY", "cc-by-sa": "CC BY-SA", "cc0": "CC0", "publi
   "cc-by-nc-sa": "CC BY-NC-SA", "cc-by-nc-nd": "CC BY-NC-ND", "all rights reserved": "all rights reserved", "unknown": "unknown" };
 const extA = (href, inner, cls) => `<a${cls ? ` class="${cls}"` : ""} href="${esc(href)}" target="_blank" rel="noopener noreferrer">${inner}</a>`;
 const ficon = `<span class="ficon" aria-hidden="true"><svg width="22" height="18" viewBox="0 0 22 18"><rect x="1" y="1" width="20" height="16" rx="2" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M3 15l5-6 4 4 3-3 4 5" fill="none" stroke="currentColor" stroke-width="1.4"/><circle cx="15.5" cy="5.5" r="1.6" fill="currentColor"/></svg></span>`;
-const figWhy = f => f.third_party ? "Not shown here: it holds third-party material." : ["cc-by", "cc-by-sa", "cc0", "public-domain"].includes(f.licence) ? "Not stored here yet." : `Not shown here: its licence (${LICENCE[f.licence] || f.licence}) does not allow it on this site.`;
+// the licences whose figures may be shown on this non-commercial site (decision of 2026-12-04: the non-commercial
+// CC licences too); all rights reserved, unknown and CC BY-ND stay link cards
+const SHOWN = ["cc-by", "cc-by-sa", "cc0", "public-domain", "cc-by-nc", "cc-by-nc-sa", "cc-by-nc-nd"];
+const figWhy = f => f.third_party ? "Not shown here: it holds third-party material." : SHOWN.includes(f.licence) ? "Not stored here yet." : `Not shown here: its licence (${LICENCE[f.licence] || f.licence}) does not allow it on this site.`;
+// the credit of a shown figure: who and where (the attribution without its licence), the licence linked to its deed,
+// the source, and for a non-commercial licence a notice (share-alike: the licence stays; no derivatives: unmodified)
+const LICTAIL = /,\s*(CC BY(-[A-Z-]+)?( \d\.\d)?|CC0( \d\.\d)?|public domain)\s*$/i;
+function figCredit(f) {
+  const m = String(f.attribution || "").match(LICTAIL);
+  const who = m ? f.attribution.slice(0, m.index) : String(f.attribution || "");
+  const name = m ? m[1] : LICENCE[f.licence] || f.licence;
+  const lic = f.licence_url ? extA(f.licence_url, esc(name), "flic") : esc(name);
+  const nc = /^cc-by-nc/.test(f.licence) ? ` <span class="fnc">Non-commercial use only${f.licence === "cc-by-nc-sa" ? "; adaptations stay under CC BY-NC-SA" : f.licence === "cc-by-nc-nd" ? "; shown unmodified" : ""}.</span>` : "";
+  return `${esc(who)} · ${lic} · ${extA(f.link, f.link_level === "figure" ? "at the publisher ↗" : "the paper ↗")}${nc}`;
+}
 const figWhere = f => f.link_level === "figure" ? "" : ` The link opens the paper; ${f.label} is in it.`;
 // the caption: ours (caption_source own) or the published one (verbatim, only with an image); none rather than invented
 const figCaption = f => !f.caption ? "" : f.caption_source === "verbatim" ? ` · <q class="fcap">${esc(f.caption)}</q>` : ` · <span class="fcap">${esc(f.caption)}</span>`;
@@ -2192,7 +2207,7 @@ function figureHtml(id, seen) {
     const tw = Math.min(800, f.w), th = Math.round(f.h * tw / f.w);
     return `<figure class="fig"><button type="button" class="fimg" data-act="fig" data-id="${esc(id)}" aria-label="${esc(f.label)}, open full size" title="Open full size">` +
       `<img src="${esc(f.thumb)}" width="${tw}" height="${th}" loading="lazy" decoding="async" alt="${esc(f.label + (f.caption ? ": " + f.caption : ""))}"></button>` +
-      `<figcaption><b>${esc(f.label)}</b>${figCaption(f)}<span class="fatt">${esc(f.attribution)} · ${extA(f.link, f.link_level === "figure" ? "at the publisher ↗" : "the paper ↗")}</span></figcaption></figure>`;
+      `<figcaption><b>${esc(f.label)}</b>${figCaption(f)}<span class="fatt">${figCredit(f)}</span></figcaption></figure>`;
   }
   return `<figure class="fig flink"><button type="button" class="fph" data-act="fig" data-id="${esc(id)}" aria-label="${esc(f.label)}: not shown here, open the large view" title="Large view, with the link to the publisher">` +
     `${ficon}<b>${esc(f.label)} — open at publisher</b></button>` +
@@ -2231,7 +2246,7 @@ function openFig(id, o = {}) {
     ph.innerHTML = `${ficon}<p>${esc(figWhy(f) + figWhere(f))}</p>${extA(f.link, "Open " + esc(f.label) + " at the publisher ↗", "btn")}`;
   }
   $("lbtitle").textContent = `${plabel(f.paper)} · ${f.label}` + (LB.list.length > 1 ? ` (${LB.list.indexOf(id) + 1} of ${LB.list.length}; ← →)` : "");
-  $("lbcap").innerHTML = `<b>${esc(f.label)}</b>${figCaption(f)}<span class="fatt">${esc(f.img ? f.attribution : LICENCE[f.licence] || f.licence)}</span>`;
+  $("lbcap").innerHTML = `<b>${esc(f.label)}</b>${figCaption(f)}<span class="fatt">${f.img ? figCredit(f) : esc(LICENCE[f.licence] || f.licence)}</span>`;
   $("lbpub").setAttribute("href", f.link);
   setFit(true);
   groupReveal($("pbody").querySelector(`[data-act="fig"][data-id="${id}"]`));      // closed again, the figure is where it was seen
@@ -3048,10 +3063,10 @@ const HELP = [
       <p>Abstracts are not shown: most belong to their publishers. The links lead to the paper (DOI), PubMed and OpenAlex, where those numbers exist.</p>`],
     ["gap", "Gap and aim", () => `<p>Under a paper's title and links, <b>Gap and aim</b> says in two short sentences which gap in knowledge (or in method) the authors set out to close, and what they did to close it. It is written in our own words from the paper's full text, never from its abstract alone, and nothing in it goes beyond what the paper says. It is given for ${n("gapReach")} papers.</p>
       <p>Most papers state their gap and aim themselves (${n("gapStated")}), typically at the end of the introduction. Where a paper does not, it is read from the paper as a whole and marked <span class="inf">inferred</span> (${n("gapInferred")}).</p>`],
-    ["figures", "Figures", () => `<p>Many papers show a figure in the details: the main one sits under <b>Gap and aim</b>, always in view; any further figures have their own section (${hl("papers/groups", "sections of the details")}).</p>
-      <p>Where the licence allows it on this site (CC BY, CC BY-SA, CC0 or public domain, and the figure is not borrowed from a third party), a preview is shown. A click opens it at full size: <kbd>Esc</kbd>, a click outside, the close button or Back closes it; <kbd>←</kbd> <kbd>→</kbd> step through the figures of the panel; <kbd>F</kbd> (or a click on the image) switches between fitting the window and 100%.</p>
+    ["figures", "Figures", () => `<p>Almost every paper shows a figure in the details: the main one sits under <b>Gap and aim</b>, always in view; any further figures have their own section (${hl("papers/groups", "sections of the details")}).</p>
+      <p>Where the licence allows it on this site, a preview is shown: CC BY, CC BY-SA, CC0, public domain and, since the atlas is a non-commercial site, CC BY-NC, CC BY-NC-SA and CC BY-NC-ND, as long as the figure is not borrowed from a third party. A figure under CC BY-NC-ND is the original image, unmodified and uncropped, only scaled by the page; one under CC BY-NC-SA keeps that licence. A click opens it at full size: <kbd>Esc</kbd>, a click outside, the close button or Back closes it; <kbd>←</kbd> <kbd>→</kbd> step through the figures of the panel; <kbd>F</kbd> (or a click on the image) switches between fitting the window and 100%.</p>
       <p>Otherwise the figure is a card with a link to the publisher (or to the paper, when the publisher has no direct link to the figure). The card says why it is not shown here: the licence does not allow it, it holds third-party material, or it is not stored here yet.</p>
-      <p>Each figure carries a short caption (ours, or the published wording in quotation marks) and a credit with the licence. Its label is as printed in the paper (for example <i>Fig. 3</i>, <i>Fig. 31.1</i> in a book chapter, or <i>Fig. II</i> in a box). A copied address can open a figure with <code>#fig/…</code> (${hl("start/share", "share a view")}).</p>`],
+      <p>Each figure carries a short caption (ours, or the published wording in quotation marks) and a credit: the authors, journal, year and figure, the licence linked to its terms, a link to the paper, and for a non-commercial licence the note that the image is for non-commercial use only. All rights reserved, an unknown licence and CC BY-ND always stay a card. Its label is as printed in the paper (for example <i>Fig. 3</i>, <i>Fig. 31.1</i> in a book chapter, or <i>Fig. II</i> in a box). A copied address can open a figure with <code>#fig/…</code> (${hl("start/share", "share a view")}).</p>`],
     ["groups", "Sections of the details", () => `<p>Below the title, authors, links, <b>Gap and aim</b> and the top figure (always in view; ${hl("papers/figures", "figures")}), the details of a paper or claim come in <b>sections</b>: the claims, what builds on it, what it builds on, background, more figures. Each section is a heading with its count; it starts closed (a paper with one or two claims starts with them open). A click on the heading opens or closes it.</p>
       <p>The row of links above the sections jumps to one and opens it. It scrolls up with the page and then stays at the top of the panel, so it is always at hand; <b>Expand all</b> and <b>Collapse all</b> sit at its end. The row works the same on a wide screen, on a narrow one and on a phone.</p>
       <p>A section you open or close with its heading stays so for the next paper (or claim) too, in this browser; the links and <b>Expand all</b> do not change that. With the keyboard: Tab to a heading, Enter or Space opens it, ↑ ↓ Home End move between headings, Esc inside a section goes back to its heading. A section with nothing in it is left out. A link to a figure or a claim opens the section it is in.</p>`],
@@ -3528,7 +3543,7 @@ function renderGlossary() {
     const n = termClaims.get(t.id).size, on = S.tf.includes(t.id), L = esc(t.label);
     return `<li${on ? ` class="on"` : ""}><button type="button" class="gmain" data-pick="${esc(t.id)}"${GD.pick ? ` aria-pressed="${on}"` : ""}><span class="gt"><b>${L}</b> <span class="gc">${esc(TCAT.get(t.category) || "")}</span></span><span class="gd">${esc(t.definition)}</span><span class="n" title="Claims that name it">${n}</span></button>${GD.pick ? "" : `<span class="gact"><button type="button" class="btn" data-gf="${esc(t.id)}" aria-pressed="${on && S.tf.length === 1}" title="Show only this term on the map" aria-label="Show ${L} on the map">On the map</button><button type="button" class="btn" data-gc="${esc(t.id)}" title="Pick other terms to compare it with" aria-label="Compare ${L} with other terms">Compare with…</button></span>`}</li>`;
   }).join("")}</ul></section>`).join("") : `<p class="lead">No term found.</p>`) +
-    `<section class="gl gcred"><h3>Sources and licences</h3>${glossaryCredits()}</section>`;
+    `<section class="gl gcred"><h3>Sources and licences</h3>${glossaryCredits()}<p class="gfig">Figures of the papers are shown only under CC BY, CC BY-SA, CC0, public domain, CC BY-NC, CC BY-NC-SA or CC BY-NC-ND (the atlas is non-commercial), each with its credit, its licence linked and a link to the paper; non-commercial ones are for non-commercial use only, CC BY-NC-ND ones are shown unmodified. Every other figure is a card that opens the publisher (${hl("papers/figures", "figures")}).</p></section>`;
   $("gcount").textContent = q || GD.cat ? `${ts.length} of ${TERMS.length} terms` : `${TERMS.length} terms`;
   renderPick();
 }

@@ -732,7 +732,13 @@
      "link": "https://doi.org/10.1083/jcb.65.1.180",
      "link_level": "paper",
      "caption": "Electron micrographs of the boundary between the granular and the horny layer, where the tracer stops.",
-     "caption_source": "own"
+     "caption_source": "own",
+     "img": "data/figures/elias1975permeability.f1.png",
+     "thumb": "data/figures/elias1975permeability.f1.thumb.webp",
+     "w": 1100,
+     "h": 1038,
+     "attribution": "Elias et al., The Journal of cell biology (1975), Fig. 1, doi:10.1083/jcb.65.1.180, CC BY-NC-SA 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
     }
    ],
    "marks": {
@@ -1315,7 +1321,8 @@
      "thumb": "data/figures/frolik1984receptor.f3.thumb.webp",
      "w": 736,
      "h": 333,
-     "attribution": "Frolik et al., Journal of Biological Chemistry (1984), Fig. 3, doi:10.1016/s0021-9258(18)90612-5, CC BY 4.0"
+     "attribution": "Frolik et al., Journal of Biological Chemistry (1984), Fig. 3, doi:10.1016/s0021-9258(18)90612-5, CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/"
     }
    ],
    "marks": {
@@ -1557,7 +1564,8 @@
      "thumb": "data/figures/ignotz1986fibronectin.f1.thumb.webp",
      "w": 728,
      "h": 492,
-     "attribution": "Ignotz et al., Journal of Biological Chemistry (1986), Fig. 1, doi:10.1016/s0021-9258(17)35666-1, CC BY 4.0"
+     "attribution": "Ignotz et al., Journal of Biological Chemistry (1986), Fig. 1, doi:10.1016/s0021-9258(17)35666-1, CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/"
     }
    ],
    "marks": {
@@ -1629,7 +1637,13 @@
      "link": "https://doi.org/10.1084/jem.163.5.1037",
      "link_level": "paper",
      "caption": "Flow cytometry of IL-2 and transferrin receptors on T cells stimulated with IL-2 with and without TGF-β.",
-     "caption_source": "own"
+     "caption_source": "own",
+     "img": "data/figures/kehrl1986tcells.f2.png",
+     "thumb": "data/figures/kehrl1986tcells.f2.thumb.webp",
+     "w": 741,
+     "h": 572,
+     "attribution": "Kehrl et al., The Journal of experimental medicine (1986), Fig. 2, doi:10.1084/jem.163.5.1037, CC BY-NC-SA 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
     },
     {
      "id": "kehrl1986tcells.f4",
@@ -1642,7 +1656,13 @@
      "link": "https://doi.org/10.1084/jem.163.5.1037",
      "link_level": "paper",
      "caption": "Northern blot showing TGF-β mRNA induced over hours in activated T cells.",
-     "caption_source": "own"
+     "caption_source": "own",
+     "img": "data/figures/kehrl1986tcells.f4.png",
+     "thumb": "data/figures/kehrl1986tcells.f4.thumb.webp",
+     "w": 783,
+     "h": 422,
+     "attribution": "Kehrl et al., The Journal of experimental medicine (1986), Fig. 4, doi:10.1084/jem.163.5.1037, CC BY-NC-SA 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
     }
    ],
    "marks": {
@@ -2043,7 +2063,13 @@
      "link": "https://doi.org/10.1083/jcb.105.2.965",
      "link_level": "paper",
      "caption": "Receptor affinity against receptor number per cell for TGF-β across many cell types.",
-     "caption_source": "own"
+     "caption_source": "own",
+     "img": "data/figures/wakefield1987receptor.f3.png",
+     "thumb": "data/figures/wakefield1987receptor.f3.thumb.webp",
+     "w": 727,
+     "h": 480,
+     "attribution": "Wakefield et al., The Journal of cell biology (1987), Fig. 3, doi:10.1083/jcb.105.2.965, CC BY-NC-SA 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
     },
     {
      "id": "wakefield1987receptor.f2",
@@ -2056,7 +2082,13 @@
      "link": "https://doi.org/10.1083/jcb.105.2.965",
      "link_level": "paper",
      "caption": "Scatchard plots for cells with low, intermediate and high receptor numbers.",
-     "caption_source": "own"
+     "caption_source": "own",
+     "img": "data/figures/wakefield1987receptor.f2.png",
+     "thumb": "data/figures/wakefield1987receptor.f2.thumb.webp",
+     "w": 1411,
+     "h": 533,
+     "attribution": "Wakefield et al., The Journal of cell biology (1987), Fig. 2, doi:10.1083/jcb.105.2.965, CC BY-NC-SA 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
     }
    ],
    "marks": {
@@ -2250,7 +2282,13 @@
      "link": "https://doi.org/10.1083/jcb.106.5.1659",
      "link_level": "paper",
      "caption": "Activation of latent TGF-β in fibroblast-conditioned media by increasing doses of plasmin.",
-     "caption_source": "own"
+     "caption_source": "own",
+     "img": "data/figures/lyons1988proteolytic.f4.png",
+     "thumb": "data/figures/lyons1988proteolytic.f4.thumb.webp",
+     "w": 658,
+     "h": 630,
+     "attribution": "Lyons et al., The Journal of cell biology (1988), Fig. 4, doi:10.1083/jcb.106.5.1659, CC BY-NC-SA 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
     },
     {
      "id": "lyons1988proteolytic.f7",
@@ -2263,7 +2301,13 @@
      "link": "https://doi.org/10.1083/jcb.106.5.1659",
      "link_level": "paper",
      "caption": "Proposed model in which plasmin, formed from plasminogen, releases active TGF-β from the latent complex.",
-     "caption_source": "own"
+     "caption_source": "own",
+     "img": "data/figures/lyons1988proteolytic.f7.png",
+     "thumb": "data/figures/lyons1988proteolytic.f7.thumb.webp",
+     "w": 375,
+     "h": 436,
+     "attribution": "Lyons et al., The Journal of cell biology (1988), Fig. 7, doi:10.1083/jcb.106.5.1659, CC BY-NC-SA 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
     }
    ],
    "marks": {
@@ -2539,7 +2583,8 @@
      "thumb": "data/figures/overall1989collagenase.f3.thumb.webp",
      "w": 756,
      "h": 619,
-     "attribution": "Overall et al., Journal of Biological Chemistry (1989), Fig. 3, doi:10.1016/s0021-9258(18)94267-5, CC BY 4.0"
+     "attribution": "Overall et al., Journal of Biological Chemistry (1989), Fig. 3, doi:10.1016/s0021-9258(18)94267-5, CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/"
     }
    ],
    "marks": {
@@ -3422,7 +3467,8 @@
      "thumb": "data/figures/cheifetz1990isoforms.f3.thumb.webp",
      "w": 728,
      "h": 628,
-     "attribution": "Cheifetz et al., Journal of Biological Chemistry (1990), Fig. 3, doi:10.1016/s0021-9258(17)30535-5, CC BY 4.0"
+     "attribution": "Cheifetz et al., Journal of Biological Chemistry (1990), Fig. 3, doi:10.1016/s0021-9258(17)30535-5, CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/"
     },
     {
      "id": "cheifetz1990isoforms.f4",
@@ -3440,7 +3486,8 @@
      "thumb": "data/figures/cheifetz1990isoforms.f4.thumb.webp",
      "w": 728,
      "h": 947,
-     "attribution": "Cheifetz et al., Journal of Biological Chemistry (1990), Fig. 4, doi:10.1016/s0021-9258(17)30535-5, CC BY 4.0"
+     "attribution": "Cheifetz et al., Journal of Biological Chemistry (1990), Fig. 4, doi:10.1016/s0021-9258(17)30535-5, CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/"
     }
    ],
    "marks": {
@@ -4449,7 +4496,13 @@
      "link": "https://doi.org/10.1083/jcb.122.1.103",
      "link_level": "paper",
      "caption": "Capsules from rats injected with TGF-β1 or TNF-α, double-stained for α-smooth-muscle actin and desmin.",
-     "caption_source": "own"
+     "caption_source": "own",
+     "img": "data/figures/desmouliere1993asma.f1.png",
+     "thumb": "data/figures/desmouliere1993asma.f1.thumb.webp",
+     "w": 897,
+     "h": 750,
+     "attribution": "Desmoulière et al., The Journal of cell biology (1993), Fig. 1, doi:10.1083/jcb.122.1.103, CC BY-NC-SA 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
     },
     {
      "id": "desmouliere1993asma.f6",
@@ -4462,7 +4515,13 @@
      "link": "https://doi.org/10.1083/jcb.122.1.103",
      "link_level": "paper",
      "caption": "Neutralising antibodies to TGF-β1 reduce α-smooth-muscle actin expression in cultured human fibroblasts.",
-     "caption_source": "own"
+     "caption_source": "own",
+     "img": "data/figures/desmouliere1993asma.f6.png",
+     "thumb": "data/figures/desmouliere1993asma.f6.thumb.webp",
+     "w": 541,
+     "h": 377,
+     "attribution": "Desmoulière et al., The Journal of cell biology (1993), Fig. 6, doi:10.1083/jcb.122.1.103, CC BY-NC-SA 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
     }
    ],
    "marks": {
@@ -4571,7 +4630,13 @@
      "link": "https://doi.org/10.1083/jcb.122.4.923",
      "link_level": "paper",
      "caption": "Dose dependence of the activation of latent TGF-β in endothelial cell conditioned medium by stripped thrombospondin.",
-     "caption_source": "own"
+     "caption_source": "own",
+     "img": "data/figures/schultzcherry1993thrombospondin.f5.png",
+     "thumb": "data/figures/schultzcherry1993thrombospondin.f5.thumb.webp",
+     "w": 736,
+     "h": 586,
+     "attribution": "Schultz-Cherry et al., The Journal of Cell Biology (1993), Fig. 5, doi:10.1083/jcb.122.4.923, CC BY-NC-SA 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
     },
     {
      "id": "schultzcherry1993thrombospondin.f4",
@@ -4584,7 +4649,13 @@
      "link": "https://doi.org/10.1083/jcb.122.4.923",
      "link_level": "paper",
      "caption": "Time course of the activation of TGF-β in conditioned medium by stripped thrombospondin.",
-     "caption_source": "own"
+     "caption_source": "own",
+     "img": "data/figures/schultzcherry1993thrombospondin.f4.png",
+     "thumb": "data/figures/schultzcherry1993thrombospondin.f4.thumb.webp",
+     "w": 694,
+     "h": 552,
+     "attribution": "Schultz-Cherry et al., The Journal of Cell Biology (1993), Fig. 4, doi:10.1083/jcb.122.4.923, CC BY-NC-SA 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
     }
    ],
    "marks": {
@@ -4749,7 +4820,13 @@
      "link": "https://doi.org/10.1083/jcb.124.1.171",
      "link_level": "paper",
      "caption": "Immunoblots showing LTBP and TGF-β1 released together from the matrix of cultured HT-1080 cells by increasing doses of plasmin.",
-     "caption_source": "own"
+     "caption_source": "own",
+     "img": "data/figures/taipale1994ltbp.f3.png",
+     "thumb": "data/figures/taipale1994ltbp.f3.thumb.webp",
+     "w": 627,
+     "h": 286,
+     "attribution": "Taipale et al., The Journal of cell biology (1994), Fig. 3, doi:10.1083/jcb.124.1.171, CC BY-NC-SA 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
     }
    ],
    "marks": {
@@ -5383,7 +5460,13 @@
      "link": "https://doi.org/10.1083/jcb.129.3.853",
      "link_level": "paper",
      "caption": "Immunoprecipitation of integrin chains from keratinocyte colonies with and without TGF-β1.",
-     "caption_source": "own"
+     "caption_source": "own",
+     "img": "data/figures/zambruno1995integrins.f1.png",
+     "thumb": "data/figures/zambruno1995integrins.f1.thumb.webp",
+     "w": 922,
+     "h": 644,
+     "attribution": "Zambruno et al., The Journal of cell biology (1995), Fig. 1, doi:10.1083/jcb.129.3.853, CC BY-NC-SA 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
     },
     {
      "id": "zambruno1995integrins.f4",
@@ -5396,7 +5479,13 @@
      "link": "https://doi.org/10.1083/jcb.129.3.853",
      "link_level": "paper",
      "caption": "Densitometry of the integrin bands from keratinocyte colonies of five strains.",
-     "caption_source": "own"
+     "caption_source": "own",
+     "img": "data/figures/zambruno1995integrins.f4.png",
+     "thumb": "data/figures/zambruno1995integrins.f4.thumb.webp",
+     "w": 719,
+     "h": 416,
+     "attribution": "Zambruno et al., The Journal of cell biology (1995), Fig. 4, doi:10.1083/jcb.129.3.853, CC BY-NC-SA 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
     }
    ],
    "marks": {
@@ -5718,7 +5807,8 @@
      "thumb": "data/figures/koli1997processing.f3.thumb.webp",
      "w": 979,
      "h": 462,
-     "attribution": "Koli et al., Journal of Biological Chemistry (1997), Fig. 3, doi:10.1074/jbc.272.10.6423, CC BY 4.0"
+     "attribution": "Koli et al., Journal of Biological Chemistry (1997), Fig. 3, doi:10.1074/jbc.272.10.6423, CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/"
     }
    ],
    "marks": {
@@ -5865,7 +5955,8 @@
      "thumb": "data/figures/lyon1997heparan.f1.thumb.webp",
      "w": 799,
      "h": 1083,
-     "attribution": "Lyon et al., Journal of Biological Chemistry (1997), Fig. 1, doi:10.1074/jbc.272.29.18000, CC BY 4.0"
+     "attribution": "Lyon et al., Journal of Biological Chemistry (1997), Fig. 1, doi:10.1074/jbc.272.29.18000, CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/"
     },
     {
      "id": "lyon1997heparan.f3",
@@ -5883,7 +5974,8 @@
      "thumb": "data/figures/lyon1997heparan.f3.thumb.webp",
      "w": 1055,
      "h": 1181,
-     "attribution": "Lyon et al., Journal of Biological Chemistry (1997), Fig. 3, doi:10.1074/jbc.272.29.18000, CC BY 4.0"
+     "attribution": "Lyon et al., Journal of Biological Chemistry (1997), Fig. 3, doi:10.1074/jbc.272.29.18000, CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/"
     },
     {
      "id": "lyon1997heparan.f6",
@@ -5901,7 +5993,8 @@
      "thumb": "data/figures/lyon1997heparan.f6.thumb.webp",
      "w": 587,
      "h": 232,
-     "attribution": "Lyon et al., Journal of Biological Chemistry (1997), Fig. 6, doi:10.1074/jbc.272.29.18000, CC BY 4.0"
+     "attribution": "Lyon et al., Journal of Biological Chemistry (1997), Fig. 6, doi:10.1074/jbc.272.29.18000, CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/"
     }
    ],
    "marks": {
@@ -6755,7 +6848,13 @@
      "link": "https://doi.org/10.1083/jcb.142.3.873",
      "link_level": "paper",
      "caption": "Time course of α-smooth-muscle actin and ED-A fibronectin expression in rat granulation tissue after wounding.",
-     "caption_source": "own"
+     "caption_source": "own",
+     "img": "data/figures/serini1998eda.f1.jpg",
+     "thumb": "data/figures/serini1998eda.f1.thumb.webp",
+     "w": 705,
+     "h": 708,
+     "attribution": "Serini et al., The Journal of Cell Biology (1998), Fig. 1, doi:10.1083/jcb.142.3.873, CC BY-NC-SA 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
     },
     {
      "id": "serini1998eda.f4",
@@ -6768,7 +6867,13 @@
      "link": "https://doi.org/10.1083/jcb.142.3.873",
      "link_level": "paper",
      "caption": "Antibodies against ED-A fibronectin block the TGF-β1 induction of α-smooth-muscle actin in cultured human fibroblasts.",
-     "caption_source": "own"
+     "caption_source": "own",
+     "img": "data/figures/serini1998eda.f4.jpg",
+     "thumb": "data/figures/serini1998eda.f4.thumb.webp",
+     "w": 647,
+     "h": 720,
+     "attribution": "Serini et al., The Journal of Cell Biology (1998), Fig. 4, doi:10.1083/jcb.142.3.873, CC BY-NC-SA 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
     }
    ],
    "marks": {
@@ -8095,7 +8200,8 @@
      "thumb": "data/figures/liu2000linking.f1.thumb.webp",
      "w": 437,
      "h": 133,
-     "attribution": "Liu et al., BioTechniques (2000), Fig. 1, doi:10.2144/00294st06, CC BY 4.0"
+     "attribution": "Liu et al., BioTechniques (2000), Fig. 1, doi:10.2144/00294st06, CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/"
     },
     {
      "id": "liu2000linking.f2",
@@ -8113,7 +8219,8 @@
      "thumb": "data/figures/liu2000linking.f2.thumb.webp",
      "w": 406,
      "h": 289,
-     "attribution": "Liu et al., BioTechniques (2000), Fig. 2, doi:10.2144/00294st06, CC BY 4.0"
+     "attribution": "Liu et al., BioTechniques (2000), Fig. 2, doi:10.2144/00294st06, CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/"
     }
    ],
    "marks": {
@@ -8981,7 +9088,13 @@
      "link": "https://doi.org/10.1083/jcb.200110122",
      "link_level": "paper",
      "caption": "Tight-junction permeability assay on the epidermis of wild-type and claudin-1-deficient newborn mice with a biotinylation tracer injected into the dermis.",
-     "caption_source": "own"
+     "caption_source": "own",
+     "img": "data/figures/furuse2002claudin.f8.jpg",
+     "thumb": "data/figures/furuse2002claudin.f8.thumb.webp",
+     "w": 640,
+     "h": 577,
+     "attribution": "Furuse et al., The Journal of Cell Biology (2002), Fig. 8, doi:10.1083/jcb.200110122, CC BY-NC-SA 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
     }
    ],
    "marks": {
@@ -9057,7 +9170,13 @@
      "link": "https://doi.org/10.1083/jcb.200109100",
      "link_level": "paper",
      "caption": "TGF-β reporter-cell assay in four cell lines, with and without αvβ8 expression, showing that cell-surface αvβ8 activates latent TGF-β.",
-     "caption_source": "own"
+     "caption_source": "own",
+     "img": "data/figures/mu2002integrin.f2.jpg",
+     "thumb": "data/figures/mu2002integrin.f2.thumb.webp",
+     "w": 640,
+     "h": 470,
+     "attribution": "Mu et al., The Journal of Cell Biology (2002), Fig. 2, doi:10.1083/jcb.200109100, CC BY-NC-SA 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
     }
    ],
    "marks": {
@@ -9802,7 +9921,8 @@
      "thumb": "data/figures/thannickal2003fak.f1.thumb.webp",
      "w": 423,
      "h": 300,
-     "attribution": "Thannickal et al., Journal of Biological Chemistry (2003), Fig. 1, doi:10.1074/jbc.m208544200, CC BY 4.0"
+     "attribution": "Thannickal et al., Journal of Biological Chemistry (2003), Fig. 1, doi:10.1074/jbc.m208544200, CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/"
     }
    ],
    "marks": {
@@ -12957,7 +13077,8 @@
      "thumb": "data/figures/rolfe2007igf1.f1.thumb.webp",
      "w": 600,
      "h": 674,
-     "attribution": "Rolfe et al., BMC Developmental Biology (2007), Fig. 1, doi:10.1186/1471-213x-7-124, CC BY 2.0"
+     "attribution": "Rolfe et al., BMC Developmental Biology (2007), Fig. 1, doi:10.1186/1471-213x-7-124, CC BY 2.0",
+     "licence_url": "https://creativecommons.org/licenses/by/2.0/"
     },
     {
      "id": "rolfe2007igf1.f2",
@@ -12975,7 +13096,8 @@
      "thumb": "data/figures/rolfe2007igf1.f2.thumb.webp",
      "w": 600,
      "h": 1110,
-     "attribution": "Rolfe et al., BMC Developmental Biology (2007), Fig. 2, doi:10.1186/1471-213x-7-124, CC BY 2.0"
+     "attribution": "Rolfe et al., BMC Developmental Biology (2007), Fig. 2, doi:10.1186/1471-213x-7-124, CC BY 2.0",
+     "licence_url": "https://creativecommons.org/licenses/by/2.0/"
     },
     {
      "id": "rolfe2007igf1.f9",
@@ -12993,7 +13115,8 @@
      "thumb": "data/figures/rolfe2007igf1.f9.thumb.webp",
      "w": 600,
      "h": 644,
-     "attribution": "Rolfe et al., BMC Developmental Biology (2007), Fig. 9, doi:10.1186/1471-213x-7-124, CC BY 2.0"
+     "attribution": "Rolfe et al., BMC Developmental Biology (2007), Fig. 9, doi:10.1186/1471-213x-7-124, CC BY 2.0",
+     "licence_url": "https://creativecommons.org/licenses/by/2.0/"
     }
    ],
    "marks": {
@@ -13049,7 +13172,13 @@
      "link": "https://doi.org/10.1083/jcb.200704042",
      "link_level": "paper",
      "caption": "Myofibroblast contraction activates latent TGF-β1, measured with reporter cells, and the drugs that block it.",
-     "caption_source": "own"
+     "caption_source": "own",
+     "img": "data/figures/wipff2007contraction.f2.jpg",
+     "thumb": "data/figures/wipff2007contraction.f2.thumb.webp",
+     "w": 448,
+     "h": 491,
+     "attribution": "Wipff et al., The Journal of Cell Biology (2007), Fig. 2, doi:10.1083/jcb.200704042, CC BY-NC-SA 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
     },
     {
      "id": "wipff2007contraction.f6",
@@ -13062,7 +13191,13 @@
      "link": "https://doi.org/10.1083/jcb.200704042",
      "link_level": "paper",
      "caption": "Activation of latent TGF-β1 by myofibroblasts rises with the stiffness of the substrate they pull on.",
-     "caption_source": "own"
+     "caption_source": "own",
+     "img": "data/figures/wipff2007contraction.f6.jpg",
+     "thumb": "data/figures/wipff2007contraction.f6.thumb.webp",
+     "w": 408,
+     "h": 522,
+     "attribution": "Wipff et al., The Journal of Cell Biology (2007), Fig. 6, doi:10.1083/jcb.200704042, CC BY-NC-SA 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
     }
    ],
    "marks": {
@@ -13645,7 +13780,8 @@
      "thumb": "data/figures/coppe2008sasp.f1.thumb.webp",
      "w": 4466,
      "h": 2821,
-     "attribution": "Coppé et al., PLoS Biology (2008), Fig. 1, doi:10.1371/journal.pbio.0060301, CC BY"
+     "attribution": "Coppé et al., PLoS Biology (2008), Fig. 1, doi:10.1371/journal.pbio.0060301, CC BY",
+     "licence_url": "https://creativecommons.org/licenses/"
     }
    ],
    "marks": {
@@ -13706,7 +13842,8 @@
      "thumb": "data/figures/mine2008papillary.f6.thumb.webp",
      "w": 905,
      "h": 1888,
-     "attribution": "Mine et al., PLoS ONE (2008), Fig. 6, doi:10.1371/journal.pone.0004066, CC BY 4.0"
+     "attribution": "Mine et al., PLoS ONE (2008), Fig. 6, doi:10.1371/journal.pone.0004066, CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/"
     }
    ],
    "marks": {
@@ -15492,7 +15629,13 @@
      "link": "https://doi.org/10.1007/s11095-010-0177-8",
      "link_level": "paper",
      "caption": "The hollow microneedle array and one of its single microstructures.",
-     "caption_source": "own"
+     "caption_source": "own",
+     "img": "data/figures/burton2011hmts.f1.jpg",
+     "thumb": "data/figures/burton2011hmts.f1.thumb.webp",
+     "w": 520,
+     "h": 267,
+     "attribution": "Burton et al., Pharmaceutical Research (2011), Fig. 1, doi:10.1007/s11095-010-0177-8, CC BY-NC 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/"
     },
     {
      "id": "burton2011hmts.f2",
@@ -15505,7 +15648,13 @@
      "link": "https://doi.org/10.1007/s11095-010-0177-8",
      "link_level": "paper",
      "caption": "The integrated device with its actuator, glass cartridge and delivery spring.",
-     "caption_source": "own"
+     "caption_source": "own",
+     "img": "data/figures/burton2011hmts.f2.jpg",
+     "thumb": "data/figures/burton2011hmts.f2.thumb.webp",
+     "w": 614,
+     "h": 197,
+     "attribution": "Burton et al., Pharmaceutical Research (2011), Fig. 2, doi:10.1007/s11095-010-0177-8, CC BY-NC 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/"
     }
    ],
    "marks": {
@@ -15961,7 +16110,13 @@
      "link": "https://www.nature.com/articles/msb.2011.22#Fig5",
      "link_level": "figure",
      "caption": "Short-term and long-term signalling responses to different doses of TGF-beta.",
-     "caption_source": "own"
+     "caption_source": "own",
+     "img": "data/figures/zi2011dynamics.f5.jpg",
+     "thumb": "data/figures/zi2011dynamics.f5.thumb.webp",
+     "w": 750,
+     "h": 1024,
+     "attribution": "Zi et al., Molecular Systems Biology (2011), Fig. 5, doi:10.1038/msb.2011.22, CC BY-NC-SA 3.0",
+     "licence_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/"
     },
     {
      "id": "zi2011dynamics.f7",
@@ -15974,7 +16129,13 @@
      "link": "https://www.nature.com/articles/msb.2011.22#Fig7",
      "link_level": "figure",
      "caption": "Contour landscape of the time-dependent P-Smad2 response to different TGF-beta doses.",
-     "caption_source": "own"
+     "caption_source": "own",
+     "img": "data/figures/zi2011dynamics.f7.jpg",
+     "thumb": "data/figures/zi2011dynamics.f7.thumb.webp",
+     "w": 767,
+     "h": 573,
+     "attribution": "Zi et al., Molecular Systems Biology (2011), Fig. 7, doi:10.1038/msb.2011.22, CC BY-NC-SA 3.0",
+     "licence_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/"
     }
    ],
    "marks": {
@@ -16170,7 +16331,8 @@
      "thumb": "data/figures/nakerakanti2011ccn2.f6.thumb.webp",
      "w": 3499,
      "h": 3152,
-     "attribution": "Nakerakanti et al., PLoS ONE (2011), Fig. 6, doi:10.1371/journal.pone.0021911, CC BY"
+     "attribution": "Nakerakanti et al., PLoS ONE (2011), Fig. 6, doi:10.1371/journal.pone.0021911, CC BY",
+     "licence_url": "https://creativecommons.org/licenses/"
     },
     {
      "id": "nakerakanti2011ccn2.f7",
@@ -16188,7 +16350,8 @@
      "thumb": "data/figures/nakerakanti2011ccn2.f7.thumb.webp",
      "w": 3350,
      "h": 3815,
-     "attribution": "Nakerakanti et al., PLoS ONE (2011), Fig. 7, doi:10.1371/journal.pone.0021911, CC BY"
+     "attribution": "Nakerakanti et al., PLoS ONE (2011), Fig. 7, doi:10.1371/journal.pone.0021911, CC BY",
+     "licence_url": "https://creativecommons.org/licenses/"
     }
    ],
    "marks": {
@@ -16241,7 +16404,8 @@
      "thumb": "data/figures/li2011fascial.f3.thumb.webp",
      "w": 1345,
      "h": 1797,
-     "attribution": "Li et al., PLoS ONE (2011), Fig. 3, doi:10.1371/journal.pone.0023987, CC BY"
+     "attribution": "Li et al., PLoS ONE (2011), Fig. 3, doi:10.1371/journal.pone.0023987, CC BY",
+     "licence_url": "https://creativecommons.org/licenses/"
     },
     {
      "id": "li2011fascial.f1",
@@ -16259,7 +16423,8 @@
      "thumb": "data/figures/li2011fascial.f1.thumb.webp",
      "w": 1345,
      "h": 931,
-     "attribution": "Li et al., PLoS ONE (2011), Fig. 1, doi:10.1371/journal.pone.0023987, CC BY"
+     "attribution": "Li et al., PLoS ONE (2011), Fig. 1, doi:10.1371/journal.pone.0023987, CC BY",
+     "licence_url": "https://creativecommons.org/licenses/"
     }
    ],
    "marks": {
@@ -16604,7 +16769,8 @@
      "thumb": "data/figures/kumar2012morphogenetic.f1.thumb.webp",
      "w": 2263,
      "h": 1526,
-     "attribution": "Kumar et al., PLoS ONE (2012), Fig. 1, doi:10.1371/journal.pone.0033089, CC BY"
+     "attribution": "Kumar et al., PLoS ONE (2012), Fig. 1, doi:10.1371/journal.pone.0033089, CC BY",
+     "licence_url": "https://creativecommons.org/licenses/"
     },
     {
      "id": "kumar2012morphogenetic.f2",
@@ -16622,7 +16788,8 @@
      "thumb": "data/figures/kumar2012morphogenetic.f2.thumb.webp",
      "w": 2244,
      "h": 1295,
-     "attribution": "Kumar et al., PLoS ONE (2012), Fig. 2, doi:10.1371/journal.pone.0033089, CC BY"
+     "attribution": "Kumar et al., PLoS ONE (2012), Fig. 2, doi:10.1371/journal.pone.0033089, CC BY",
+     "licence_url": "https://creativecommons.org/licenses/"
     }
    ],
    "marks": {
@@ -17125,7 +17292,8 @@
      "thumb": "data/figures/gupta2012packaging.f1.thumb.webp",
      "w": 4681,
      "h": 3661,
-     "attribution": "Gupta et al., PLoS ONE (2012), Fig. 1, doi:10.1371/journal.pone.0043718, CC BY"
+     "attribution": "Gupta et al., PLoS ONE (2012), Fig. 1, doi:10.1371/journal.pone.0043718, CC BY",
+     "licence_url": "https://creativecommons.org/licenses/"
     },
     {
      "id": "gupta2012packaging.f4",
@@ -17143,7 +17311,8 @@
      "thumb": "data/figures/gupta2012packaging.f4.thumb.webp",
      "w": 1833,
      "h": 2375,
-     "attribution": "Gupta et al., PLoS ONE (2012), Fig. 4, doi:10.1371/journal.pone.0043718, CC BY"
+     "attribution": "Gupta et al., PLoS ONE (2012), Fig. 4, doi:10.1371/journal.pone.0043718, CC BY",
+     "licence_url": "https://creativecommons.org/licenses/"
     }
    ],
    "marks": {
@@ -17332,7 +17501,8 @@
      "thumb": "data/figures/hameed2012particles.f1.thumb.webp",
      "w": 1997,
      "h": 2577,
-     "attribution": "Hameed et al., PLoS ONE (2012), Fig. 1, doi:10.1371/journal.pone.0045843, CC BY"
+     "attribution": "Hameed et al., PLoS ONE (2012), Fig. 1, doi:10.1371/journal.pone.0045843, CC BY",
+     "licence_url": "https://creativecommons.org/licenses/"
     },
     {
      "id": "hameed2012particles.f4",
@@ -17350,7 +17520,8 @@
      "thumb": "data/figures/hameed2012particles.f4.thumb.webp",
      "w": 1419,
      "h": 2863,
-     "attribution": "Hameed et al., PLoS ONE (2012), Fig. 4, doi:10.1371/journal.pone.0045843, CC BY"
+     "attribution": "Hameed et al., PLoS ONE (2012), Fig. 4, doi:10.1371/journal.pone.0045843, CC BY",
+     "licence_url": "https://creativecommons.org/licenses/"
     }
    ],
    "marks": {
@@ -17489,7 +17660,8 @@
      "thumb": "data/figures/iyer2012transcription.f1.thumb.webp",
      "w": 1795,
      "h": 1782,
-     "attribution": "Iyer et al., PLoS ONE (2012), Fig. 1, doi:10.1371/journal.pone.0046628, CC BY"
+     "attribution": "Iyer et al., PLoS ONE (2012), Fig. 1, doi:10.1371/journal.pone.0046628, CC BY",
+     "licence_url": "https://creativecommons.org/licenses/"
     },
     {
      "id": "iyer2012transcription.f2",
@@ -17507,7 +17679,8 @@
      "thumb": "data/figures/iyer2012transcription.f2.thumb.webp",
      "w": 1721,
      "h": 2421,
-     "attribution": "Iyer et al., PLoS ONE (2012), Fig. 2, doi:10.1371/journal.pone.0046628, CC BY"
+     "attribution": "Iyer et al., PLoS ONE (2012), Fig. 2, doi:10.1371/journal.pone.0046628, CC BY",
+     "licence_url": "https://creativecommons.org/licenses/"
     }
    ],
    "marks": {
@@ -17633,7 +17806,8 @@
      "thumb": "data/figures/gupta2012deformation.f1.thumb.webp",
      "w": 3114,
      "h": 2215,
-     "attribution": "Gupta et al., PLoS ONE (2012), Fig. 1, doi:10.1371/journal.pone.0053031, CC BY"
+     "attribution": "Gupta et al., PLoS ONE (2012), Fig. 1, doi:10.1371/journal.pone.0053031, CC BY",
+     "licence_url": "https://creativecommons.org/licenses/"
     },
     {
      "id": "gupta2012deformation.f3",
@@ -17651,7 +17825,8 @@
      "thumb": "data/figures/gupta2012deformation.f3.thumb.webp",
      "w": 2422,
      "h": 3353,
-     "attribution": "Gupta et al., PLoS ONE (2012), Fig. 3, doi:10.1371/journal.pone.0053031, CC BY"
+     "attribution": "Gupta et al., PLoS ONE (2012), Fig. 3, doi:10.1371/journal.pone.0053031, CC BY",
+     "licence_url": "https://creativecommons.org/licenses/"
     }
    ],
    "marks": {
@@ -17731,7 +17906,13 @@
      "link": "https://doi.org/10.1007/s11357-011-9314-5",
      "link_level": "paper",
      "caption": "The epidermal and dermal measurements, with thickness taken relative to the epidermal-dermal junction.",
-     "caption_source": "own"
+     "caption_source": "own",
+     "img": "data/figures/waaijer2012morphometric.f1.jpg",
+     "thumb": "data/figures/waaijer2012morphometric.f1.thumb.webp",
+     "w": 796,
+     "h": 719,
+     "attribution": "Waaijer et al., AGE (2012), Fig. 1, doi:10.1007/s11357-011-9314-5, CC BY-NC 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/"
     }
    ],
    "marks": {
@@ -17993,7 +18174,8 @@
      "thumb": "data/figures/mirams2013chaste.f1.thumb.webp",
      "w": 880,
      "h": 793,
-     "attribution": "Mirams et al., PLoS Computational Biology (2013), Fig. 1, doi:10.1371/journal.pcbi.1002970, CC BY"
+     "attribution": "Mirams et al., PLoS Computational Biology (2013), Fig. 1, doi:10.1371/journal.pcbi.1002970, CC BY",
+     "licence_url": "https://creativecommons.org/licenses/"
     },
     {
      "id": "mirams2013chaste.f4",
@@ -18011,7 +18193,8 @@
      "thumb": "data/figures/mirams2013chaste.f4.thumb.webp",
      "w": 1458,
      "h": 375,
-     "attribution": "Mirams et al., PLoS Computational Biology (2013), Fig. 4, doi:10.1371/journal.pcbi.1002970, CC BY"
+     "attribution": "Mirams et al., PLoS Computational Biology (2013), Fig. 4, doi:10.1371/journal.pcbi.1002970, CC BY",
+     "licence_url": "https://creativecommons.org/licenses/"
     }
    ],
    "marks": {
@@ -18531,7 +18714,8 @@
      "thumb": "data/figures/munavalli2013azficel.f2.thumb.webp",
      "w": 475,
      "h": 859,
-     "attribution": "Munavalli et al., Dermatologic Surgery (2013), Fig. 2, doi:10.1111/dsu.12204, CC BY"
+     "attribution": "Munavalli et al., Dermatologic Surgery (2013), Fig. 2, doi:10.1111/dsu.12204, CC BY",
+     "licence_url": "https://creativecommons.org/licenses/"
     }
    ],
    "marks": {
@@ -18803,7 +18987,13 @@
      "link": "https://doi.org/10.4103/2230-8210.117249",
      "link_level": "paper",
      "caption": "Ultrasound image of the arm with markings to measure skin plus subcutaneous tissue thickness.",
-     "caption_source": "own"
+     "caption_source": "own",
+     "img": "data/figures/jain2013insulin.f2.jpg",
+     "thumb": "data/figures/jain2013insulin.f2.thumb.webp",
+     "w": 711,
+     "h": 538,
+     "attribution": "Jain et al., Indian Journal of Endocrinology and Metabolism (2013), Fig. 2, doi:10.4103/2230-8210.117249, CC BY-NC-SA 3.0",
+     "licence_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/"
     }
    ],
    "marks": {
@@ -18948,7 +19138,8 @@
      "thumb": "data/figures/mcnairn2013sebocytes.f4.thumb.webp",
      "w": 1200,
      "h": 780,
-     "attribution": "McNairn et al., BMC Dermatology (2013), Fig. 4, doi:10.1186/1471-5945-13-2, CC BY 2.0"
+     "attribution": "McNairn et al., BMC Dermatology (2013), Fig. 4, doi:10.1186/1471-5945-13-2, CC BY 2.0",
+     "licence_url": "https://creativecommons.org/licenses/by/2.0/"
     },
     {
      "id": "mcnairn2013sebocytes.f3",
@@ -18966,7 +19157,8 @@
      "thumb": "data/figures/mcnairn2013sebocytes.f3.thumb.webp",
      "w": 1184,
      "h": 1129,
-     "attribution": "McNairn et al., BMC Dermatology (2013), Fig. 3, doi:10.1186/1471-5945-13-2, CC BY 2.0"
+     "attribution": "McNairn et al., BMC Dermatology (2013), Fig. 3, doi:10.1186/1471-5945-13-2, CC BY 2.0",
+     "licence_url": "https://creativecommons.org/licenses/by/2.0/"
     }
    ],
    "marks": {
@@ -19026,7 +19218,8 @@
      "thumb": "data/figures/garg2014apoptotic.f1.thumb.webp",
      "w": 600,
      "h": 3336,
-     "attribution": "Garg et al., International Journal of Cell Biology (2014), Fig. 1, doi:10.1155/2014/674753, CC BY 3.0"
+     "attribution": "Garg et al., International Journal of Cell Biology (2014), Fig. 1, doi:10.1155/2014/674753, CC BY 3.0",
+     "licence_url": "https://creativecommons.org/licenses/by/3.0/"
     },
     {
      "id": "garg2014apoptotic.f3",
@@ -19044,7 +19237,8 @@
      "thumb": "data/figures/garg2014apoptotic.f3.thumb.webp",
      "w": 600,
      "h": 1712,
-     "attribution": "Garg et al., International Journal of Cell Biology (2014), Fig. 3, doi:10.1155/2014/674753, CC BY 3.0"
+     "attribution": "Garg et al., International Journal of Cell Biology (2014), Fig. 3, doi:10.1155/2014/674753, CC BY 3.0",
+     "licence_url": "https://creativecommons.org/licenses/by/3.0/"
     }
    ],
    "marks": {
@@ -19107,7 +19301,13 @@
      "link": "https://doi.org/10.4093/dmj.2014.38.2.120",
      "link_level": "paper",
      "caption": "Axial ultrasound image with skin thickness and subcutaneous thickness measured at the site.",
-     "caption_source": "own"
+     "caption_source": "own",
+     "img": "data/figures/sim2014insulin.f1.jpg",
+     "thumb": "data/figures/sim2014insulin.f1.thumb.webp",
+     "w": 668,
+     "h": 378,
+     "attribution": "Sim et al., Diabetes & Metabolism Journal (2014), Fig. 1, doi:10.4093/dmj.2014.38.2.120, CC BY-NC 3.0",
+     "licence_url": "https://creativecommons.org/licenses/by-nc/3.0/"
     }
    ],
    "marks": {
@@ -19188,7 +19388,8 @@
      "thumb": "data/figures/derraik2014thickness.f2.thumb.webp",
      "w": 2939,
      "h": 2070,
-     "attribution": "Derraik et al., PLoS ONE (2014), Fig. 2, doi:10.1371/journal.pone.0086637, CC BY 4.0"
+     "attribution": "Derraik et al., PLoS ONE (2014), Fig. 2, doi:10.1371/journal.pone.0086637, CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/"
     },
     {
      "id": "derraik2014thickness.f3",
@@ -19206,7 +19407,8 @@
      "thumb": "data/figures/derraik2014thickness.f3.thumb.webp",
      "w": 1527,
      "h": 2101,
-     "attribution": "Derraik et al., PLoS ONE (2014), Fig. 3, doi:10.1371/journal.pone.0086637, CC BY 4.0"
+     "attribution": "Derraik et al., PLoS ONE (2014), Fig. 3, doi:10.1371/journal.pone.0086637, CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/"
     }
    ],
    "marks": {
@@ -19266,7 +19468,13 @@
      "link": "https://www.nature.com/articles/srep03781#Fig1",
      "link_level": "figure",
      "caption": "Dynamics of the nucleus of a cell on a circular micropattern, from phase-contrast imaging.",
-     "caption_source": "own"
+     "caption_source": "own",
+     "img": "data/figures/kumar2014rotation.f1.jpg",
+     "thumb": "data/figures/kumar2014rotation.f1.thumb.webp",
+     "w": 726,
+     "h": 898,
+     "attribution": "Kumar et al., Scientific Reports (2014), Fig. 1, doi:10.1038/srep03781, CC BY-NC-SA 3.0",
+     "licence_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/"
     },
     {
      "id": "kumar2014rotation.f2",
@@ -19279,7 +19487,13 @@
      "link": "https://www.nature.com/articles/srep03781#Fig2",
      "link_level": "figure",
      "caption": "Actin flow patterns during nuclear rotation, in control and in cells given blebbistatin.",
-     "caption_source": "own"
+     "caption_source": "own",
+     "img": "data/figures/kumar2014rotation.f2.jpg",
+     "thumb": "data/figures/kumar2014rotation.f2.thumb.webp",
+     "w": 659,
+     "h": 1160,
+     "attribution": "Kumar et al., Scientific Reports (2014), Fig. 2, doi:10.1038/srep03781, CC BY-NC-SA 3.0",
+     "licence_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/"
     }
    ],
    "marks": {
@@ -19408,7 +19622,13 @@
      "link": "https://www.nature.com/articles/cddis.2014.20#Fig1",
      "link_level": "figure",
      "caption": "Histone H1.2 modulates apoptosis driven by Bak, scored as apoptotic damage of nuclei.",
-     "caption_source": "own"
+     "caption_source": "own",
+     "img": "data/figures/garg2014ctd.f1.jpg",
+     "thumb": "data/figures/garg2014ctd.f1.thumb.webp",
+     "w": 765,
+     "h": 627,
+     "attribution": "Garg et al., Cell Death & Disease (2014), Fig. 1, doi:10.1038/cddis.2014.20, CC BY-NC-SA 3.0",
+     "licence_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/"
     },
     {
      "id": "garg2014ctd.f3",
@@ -19421,7 +19641,13 @@
      "link": "https://www.nature.com/articles/cddis.2014.20#Fig3",
      "link_level": "figure",
      "caption": "Domains of H1.2 that modulate Bak-mediated apoptosis, tested with deletion mutants.",
-     "caption_source": "own"
+     "caption_source": "own",
+     "img": "data/figures/garg2014ctd.f3.jpg",
+     "thumb": "data/figures/garg2014ctd.f3.thumb.webp",
+     "w": 799,
+     "h": 362,
+     "attribution": "Garg et al., Cell Death & Disease (2014), Fig. 3, doi:10.1038/cddis.2014.20, CC BY-NC-SA 3.0",
+     "licence_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/"
     }
    ],
    "marks": {
@@ -19548,7 +19774,8 @@
      "thumb": "data/figures/wang2014superresolution.f1.thumb.webp",
      "w": 2657,
      "h": 3445,
-     "attribution": "Wang et al., Scientific Reports (2014), Fig. 1, doi:10.1038/srep04477, CC BY 3.0"
+     "attribution": "Wang et al., Scientific Reports (2014), Fig. 1, doi:10.1038/srep04477, CC BY 3.0",
+     "licence_url": "https://creativecommons.org/licenses/by/3.0/"
     },
     {
      "id": "wang2014superresolution.f2",
@@ -19566,7 +19793,8 @@
      "thumb": "data/figures/wang2014superresolution.f2.thumb.webp",
      "w": 1445,
      "h": 2388,
-     "attribution": "Wang et al., Scientific Reports (2014), Fig. 2, doi:10.1038/srep04477, CC BY 3.0"
+     "attribution": "Wang et al., Scientific Reports (2014), Fig. 2, doi:10.1038/srep04477, CC BY 3.0",
+     "licence_url": "https://creativecommons.org/licenses/by/3.0/"
     }
    ],
    "marks": {
@@ -19628,7 +19856,8 @@
      "thumb": "data/figures/starruss2014morpheus.f1.thumb.webp",
      "w": 729,
      "h": 760,
-     "attribution": "Starruß et al., Bioinformatics (2014), Fig. 1, doi:10.1093/bioinformatics/btt772, CC BY 3.0"
+     "attribution": "Starruß et al., Bioinformatics (2014), Fig. 1, doi:10.1093/bioinformatics/btt772, CC BY 3.0",
+     "licence_url": "https://creativecommons.org/licenses/by/3.0/"
     }
    ],
    "marks": {
@@ -19787,7 +20016,13 @@
      "link": "https://doi.org/10.1016/j.cell.2014.05.046",
      "link_level": "paper",
      "caption": "A fraction of ATR sits at the nuclear envelope during the cell cycle, shown in confocal images.",
-     "caption_source": "own"
+     "caption_source": "own",
+     "img": "data/figures/kumar2014atr.f1.jpg",
+     "thumb": "data/figures/kumar2014atr.f1.jpg",
+     "w": 727,
+     "h": 885,
+     "attribution": "Kumar et al., Cell (2014), Fig. 1, doi:10.1016/j.cell.2014.05.046, CC BY-NC-ND 3.0",
+     "licence_url": "https://creativecommons.org/licenses/by-nc-nd/3.0/"
     },
     {
      "id": "kumar2014atr.f5",
@@ -19800,7 +20035,13 @@
      "link": "https://doi.org/10.1016/j.cell.2014.05.046",
      "link_level": "paper",
      "caption": "ATR responds to mechanical forces on membranes in a two-pipette stretching assay.",
-     "caption_source": "own"
+     "caption_source": "own",
+     "img": "data/figures/kumar2014atr.f5.jpg",
+     "thumb": "data/figures/kumar2014atr.f5.jpg",
+     "w": 722,
+     "h": 993,
+     "attribution": "Kumar et al., Cell (2014), Fig. 5, doi:10.1016/j.cell.2014.05.046, CC BY-NC-ND 3.0",
+     "licence_url": "https://creativecommons.org/licenses/by-nc-nd/3.0/"
     }
    ],
    "marks": {
@@ -19948,7 +20189,13 @@
      "link": "https://doi.org/10.1016/j.febslet.2014.04.012",
      "link_level": "paper",
      "caption": "YAP and TAZ act as mechanosensors and mechanotransducers; a hypothesised scheme of their effectors.",
-     "caption_source": "own"
+     "caption_source": "own",
+     "img": "data/figures/low2014yaptaz.f2.jpg",
+     "thumb": "data/figures/low2014yaptaz.f2.jpg",
+     "w": 1597,
+     "h": 1374,
+     "attribution": "Low et al., FEBS Letters (2014), Fig. 2, doi:10.1016/j.febslet.2014.04.012, CC BY-NC-ND 3.0",
+     "licence_url": "https://creativecommons.org/licenses/by-nc-nd/3.0/"
     }
    ],
    "marks": {
@@ -20089,7 +20336,13 @@
      "link": "https://doi.org/10.1083/jcb.201402006",
      "link_level": "paper",
      "caption": "Maturation and preremodelling of the matrix changes how much TGF-beta1 myofibroblasts activate.",
-     "caption_source": "own"
+     "caption_source": "own",
+     "img": "data/figures/klingberg2014prestress.f2.jpg",
+     "thumb": "data/figures/klingberg2014prestress.f2.thumb.webp",
+     "w": 691,
+     "h": 425,
+     "attribution": "Klingberg et al., Journal of Cell Biology (2014), Fig. 2, doi:10.1083/jcb.201402006, CC BY-NC-SA 3.0",
+     "licence_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/"
     },
     {
      "id": "klingberg2014prestress.f8",
@@ -20102,7 +20355,13 @@
      "link": "https://doi.org/10.1083/jcb.201402006",
      "link_level": "paper",
      "caption": "Prestrain created by myofibroblast contraction in the matrix affects TGF-beta1 activation.",
-     "caption_source": "own"
+     "caption_source": "own",
+     "img": "data/figures/klingberg2014prestress.f8.jpg",
+     "thumb": "data/figures/klingberg2014prestress.f8.thumb.webp",
+     "w": 645,
+     "h": 536,
+     "attribution": "Klingberg et al., Journal of Cell Biology (2014), Fig. 8, doi:10.1083/jcb.201402006, CC BY-NC-SA 3.0",
+     "licence_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/"
     }
    ],
    "marks": {
@@ -20442,7 +20701,13 @@
      "link": "https://doi.org/10.1016/j.jmbbm.2014.09.015",
      "link_level": "paper",
      "caption": "The four solid microneedles used for the penetration tests, with tips from 5 to 37 micrometres wide.",
-     "caption_source": "own"
+     "caption_source": "own",
+     "img": "data/figures/romgens2014tip.f1.jpg",
+     "thumb": "data/figures/romgens2014tip.f1.thumb.webp",
+     "w": 950,
+     "h": 1110,
+     "attribution": "Römgens et al., Journal of the Mechanical Behavior of Biomedical Materials (2014), Fig. 1, doi:10.1016/j.jmbbm.2014.09.015, CC BY-NC-SA 3.0",
+     "licence_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/"
     },
     {
      "id": "romgens2014tip.f4",
@@ -20454,8 +20719,14 @@
      "licence": "cc-by-nc-sa",
      "link": "https://doi.org/10.1016/j.jmbbm.2014.09.015",
      "link_level": "paper",
-     "caption": "Effect of microneedle tip diameter on penetration depth in relation to the applied force.",
-     "caption_source": "own"
+     "caption": "Penetration depth of microneedles with different tip diameters as the microneedle is pushed further into the skin.",
+     "caption_source": "own",
+     "img": "data/figures/romgens2014tip.f4.png",
+     "thumb": "data/figures/romgens2014tip.f4.thumb.webp",
+     "w": 720,
+     "h": 545,
+     "attribution": "Römgens et al., Journal of the Mechanical Behavior of Biomedical Materials (2014), Fig. 4, doi:10.1016/j.jmbbm.2014.09.015, CC BY-NC-SA 3.0",
+     "licence_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/"
     }
    ],
    "marks": {
@@ -21327,7 +21598,8 @@
      "thumb": "data/figures/barcaui2015anatomy.f1.thumb.webp",
      "w": 771,
      "h": 503,
-     "attribution": "Barcaui et al., Radiologia Brasileira (2015), Fig. 1, doi:10.1590/0100-3984.2014.0028, CC BY 4.0"
+     "attribution": "Barcaui et al., Radiologia Brasileira (2015), Fig. 1, doi:10.1590/0100-3984.2014.0028, CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/"
     },
     {
      "id": "barcaui2015anatomy.f3",
@@ -21345,7 +21617,8 @@
      "thumb": "data/figures/barcaui2015anatomy.f3.thumb.webp",
      "w": 771,
      "h": 326,
-     "attribution": "Barcaui et al., Radiologia Brasileira (2015), Fig. 3, doi:10.1590/0100-3984.2014.0028, CC BY 4.0"
+     "attribution": "Barcaui et al., Radiologia Brasileira (2015), Fig. 3, doi:10.1590/0100-3984.2014.0028, CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/"
     }
    ],
    "marks": {
@@ -21414,7 +21687,8 @@
      "thumb": "data/figures/boone2015hdoct.f1.thumb.webp",
      "w": 709,
      "h": 1020,
-     "attribution": "Boone et al., Archives of Dermatological Research (2015), Fig. 1, doi:10.1007/s00403-015-1575-x, CC BY"
+     "attribution": "Boone et al., Archives of Dermatological Research (2015), Fig. 1, doi:10.1007/s00403-015-1575-x, CC BY",
+     "licence_url": "https://creativecommons.org/licenses/"
     },
     {
      "id": "boone2015hdoct.f2",
@@ -21432,7 +21706,8 @@
      "thumb": "data/figures/boone2015hdoct.f2.thumb.webp",
      "w": 709,
      "h": 901,
-     "attribution": "Boone et al., Archives of Dermatological Research (2015), Fig. 2, doi:10.1007/s00403-015-1575-x, CC BY"
+     "attribution": "Boone et al., Archives of Dermatological Research (2015), Fig. 2, doi:10.1007/s00403-015-1575-x, CC BY",
+     "licence_url": "https://creativecommons.org/licenses/"
     }
    ],
    "marks": {
@@ -21663,7 +21938,8 @@
      "thumb": "data/figures/shao2015mdia2.f1.thumb.webp",
      "w": 650,
      "h": 911,
-     "attribution": "Shao et al., Biology Open (2015), Fig. 1, doi:10.1242/bio.013649, CC BY 3.0"
+     "attribution": "Shao et al., Biology Open (2015), Fig. 1, doi:10.1242/bio.013649, CC BY 3.0",
+     "licence_url": "https://creativecommons.org/licenses/by/3.0/"
     },
     {
      "id": "shao2015mdia2.f4",
@@ -21681,7 +21957,8 @@
      "thumb": "data/figures/shao2015mdia2.f4.thumb.webp",
      "w": 650,
      "h": 878,
-     "attribution": "Shao et al., Biology Open (2015), Fig. 4, doi:10.1242/bio.013649, CC BY 3.0"
+     "attribution": "Shao et al., Biology Open (2015), Fig. 4, doi:10.1242/bio.013649, CC BY 3.0",
+     "licence_url": "https://creativecommons.org/licenses/by/3.0/"
     }
    ],
    "marks": {
@@ -22155,7 +22432,8 @@
      "thumb": "data/figures/fisher2016size.f3.thumb.webp",
      "w": 709,
      "h": 728,
-     "attribution": "Fisher et al., Aging Cell (2016), Fig. 3, doi:10.1111/acel.12410, CC BY 4.0"
+     "attribution": "Fisher et al., Aging Cell (2016), Fig. 3, doi:10.1111/acel.12410, CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/"
     },
     {
      "id": "fisher2016size.f6",
@@ -22173,7 +22451,8 @@
      "thumb": "data/figures/fisher2016size.f6.thumb.webp",
      "w": 709,
      "h": 644,
-     "attribution": "Fisher et al., Aging Cell (2016), Fig. 6, doi:10.1111/acel.12410, CC BY 4.0"
+     "attribution": "Fisher et al., Aging Cell (2016), Fig. 6, doi:10.1111/acel.12410, CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/"
     }
    ],
    "marks": {
@@ -22392,7 +22671,13 @@
      "link": "https://doi.org/10.1093/bioinformatics/btv730",
      "link_level": "paper",
      "caption": "Example BioFVM run: how oxygen and VEGF spread through densely vascularised tissue that holds several tumour foci.",
-     "caption_source": "own"
+     "caption_source": "own",
+     "img": "data/figures/ghaffarizadeh2016biofvm.f1.jpg",
+     "thumb": "data/figures/ghaffarizadeh2016biofvm.f1.thumb.webp",
+     "w": 772,
+     "h": 789,
+     "attribution": "Ghaffarizadeh et al., Bioinformatics (2016), Fig. 1, doi:10.1093/bioinformatics/btv730, CC BY-NC 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/"
     }
    ],
    "marks": {
@@ -22450,7 +22735,8 @@
      "thumb": "data/figures/sathe2016paxillin.f1.thumb.webp",
      "w": 692,
      "h": 924,
-     "attribution": "Sathe et al., Journal of Cell Science (2016), Fig. 1, doi:10.1242/jcs.172643, CC BY 3.0"
+     "attribution": "Sathe et al., Journal of Cell Science (2016), Fig. 1, doi:10.1242/jcs.172643, CC BY 3.0",
+     "licence_url": "https://creativecommons.org/licenses/by/3.0/"
     },
     {
      "id": "sathe2016paxillin.f4",
@@ -22468,7 +22754,8 @@
      "thumb": "data/figures/sathe2016paxillin.f4.thumb.webp",
      "w": 713,
      "h": 733,
-     "attribution": "Sathe et al., Journal of Cell Science (2016), Fig. 4, doi:10.1242/jcs.172643, CC BY 3.0"
+     "attribution": "Sathe et al., Journal of Cell Science (2016), Fig. 4, doi:10.1242/jcs.172643, CC BY 3.0",
+     "licence_url": "https://creativecommons.org/licenses/by/3.0/"
     }
    ],
    "marks": {
@@ -22532,7 +22819,13 @@
      "link": "https://doi.org/10.1093/nar/gkw131",
      "link_level": "paper",
      "caption": "Chromosome intermingling in undifferentiated embryonic stem cells and in differentiated NIH3T3 cells.",
-     "caption_source": "own"
+     "caption_source": "own",
+     "img": "data/figures/maharana2016intermingling.f1.jpg",
+     "thumb": "data/figures/maharana2016intermingling.f1.thumb.webp",
+     "w": 661,
+     "h": 546,
+     "attribution": "Maharana et al., Nucleic Acids Research (2016), Fig. 1, doi:10.1093/nar/gkw131, CC BY-NC 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/"
     },
     {
      "id": "maharana2016intermingling.f2",
@@ -22545,7 +22838,13 @@
      "link": "https://doi.org/10.1093/nar/gkw131",
      "link_level": "paper",
      "caption": "Transcription activity of chromosomes compared with how much they intermingle.",
-     "caption_source": "own"
+     "caption_source": "own",
+     "img": "data/figures/maharana2016intermingling.f2.jpg",
+     "thumb": "data/figures/maharana2016intermingling.f2.thumb.webp",
+     "w": 661,
+     "h": 583,
+     "attribution": "Maharana et al., Nucleic Acids Research (2016), Fig. 2, doi:10.1093/nar/gkw131, CC BY-NC 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/"
     }
    ],
    "marks": {
@@ -22869,7 +23168,8 @@
      "thumb": "data/figures/takahashi2016exposure.f1.thumb.webp",
      "w": 675,
      "h": 396,
-     "attribution": "Takahashi et al., Microsystems \\& Nanoengineering (2016), Fig. 1, doi:10.1038/micronano.2016.49, CC BY 4.0"
+     "attribution": "Takahashi et al., Microsystems \\& Nanoengineering (2016), Fig. 1, doi:10.1038/micronano.2016.49, CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/"
     },
     {
      "id": "takahashi2016exposure.f5",
@@ -22887,7 +23187,8 @@
      "thumb": "data/figures/takahashi2016exposure.f5.thumb.webp",
      "w": 1050,
      "h": 1703,
-     "attribution": "Takahashi et al., Microsystems \\& Nanoengineering (2016), Fig. 5, doi:10.1038/micronano.2016.49, CC BY 4.0"
+     "attribution": "Takahashi et al., Microsystems \\& Nanoengineering (2016), Fig. 5, doi:10.1038/micronano.2016.49, CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/"
     }
    ],
    "marks": {
@@ -23251,7 +23552,8 @@
      "thumb": "data/figures/wang2017contacts.f1.thumb.webp",
      "w": 1575,
      "h": 2289,
-     "attribution": "Wang et al., Scientific Reports (2017), Fig. 1, doi:10.1038/srep42422, CC BY 4.0"
+     "attribution": "Wang et al., Scientific Reports (2017), Fig. 1, doi:10.1038/srep42422, CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/"
     },
     {
      "id": "wang2017contacts.f2",
@@ -23269,7 +23571,8 @@
      "thumb": "data/figures/wang2017contacts.f2.thumb.webp",
      "w": 1575,
      "h": 1876,
-     "attribution": "Wang et al., Scientific Reports (2017), Fig. 2, doi:10.1038/srep42422, CC BY 4.0"
+     "attribution": "Wang et al., Scientific Reports (2017), Fig. 2, doi:10.1038/srep42422, CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/"
     }
    ],
    "marks": {
@@ -23435,7 +23738,8 @@
      "thumb": "data/figures/jagielska2017oligodendrocyte.f1.thumb.webp",
      "w": 758,
      "h": 506,
-     "attribution": "Jagielska et al., Frontiers in Cellular Neuroscience (2017), Fig. 1, doi:10.3389/fncel.2017.00093, CC BY 4.0"
+     "attribution": "Jagielska et al., Frontiers in Cellular Neuroscience (2017), Fig. 1, doi:10.3389/fncel.2017.00093, CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/"
     },
     {
      "id": "jagielska2017oligodendrocyte.f5",
@@ -23453,7 +23757,8 @@
      "thumb": "data/figures/jagielska2017oligodendrocyte.f5.thumb.webp",
      "w": 748,
      "h": 1005,
-     "attribution": "Jagielska et al., Frontiers in Cellular Neuroscience (2017), Fig. 5, doi:10.3389/fncel.2017.00093, CC BY 4.0"
+     "attribution": "Jagielska et al., Frontiers in Cellular Neuroscience (2017), Fig. 5, doi:10.3389/fncel.2017.00093, CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/"
     }
    ],
    "marks": {
@@ -23879,7 +24184,13 @@
      "link": "https://doi.org/10.1091/mbc.e16-12-0825",
      "link_level": "paper",
      "caption": "Cell geometry induces different degrees of intermingling between specific chromosomes.",
-     "caption_source": "own"
+     "caption_source": "own",
+     "img": "data/figures/wang2017orientation.f3.jpg",
+     "thumb": "data/figures/wang2017orientation.f3.thumb.webp",
+     "w": 713,
+     "h": 812,
+     "attribution": "Wang et al., Molecular Biology of the Cell (2017), Fig. 3, doi:10.1091/mbc.e16-12-0825, CC BY-NC-SA 3.0",
+     "licence_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/"
     },
     {
      "id": "wang2017orientation.f7",
@@ -23892,7 +24203,13 @@
      "link": "https://doi.org/10.1091/mbc.e16-12-0825",
      "link_level": "paper",
      "caption": "Model for how 3D chromosomes reorganise to give a geometry-dependent response.",
-     "caption_source": "own"
+     "caption_source": "own",
+     "img": "data/figures/wang2017orientation.f7.jpg",
+     "thumb": "data/figures/wang2017orientation.f7.thumb.webp",
+     "w": 713,
+     "h": 759,
+     "attribution": "Wang et al., Molecular Biology of the Cell (2017), Fig. 7, doi:10.1091/mbc.e16-12-0825, CC BY-NC-SA 3.0",
+     "licence_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/"
     }
    ],
    "marks": {
@@ -24065,7 +24382,8 @@
      "thumb": "data/figures/pomreinke2017bmp.f3.thumb.webp",
      "w": 687,
      "h": 668,
-     "attribution": "Pomreinke et al., eLife (2017), Fig. 3, doi:10.7554/elife.25861, CC BY 4.0"
+     "attribution": "Pomreinke et al., eLife (2017), Fig. 3, doi:10.7554/elife.25861, CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/"
     },
     {
      "id": "pomreinke2017bmp.f4",
@@ -24083,7 +24401,8 @@
      "thumb": "data/figures/pomreinke2017bmp.f4.thumb.webp",
      "w": 679,
      "h": 974,
-     "attribution": "Pomreinke et al., eLife (2017), Fig. 4, doi:10.7554/elife.25861, CC BY 4.0"
+     "attribution": "Pomreinke et al., eLife (2017), Fig. 4, doi:10.7554/elife.25861, CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/"
     }
    ],
    "marks": {
@@ -24146,7 +24465,13 @@
      "link": "https://doi.org/10.1111/bjd.15353",
      "link_level": "paper",
      "caption": "Biomechanical properties of young buttock skin, shown graphically.",
-     "caption_source": "own"
+     "caption_source": "own",
+     "img": "data/figures/langton2017dermal.f2.jpg",
+     "thumb": "data/figures/langton2017dermal.f2.jpg",
+     "w": 591,
+     "h": 839,
+     "attribution": "Langton et al., British Journal of Dermatology (2017), Fig. 2, doi:10.1111/bjd.15353, CC BY-NC-ND 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
     },
     {
      "id": "langton2017dermal.f4",
@@ -24159,7 +24484,13 @@
      "link": "https://doi.org/10.1111/bjd.15353",
      "link_level": "paper",
      "caption": "Fibrillar collagens in buttock and forearm skin, by immunohistochemistry.",
-     "caption_source": "own"
+     "caption_source": "own",
+     "img": "data/figures/langton2017dermal.f4.jpg",
+     "thumb": "data/figures/langton2017dermal.f4.jpg",
+     "w": 819,
+     "h": 866,
+     "attribution": "Langton et al., British Journal of Dermatology (2017), Fig. 4, doi:10.1111/bjd.15353, CC BY-NC-ND 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
     }
    ],
    "marks": {
@@ -24268,7 +24599,13 @@
      "link": "https://doi.org/10.1073/pnas.1708028115",
      "link_level": "paper",
      "caption": "The quantitative framework used to detect chromosome intermingling regions, with an example.",
-     "caption_source": "own"
+     "caption_source": "own",
+     "img": "data/figures/belyaeva2017hotspots.f1.jpg",
+     "thumb": "data/figures/belyaeva2017hotspots.f1.jpg",
+     "w": 500,
+     "h": 269,
+     "attribution": "Belyaeva et al., Proceedings of the National Academy of Sciences (2017), Fig. 1, doi:10.1073/pnas.1708028115, CC BY-NC-ND 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
     },
     {
      "id": "belyaeva2017hotspots.f3",
@@ -24281,7 +24618,13 @@
      "link": "https://doi.org/10.1073/pnas.1708028115",
      "link_level": "paper",
      "caption": "Sorting of the intermingling regions into clusters that are transcriptionally active or inactive.",
-     "caption_source": "own"
+     "caption_source": "own",
+     "img": "data/figures/belyaeva2017hotspots.f3.jpg",
+     "thumb": "data/figures/belyaeva2017hotspots.f3.jpg",
+     "w": 793,
+     "h": 442,
+     "attribution": "Belyaeva et al., Proceedings of the National Academy of Sciences (2017), Fig. 3, doi:10.1073/pnas.1708028115, CC BY-NC-ND 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
     }
    ],
    "marks": {
@@ -24525,7 +24868,8 @@
      "thumb": "data/figures/radhakrishnan2017machinelearning.f1.thumb.webp",
      "w": 1650,
      "h": 1400,
-     "attribution": "Radhakrishnan et al., Scientific Reports (2017), Fig. 1, doi:10.1038/s41598-017-17858-1, CC BY 4.0"
+     "attribution": "Radhakrishnan et al., Scientific Reports (2017), Fig. 1, doi:10.1038/s41598-017-17858-1, CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/"
     },
     {
      "id": "radhakrishnan2017machinelearning.f6",
@@ -24544,7 +24888,8 @@
      "thumb": "data/figures/radhakrishnan2017machinelearning.f6.thumb.webp",
      "w": 1650,
      "h": 1572,
-     "attribution": "Radhakrishnan et al., Scientific Reports (2017), Fig. 6, doi:10.1038/s41598-017-17858-1, CC BY 4.0"
+     "attribution": "Radhakrishnan et al., Scientific Reports (2017), Fig. 6, doi:10.1038/s41598-017-17858-1, CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/"
     }
    ],
    "marks": {
@@ -24666,7 +25011,8 @@
      "thumb": "data/figures/wang2017phosphoinositides.f1.thumb.webp",
      "w": 1509,
      "h": 1732,
-     "attribution": "Wang et al., Nature Communications (2017), Fig. 1, doi:10.1038/s41467-017-01805-9, CC BY 4.0"
+     "attribution": "Wang et al., Nature Communications (2017), Fig. 1, doi:10.1038/s41467-017-01805-9, CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/"
     },
     {
      "id": "wang2017phosphoinositides.f7",
@@ -24684,7 +25030,8 @@
      "thumb": "data/figures/wang2017phosphoinositides.f7.thumb.webp",
      "w": 1460,
      "h": 1375,
-     "attribution": "Wang et al., Nature Communications (2017), Fig. 7, doi:10.1038/s41467-017-01805-9, CC BY 4.0"
+     "attribution": "Wang et al., Nature Communications (2017), Fig. 7, doi:10.1038/s41467-017-01805-9, CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/"
     }
    ],
    "marks": {
@@ -24760,7 +25107,8 @@
      "thumb": "data/figures/inforzato2018histomorphometry.f1.thumb.webp",
      "w": 782,
      "h": 525,
-     "attribution": "Inforzato et al., Clinics (2018), Fig. 1, doi:10.6061/clinics/2018/e387, CC BY 4.0"
+     "attribution": "Inforzato et al., Clinics (2018), Fig. 1, doi:10.6061/clinics/2018/e387, CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/"
     }
    ],
    "marks": {
@@ -25129,7 +25477,8 @@
      "thumb": "data/figures/strasen2018variability.f1.thumb.webp",
      "w": 709,
      "h": 494,
-     "attribution": "Strasen et al., Molecular Systems Biology (2018), Fig. 1, doi:10.15252/msb.20177733, CC BY 4.0"
+     "attribution": "Strasen et al., Molecular Systems Biology (2018), Fig. 1, doi:10.15252/msb.20177733, CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/"
     },
     {
      "id": "strasen2018variability.f5",
@@ -25147,7 +25496,8 @@
      "thumb": "data/figures/strasen2018variability.f5.thumb.webp",
      "w": 709,
      "h": 663,
-     "attribution": "Strasen et al., Molecular Systems Biology (2018), Fig. 5, doi:10.15252/msb.20177733, CC BY 4.0"
+     "attribution": "Strasen et al., Molecular Systems Biology (2018), Fig. 5, doi:10.15252/msb.20177733, CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/"
     }
    ],
    "marks": {
@@ -25213,7 +25563,8 @@
      "thumb": "data/figures/ghaffarizadeh2018physicell.f1.thumb.webp",
      "w": 3940,
      "h": 581,
-     "attribution": "Ghaffarizadeh et al., PLOS Computational Biology (2018), Fig. 1, doi:10.1371/journal.pcbi.1005991, CC BY 4.0"
+     "attribution": "Ghaffarizadeh et al., PLOS Computational Biology (2018), Fig. 1, doi:10.1371/journal.pcbi.1005991, CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/"
     },
     {
      "id": "ghaffarizadeh2018physicell.f4",
@@ -25231,7 +25582,8 @@
      "thumb": "data/figures/ghaffarizadeh2018physicell.f4.thumb.webp",
      "w": 4400,
      "h": 1345,
-     "attribution": "Ghaffarizadeh et al., PLOS Computational Biology (2018), Fig. 4, doi:10.1371/journal.pcbi.1005991, CC BY 4.0"
+     "attribution": "Ghaffarizadeh et al., PLOS Computational Biology (2018), Fig. 4, doi:10.1371/journal.pcbi.1005991, CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/"
     }
    ],
    "marks": {
@@ -25308,7 +25660,8 @@
      "thumb": "data/figures/makhija2018strain.f1.thumb.webp",
      "w": 708,
      "h": 287,
-     "attribution": "Makhija et al., Frontiers in Cellular Neuroscience (2018), Fig. 1, doi:10.3389/fncel.2018.00059, CC BY 4.0"
+     "attribution": "Makhija et al., Frontiers in Cellular Neuroscience (2018), Fig. 1, doi:10.3389/fncel.2018.00059, CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/"
     },
     {
      "id": "makhija2018strain.f3",
@@ -25326,7 +25679,8 @@
      "thumb": "data/figures/makhija2018strain.f3.thumb.webp",
      "w": 773,
      "h": 666,
-     "attribution": "Makhija et al., Frontiers in Cellular Neuroscience (2018), Fig. 3, doi:10.3389/fncel.2018.00059, CC BY 4.0"
+     "attribution": "Makhija et al., Frontiers in Cellular Neuroscience (2018), Fig. 3, doi:10.3389/fncel.2018.00059, CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/"
     }
    ],
    "marks": {
@@ -25602,7 +25956,8 @@
      "thumb": "data/figures/vitral2018neonatal.f2.thumb.webp",
      "w": 2150,
      "h": 1376,
-     "attribution": "Vitral et al., PLOS ONE (2018), Fig. 2, doi:10.1371/journal.pone.0196542, CC BY 4.0"
+     "attribution": "Vitral et al., PLOS ONE (2018), Fig. 2, doi:10.1371/journal.pone.0196542, CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/"
     },
     {
      "id": "vitral2018neonatal.f3",
@@ -25620,7 +25975,8 @@
      "thumb": "data/figures/vitral2018neonatal.f3.thumb.webp",
      "w": 2150,
      "h": 1725,
-     "attribution": "Vitral et al., PLOS ONE (2018), Fig. 3, doi:10.1371/journal.pone.0196542, CC BY 4.0"
+     "attribution": "Vitral et al., PLOS ONE (2018), Fig. 3, doi:10.1371/journal.pone.0196542, CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/"
     }
    ],
    "marks": {
@@ -25689,7 +26045,13 @@
      "link": "https://doi.org/10.1073/pnas.1714770115",
      "link_level": "paper",
      "caption": "Fibroblasts grown under lateral confinement form spheroids with embryonic-stem-cell-like morphology and markers.",
-     "caption_source": "own"
+     "caption_source": "own",
+     "img": "data/figures/roy2018confined.f1.jpg",
+     "thumb": "data/figures/roy2018confined.f1.jpg",
+     "w": 721,
+     "h": 957,
+     "attribution": "Roy et al., Proceedings of the National Academy of Sciences (2018), Fig. 1, doi:10.1073/pnas.1714770115, CC BY-NC-ND 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
     },
     {
      "id": "roy2018confined.f3",
@@ -25702,7 +26064,13 @@
      "link": "https://doi.org/10.1073/pnas.1714770115",
      "link_level": "paper",
      "caption": "Heat maps of the transcriptome over the time course of nuclear reprogramming under confinement.",
-     "caption_source": "own"
+     "caption_source": "own",
+     "img": "data/figures/roy2018confined.f3.jpg",
+     "thumb": "data/figures/roy2018confined.f3.jpg",
+     "w": 757,
+     "h": 808,
+     "attribution": "Roy et al., Proceedings of the National Academy of Sciences (2018), Fig. 3, doi:10.1073/pnas.1714770115, CC BY-NC-ND 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
     }
    ],
    "marks": {
@@ -25754,7 +26122,13 @@
      "link": "https://doi.org/10.1016/j.bpj.2018.08.029",
      "link_level": "paper",
      "caption": "Actomyosin remodelling relays extracellular physicochemical signals mechanically to the nucleus and telomeres.",
-     "caption_source": "own"
+     "caption_source": "own",
+     "img": "data/figures/jokhun2018telomeres.f1.jpg",
+     "thumb": "data/figures/jokhun2018telomeres.f1.jpg",
+     "w": 726,
+     "h": 715,
+     "attribution": "Jokhun et al., Biophysical Journal (2018), Fig. 1, doi:10.1016/j.bpj.2018.08.029, CC BY-NC-ND 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
     }
    ],
    "marks": {
@@ -25823,7 +26197,13 @@
      "link": "https://doi.org/10.1091/mbc.e18-04-0256",
      "link_level": "paper",
      "caption": "Compressive force causes chromatin condensation: experimental setup and imaging of the nucleus.",
-     "caption_source": "own"
+     "caption_source": "own",
+     "img": "data/figures/damodaran2018condensation.f1.jpg",
+     "thumb": "data/figures/damodaran2018condensation.f1.thumb.webp",
+     "w": 712,
+     "h": 918,
+     "attribution": "Damodaran et al., Molecular Biology of the Cell (2018), Fig. 1, doi:10.1091/mbc.e18-04-0256, CC BY-NC-SA 3.0",
+     "licence_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/"
     },
     {
      "id": "damodaran2018condensation.f4",
@@ -25836,7 +26216,13 @@
      "link": "https://doi.org/10.1091/mbc.e18-04-0256",
      "link_level": "paper",
      "caption": "HDAC3 moves into the nucleus when actomyosin contractility falls, which raises chromatin condensation.",
-     "caption_source": "own"
+     "caption_source": "own",
+     "img": "data/figures/damodaran2018condensation.f4.jpg",
+     "thumb": "data/figures/damodaran2018condensation.f4.thumb.webp",
+     "w": 770,
+     "h": 826,
+     "attribution": "Damodaran et al., Molecular Biology of the Cell (2018), Fig. 4, doi:10.1091/mbc.e18-04-0256, CC BY-NC-SA 3.0",
+     "licence_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/"
     }
    ],
    "marks": {
@@ -25917,7 +26303,8 @@
      "thumb": "data/figures/fleischer2018transcriptome.f1.thumb.webp",
      "w": 1418,
      "h": 1815,
-     "attribution": "Fleischer et al., Genome Biology (2018), Fig. 1, doi:10.1186/s13059-018-1599-6, CC BY 4.0"
+     "attribution": "Fleischer et al., Genome Biology (2018), Fig. 1, doi:10.1186/s13059-018-1599-6, CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/"
     }
    ],
    "marks": {
@@ -26002,7 +26389,8 @@
      "thumb": "data/figures/wei2018microneedle.f4.thumb.webp",
      "w": 1265,
      "h": 2300,
-     "attribution": "Wei et al., Scientific Reports (2018), Fig. 4, doi:10.1038/s41598-018-36009-8, CC BY 4.0"
+     "attribution": "Wei et al., Scientific Reports (2018), Fig. 4, doi:10.1038/s41598-018-36009-8, CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/"
     },
     {
      "id": "wei2018microneedle.f6",
@@ -26020,7 +26408,8 @@
      "thumb": "data/figures/wei2018microneedle.f6.thumb.webp",
      "w": 1300,
      "h": 555,
-     "attribution": "Wei et al., Scientific Reports (2018), Fig. 6, doi:10.1038/s41598-018-36009-8, CC BY 4.0"
+     "attribution": "Wei et al., Scientific Reports (2018), Fig. 6, doi:10.1038/s41598-018-36009-8, CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/"
     }
    ],
    "marks": {
@@ -26190,7 +26579,13 @@
      "link": "https://doi.org/10.1016/j.mad.2018.03.006",
      "link_level": "paper",
      "caption": "Schematic of how the dermis evolves during human development and ageing.",
-     "caption_source": "own"
+     "caption_source": "own",
+     "img": "data/figures/haydont2019dermis.f1.jpg",
+     "thumb": "data/figures/haydont2019dermis.f1.jpg",
+     "w": 1900,
+     "h": 1441,
+     "attribution": "Haydont et al., Mechanisms of Ageing and Development (2019), Fig. 1, doi:10.1016/j.mad.2018.03.006, CC BY-NC-ND 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
     }
    ],
    "marks": {
@@ -26349,7 +26744,8 @@
      "thumb": "data/figures/langton2019color.f2.thumb.webp",
      "w": 2605,
      "h": 3233,
-     "attribution": "Langton et al., Journal of Investigative Dermatology (2019), Fig. 2, doi:10.1016/j.jid.2018.10.026, CC BY 4.0"
+     "attribution": "Langton et al., Journal of Investigative Dermatology (2019), Fig. 2, doi:10.1016/j.jid.2018.10.026, CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/"
     },
     {
      "id": "langton2019color.f1",
@@ -26367,7 +26763,8 @@
      "thumb": "data/figures/langton2019color.f1.thumb.webp",
      "w": 3264,
      "h": 3658,
-     "attribution": "Langton et al., Journal of Investigative Dermatology (2019), Fig. 1, doi:10.1016/j.jid.2018.10.026, CC BY 4.0"
+     "attribution": "Langton et al., Journal of Investigative Dermatology (2019), Fig. 1, doi:10.1016/j.jid.2018.10.026, CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/"
     }
    ],
    "marks": {
@@ -26486,7 +26883,8 @@
      "thumb": "data/figures/damodaran2019morphometrics.f2.thumb.webp",
      "w": 1900,
      "h": 1769,
-     "attribution": "Damodaran et al., PLOS ONE (2019), Fig. 2, doi:10.1371/journal.pone.0218757, CC BY 4.0"
+     "attribution": "Damodaran et al., PLOS ONE (2019), Fig. 2, doi:10.1371/journal.pone.0218757, CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/"
     },
     {
      "id": "damodaran2019morphometrics.f4",
@@ -26504,7 +26902,8 @@
      "thumb": "data/figures/damodaran2019morphometrics.f4.thumb.webp",
      "w": 2081,
      "h": 2466,
-     "attribution": "Damodaran et al., PLOS ONE (2019), Fig. 4, doi:10.1371/journal.pone.0218757, CC BY 4.0"
+     "attribution": "Damodaran et al., PLOS ONE (2019), Fig. 4, doi:10.1371/journal.pone.0218757, CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/"
     }
    ],
    "marks": {
@@ -26598,7 +26997,8 @@
      "thumb": "data/figures/souza2019fetal.f1.thumb.webp",
      "w": 709,
      "h": 740,
-     "attribution": "de‐Souza et al., Skin Research and Technology (2019), Fig. 1, doi:10.1111/srt.12719, CC BY 4.0"
+     "attribution": "de‐Souza et al., Skin Research and Technology (2019), Fig. 1, doi:10.1111/srt.12719, CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/"
     }
    ],
    "marks": {
@@ -26667,7 +27067,8 @@
      "thumb": "data/figures/maiti2020mapping.f2.thumb.webp",
      "w": 3551,
      "h": 1734,
-     "attribution": "Maiti et al., Journal of the Mechanical Behavior of Biomedical Materials (2020), Fig. 2, doi:10.1016/j.jmbbm.2019.103501, CC BY 4.0"
+     "attribution": "Maiti et al., Journal of the Mechanical Behavior of Biomedical Materials (2020), Fig. 2, doi:10.1016/j.jmbbm.2019.103501, CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/"
     },
     {
      "id": "maiti2020mapping.f4",
@@ -26685,7 +27086,8 @@
      "thumb": "data/figures/maiti2020mapping.f4.thumb.webp",
      "w": 1721,
      "h": 3788,
-     "attribution": "Maiti et al., Journal of the Mechanical Behavior of Biomedical Materials (2020), Fig. 4, doi:10.1016/j.jmbbm.2019.103501, CC BY 4.0"
+     "attribution": "Maiti et al., Journal of the Mechanical Behavior of Biomedical Materials (2020), Fig. 4, doi:10.1016/j.jmbbm.2019.103501, CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/"
     }
    ],
    "marks": {
@@ -26758,7 +27160,8 @@
      "thumb": "data/figures/idda2020senescence.f2.thumb.webp",
      "w": 796,
      "h": 880,
-     "attribution": "Idda et al., Aging (2020), Fig. 2, doi:10.18632/aging.102903, CC BY 3.0"
+     "attribution": "Idda et al., Aging (2020), Fig. 2, doi:10.18632/aging.102903, CC BY 3.0",
+     "licence_url": "https://creativecommons.org/licenses/by/3.0/"
     }
    ],
    "marks": {
@@ -26819,7 +27222,8 @@
      "thumb": "data/figures/lin2019aging.f3.thumb.webp",
      "w": 709,
      "h": 880,
-     "attribution": "Lin et al., Journal of Biophotonics (2020), Fig. 3, doi:10.1002/jbio.201960063, CC BY 4.0"
+     "attribution": "Lin et al., Journal of Biophotonics (2020), Fig. 3, doi:10.1002/jbio.201960063, CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/"
     },
     {
      "id": "lin2019aging.f5",
@@ -26837,7 +27241,8 @@
      "thumb": "data/figures/lin2019aging.f5.thumb.webp",
      "w": 664,
      "h": 950,
-     "attribution": "Lin et al., Journal of Biophotonics (2020), Fig. 5, doi:10.1002/jbio.201960063, CC BY 4.0"
+     "attribution": "Lin et al., Journal of Biophotonics (2020), Fig. 5, doi:10.1002/jbio.201960063, CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/"
     }
    ],
    "marks": {
@@ -26902,7 +27307,8 @@
      "thumb": "data/figures/shimojo2020asian.f3.thumb.webp",
      "w": 760,
      "h": 409,
-     "attribution": "Shimojo et al., Journal of Biomedical Optics (2020), Fig. 3, doi:10.1117/1.jbo.25.4.045002, CC BY 4.0"
+     "attribution": "Shimojo et al., Journal of Biomedical Optics (2020), Fig. 3, doi:10.1117/1.jbo.25.4.045002, CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/"
     },
     {
      "id": "shimojo2020asian.f6",
@@ -26920,7 +27326,8 @@
      "thumb": "data/figures/shimojo2020asian.f6.thumb.webp",
      "w": 800,
      "h": 1824,
-     "attribution": "Shimojo et al., Journal of Biomedical Optics (2020), Fig. 6, doi:10.1117/1.jbo.25.4.045002, CC BY 4.0"
+     "attribution": "Shimojo et al., Journal of Biomedical Optics (2020), Fig. 6, doi:10.1117/1.jbo.25.4.045002, CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/"
     }
    ],
    "marks": {
@@ -26997,7 +27404,8 @@
      "thumb": "data/figures/soleboldo2020priming.f1.thumb.webp",
      "w": 1950,
      "h": 1702,
-     "attribution": "Solé-Boldo et al., Communications Biology (2020), Fig. 1, doi:10.1038/s42003-020-0922-4, CC BY 4.0"
+     "attribution": "Solé-Boldo et al., Communications Biology (2020), Fig. 1, doi:10.1038/s42003-020-0922-4, CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/"
     },
     {
      "id": "soleboldo2020priming.f4",
@@ -27015,7 +27423,8 @@
      "thumb": "data/figures/soleboldo2020priming.f4.thumb.webp",
      "w": 1800,
      "h": 1733,
-     "attribution": "Solé-Boldo et al., Communications Biology (2020), Fig. 4, doi:10.1038/s42003-020-0922-4, CC BY 4.0"
+     "attribution": "Solé-Boldo et al., Communications Biology (2020), Fig. 4, doi:10.1038/s42003-020-0922-4, CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/"
     }
    ],
    "marks": {
@@ -27068,7 +27477,13 @@
      "link": "https://doi.org/10.1091/mbc.e19-08-0420",
      "link_level": "paper",
      "caption": "Fibroblast activation in an engineered three-dimensional co-culture with tumour spheroids.",
-     "caption_source": "own"
+     "caption_source": "own",
+     "img": "data/figures/venkatachalapathy2020primed.f1.jpg",
+     "thumb": "data/figures/venkatachalapathy2020primed.f1.thumb.webp",
+     "w": 700,
+     "h": 650,
+     "attribution": "Venkatachalapathy et al., Molecular Biology of the Cell (2020), Fig. 1, doi:10.1091/mbc.e19-08-0420, CC BY-NC-SA 3.0",
+     "licence_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/"
     },
     {
      "id": "venkatachalapathy2020primed.f3",
@@ -27081,7 +27496,13 @@
      "link": "https://doi.org/10.1091/mbc.e19-08-0420",
      "link_level": "paper",
      "caption": "The activation level of fibroblasts is coupled to the geometric states of their cells.",
-     "caption_source": "own"
+     "caption_source": "own",
+     "img": "data/figures/venkatachalapathy2020primed.f3.jpg",
+     "thumb": "data/figures/venkatachalapathy2020primed.f3.thumb.webp",
+     "w": 700,
+     "h": 822,
+     "attribution": "Venkatachalapathy et al., Molecular Biology of the Cell (2020), Fig. 3, doi:10.1091/mbc.e19-08-0420, CC BY-NC-SA 3.0",
+     "licence_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/"
     }
    ],
    "marks": {
@@ -27150,7 +27571,8 @@
      "thumb": "data/figures/yang2020lineages.f1.thumb.webp",
      "w": 1705,
      "h": 2803,
-     "attribution": "Yang et al., PLOS Computational Biology (2020), Fig. 1, doi:10.1371/journal.pcbi.1007828, CC BY 4.0"
+     "attribution": "Yang et al., PLOS Computational Biology (2020), Fig. 1, doi:10.1371/journal.pcbi.1007828, CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/"
     },
     {
      "id": "yang2020lineages.f2",
@@ -27168,7 +27590,8 @@
      "thumb": "data/figures/yang2020lineages.f2.thumb.webp",
      "w": 2044,
      "h": 2586,
-     "attribution": "Yang et al., PLOS Computational Biology (2020), Fig. 2, doi:10.1371/journal.pcbi.1007828, CC BY 4.0"
+     "attribution": "Yang et al., PLOS Computational Biology (2020), Fig. 2, doi:10.1371/journal.pcbi.1007828, CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/"
     }
    ],
    "marks": {
@@ -27310,7 +27733,8 @@
      "thumb": "data/figures/roy2020rejuvenation.f1.thumb.webp",
      "w": 762,
      "h": 1261,
-     "attribution": "Roy et al., Proceedings of the National Academy of Sciences (2020), Fig. 1, doi:10.1073/pnas.1911497117, CC BY 4.0"
+     "attribution": "Roy et al., Proceedings of the National Academy of Sciences (2020), Fig. 1, doi:10.1073/pnas.1911497117, CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/"
     },
     {
      "id": "roy2020rejuvenation.f6",
@@ -27328,7 +27752,8 @@
      "thumb": "data/figures/roy2020rejuvenation.f6.thumb.webp",
      "w": 740,
      "h": 1066,
-     "attribution": "Roy et al., Proceedings of the National Academy of Sciences (2020), Fig. 6, doi:10.1073/pnas.1911497117, CC BY 4.0"
+     "attribution": "Roy et al., Proceedings of the National Academy of Sciences (2020), Fig. 6, doi:10.1073/pnas.1911497117, CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/"
     }
    ],
    "marks": {
@@ -27526,7 +27951,8 @@
      "thumb": "data/figures/cordeiro2020templates.f4.thumb.webp",
      "w": 2053,
      "h": 1160,
-     "attribution": "Cordeiro et al., Pharmaceutical Research (2020), Fig. 4, doi:10.1007/s11095-020-02887-9, CC BY 4.0"
+     "attribution": "Cordeiro et al., Pharmaceutical Research (2020), Fig. 4, doi:10.1007/s11095-020-02887-9, CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/"
     }
    ],
    "marks": {
@@ -27579,7 +28005,8 @@
      "thumb": "data/figures/lee2020modules.f2.thumb.webp",
      "w": 2001,
      "h": 1371,
-     "attribution": "Lee et al., Scientific Reports (2020), Fig. 2, doi:10.1038/s41598-020-76117-y, CC BY 4.0"
+     "attribution": "Lee et al., Scientific Reports (2020), Fig. 2, doi:10.1038/s41598-020-76117-y, CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/"
     }
    ],
    "marks": {
@@ -27651,7 +28078,13 @@
      "link": "https://doi.org/10.1016/j.mbplus.2020.100041",
      "link_level": "paper",
      "caption": "Experimental overview: punch biopsies of hip, underarm and forearm skin taken from young and aged people.",
-     "caption_source": "own"
+     "caption_source": "own",
+     "img": "data/figures/mccabe2020matrix.f1.jpg",
+     "thumb": "data/figures/mccabe2020matrix.f1.jpg",
+     "w": 790,
+     "h": 232,
+     "attribution": "McCabe et al., Matrix Biology Plus (2020), Fig. 1, doi:10.1016/j.mbplus.2020.100041, CC BY-NC-ND 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
     }
    ],
    "marks": {
@@ -27905,7 +28338,8 @@
      "thumb": "data/figures/yang2021translation.f1.thumb.webp",
      "w": 2049,
      "h": 1495,
-     "attribution": "Yang et al., Nature Communications (2021), Fig. 1, doi:10.1038/s41467-020-20249-2, CC BY 4.0"
+     "attribution": "Yang et al., Nature Communications (2021), Fig. 1, doi:10.1038/s41467-020-20249-2, CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/"
     },
     {
      "id": "yang2021translation.f4",
@@ -27923,7 +28357,8 @@
      "thumb": "data/figures/yang2021translation.f4.thumb.webp",
      "w": 2024,
      "h": 1446,
-     "attribution": "Yang et al., Nature Communications (2021), Fig. 4, doi:10.1038/s41467-020-20249-2, CC BY 4.0"
+     "attribution": "Yang et al., Nature Communications (2021), Fig. 4, doi:10.1038/s41467-020-20249-2, CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/"
     }
    ],
    "marks": {
@@ -27996,7 +28431,8 @@
      "thumb": "data/figures/belyaeva2021causal.f1.thumb.webp",
      "w": 1501,
      "h": 1148,
-     "attribution": "Belyaeva et al., Nature Communications (2021), Fig. 1, doi:10.1038/s41467-021-21056-z, CC BY 4.0"
+     "attribution": "Belyaeva et al., Nature Communications (2021), Fig. 1, doi:10.1038/s41467-021-21056-z, CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/"
     },
     {
      "id": "belyaeva2021causal.f2",
@@ -28014,7 +28450,8 @@
      "thumb": "data/figures/belyaeva2021causal.f2.thumb.webp",
      "w": 2047,
      "h": 1344,
-     "attribution": "Belyaeva et al., Nature Communications (2021), Fig. 2, doi:10.1038/s41467-021-21056-z, CC BY 4.0"
+     "attribution": "Belyaeva et al., Nature Communications (2021), Fig. 2, doi:10.1038/s41467-021-21056-z, CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/"
     }
    ],
    "marks": {
@@ -28301,7 +28738,8 @@
      "thumb": "data/figures/mosetzupan2021elastin.f1.thumb.webp",
      "w": 740,
      "h": 236,
-     "attribution": "Moset Zupan et al., International Journal of Molecular Sciences (2021), Fig. 1, doi:10.3390/ijms22126358, CC BY 4.0"
+     "attribution": "Moset Zupan et al., International Journal of Molecular Sciences (2021), Fig. 1, doi:10.3390/ijms22126358, CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/"
     },
     {
      "id": "mosetzupan2021elastin.f3",
@@ -28319,7 +28757,8 @@
      "thumb": "data/figures/mosetzupan2021elastin.f3.thumb.webp",
      "w": 754,
      "h": 263,
-     "attribution": "Moset Zupan et al., International Journal of Molecular Sciences (2021), Fig. 3, doi:10.3390/ijms22126358, CC BY 4.0"
+     "attribution": "Moset Zupan et al., International Journal of Molecular Sciences (2021), Fig. 3, doi:10.3390/ijms22126358, CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/"
     }
    ],
    "marks": {
@@ -28447,7 +28886,13 @@
      "link": "https://doi.org/10.1111/bcp.14729",
      "link_level": "paper",
      "caption": "Adalimumab after intradermal and subcutaneous injection: its concentration over time and the effect of anti-adalimumab antibodies.",
-     "caption_source": "own"
+     "caption_source": "own",
+     "img": "data/figures/jacobse2021adalimumab.f3.jpg",
+     "thumb": "data/figures/jacobse2021adalimumab.f3.thumb.webp",
+     "w": 709,
+     "h": 417,
+     "attribution": "Jacobse et al., British Journal of Clinical Pharmacology (2021), Fig. 3, doi:10.1111/bcp.14729, CC BY-NC 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/"
     }
    ],
    "marks": {
@@ -28662,7 +29107,8 @@
      "thumb": "data/figures/hachmo2021papillary.f2.thumb.webp",
      "w": 786,
      "h": 426,
-     "attribution": "Hachmo et al., Aging (2021), Fig. 2, doi:10.18632/aging.203701, CC BY 3.0"
+     "attribution": "Hachmo et al., Aging (2021), Fig. 2, doi:10.18632/aging.203701, CC BY 3.0",
+     "licence_url": "https://creativecommons.org/licenses/by/3.0/"
     },
     {
      "id": "hachmo2021papillary.f1",
@@ -28680,7 +29126,8 @@
      "thumb": "data/figures/hachmo2021papillary.f1.thumb.webp",
      "w": 785,
      "h": 227,
-     "attribution": "Hachmo et al., Aging (2021), Fig. 1, doi:10.18632/aging.203701, CC BY 3.0"
+     "attribution": "Hachmo et al., Aging (2021), Fig. 1, doi:10.18632/aging.203701, CC BY 3.0",
+     "licence_url": "https://creativecommons.org/licenses/by/3.0/"
     }
    ],
    "marks": {
@@ -28741,7 +29188,8 @@
      "thumb": "data/figures/venkatachalapathy2021biomarkers.f1.thumb.webp",
      "w": 1861,
      "h": 2337,
-     "attribution": "Venkatachalapathy et al., Scientific Reports (2021), Fig. 1, doi:10.1038/s41598-021-02441-6, CC BY 4.0"
+     "attribution": "Venkatachalapathy et al., Scientific Reports (2021), Fig. 1, doi:10.1038/s41598-021-02441-6, CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/"
     },
     {
      "id": "venkatachalapathy2021biomarkers.f5",
@@ -28759,7 +29207,8 @@
      "thumb": "data/figures/venkatachalapathy2021biomarkers.f5.thumb.webp",
      "w": 1881,
      "h": 2136,
-     "attribution": "Venkatachalapathy et al., Scientific Reports (2021), Fig. 5, doi:10.1038/s41598-021-02441-6, CC BY 4.0"
+     "attribution": "Venkatachalapathy et al., Scientific Reports (2021), Fig. 5, doi:10.1038/s41598-021-02441-6, CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/"
     }
    ],
    "marks": {
@@ -28832,7 +29281,8 @@
      "thumb": "data/figures/farrokhi2022rejection.f2.thumb.webp",
      "w": 637,
      "h": 339,
-     "attribution": "Farrokhi et al., Cell Transplantation (2022), Fig. 2, doi:10.1177/09636897221113803, CC BY 4.0"
+     "attribution": "Farrokhi et al., Cell Transplantation (2022), Fig. 2, doi:10.1177/09636897221113803, CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/"
     },
     {
      "id": "farrokhi2022rejection.f3",
@@ -28850,7 +29300,8 @@
      "thumb": "data/figures/farrokhi2022rejection.f3.thumb.webp",
      "w": 768,
      "h": 1213,
-     "attribution": "Farrokhi et al., Cell Transplantation (2022), Fig. 3, doi:10.1177/09636897221113803, CC BY 4.0"
+     "attribution": "Farrokhi et al., Cell Transplantation (2022), Fig. 3, doi:10.1177/09636897221113803, CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/"
     }
    ],
    "marks": {
@@ -28902,7 +29353,13 @@
      "link": "https://doi.org/10.1111/srt.13100",
      "link_level": "paper",
      "caption": "Bland-Altman plots of the repeated ultrasound measurements of dermal thickness at four breast locations, unaffected and affected side.",
-     "caption_source": "own"
+     "caption_source": "own",
+     "img": "data/figures/kilbreath2021breast.f1.jpg",
+     "thumb": "data/figures/kilbreath2021breast.f1.thumb.webp",
+     "w": 540,
+     "h": 900,
+     "attribution": "Kilbreath et al., Skin Research and Technology (2022), Fig. 1, doi:10.1111/srt.13100, CC BY-NC 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/"
     }
    ],
    "marks": {
@@ -28975,7 +29432,8 @@
      "thumb": "data/figures/lynch2022mechanics.f1.thumb.webp",
      "w": 950,
      "h": 833,
-     "attribution": "Lynch et al., Scientific Reports (2022), Fig. 1, doi:10.1038/s41598-022-04767-1, CC BY 4.0"
+     "attribution": "Lynch et al., Scientific Reports (2022), Fig. 1, doi:10.1038/s41598-022-04767-1, CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/"
     },
     {
      "id": "lynch2022mechanics.f3",
@@ -28993,7 +29451,8 @@
      "thumb": "data/figures/lynch2022mechanics.f3.thumb.webp",
      "w": 968,
      "h": 1049,
-     "attribution": "Lynch et al., Scientific Reports (2022), Fig. 3, doi:10.1038/s41598-022-04767-1, CC BY 4.0"
+     "attribution": "Lynch et al., Scientific Reports (2022), Fig. 3, doi:10.1038/s41598-022-04767-1, CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/"
     }
    ],
    "marks": {
@@ -29045,7 +29504,13 @@
      "link": "https://doi.org/10.1111/srt.13133",
      "link_level": "paper",
      "caption": "Histology of young and aged abdominal skin: ectopic fat deposits in the lower and middle dermis of the aged skin.",
-     "caption_source": "own"
+     "caption_source": "own",
+     "img": "data/figures/ezure2022adipose.f1.jpg",
+     "thumb": "data/figures/ezure2022adipose.f1.jpg",
+     "w": 600,
+     "h": 232,
+     "attribution": "Ezure et al., Skin Research and Technology (2022), Fig. 1, doi:10.1111/srt.13133, CC BY-NC-ND 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
     }
    ],
    "marks": {
@@ -29193,7 +29658,13 @@
      "link": "https://doi.org/10.1111/jdv.18071",
      "link_level": "paper",
      "caption": "After the menopause the dermal elastic fibre network is largely unchanged, while epidermal morphology and CD44 expression differ.",
-     "caption_source": "own"
+     "caption_source": "own",
+     "img": "data/figures/mellody2022menopause.f1.jpg",
+     "thumb": "data/figures/mellody2022menopause.f1.thumb.webp",
+     "w": 709,
+     "h": 1039,
+     "attribution": "Mellody et al., Journal of the European Academy of Dermatology and Venereology (2022), Fig. 1, doi:10.1111/jdv.18071, CC BY-NC 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/"
     },
     {
      "id": "mellody2022menopause.f2",
@@ -29206,7 +29677,13 @@
      "link": "https://doi.org/10.1111/jdv.18071",
      "link_level": "paper",
      "caption": "Skin viscoelasticity measured with a Cutometer, in relation to age and oestrogen level after the menopause.",
-     "caption_source": "own"
+     "caption_source": "own",
+     "img": "data/figures/mellody2022menopause.f2.jpg",
+     "thumb": "data/figures/mellody2022menopause.f2.thumb.webp",
+     "w": 709,
+     "h": 723,
+     "attribution": "Mellody et al., Journal of the European Academy of Dermatology and Venereology (2022), Fig. 2, doi:10.1111/jdv.18071, CC BY-NC 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/"
     }
    ],
    "marks": {
@@ -29262,7 +29739,13 @@
      "link": "https://doi.org/10.1111/jdv.18123",
      "link_level": "paper",
      "caption": "Summary of all estimates of epidermal thickness by measurement method in twelve skin areas.",
-     "caption_source": "own"
+     "caption_source": "own",
+     "img": "data/figures/lintzeri2022epidermis.f2.jpg",
+     "thumb": "data/figures/lintzeri2022epidermis.f2.jpg",
+     "w": 1996,
+     "h": 1299,
+     "attribution": "Lintzeri et al., Journal of the European Academy of Dermatology and Venereology (2022), Fig. 2, doi:10.1111/jdv.18123, CC BY-NC-ND 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
     }
    ],
    "marks": {
@@ -29347,7 +29830,8 @@
      "thumb": "data/figures/pena2022multiphoton.f4.thumb.webp",
      "w": 1743,
      "h": 2244,
-     "attribution": "Pena et al., Scientific Reports (2022), Fig. 4, doi:10.1038/s41598-022-18657-z, CC BY 4.0"
+     "attribution": "Pena et al., Scientific Reports (2022), Fig. 4, doi:10.1038/s41598-022-18657-z, CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/"
     }
    ],
    "marks": {
@@ -29409,7 +29893,8 @@
      "thumb": "data/figures/venkatachalapathy2022checkpoint.f5.thumb.webp",
      "w": 1890,
      "h": 1481,
-     "attribution": "Venkatachalapathy et al., Scientific Reports (2022), Fig. 5, doi:10.1038/s41598-022-20089-8, CC BY 4.0"
+     "attribution": "Venkatachalapathy et al., Scientific Reports (2022), Fig. 5, doi:10.1038/s41598-022-20089-8, CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/"
     },
     {
      "id": "venkatachalapathy2022checkpoint.f1",
@@ -29427,7 +29912,8 @@
      "thumb": "data/figures/venkatachalapathy2022checkpoint.f1.thumb.webp",
      "w": 1890,
      "h": 2020,
-     "attribution": "Venkatachalapathy et al., Scientific Reports (2022), Fig. 1, doi:10.1038/s41598-022-20089-8, CC BY 4.0"
+     "attribution": "Venkatachalapathy et al., Scientific Reports (2022), Fig. 1, doi:10.1038/s41598-022-20089-8, CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/"
     }
    ],
    "marks": {
@@ -29572,7 +30058,8 @@
      "thumb": "data/figures/yuan2022lef1.f6.thumb.webp",
      "w": 1499,
      "h": 1012,
-     "attribution": "Yuan et al., Scientific Reports (2022), Fig. 6, doi:10.1038/s41598-022-21596-4, CC BY 4.0"
+     "attribution": "Yuan et al., Scientific Reports (2022), Fig. 6, doi:10.1038/s41598-022-21596-4, CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/"
     },
     {
      "id": "yuan2022lef1.f1",
@@ -29590,7 +30077,8 @@
      "thumb": "data/figures/yuan2022lef1.f1.thumb.webp",
      "w": 1890,
      "h": 1524,
-     "attribution": "Yuan et al., Scientific Reports (2022), Fig. 1, doi:10.1038/s41598-022-21596-4, CC BY 4.0"
+     "attribution": "Yuan et al., Scientific Reports (2022), Fig. 1, doi:10.1038/s41598-022-21596-4, CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/"
     }
    ],
    "marks": {
@@ -29658,7 +30146,13 @@
      "link": "https://doi.org/10.1136/rmdopen-2022-002577",
      "link_level": "paper",
      "caption": "Percentile curves of ultrasound dermal thickness by age in healthy women at the body sites.",
-     "caption_source": "own"
+     "caption_source": "own",
+     "img": "data/figures/santiago2022percentiles.f1.jpg",
+     "thumb": "data/figures/santiago2022percentiles.f1.thumb.webp",
+     "w": 754,
+     "h": 797,
+     "attribution": "Santiago et al., RMD Open (2022), Fig. 1, doi:10.1136/rmdopen-2022-002577, CC BY-NC 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/"
     }
    ],
    "marks": {
@@ -29724,7 +30218,8 @@
      "thumb": "data/figures/das2022enzymatic.f1.thumb.webp",
      "w": 750,
      "h": 571,
-     "attribution": "Das et al., eLife (2022), Fig. 1, doi:10.7554/elife.79901, CC BY 4.0"
+     "attribution": "Das et al., eLife (2022), Fig. 1, doi:10.7554/elife.79901, CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/"
     }
    ],
    "marks": {
@@ -29789,7 +30284,8 @@
      "thumb": "data/figures/meng2022facial.f1.thumb.webp",
      "w": 896,
      "h": 835,
-     "attribution": "Meng et al., BMC Medical Imaging (2022), Fig. 1, doi:10.1186/s12880-022-00839-w, CC BY 4.0"
+     "attribution": "Meng et al., BMC Medical Imaging (2022), Fig. 1, doi:10.1186/s12880-022-00839-w, CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/"
     }
    ],
    "marks": {
@@ -29862,7 +30358,8 @@
      "thumb": "data/figures/roh2022heights.f1.thumb.webp",
      "w": 1486,
      "h": 582,
-     "attribution": "Roh et al., Nano-Micro Letters (2022), Fig. 1, doi:10.1007/s40820-021-00778-1, CC BY 4.0"
+     "attribution": "Roh et al., Nano-Micro Letters (2022), Fig. 1, doi:10.1007/s40820-021-00778-1, CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/"
     }
    ],
    "marks": {
@@ -29923,7 +30420,8 @@
      "thumb": "data/figures/zhang2022graph.f1.thumb.webp",
      "w": 1932,
      "h": 2492,
-     "attribution": "Zhang et al., Nature Communications (2022), Fig. 1, doi:10.1038/s41467-022-35233-1, CC BY 4.0"
+     "attribution": "Zhang et al., Nature Communications (2022), Fig. 1, doi:10.1038/s41467-022-35233-1, CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/"
     },
     {
      "id": "zhang2022graph.f5",
@@ -29941,7 +30439,8 @@
      "thumb": "data/figures/zhang2022graph.f5.thumb.webp",
      "w": 1946,
      "h": 2543,
-     "attribution": "Zhang et al., Nature Communications (2022), Fig. 5, doi:10.1038/s41467-022-35233-1, CC BY 4.0"
+     "attribution": "Zhang et al., Nature Communications (2022), Fig. 5, doi:10.1038/s41467-022-35233-1, CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/"
     }
    ],
    "marks": {
@@ -30122,7 +30621,13 @@
      "link": "https://doi.org/10.1111/srt.13219",
      "link_level": "paper",
      "caption": "Epidermal and dermal thickness and density at the different body sites, measured by high-frequency ultrasound.",
-     "caption_source": "own"
+     "caption_source": "own",
+     "img": "data/figures/wang2023density.f1.jpg",
+     "thumb": "data/figures/wang2023density.f1.jpg",
+     "w": 600,
+     "h": 810,
+     "attribution": "Wang et al., Skin Research and Technology (2023), Fig. 1, doi:10.1111/srt.13219, CC BY-NC-ND 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
     }
    ],
    "marks": {
@@ -30199,7 +30704,8 @@
      "thumb": "data/figures/nicolescu2023band.f1.thumb.webp",
      "w": 751,
      "h": 829,
-     "attribution": "Nicolescu et al., Diagnostics (2023), Fig. 1, doi:10.3390/diagnostics13050970, CC BY 4.0"
+     "attribution": "Nicolescu et al., Diagnostics (2023), Fig. 1, doi:10.3390/diagnostics13050970, CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/"
     }
    ],
    "marks": {
@@ -30254,7 +30760,13 @@
      "link": "https://doi.org/10.1111/srt.13340",
      "link_level": "paper",
      "caption": "Reflectance confocal microscopy (upper row) and multiphoton microscopy (lower row) features of each skin layer.",
-     "caption_source": "own"
+     "caption_source": "own",
+     "img": "data/figures/chen2023multiphoton.f1.jpg",
+     "thumb": "data/figures/chen2023multiphoton.f1.jpg",
+     "w": 560,
+     "h": 234,
+     "attribution": "Chen et al., Skin Research and Technology (2023), Fig. 1, doi:10.1111/srt.13340, CC BY-NC-ND 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
     }
    ],
    "marks": {
@@ -30359,7 +30871,8 @@
      "thumb": "data/figures/costello2023morphometric.f1.thumb.webp",
      "w": 709,
      "h": 390,
-     "attribution": "Costello et al., Experimental Dermatology (2023), Fig. 1, doi:10.1111/exd.14754, CC BY 4.0"
+     "attribution": "Costello et al., Experimental Dermatology (2023), Fig. 1, doi:10.1111/exd.14754, CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/"
     }
    ],
    "marks": {
@@ -30452,7 +30965,8 @@
      "thumb": "data/figures/huang2023nanohistology.f2.thumb.webp",
      "w": 659,
      "h": 666,
-     "attribution": "Huang et al., Frontiers in Aging (2023), Fig. 2, doi:10.3389/fragi.2023.1178566, CC BY 4.0"
+     "attribution": "Huang et al., Frontiers in Aging (2023), Fig. 2, doi:10.3389/fragi.2023.1178566, CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/"
     },
     {
      "id": "huang2023nanohistology.f5",
@@ -30470,7 +30984,8 @@
      "thumb": "data/figures/huang2023nanohistology.f5.thumb.webp",
      "w": 708,
      "h": 393,
-     "attribution": "Huang et al., Frontiers in Aging (2023), Fig. 5, doi:10.3389/fragi.2023.1178566, CC BY 4.0"
+     "attribution": "Huang et al., Frontiers in Aging (2023), Fig. 5, doi:10.3389/fragi.2023.1178566, CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/"
     }
    ],
    "marks": {
@@ -30559,7 +31074,8 @@
      "thumb": "data/figures/bonnier2023lcoct.f1.thumb.webp",
      "w": 1770,
      "h": 2100,
-     "attribution": "Bonnier et al., Scientific Reports (2023), Fig. 1, doi:10.1038/s41598-023-40340-0, CC BY 4.0"
+     "attribution": "Bonnier et al., Scientific Reports (2023), Fig. 1, doi:10.1038/s41598-023-40340-0, CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/"
     }
    ],
    "marks": {
@@ -30627,7 +31143,13 @@
      "link": "https://doi.org/10.1111/srt.13426",
      "link_level": "paper",
      "caption": "Ultrasound image that separates the epidermis, dermis and subcutaneous fat layer of facial skin.",
-     "caption_source": "own"
+     "caption_source": "own",
+     "img": "data/figures/jeong2023facial.f1.jpg",
+     "thumb": "data/figures/jeong2023facial.f1.jpg",
+     "w": 400,
+     "h": 265,
+     "attribution": "Jeong et al., Skin Research and Technology (2023), Fig. 1, doi:10.1111/srt.13426, CC BY-NC-ND 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
     }
    ],
    "marks": {
@@ -30717,7 +31239,8 @@
      "thumb": "data/figures/jiang2023mechanoresilient.f1.thumb.webp",
      "w": 546,
      "h": 471,
-     "attribution": "Jiang et al., Advanced Science (2023), Fig. 1, doi:10.1002/advs.202201663, CC BY 4.0"
+     "attribution": "Jiang et al., Advanced Science (2023), Fig. 1, doi:10.1002/advs.202201663, CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/"
     },
     {
      "id": "jiang2023mechanoresilient.f3",
@@ -30735,7 +31258,8 @@
      "thumb": "data/figures/jiang2023mechanoresilient.f3.thumb.webp",
      "w": 600,
      "h": 507,
-     "attribution": "Jiang et al., Advanced Science (2023), Fig. 3, doi:10.1002/advs.202201663, CC BY 4.0"
+     "attribution": "Jiang et al., Advanced Science (2023), Fig. 3, doi:10.1002/advs.202201663, CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/"
     }
    ],
    "marks": {
@@ -30864,7 +31388,8 @@
      "thumb": "data/figures/czajkowska2023ultrasound.f1.thumb.webp",
      "w": 4014,
      "h": 2084,
-     "attribution": "Czajkowska et al., Scientific Reports (2023), Fig. 1, doi:10.1038/s41598-023-45126-y, CC BY 4.0"
+     "attribution": "Czajkowska et al., Scientific Reports (2023), Fig. 1, doi:10.1038/s41598-023-45126-y, CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/"
     }
    ],
    "marks": {
@@ -30921,7 +31446,8 @@
      "thumb": "data/figures/salminen2023race.f1.thumb.webp",
      "w": 642,
      "h": 635,
-     "attribution": "Salminen et al., Frontiers in Toxicology (2023), Fig. 1, doi:10.3389/ftox.2023.1271833, CC BY 4.0"
+     "attribution": "Salminen et al., Frontiers in Toxicology (2023), Fig. 1, doi:10.3389/ftox.2023.1271833, CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/"
     }
    ],
    "marks": {
@@ -31012,7 +31538,8 @@
      "thumb": "data/figures/pekec2023biomarkers.f4.thumb.webp",
      "w": 2007,
      "h": 1376,
-     "attribution": "Pekeč et al., Scientific Reports (2023), Fig. 4, doi:10.1038/s41598-023-47287-2, CC BY 4.0"
+     "attribution": "Pekeč et al., Scientific Reports (2023), Fig. 4, doi:10.1038/s41598-023-47287-2, CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/"
     }
    ],
    "marks": {
@@ -31081,7 +31608,8 @@
      "thumb": "data/figures/challa2023liquidbiopsy.f1.thumb.webp",
      "w": 2000,
      "h": 2395,
-     "attribution": "Challa et al., npj Precision Oncology (2023), Fig. 1, doi:10.1038/s41698-023-00484-8, CC BY 4.0"
+     "attribution": "Challa et al., npj Precision Oncology (2023), Fig. 1, doi:10.1038/s41698-023-00484-8, CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/"
     },
     {
      "id": "challa2023liquidbiopsy.f3",
@@ -31099,7 +31627,8 @@
      "thumb": "data/figures/challa2023liquidbiopsy.f3.thumb.webp",
      "w": 1983,
      "h": 2002,
-     "attribution": "Challa et al., npj Precision Oncology (2023), Fig. 3, doi:10.1038/s41698-023-00484-8, CC BY 4.0"
+     "attribution": "Challa et al., npj Precision Oncology (2023), Fig. 3, doi:10.1038/s41698-023-00484-8, CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/"
     }
    ],
    "marks": {
@@ -31160,7 +31689,8 @@
      "thumb": "data/figures/he2023collagen.f1.thumb.webp",
      "w": 1709,
      "h": 2610,
-     "attribution": "He et al., PLOS ONE (2023), Fig. 1, doi:10.1371/journal.pone.0292791, CC BY 4.0"
+     "attribution": "He et al., PLOS ONE (2023), Fig. 1, doi:10.1371/journal.pone.0292791, CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/"
     },
     {
      "id": "he2023collagen.f3",
@@ -31178,7 +31708,8 @@
      "thumb": "data/figures/he2023collagen.f3.thumb.webp",
      "w": 1944,
      "h": 2282,
-     "attribution": "He et al., PLOS ONE (2023), Fig. 3, doi:10.1371/journal.pone.0292791, CC BY 4.0"
+     "attribution": "He et al., PLOS ONE (2023), Fig. 3, doi:10.1371/journal.pone.0292791, CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/"
     }
    ],
    "marks": {
@@ -31312,7 +31843,8 @@
      "thumb": "data/figures/urban2023isoforms.f2.thumb.webp",
      "w": 1499,
      "h": 2284,
-     "attribution": "Urban et al., Histochemistry and Cell Biology (2023), Fig. 2, doi:10.1007/s00418-023-02221-5, CC BY 4.0"
+     "attribution": "Urban et al., Histochemistry and Cell Biology (2023), Fig. 2, doi:10.1007/s00418-023-02221-5, CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/"
     }
    ],
    "marks": {
@@ -31466,7 +31998,8 @@
      "thumb": "data/figures/roy2024implanting.f1.thumb.webp",
      "w": 709,
      "h": 1020,
-     "attribution": "Roy et al., Aging Cell (2024), Fig. 1, doi:10.1111/acel.14032, CC BY 4.0"
+     "attribution": "Roy et al., Aging Cell (2024), Fig. 1, doi:10.1111/acel.14032, CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/"
     },
     {
      "id": "roy2024implanting.f4",
@@ -31484,7 +32017,8 @@
      "thumb": "data/figures/roy2024implanting.f4.thumb.webp",
      "w": 709,
      "h": 777,
-     "attribution": "Roy et al., Aging Cell (2024), Fig. 4, doi:10.1111/acel.14032, CC BY 4.0"
+     "attribution": "Roy et al., Aging Cell (2024), Fig. 4, doi:10.1111/acel.14032, CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/"
     }
    ],
    "marks": {
@@ -31583,7 +32117,8 @@
      "thumb": "data/figures/braunger2024aging.f1.thumb.webp",
      "w": 709,
      "h": 664,
-     "attribution": "Braunger et al., Aging Cell (2024), Fig. 1, doi:10.1111/acel.14056, CC BY 4.0"
+     "attribution": "Braunger et al., Aging Cell (2024), Fig. 1, doi:10.1111/acel.14056, CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/"
     },
     {
      "id": "braunger2024aging.f3",
@@ -31601,7 +32136,8 @@
      "thumb": "data/figures/braunger2024aging.f3.thumb.webp",
      "w": 709,
      "h": 887,
-     "attribution": "Braunger et al., Aging Cell (2024), Fig. 3, doi:10.1111/acel.14056, CC BY 4.0"
+     "attribution": "Braunger et al., Aging Cell (2024), Fig. 3, doi:10.1111/acel.14056, CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/"
     }
    ],
    "marks": {
@@ -31689,7 +32225,13 @@
      "link": "https://doi.org/10.1016/j.xjidi.2024.100276",
      "link_level": "paper",
      "caption": "Volar and non-volar skin compared in histology and in optical coherence tomography.",
-     "caption_source": "own"
+     "caption_source": "own",
+     "img": "data/figures/baumann2024reliability.f1.jpg",
+     "thumb": "data/figures/baumann2024reliability.f1.jpg",
+     "w": 782,
+     "h": 457,
+     "attribution": "Baumann et al., JID Innovations (2024), Fig. 1, doi:10.1016/j.xjidi.2024.100276, CC BY-NC-ND 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
     }
    ],
    "marks": {
@@ -31762,7 +32304,8 @@
      "thumb": "data/figures/zhang2024representation.f1.thumb.webp",
      "w": 1974,
      "h": 1959,
-     "attribution": "Zhang et al., Nature Communications (2024), Fig. 1, doi:10.1038/s41467-024-50285-1, CC BY 4.0"
+     "attribution": "Zhang et al., Nature Communications (2024), Fig. 1, doi:10.1038/s41467-024-50285-1, CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/"
     },
     {
      "id": "zhang2024representation.f3",
@@ -31780,7 +32323,8 @@
      "thumb": "data/figures/zhang2024representation.f3.thumb.webp",
      "w": 1750,
      "h": 1498,
-     "attribution": "Zhang et al., Nature Communications (2024), Fig. 3, doi:10.1038/s41467-024-50285-1, CC BY 4.0"
+     "attribution": "Zhang et al., Nature Communications (2024), Fig. 3, doi:10.1038/s41467-024-50285-1, CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/"
     }
    ],
    "marks": {
@@ -31865,7 +32409,8 @@
      "thumb": "data/figures/halai2024retinoids.f1.thumb.webp",
      "w": 945,
      "h": 1192,
-     "attribution": "Halai et al., Journal of the European Academy of Dermatology and Venereology (2024), Fig. 1, doi:10.1111/jdv.20043, CC BY 4.0"
+     "attribution": "Halai et al., Journal of the European Academy of Dermatology and Venereology (2024), Fig. 1, doi:10.1111/jdv.20043, CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/"
     },
     {
      "id": "halai2024retinoids.f2",
@@ -31883,7 +32428,8 @@
      "thumb": "data/figures/halai2024retinoids.f2.thumb.webp",
      "w": 1996,
      "h": 1665,
-     "attribution": "Halai et al., Journal of the European Academy of Dermatology and Venereology (2024), Fig. 2, doi:10.1111/jdv.20043, CC BY 4.0"
+     "attribution": "Halai et al., Journal of the European Academy of Dermatology and Venereology (2024), Fig. 2, doi:10.1111/jdv.20043, CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/"
     }
    ],
    "marks": {
@@ -31963,7 +32509,13 @@
      "link": "https://doi.org/10.1111/srt.13643",
      "link_level": "paper",
      "caption": "Example line-field confocal OCT images of healthy skin: a three-dimensional stack and two-dimensional horizontal and vertical views.",
-     "caption_source": "own"
+     "caption_source": "own",
+     "img": "data/figures/assi2024asian.f1.jpg",
+     "thumb": "data/figures/assi2024asian.f1.jpg",
+     "w": 600,
+     "h": 374,
+     "attribution": "Ali et al., Skin Research and Technology (2024), Fig. 1, doi:10.1111/srt.13643, CC BY-NC-ND 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
     }
    ],
    "marks": {
@@ -32050,7 +32602,8 @@
      "thumb": "data/figures/arnalforne2024dermis.f6.thumb.webp",
      "w": 2032,
      "h": 995,
-     "attribution": "Arnal-Forné et al., Histochemistry and Cell Biology (2024), Fig. 6, doi:10.1007/s00418-024-02305-w, CC BY 4.0"
+     "attribution": "Arnal-Forné et al., Histochemistry and Cell Biology (2024), Fig. 6, doi:10.1007/s00418-024-02305-w, CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/"
     }
    ],
    "marks": {
@@ -32130,7 +32683,13 @@
      "link": "https://www.nature.com/articles/s41598-024-74370-z#Fig2",
      "link_level": "figure",
      "caption": "Age predicted by deep learning on line-field confocal OCT images, plotted against chronological age.",
-     "caption_source": "own"
+     "caption_source": "own",
+     "img": "data/figures/assi2024dermis.f2.jpg",
+     "thumb": "data/figures/assi2024dermis.f2.jpg",
+     "w": 661,
+     "h": 531,
+     "attribution": "Assi et al., Scientific Reports (2024), Fig. 2, doi:10.1038/s41598-024-74370-z, CC BY-NC-ND 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
     }
    ],
    "marks": {
@@ -32199,7 +32758,8 @@
      "thumb": "data/figures/gupta2024xray.f1.thumb.webp",
      "w": 2007,
      "h": 1408,
-     "attribution": "Gupta et al., Scientific Reports (2024), Fig. 1, doi:10.1038/s41598-024-77361-2, CC BY 4.0"
+     "attribution": "Gupta et al., Scientific Reports (2024), Fig. 1, doi:10.1038/s41598-024-77361-2, CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/"
     },
     {
      "id": "gupta2024xray.f4",
@@ -32217,7 +32777,8 @@
      "thumb": "data/figures/gupta2024xray.f4.thumb.webp",
      "w": 2007,
      "h": 1522,
-     "attribution": "Gupta et al., Scientific Reports (2024), Fig. 4, doi:10.1038/s41598-024-77361-2, CC BY 4.0"
+     "attribution": "Gupta et al., Scientific Reports (2024), Fig. 4, doi:10.1038/s41598-024-77361-2, CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/"
     }
    ],
    "marks": {
@@ -32396,7 +32957,8 @@
      "thumb": "data/figures/petrova2025epidermis.f1.thumb.webp",
      "w": 538,
      "h": 552,
-     "attribution": "N.I. Lobachevsky State University of Nizhny Novgorod et al., Russian Medical Inquiry (2025), Fig. 1, doi:10.32364/2587-6821-2025-9-6-1, CC BY"
+     "attribution": "N.I. Lobachevsky State University of Nizhny Novgorod et al., Russian Medical Inquiry (2025), Fig. 1, doi:10.32364/2587-6821-2025-9-6-1, CC BY",
+     "licence_url": "https://creativecommons.org/licenses/"
     },
     {
      "id": "petrova2025epidermis.f2",
@@ -32414,7 +32976,8 @@
      "thumb": "data/figures/petrova2025epidermis.f2.thumb.webp",
      "w": 1099,
      "h": 334,
-     "attribution": "N.I. Lobachevsky State University of Nizhny Novgorod et al., Russian Medical Inquiry (2025), Fig. 2, doi:10.32364/2587-6821-2025-9-6-1, CC BY"
+     "attribution": "N.I. Lobachevsky State University of Nizhny Novgorod et al., Russian Medical Inquiry (2025), Fig. 2, doi:10.32364/2587-6821-2025-9-6-1, CC BY",
+     "licence_url": "https://creativecommons.org/licenses/"
     }
    ],
    "marks": {
@@ -32475,7 +33038,13 @@
      "link": "https://doi.org/10.1091/mbc.e24-09-0430",
      "link_level": "paper",
      "caption": "Reorganisation of the cytoskeleton and chromatin of dermal fibroblasts with ageing and after mechanical rejuvenation.",
-     "caption_source": "own"
+     "caption_source": "own",
+     "img": "data/figures/sornapudi2025rejuvenation.f1.png",
+     "thumb": "data/figures/sornapudi2025rejuvenation.f1.thumb.webp",
+     "w": 1750,
+     "h": 2469,
+     "attribution": "Sornapudi et al., Molecular Biology of the Cell (2025), Fig. 1, doi:10.1091/mbc.e24-09-0430, CC BY-NC-SA 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
     },
     {
      "id": "sornapudi2025rejuvenation.f3",
@@ -32488,7 +33057,13 @@
      "link": "https://doi.org/10.1091/mbc.e24-09-0430",
      "link_level": "paper",
      "caption": "Hi-C analysis: principal components and chromatin conformations of young, aged and rejuvenated fibroblasts.",
-     "caption_source": "own"
+     "caption_source": "own",
+     "img": "data/figures/sornapudi2025rejuvenation.f3.png",
+     "thumb": "data/figures/sornapudi2025rejuvenation.f3.thumb.webp",
+     "w": 1750,
+     "h": 2340,
+     "attribution": "Sornapudi et al., Molecular Biology of the Cell (2025), Fig. 3, doi:10.1091/mbc.e24-09-0430, CC BY-NC-SA 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
     }
    ],
    "marks": {
@@ -32541,7 +33116,8 @@
      "thumb": "data/figures/bouchelkia2025quantification.f1.thumb.webp",
      "w": 750,
      "h": 756,
-     "attribution": "Bouchelkia et al., Cureus (2025), Fig. 1, doi:10.7759/cureus.81419, CC BY"
+     "attribution": "Bouchelkia et al., Cureus (2025), Fig. 1, doi:10.7759/cureus.81419, CC BY",
+     "licence_url": "https://creativecommons.org/licenses/"
     }
    ],
    "marks": {
@@ -32662,7 +33238,8 @@
      "thumb": "data/figures/gupta2025p65.f3.thumb.webp",
      "w": 700,
      "h": 550,
-     "attribution": "Gupta et al., Molecular Biology of the Cell (2025), Fig. 3, doi:10.1091/mbc.e23-11-0431, CC BY 4.0"
+     "attribution": "Gupta et al., Molecular Biology of the Cell (2025), Fig. 3, doi:10.1091/mbc.e23-11-0431, CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/"
     },
     {
      "id": "gupta2025p65.f5",
@@ -32680,7 +33257,8 @@
      "thumb": "data/figures/gupta2025p65.f5.thumb.webp",
      "w": 700,
      "h": 738,
-     "attribution": "Gupta et al., Molecular Biology of the Cell (2025), Fig. 5, doi:10.1091/mbc.e23-11-0431, CC BY 4.0"
+     "attribution": "Gupta et al., Molecular Biology of the Cell (2025), Fig. 5, doi:10.1091/mbc.e23-11-0431, CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/"
     }
    ],
    "marks": {
@@ -32737,7 +33315,8 @@
      "thumb": "data/figures/goswami2025yielding.f1.thumb.webp",
      "w": 1804,
      "h": 992,
-     "attribution": "Goswami et al., Nature Physics (2025), Fig. 1, doi:10.1038/s41567-025-02843-7, CC BY 4.0"
+     "attribution": "Goswami et al., Nature Physics (2025), Fig. 1, doi:10.1038/s41567-025-02843-7, CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/"
     },
     {
      "id": "goswami2025yielding.f3",
@@ -32755,7 +33334,8 @@
      "thumb": "data/figures/goswami2025yielding.f3.thumb.webp",
      "w": 2163,
      "h": 1212,
-     "attribution": "Goswami et al., Nature Physics (2025), Fig. 3, doi:10.1038/s41567-025-02843-7, CC BY 4.0"
+     "attribution": "Goswami et al., Nature Physics (2025), Fig. 3, doi:10.1038/s41567-025-02843-7, CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/"
     }
    ],
    "marks": {
@@ -32851,7 +33431,13 @@
      "link": "https://doi.org/10.1073/pnas.2416659122",
      "link_level": "paper",
      "caption": "Chromatin decompaction stiffens the nucleus: nuclei deformed on vertical nanopillars, H3K9ac and Lamin A after Trichostatin A, and the stiffness readouts.",
-     "caption_source": "own"
+     "caption_source": "own",
+     "img": "data/figures/mitra2025decompaction.f1.jpg",
+     "thumb": "data/figures/mitra2025decompaction.f1.jpg",
+     "w": 3421,
+     "h": 5181,
+     "attribution": "Mitra et al., Proceedings of the National Academy of Sciences (2025), Fig. 1, doi:10.1073/pnas.2416659122, CC BY-NC-ND 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
     }
    ],
    "marks": {
@@ -32927,7 +33513,13 @@
      "link": "https://doi.org/10.1302/2046-3758.146.bjr-2024-0387.r3",
      "link_level": "paper",
      "caption": "Matrix deposition induced by TGF-β1 stays consistent across a wide range of concentrations.",
-     "caption_source": "own"
+     "caption_source": "own",
+     "img": "data/figures/dilger2025concentration.f1.jpg",
+     "thumb": "data/figures/dilger2025concentration.f1.jpg",
+     "w": 787,
+     "h": 788,
+     "attribution": "Dilger et al., Bone & Joint Research (2025), Fig. 1, doi:10.1302/2046-3758.146.bjr-2024-0387.r3, CC BY-NC-ND 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
     }
    ],
    "marks": {
@@ -32993,7 +33585,8 @@
      "thumb": "data/figures/liu2025compressive.f1.thumb.webp",
      "w": 709,
      "h": 951,
-     "attribution": "Liu et al., Aging Cell (2025), Fig. 1, doi:10.1111/acel.70035, CC BY 4.0"
+     "attribution": "Liu et al., Aging Cell (2025), Fig. 1, doi:10.1111/acel.70035, CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/"
     },
     {
      "id": "liu2025compressive.f6",
@@ -33184,7 +33777,13 @@
      "link": "https://doi.org/10.21037/qims-24-1753",
      "link_level": "paper",
      "caption": "Typical ultrasound parametric images of each age group.",
-     "caption_source": "own"
+     "caption_source": "own",
+     "img": "data/figures/li2025quantitative.f2.jpg",
+     "thumb": "data/figures/li2025quantitative.f2.jpg",
+     "w": 683,
+     "h": 787,
+     "attribution": "Li et al., Quantitative Imaging in Medicine and Surgery (2025), Fig. 2, doi:10.21037/qims-24-1753, CC BY-NC-ND 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
     }
    ],
    "marks": {
@@ -33257,7 +33856,8 @@
      "thumb": "data/figures/chen2025tgfbsmad.f2.thumb.webp",
      "w": 768,
      "h": 533,
-     "attribution": "Chen et al., Frontiers in Oncology (2025), Fig. 2, doi:10.3389/fonc.2025.1649179, CC BY 4.0"
+     "attribution": "Chen et al., Frontiers in Oncology (2025), Fig. 2, doi:10.3389/fonc.2025.1649179, CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/"
     }
    ],
    "marks": {
@@ -33326,7 +33926,8 @@
      "thumb": "data/figures/sung2025scalp.f1.thumb.webp",
      "w": 800,
      "h": 788,
-     "attribution": "Sung et al., Archives of Plastic Surgery (2025), Fig. 1, doi:10.1055/a-2646-8750, CC BY 4.0"
+     "attribution": "Sung et al., Archives of Plastic Surgery (2025), Fig. 1, doi:10.1055/a-2646-8750, CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/"
     }
    ],
    "marks": {
@@ -33427,7 +34028,13 @@
      "link": "https://doi.org/10.5826/dpc.1504a5762",
      "link_level": "paper",
      "caption": "Conceptual framework linking artificial intelligence, bias, melanin and errors in skin imaging.",
-     "caption_source": "own"
+     "caption_source": "own",
+     "img": "data/figures/guermazi2025imaging.f4.jpg",
+     "thumb": "data/figures/guermazi2025imaging.f4.thumb.webp",
+     "w": 706,
+     "h": 512,
+     "attribution": "Guermazi et al., Dermatology Practical & Conceptual (2025), Fig. 4, doi:10.5826/dpc.1504a5762, CC BY-NC 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/"
     }
    ],
    "marks": {
@@ -33503,7 +34110,13 @@
      "link": "https://www.nature.com/articles/s41598-025-22349-9#Fig4",
      "link_level": "figure",
      "caption": "Line-field confocal OCT images of human skin in vivo, with the main steps of the fibre segmentation.",
-     "caption_source": "own"
+     "caption_source": "own",
+     "img": "data/figures/kemel2025fibers.f4.jpg",
+     "thumb": "data/figures/kemel2025fibers.f4.jpg",
+     "w": 661,
+     "h": 346,
+     "attribution": "Kemel et al., Scientific Reports (2025), Fig. 4, doi:10.1038/s41598-025-22349-9, CC BY-NC-ND 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
     },
     {
      "id": "kemel2025fibers.f3",
@@ -33516,7 +34129,13 @@
      "link": "https://www.nature.com/articles/s41598-025-22349-9#Fig3",
      "link_level": "figure",
      "caption": "Change of dermal fibre number and length over three months of anti-ageing products.",
-     "caption_source": "own"
+     "caption_source": "own",
+     "img": "data/figures/kemel2025fibers.f3.jpg",
+     "thumb": "data/figures/kemel2025fibers.f3.jpg",
+     "w": 669,
+     "h": 683,
+     "attribution": "Kemel et al., Scientific Reports (2025), Fig. 3, doi:10.1038/s41598-025-22349-9, CC BY-NC-ND 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
     }
    ],
    "marks": {
@@ -33593,7 +34212,8 @@
      "thumb": "data/figures/korzekwa2025face.f3.thumb.webp",
      "w": 768,
      "h": 1357,
-     "attribution": "Korzekwa et al., Journal of Clinical Medicine (2025), Fig. 3, doi:10.3390/jcm14238401, CC BY 4.0"
+     "attribution": "Korzekwa et al., Journal of Clinical Medicine (2025), Fig. 3, doi:10.3390/jcm14238401, CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/"
     }
    ],
    "marks": {
@@ -33650,7 +34270,8 @@
      "thumb": "data/figures/liu2025regulators.f1.thumb.webp",
      "w": 2008,
      "h": 1890,
-     "attribution": "Liu et al., Scientific Reports (2025), Fig. 1, doi:10.1038/s41598-025-25997-z, CC BY 4.0"
+     "attribution": "Liu et al., Scientific Reports (2025), Fig. 1, doi:10.1038/s41598-025-25997-z, CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/"
     },
     {
      "id": "liu2025regulators.f4",
@@ -33729,7 +34350,8 @@
      "thumb": "data/figures/ramamurthy2025borders.f1.thumb.webp",
      "w": 734,
      "h": 560,
-     "attribution": "Ramamurthy et al., Cells (2025), Fig. 1, doi:10.3390/cells14221761, CC BY 4.0"
+     "attribution": "Ramamurthy et al., Cells (2025), Fig. 1, doi:10.3390/cells14221761, CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/"
     }
    ],
    "marks": {
@@ -33859,7 +34481,8 @@
      "thumb": "data/figures/bauer2026lymphatic.f1.thumb.webp",
      "w": 761,
      "h": 594,
-     "attribution": "Bauer et al., Journal of Experimental Medicine (2026), Fig. 1, doi:10.1084/jem.20242353, CC BY 4.0"
+     "attribution": "Bauer et al., Journal of Experimental Medicine (2026), Fig. 1, doi:10.1084/jem.20242353, CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/"
     }
    ],
    "marks": {
@@ -33952,7 +34575,8 @@
      "thumb": "data/figures/choi2026microtubule.f4.thumb.webp",
      "w": 1385,
      "h": 2140,
-     "attribution": "Choi et al., Cell (2026), Fig. 4, doi:10.1016/j.cell.2025.11.011, CC BY 4.0"
+     "attribution": "Choi et al., Cell (2026), Fig. 4, doi:10.1016/j.cell.2025.11.011, CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/"
     },
     {
      "id": "choi2026microtubule.f5",
@@ -33971,7 +34595,8 @@
      "thumb": "data/figures/choi2026microtubule.f5.thumb.webp",
      "w": 1738,
      "h": 2195,
-     "attribution": "Choi et al., Cell (2026), Fig. 5, doi:10.1016/j.cell.2025.11.011, CC BY 4.0"
+     "attribution": "Choi et al., Cell (2026), Fig. 5, doi:10.1016/j.cell.2025.11.011, CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/"
     },
     {
      "id": "choi2026microtubule.f1",
@@ -33990,7 +34615,8 @@
      "thumb": "data/figures/choi2026microtubule.f1.thumb.webp",
      "w": 1346,
      "h": 1369,
-     "attribution": "Choi et al., Cell (2026), Fig. 1, doi:10.1016/j.cell.2025.11.011, CC BY 4.0"
+     "attribution": "Choi et al., Cell (2026), Fig. 1, doi:10.1016/j.cell.2025.11.011, CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/"
     }
    ]
   },
@@ -34037,7 +34663,13 @@
      "link": "https://www.nature.com/articles/s43588-025-00948-w#Fig1",
      "link_level": "figure",
      "caption": "Overview of APOLLO: an autoencoder with shared and modality-specific latent spaces, trained in two steps, for paired measurements of cells.",
-     "caption_source": "own"
+     "caption_source": "own",
+     "img": "data/figures/zhang2026embedding.f1.jpg",
+     "thumb": "data/figures/zhang2026embedding.f1.jpg",
+     "w": 771,
+     "h": 954,
+     "attribution": "Zhang et al., Nature Computational Science (2026), Fig. 1, doi:10.1038/s43588-025-00948-w, CC BY-NC-ND 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
     }
    ],
    "marks": {
@@ -34102,7 +34734,8 @@
      "thumb": "data/figures/afarani2026pbmc.f1.thumb.webp",
      "w": 1973,
      "h": 1849,
-     "attribution": "Afarani et al., Communications Medicine (2026), Fig. 1, doi:10.1038/s43856-026-01513-w, CC BY 4.0"
+     "attribution": "Afarani et al., Communications Medicine (2026), Fig. 1, doi:10.1038/s43856-026-01513-w, CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/"
     },
     {
      "id": "afarani2026pbmc.f5",
@@ -34120,7 +34753,8 @@
      "thumb": "data/figures/afarani2026pbmc.f5.thumb.webp",
      "w": 1980,
      "h": 2279,
-     "attribution": "Afarani et al., Communications Medicine (2026), Fig. 5, doi:10.1038/s43856-026-01513-w, CC BY 4.0"
+     "attribution": "Afarani et al., Communications Medicine (2026), Fig. 5, doi:10.1038/s43856-026-01513-w, CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/"
     }
    ],
    "marks": {
@@ -34224,7 +34858,8 @@
      "thumb": "data/figures/liao2026chromatin.f1.thumb.webp",
      "w": 794,
      "h": 727,
-     "attribution": "Liao et al., Proceedings of the National Academy of Sciences (2026), Fig. 1, doi:10.1073/pnas.2522217123, CC BY 4.0"
+     "attribution": "Liao et al., Proceedings of the National Academy of Sciences (2026), Fig. 1, doi:10.1073/pnas.2522217123, CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/"
     },
     {
      "id": "liao2026chromatin.f4",
@@ -34242,7 +34877,8 @@
      "thumb": "data/figures/liao2026chromatin.f4.thumb.webp",
      "w": 810,
      "h": 1211,
-     "attribution": "Liao et al., Proceedings of the National Academy of Sciences (2026), Fig. 4, doi:10.1073/pnas.2522217123, CC BY 4.0"
+     "attribution": "Liao et al., Proceedings of the National Academy of Sciences (2026), Fig. 4, doi:10.1073/pnas.2522217123, CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/"
     }
    ],
    "marks": {
@@ -34311,7 +34947,8 @@
      "thumb": "data/figures/cao2026photoaging.f1.thumb.webp",
      "w": 721,
      "h": 739,
-     "attribution": "Cao et al., Frontiers in Physiology (2026), Fig. 1, doi:10.3389/fphys.2026.1848754, CC BY 4.0"
+     "attribution": "Cao et al., Frontiers in Physiology (2026), Fig. 1, doi:10.3389/fphys.2026.1848754, CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/"
     },
     {
      "id": "cao2026photoaging.f3",
@@ -34329,7 +34966,8 @@
      "thumb": "data/figures/cao2026photoaging.f3.thumb.webp",
      "w": 676,
      "h": 609,
-     "attribution": "Cao et al., Frontiers in Physiology (2026), Fig. 3, doi:10.3389/fphys.2026.1848754, CC BY 4.0"
+     "attribution": "Cao et al., Frontiers in Physiology (2026), Fig. 3, doi:10.3389/fphys.2026.1848754, CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/"
     }
    ],
    "marks": {
@@ -34404,7 +35042,8 @@
      "thumb": "data/figures/karavelioglu2026secretomes.f2.thumb.webp",
      "w": 2008,
      "h": 2067,
-     "attribution": "Karavelioglu et al., Scientific Reports (2026), Fig. 2, doi:10.1038/s41598-026-58794-3, CC BY 4.0"
+     "attribution": "Karavelioglu et al., Scientific Reports (2026), Fig. 2, doi:10.1038/s41598-026-58794-3, CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/"
     },
     {
      "id": "karavelioglu2026secretomes.f3",
@@ -34424,7 +35063,8 @@
      "thumb": "data/figures/karavelioglu2026secretomes.f3.thumb.webp",
      "w": 1718,
      "h": 2363,
-     "attribution": "Karavelioglu et al., Scientific Reports (2026), Fig. 3, doi:10.1038/s41598-026-58794-3, CC BY 4.0"
+     "attribution": "Karavelioglu et al., Scientific Reports (2026), Fig. 3, doi:10.1038/s41598-026-58794-3, CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/"
     }
    ],
    "marks": {
@@ -34471,7 +35111,13 @@
      "link": "https://doi.org/10.25259/ijdvl_2096_2025",
      "link_level": "paper",
      "caption": "Flow diagram of how the studies of the systematic review were identified, screened and included.",
-     "caption_source": "own"
+     "caption_source": "own",
+     "img": "data/figures/anayaperez2026ultrasound.f1.png",
+     "thumb": "data/figures/anayaperez2026ultrasound.f1.thumb.webp",
+     "w": 1259,
+     "h": 1421,
+     "attribution": "Anaya-Perez et al., Indian Journal of Dermatology, Venereology and Leprology (2026), Fig. 1, doi:10.25259/ijdvl_2096_2025, CC BY-NC-SA 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
     }
    ],
    "marks": {
@@ -34536,7 +35182,8 @@
      "thumb": "data/figures/cammarata2026adhesome.f1.thumb.webp",
      "w": 1600,
      "h": 1026,
-     "attribution": "Cammarata et al., PLOS One (2026), Fig. 1, doi:10.1371/journal.pone.0361202, CC BY 4.0"
+     "attribution": "Cammarata et al., PLOS One (2026), Fig. 1, doi:10.1371/journal.pone.0361202, CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/"
     },
     {
      "id": "cammarata2026adhesome.f6",
@@ -34554,7 +35201,8 @@
      "thumb": "data/figures/cammarata2026adhesome.f6.thumb.webp",
      "w": 1599,
      "h": 921,
-     "attribution": "Cammarata et al., PLOS One (2026), Fig. 6, doi:10.1371/journal.pone.0361202, CC BY 4.0"
+     "attribution": "Cammarata et al., PLOS One (2026), Fig. 6, doi:10.1371/journal.pone.0361202, CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/"
     }
    ],
    "marks": {
@@ -34626,7 +35274,8 @@
      "thumb": "data/figures/schluter2026trajectories.f1.thumb.webp",
      "w": 1877,
      "h": 1320,
-     "attribution": "Schlüter et al., Scientific Reports (2026), Fig. 1, doi:10.1038/s41598-026-74792-x, CC BY 4.0"
+     "attribution": "Schlüter et al., Scientific Reports (2026), Fig. 1, doi:10.1038/s41598-026-74792-x, CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/"
     },
     {
      "id": "schluter2026trajectories.f4",
@@ -34645,7 +35294,8 @@
      "thumb": "data/figures/schluter2026trajectories.f4.thumb.webp",
      "w": 1881,
      "h": 2021,
-     "attribution": "Schlüter et al., Scientific Reports (2026), Fig. 4, doi:10.1038/s41598-026-74792-x, CC BY 4.0"
+     "attribution": "Schlüter et al., Scientific Reports (2026), Fig. 4, doi:10.1038/s41598-026-74792-x, CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/"
     }
    ],
    "marks": {
@@ -34777,7 +35427,13 @@
      "link": "https://doi.org/10.1007/s40257-026-01064-9",
      "link_level": "paper",
      "caption": "Examples of skin ageing in people with skin of colour compared with people without.",
-     "caption_source": "own"
+     "caption_source": "own",
+     "img": "data/figures/vipulaguna2026aging.f1.png",
+     "thumb": "data/figures/vipulaguna2026aging.f1.thumb.webp",
+     "w": 1482,
+     "h": 2629,
+     "attribution": "Vipulaguna et al., American Journal of Clinical Dermatology (2026), Fig. 1, doi:10.1007/s40257-026-01064-9, CC BY-NC 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/"
     }
    ],
    "marks": {
