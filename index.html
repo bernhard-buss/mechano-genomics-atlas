@@ -473,8 +473,16 @@ button.term:hover,button.term[aria-expanded=true]{background:var(--accent-2)}
 .xrefs li{margin:3px 0}
 .xrefs .xsrc{display:inline-block;min-width:58px;font-size:11.5px;font-weight:600;color:var(--soft)}
 .twide{font-size:13px;color:var(--soft);cursor:pointer}
-.credits{padding-left:18px}
-.credits li{margin:4px 0}
+/* sources and licences: one block per vocabulary (not the term-row flex of #glist li) */
+.gcredits{margin:4px 0 0;padding:0;display:flex;flex-direction:column;gap:0;min-width:0}
+.gsrc{display:block;margin:0;padding:10px 0;border-top:1px solid var(--rule);min-width:0}
+.gsrc-h{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:2px 12px;margin:0 0 4px}
+.gsrc-name{font-size:13px;font-weight:650;color:var(--ink)}
+.gsrc-url{margin-left:auto;font-size:12.5px;overflow-wrap:break-word;text-align:right}
+.gsrc-row{display:flex;flex-wrap:wrap;align-items:baseline;gap:0 .7em;margin:2px 0 0;min-width:0}
+.gsrc-lab{flex:0 0 7.2em;font-weight:600;color:var(--soft)}
+.gsrc-val{flex:1 1 12em;min-width:0;overflow-wrap:break-word}
+#hmain .gcredits{max-width:46em}
 #gloss{width:min(760px,94vw);height:min(720px,90vh);border:1px solid var(--rule);border-radius:14px;padding:0;background:var(--panel);color:var(--ink);box-shadow:var(--shadow)}
 #gloss::backdrop{background:rgba(10,15,18,.45)}
 #gloss[open]{display:flex;flex-direction:column}
@@ -499,7 +507,7 @@ button.term:hover,button.term[aria-expanded=true]{background:var(--accent-2)}
 #glist .gc{font-size:11.5px;color:var(--soft)}
 #glist .gd{grid-column:1;color:var(--soft);font-size:12.5px}
 #glist .n{grid-column:2;grid-row:1/span 2;align-self:center;color:var(--soft);font-size:12px;font-variant-numeric:tabular-nums}
-#glist .gcred p,#glist .gcred li{font-size:12.5px;color:var(--soft)}
+#glist .gcred p,#glist .gcred .gsrc{font-size:12.5px;color:var(--soft)}
 @media (max-width:560px),(max-height:500px){#termsbtn,#glossbtn{display:none}}
 /* the term filter and the comparison: chips at the map's lower left, above Starred only; the panel; the glossary's pick bar */
 #starbar{display:flex;flex-direction:column;align-items:flex-start;gap:6px}
@@ -664,7 +672,7 @@ body.tfon #hovercard{bottom:calc(54px + var(--tbh,60px))}
 <script src="data/atlas.js"></script>
 <script>
 "use strict";
-const VERSION = "0.13.1";
+const VERSION = "0.13.2";
 
 // >>> layout
 // Pure functions: the same data and view give the same picture (tests/layout.mjs runs this block).
@@ -3473,13 +3481,23 @@ const GD = { cat: null, pick: false };
 const letterOf = t => { const c = fold(t.label).charAt(0).toUpperCase(); return /[A-Z]/.test(c) ? c : "#"; };
 function glossaryCredits() {
   const src = GL.sources || {};
-  const rows = ["go", "mesh", "uberon", "cl"].filter(k => src[k]).map(k => {
+  const host = u => String(u).replace(/^https?:\/\//, "").replace(/\/$/, "");
+  const blocks = ["go", "mesh", "uberon", "cl"].filter(k => src[k]).map(k => {
     const s = src[k];
-    return `<li><b>${esc(s.name)}</b>${s.release ? `, release ${esc(s.release)}` : ""}${s.doi ? ` (data release ${esc(s.archive || "")}, <a href="https://doi.org/${esc(s.doi)}" target="_blank" rel="noopener">doi:${esc(s.doi)}</a>)` : ""}${s.checked ? `, ids checked ${esc(s.checked)}` : ""}.
-      Licence: ${esc(s.licence)}.${s.note ? ` ${esc(s.note)}` : ""}${(s.cite || []).length ? ` Cite: ${s.cite.map(esc).join("; ")}.` : ""}
-      <a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(String(s.url).replace(/^https?:\/\//, "").replace(/\/$/, ""))} ↗</a></li>`;
+    const rows = [];
+    if (s.release || s.doi || s.archive) {
+      const bits = [];
+      if (s.release) bits.push(esc(s.release));
+      if (s.archive) bits.push(`data release ${esc(s.archive)}`);
+      if (s.doi) bits.push(`<a href="https://doi.org/${esc(s.doi)}" target="_blank" rel="noopener">DOI&nbsp;${esc(s.doi)}</a>`);
+      rows.push(["Release", bits.join(" · ")]);
+    }
+    if (s.checked) rows.push(["IDs checked", esc(s.checked)]);
+    if (s.licence) rows.push(["Licence", esc(s.licence) + (s.note ? `. ${esc(s.note)}` : "")]);
+    if ((s.cite || []).length) rows.push(["Cite", s.cite.map(esc).join("; ") + "."]);
+    return `<div class="gsrc"><div class="gsrc-h"><b class="gsrc-name">${esc(s.name)}</b><a class="gsrc-url" href="${esc(s.url)}" target="_blank" rel="noopener">${esc(host(s.url))} ↗</a></div>${rows.map(([lab, val]) => `<div class="gsrc-row"><span class="gsrc-lab">${lab}</span><span class="gsrc-val">${val}</span></div>`).join("")}</div>`;
   });
-  return `<p>The definitions are written for the atlas, in our own words${GL.reviewed ? ` (reviewed ${esc(GL.reviewed)})` : "; they are a first draft, still to be reviewed"}. Only the ids and names of the other vocabularies are used, with links to them:</p><ul class="credits">${rows.join("")}</ul>`;
+  return `<p>The definitions are written for the atlas, in our own words${GL.reviewed ? ` (reviewed ${esc(GL.reviewed)})` : "; they are a first draft, still to be reviewed"}. Only the ids and names of the other vocabularies are used, with links to them:</p><div class="gcredits">${blocks.join("")}</div>`;
 }
 function renderGlossary() {
   const q = fold($("gsearch").value.trim());

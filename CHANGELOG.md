@@ -2,6 +2,12 @@
 
 Newest version first. Each entry says what you can do or see differently.
 
+## 0.13.2 — 2026-12-03
+
+Display:
+
+- **Sources and licences.** Each vocabulary (Gene Ontology, MeSH, Uberon, Cell Ontology) is now one block: the name and its site link, then labelled rows for Release, IDs checked, Licence and Cite. The credits no longer sit in a list styled for glossary term rows, so the sentences stay together on a wide screen, a phone and in the help.
+
 ## 0.13.1 — 2026-12-03
 
 Data:

@@ -1038,6 +1038,16 @@ function run(screen, opts = {}) {
       document.fire("keydown", { key: "g" }); await drain();
       const gl = byId.get("glist"), gs = byId.get("gsearch");
       if (!byId.get("gloss").open || (gl.innerHTML.match(/data-pick=/g) || []).length !== G.terms.length || !/Sources and licences/.test(gl.innerHTML)) fail(`${screen}: G does not open the glossary with every term and the sources`);
+      {
+        const srcs = D.glossary.sources || {}, keys = ["go", "mesh", "uberon", "cl"].filter(k => srcs[k]);
+        const n = (gl.innerHTML.match(/class="gsrc"/g) || []).length;
+        if (n !== keys.length) fail(`${screen}: the sources section has ${n} blocks, not one per vocabulary (${keys.length})`);
+        for (const k of keys) {
+          const s = srcs[k], host = String(s.url).replace(/^https?:\/\//, "").replace(/\/$/, "");
+          if (!gl.innerHTML.includes(s.name) || !gl.innerHTML.includes(s.licence) || !gl.innerHTML.includes(host)) fail(`${screen}: the ${s.name} block is missing its name, licence or site link`);
+        }
+        if (!/not endorsed by the NLM/.test(gl.innerHTML) || !/first draft, still to be reviewed/.test(gl.innerHTML)) fail(`${screen}: the sources section dropped the first-draft or MeSH wording`);
+      }
       gs.value = "lamin"; gs.fire("input");
       if (!/data-pick="lamina"/.test(gl.innerHTML) || /data-pick="skin"/.test(gl.innerHTML)) fail(`${screen}: the glossary's search does not filter`);
       const gp = document.createElement("button"); gp.setAttribute("data-pick", "lamina");
