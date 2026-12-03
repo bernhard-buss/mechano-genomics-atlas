@@ -365,6 +365,7 @@ a{color:var(--accent)}
   body[data-sheet=peek] #pbody>:not(.peekline){display:none}
   #zoombar,#starbar{bottom:calc(var(--peek) + 10px)}
   #hovercard{bottom:calc(var(--peek) + 48px)}
+  body.tfon #hovercard{bottom:calc(var(--peek) + 54px + var(--tbh,60px))}
   #crumbs{top:6px;left:6px;right:6px}
   #vtitle{font-size:18px}
   #crumbs .path{flex-wrap:nowrap;white-space:nowrap;overflow:hidden;flex:1}
@@ -468,19 +469,54 @@ button.term:hover,button.term[aria-expanded=true]{background:var(--accent-2)}
 #glist{flex:1;overflow:auto;padding:4px 12px 16px}
 #glist h3{font-size:13px;margin:12px 0 4px;color:var(--soft)}
 #glist ul{list-style:none;margin:0;padding:0}
-#glist li button{display:grid;grid-template-columns:1fr auto;gap:0 10px;width:100%;text-align:left;border:0;background:none;padding:6px 8px;border-radius:8px;cursor:pointer;color:var(--ink)}
-#glist li button:hover{background:var(--accent-2)}
+#glist li{display:flex;align-items:center;gap:6px}
+#glist li .gmain{display:grid;grid-template-columns:1fr auto;gap:0 10px;flex:1;min-width:0;text-align:left;border:0;background:none;padding:6px 8px;border-radius:8px;cursor:pointer;color:var(--ink)}
+#glist li .gmain:hover{background:var(--accent-2)}
+#glist li .gmain[aria-pressed=true]{background:var(--accent-2);box-shadow:inset 0 0 0 1.5px var(--accent)}
+#glist li .gmain[aria-pressed=true] .gt::before{content:"✓ ";color:var(--accent);font-weight:700}
+#glist li.on .gmain .gt b{color:var(--accent)}
+#glist .gact{display:flex;gap:4px;flex:none}
+#glist .gact .btn{font-size:12px;padding:3px 8px}
+#glist .gact .btn[aria-pressed=true]{background:var(--accent-2);border-color:var(--accent)}
 #glist .gc{font-size:11.5px;color:var(--soft)}
 #glist .gd{grid-column:1;color:var(--soft);font-size:12.5px}
 #glist .n{grid-column:2;grid-row:1/span 2;align-self:center;color:var(--soft);font-size:12px;font-variant-numeric:tabular-nums}
 #glist .gcred p,#glist .gcred li{font-size:12.5px;color:var(--soft)}
 @media (max-width:560px),(max-height:500px){#termsbtn,#glossbtn{display:none}}
+/* the term filter and the comparison: chips at the map's lower left, above Starred only; the panel; the glossary's pick bar */
+#starbar{display:flex;flex-direction:column;align-items:flex-start;gap:6px}
+#termbar{max-width:min(540px,calc(100vw - 70px));background:var(--chip);border:1px solid var(--accent);border-radius:10px;box-shadow:var(--shadow);padding:5px 8px;font-size:12.5px;display:flex;flex-direction:column;gap:4px}
+#termbar .tbr{display:flex;flex-wrap:wrap;align-items:center;gap:4px 6px}
+#termbar .tbl,#gpick .tbl{color:var(--soft)}
+#termbar .tbn{color:var(--soft);font-variant-numeric:tabular-nums}
+#termbar .twide{white-space:nowrap}
+.tbc{display:inline-flex;align-items:center;max-width:100%;border:1px solid var(--accent);border-radius:999px;background:var(--accent-2);overflow:hidden}
+.tbc button{font:inherit;color:var(--ink);background:none;border:0;cursor:pointer;padding:1px 4px 1px 9px;line-height:1.5;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.tbc button:hover{color:var(--accent)}
+.tbc .tbx{padding:1px 8px 1px 3px;flex:none}
+#termbar .btn,#gpick .btn{font-size:12px;padding:2px 9px}
+#termbar .tbclear{margin-left:auto;width:26px;height:26px}
+@media (max-height:500px){#termbar{padding:3px 6px;gap:2px;font-size:12px}#termbar .tbl{display:none}#termbar .tbc button{padding-top:0;padding-bottom:0}#termbar .btn{padding:1px 7px}#termbar .tbclear{width:22px;height:22px}}
+#gpick{display:flex;flex-wrap:wrap;align-items:center;gap:6px;padding:8px 12px;border-bottom:1px solid var(--rule);background:var(--accent-2);font-size:13px}
+#gpick .w{color:var(--soft);font-size:12.5px}
+.dot.tsh{stroke:var(--accent);stroke-width:2.8px}
+.tact{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 10px}
+.tact .btn[aria-pressed=true]{background:var(--accent-2);border-color:var(--accent)}
+.cmpt{border-collapse:collapse;font-size:13px;margin:4px 0 10px;width:100%}
+.cmpt th,.cmpt td{padding:3px 8px 3px 0;text-align:left;border-bottom:1px solid var(--rule);font-weight:400}
+.cmpt thead th{color:var(--soft);font-size:12px}
+.cmpt td{font-variant-numeric:tabular-nums}
+.cmpt tr.all th,.cmpt tr.all td{font-weight:650;border-bottom:0}
+.role{font-size:11.5px;font-weight:600;color:var(--accent);border:1px dotted var(--accent);border-radius:999px;padding:0 6px;margin-right:3px}
+body.tfon #hovercard{bottom:calc(54px + var(--tbh,60px))}
 @media (min-width:701px) and (min-height:501px){.search{flex-basis:140px}}     /* room in one line for the two glossary buttons */     /* a narrow header: the glossary from the search, a term's panel or the help; Aa in the glossary */
 #gmarks[aria-pressed=false] .aa{text-decoration:none;opacity:.5}
 #gmarks .aa{font-weight:650;text-decoration:underline dotted;text-underline-offset:3px}
 @media (max-width:700px),(max-height:500px){
   #gloss{width:100vw;height:100dvh;max-width:none;max-height:none;margin:0;border-radius:0;border:0;padding-top:env(safe-area-inset-top)}
   #gloss .kbd{display:none}
+  #glist li{flex-wrap:wrap;gap:0}
+  #glist .gact{flex:0 0 100%;padding:0 8px 8px}       /* the two buttons under the term, so its definition keeps the room */
   button.term{padding:1px 0}
 }
 </style>
@@ -556,7 +592,7 @@ button.term:hover,button.term[aria-expanded=true]{background:var(--accent-2)}
       <button type="button" class="ib" id="zout" title="Zoom out (−)" aria-label="Zoom out"><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M2 7h10" stroke="currentColor" stroke-width="1.8"/></svg></button>
       <button type="button" class="ib" id="zreset" title="Reset the view (0)" aria-label="Reset the view"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="5.5" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="8" cy="8" r="1.6" fill="currentColor"/></svg></button>
     </div>
-    <div id="starbar" class="overlay"><button type="button" class="btn" id="staronly" aria-pressed="false"><span class="st" aria-hidden="true">★</span> Starred only <span id="starn" class="n">0</span></button></div>
+    <div id="starbar" class="overlay"><div id="termbar" role="group" aria-label="Term filter" hidden></div><button type="button" class="btn" id="staronly" aria-pressed="false"><span class="st" aria-hidden="true">★</span> Starred only <span id="starn" class="n">0</span></button></div>
     <div id="hovercard" class="overlay" aria-hidden="true" hidden></div>
     <section id="list" aria-label="List" hidden></section>
     <div id="live" class="sr" aria-live="polite"></div>
@@ -591,6 +627,7 @@ button.term:hover,button.term[aria-expanded=true]{background:var(--accent-2)}
     <button type="button" class="btn" id="gmarks" aria-pressed="true" title="Underline the glossary terms in the texts"><span class="aa" aria-hidden="true">Aa</span> Underline</button>
     <button type="button" class="ib" id="gclose" aria-label="Close the glossary">×</button>
   </div>
+  <div id="gpick" role="group" aria-label="Terms to compare" hidden></div>
   <div class="gfilter"><div id="gcats" role="group" aria-label="Categories"></div><nav id="gaz" aria-label="A to Z"></nav></div>
   <div id="glist"></div>
 </dialog>
@@ -985,6 +1022,7 @@ const S = {
   view: { root: null, focus: null }, mode: "papers", list: false, sortDir: "desc", sel: null, ext: null, level: null, cur: null, hover: null, depth: 1,
   z: { k: 1, px: 0, py: 0 }, layout: null, frame: null, anim: null, s0: 1, cx: 0, cy: 0, W: 0, H: 0,
   sort: "date", hist: 0, links: true, theme: null, term: null, termWide: false, termAll: false, marks: true,
+  tf: [], tfWide: true, cmp: false, cmpAll: new Set(),
 };
 
 // ---------- map geometry ----------
@@ -1184,7 +1222,7 @@ function draw() {
     const el = dotEl(key);
     const [x, y] = pt(n.r, n.theta);
     el.g.removeAttribute("display");
-    el.g.setAttribute("opacity", f2(n.op));
+    el.g.setAttribute("opacity", f2(n.op * tfFade(key)));
     const big = key === S.sel ? 1.35 : n.centre ? 1.25 : 1, rpx = claimsMode ? 3.2 : dotSize(key);
     for (const c of [el.dot, el.hit]) { c.setAttribute("cx", f2(x)); c.setAttribute("cy", f2(y)); }
     el.dot.setAttribute("r", f2(rpx * big / s));
@@ -1201,7 +1239,7 @@ function draw() {
     const [x, y] = pt(n.r, n.theta);
     const h = claimSize(id) * (id === S.sel ? 1.3 : 1) / s;
     el.g.removeAttribute("display");
-    el.g.setAttribute("opacity", f2(n.op));
+    el.g.setAttribute("opacity", f2(n.op * tfFade(id)));
     el.dot.setAttribute("x", f2(x - h / 2)); el.dot.setAttribute("y", f2(y - h / 2));
     el.dot.setAttribute("width", f2(h)); el.dot.setAttribute("height", f2(h));
     el.dot.setAttribute("transform", `rotate(45 ${f2(x)} ${f2(y)})`);
@@ -1367,6 +1405,7 @@ function drawEdges() {
     el.dot.classList.toggle("ctx", S.mode === "claims");
     el.dot.classList.toggle("cur", key === S.cur);
     el.dot.classList.toggle("hov", key === S.hover);
+    el.dot.classList.toggle("tsh", tfShared(key));
   }
   for (const [id, el] of pool.cdot) {
     el.dot.classList.toggle("on", ON.has(id) || id === S.sel);
@@ -1374,6 +1413,7 @@ function drawEdges() {
     el.dot.classList.toggle("rel", REL.has(id) && id !== S.sel);
     el.dot.classList.toggle("cur", id === S.cur);
     el.dot.classList.toggle("hov", id === S.hover);
+    el.dot.classList.toggle("tsh", tfShared(id));
   }
   stackDots();
   // the names follow too, so unselecting (or the end of a hover) clears their outlines at once
@@ -1426,6 +1466,10 @@ function placeLabels() {
     for (const [key, n] of Fr.nodes) if (n.op > 0.5)
       items.push({ id: key, n, name: P.get(key).first, yr: YEARTAG.get(key),
         pri: key === S.sel ? 0 : key === S.cur ? 0.5 : n.centre ? 1 : STARS.has(key) ? 1.5 : ON.has(key) ? 2 : REL.has(key) ? 2.5 : 4, sub: -cited(key) });
+  }
+  if (S.tf.length) {          // the term filter: the names of what it keeps come first, the faded ones only if the selection or a line asks
+    for (const it of items) if (tfMatch(it.id)) it.pri = Math.min(it.pri, 2.6);
+    for (let i = items.length - 1; i >= 0; i--) if (items[i].pri > 2.6 && !tfMatch(items[i].id)) items.splice(i, 1);
   }
   items.sort((a, b) => a.pri - b.pri || a.sub - b.sub || a.n.r - b.n.r);
   const withYear = k >= 1.6;
@@ -1528,6 +1572,7 @@ function go(view, o = {}) {
   S.sel = "sel" in view && L.focus ? (view.sel && shown(view.sel, L) ? view.sel : null) : L.focus || L.sel || null;
   S.ext = o.ext && X.has(o.ext) ? o.ext : null;          // an entry outside the atlas, open in the panel (only a step back to one keeps it)
   S.term = !S.ext && o.term && TERM.has(o.term) ? o.term : null;     // a glossary term in the panel, the same way
+  S.cmp = !!o.cmp && !S.ext && !S.term && S.tf.length > 0;            // and the comparison of the term filter
   S.layout = L;
   S.hover = null;
   $("hovercard").hidden = true;
@@ -1585,6 +1630,7 @@ function select(id, o = {}) {
     S.sel = id;
     S.ext = null;
     S.term = null;
+    S.cmp = false;
     computeHighlights();
     draw();
     if (step) pushUrl(); else syncUrl();
@@ -1603,6 +1649,7 @@ function unselect() {
   if (!S.sel) return;
   S.ext = null;
   S.term = null;
+  S.cmp = false;
   if (S.layout.outside || S.starOnly) return go({ root: S.view.root, focus: null, sel: null }, { keepZoom: true, say: "Nothing selected." });
   S.sel = null;
   computeHighlights();
@@ -1938,7 +1985,7 @@ function toggleStar(id, on) {
   if (now === was) return;
   if (now) STARS.add(id); else STARS.delete(id);
   saveStars();
-  if (S.starOnly) go({ ...S.view, sel: S.sel }, { keepZoom: true, ext: S.ext });   // the filter follows at once
+  if (S.starOnly) go({ ...S.view, sel: S.sel }, { keepZoom: true, ext: S.ext, cmp: S.cmp });   // the filter follows at once
   else { const y = $("pbody").scrollTop; draw(); renderPanel(); $("pbody").scrollTop = y; if (S.list) renderList(); }
   updateStarBar();
   const name = isClaim(id) ? "claim " + clabel(id) : plabel(id);
@@ -1957,7 +2004,7 @@ function starFilter(L, sel) {
 }
 function setStarOnly(on) {
   S.starOnly = !!on;
-  go({ ...S.view, sel: S.sel }, { keepZoom: true, ext: S.ext });
+  go({ ...S.view, sel: S.sel }, { keepZoom: true, ext: S.ext, cmp: S.cmp });
   updateStarBar();
   say(S.starOnly ? `The map shows only the starred (${STARS.size}).` : "The map shows everything again.");
 }
@@ -2173,6 +2220,7 @@ function showExternal(id) {
   if (!X.has(id) || id === S.ext) return;
   S.ext = id;
   S.term = null;
+  S.cmp = false;
   pushUrl();
   refreshUi();
   say(`${xlabel(id)}: outside the atlas, shown in the panel only.`);
@@ -2213,16 +2261,17 @@ function overviewPanel() {
 function renderPanel() {
   const body = $("pbody");
   const id = S.sel || S.view.focus;     // with nothing selected, a centred paper's own details
+  if (S.cmp && !S.tf.length) S.cmp = false;
   if (S.term) noteViewed("term:" + S.term);
-  else if (id && !S.ext) noteViewed(id);
-  body.innerHTML = backLink() + (S.term ? termPanel(S.term) : S.ext ? externalPanel(S.ext) : !id ? overviewPanel() : isClaim(id) ? claimPanel(id) : paperPanel(id));
+  else if (id && !S.ext && !S.cmp) noteViewed(id);
+  body.innerHTML = backLink() + (S.term ? termPanel(S.term) : S.cmp ? comparePanel() : S.ext ? externalPanel(S.ext) : !id ? overviewPanel() : isClaim(id) ? claimPanel(id) : paperPanel(id));
   body.scrollTop = 0;
 }
 // back to the paper or claim the panel came from, where the step was made in the panel
 function backLink() {
   const st = history.state, f = st && typeof st.from === "string" ? st.from : null;
   if (f === null) return "";
-  const name = P.has(f) ? plabel(f) : C.has(f) ? `claim ${clabel(f)}` : XC.has(f) ? `claim ${xlabel(f)}` : X.has(f) ? xlabel(f) : isTermId(f) ? TERM.get(f.slice(5)).label : "";
+  const name = P.has(f) ? plabel(f) : C.has(f) ? `claim ${clabel(f)}` : XC.has(f) ? `claim ${xlabel(f)}` : X.has(f) ? xlabel(f) : isTermId(f) ? TERM.get(f.slice(5)).label : f === "cmp" ? "the term comparison" : "";
   return `<button type="button" class="pback" data-act="back" title="${name ? `Back to ${esc(name)}` : "Back"} (or the browser's back)">‹ ${name ? esc(name) : "Back"}</button>`;
 }
 $("pbody").addEventListener("click", e => {
@@ -2235,12 +2284,20 @@ $("pbody").addEventListener("click", e => {
   if (act === "xclose") return closeExternal();
   if (act === "tclose") return closeTerm();
   if (act === "glossary") return openGlossary();
+  if (act === "tfset") return showOnMap(t.getAttribute("data-id"));
+  if (act === "tfcmp") return startCompare(t.getAttribute("data-id"));
+  if (act === "tfdel") return removeFromFilter(t.getAttribute("data-id"));
+  if (act === "tfadd") return openGlossary({ pick: true });
+  if (act === "tfclear") return clearTermFilter();
+  if (act === "tfwide") return setTfWide(!S.tfWide);
+  if (act === "cclose") return closeCompare();
+  if (act === "call") { S.cmpAll.add(t.getAttribute("data-k")); const y = $("pbody").scrollTop; renderPanel(); $("pbody").scrollTop = y; return; }
   if (act === "twide") { S.termWide = !S.termWide; S.termAll = false; const y = $("pbody").scrollTop; renderPanel(); $("pbody").scrollTop = y; return; }
   if (act === "tall") { S.termAll = true; const y = $("pbody").scrollTop; renderPanel(); $("pbody").scrollTop = y; return; }
   if (act === "select" || act === "focus" || act === "drill" || act === "ext" || act === "term") {
     // the step this click leaves, for the panel's back link, and how far the panel was scrolled there
     history.replaceState({ ...(history.state || {}), scroll: $("pbody").scrollTop }, "");
-    panelFrom = S.term ? "term:" + S.term : S.ext || S.sel || S.view.focus || "";
+    panelFrom = tfFrom();
     try {
       if (act === "ext") showExternal(t.getAttribute("data-id"));
       else if (act === "term") showTerm(t.getAttribute("data-id"));
@@ -2327,13 +2384,15 @@ function resetAll() {
   const wasList = S.list;
   const wasStar = !!S.starOnly;
   S.starOnly = false; updateStarBar();
+  const wasTf = S.tf.length > 0;
+  S.tf = []; S.tfWide = true; S.cmp = false; TFC.key = null; updateTermBar();
   S.level = null; S.list = false; S.sort = "date"; S.sortDir = "desc"; S.depth = 1;
   $("dval").textContent = 1; $("dminus").disabled = true; $("dplus").disabled = DEPTH_MAX <= 1;
   $("list").hidden = true; $("starbar").hidden = $("zoombar").hidden = $("depthbar").hidden = false;
   $("q").value = ""; $("results").hidden = true; $("q").setAttribute("aria-expanded", "false");
   closeHelp();
   if (wasList) fit();
-  const same = !S.sel && !S.ext && !S.term && !S.view.focus && (S.view.root || null) === START && S.mode === "papers" && !wasList && !wasStar;
+  const same = !S.sel && !S.ext && !S.term && !S.view.focus && (S.view.root || null) === START && S.mode === "papers" && !wasList && !wasStar && !wasTf;
   S.mode = "papers";
   if (same) { computeHighlights(); animateTo(S.layout, { k: 1, px: 0, py: 0 }); syncUrl(); refreshUi(); say("Back at the start."); return; }
   go({ root: START, focus: null }, { push: true, mode: "papers", say: "Back at the start." });
@@ -2671,13 +2730,14 @@ function stateQuery(all) {
   if (S.level) q.set("lv", S.level);
   if (S.ext) q.set("x", S.ext);                              // an entry outside the atlas open in the panel
   if (S.term) q.set("g", S.term);                            // a glossary term open in the panel
+  if (S.tf.length) { q.set("tf", S.tf.join(",")); if (!S.tfWide) q.set("tn", "0"); if (S.cmp) q.set("cp", "1"); }   // the term filter, and its comparison in the panel
   q.set("v", S.mode);
   q.set("m", S.list ? "list" : "map");
   q.set("d", String(S.depth));
   if (all || S.list) q.set("o", `${S.sort}-${S.sortDir}`);
   const th = all ? themeNow() : themeSet();
   if (th) q.set("t", th);
-  const s = q.toString();
+  const s = q.toString().replace(/%2C/g, ",");            // the terms of tf= as a plain list
   return s ? "?" + s : "";
 }
 function urlNow() {
@@ -2708,7 +2768,9 @@ function readUrl() {
   const view = { root: !focus && f && F.has(f) ? f : !focus && bare ? START : null, focus };
   if (!focus || q.has("s")) view.sel = ok(s);
   const g = q.get("g");
+  const tf = [...new Set((q.get("tf") || "").split(",").filter(x => TERM.has(x)))];
   return { view, mode: claims ? "claims" : "papers", ext: x && X.has(x) ? x : null, term: g && TERM.has(g) ? g : null,
+           tf, tfWide: q.get("tn") !== "0", cmp: q.get("cp") === "1" && tf.length > 0,
            level: lv && LEVEL.has(lv) ? lv : null,
            list: m === "list" || m === "map" ? m === "list" : store.get("mga_list") === "list",
            depth: d >= 1 ? Math.min(d, DEPTH_MAX) : null,       // depth and theme: read on opening, not on back and forward
@@ -2727,7 +2789,7 @@ window.addEventListener("popstate", () => {
   // back to another selection in the same view keeps the zoom; another view starts from the whole disc
   const same = (st.view.root || null) === (S.view.root || null) && (st.view.focus || null) === (S.view.focus || null) && st.mode === S.mode;
   closeCard();
-  go(st.view, { mode: st.mode, keepZoom: same, ext: st.ext, term: st.term });
+  go(st.view, { mode: st.mode, keepZoom: same, ext: st.ext, term: st.term, cmp: st.cmp });   // the term filter itself stays (as Starred only)
   // the panel as it was left: scrolled to the same place
   const y = history.state && history.state.scroll;
   if (typeof y === "number") $("pbody").scrollTop = y;
@@ -2855,7 +2917,11 @@ const HELP = [
       <p>The <b>Aa</b> button in the header turns the underlining off (and on again); your choice is kept in this browser. The chips stay.</p>`],
     ["view", "A term in the panel", () => `<p>The button at the foot of a card, a chip or a term in the search opens the term in the panel: its definition, its other names, the levels of the chain it belongs to, its wider and narrower terms, the same concept in other vocabularies, and every claim of the atlas that names it, newest first, then the papers with it in their title. A tick box adds the claims of its narrower terms (for <b>chromatin</b>: heterochromatin, euchromatin and chromatin compaction).</p>
       <p>The map and the selection stay as they were. Click a claim or a paper to select it; the link at the top of the panel (‹ and the name), the <b>×</b> and the browser's back return.</p>`],
-    ["list", "The glossary", () => `<p>The book button in the header (or the key <kbd>G</kbd>) opens the glossary: every term from A to Z with its definition and the number of claims that name it. Filter it by group, jump to a letter, or search its names and definitions; a term picked opens in the panel. The row <b>Browse all terms</b> in the search's dropdown and the tag <b>glossary term</b> at the top of a term's panel open it too: on a phone, where the header has no room for the book button, these are the ways in, and the glossary's <b>Aa Underline</b> button turns the underlining off and on.</p>`],
+    ["list", "The glossary", () => `<p>The book button in the header (or the key <kbd>G</kbd>) opens the glossary: every term from A to Z with its definition and the number of claims that name it. Filter it by group, jump to a letter, or search its names and definitions; a term picked opens in the panel; each row also has <b>On the map</b> (${hl("glossary/filter", "the filter")}) and <b>Compare with…</b> (${hl("glossary/compare", "the comparison")}). The row <b>Browse all terms</b> in the search's dropdown and the tag <b>glossary term</b> at the top of a term's panel open it too: on a phone, where the header has no room for the book button, these are the ways in, and the glossary's <b>Aa Underline</b> button turns the underlining off and on.</p>`],
+    ["filter", "A term on the map", () => `<p><b>Show on the map</b>, on a term's card, in its panel or in the glossary (<b>On the map</b>), fades every paper and claim that does not carry the term; nothing is removed, so you see where the term sits in the atlas. A paper or claim carries a term where its text names it, where it is checked by hand as one of its terms, or where a step of its model has it; a paper also carries the terms of its title, its gap and its aim. The term brings its narrower terms with it (<b>chromatin</b> includes heterochromatin, euchromatin and chromatin compaction); the tick box <b>narrower</b> turns that off.</p>
+      <p>The chip at the lower left of the map, above <b>Starred only</b>, names the term and counts its claims and papers; <b>Details ▸</b> opens it in the panel, <b>×</b> on the chip removes the term, and the button at the right of the bar, <kbd>Esc</kbd> (with nothing selected) or <b>Clear the filter</b> in the panel turns the filter off. The filter stays while you move about: Back, <b>Starred only</b> and Recently viewed leave it alone, and it is part of a copied link (<code>tf=</code>). In the list view the map is hidden, and so is the chip; the list itself is not filtered.</p>`],
+    ["compare", "Comparing terms", () => `<p><b>Compare with…</b> on a term's card, its panel or its row in the glossary adds the term to the filter and opens the glossary to pick the others: a click on a term adds it, another click removes it, and <b>Show the comparison</b> opens the comparison in the panel (so does <b>+ Compare</b> on the chip at the map's lower left, then <b>Details ▸</b>). With two or more terms the map rings what carries <i>all</i> of them and fades what carries none.</p>
+      <p>The panel counts the claims and papers of each term and of all of them together, then lists the <b>claims with all the terms</b> first, then the papers that have all of them but not together in one claim (the terms are in different claims, or in the title, gap or aim), then for each term its own claims, those with it but not with all the others, each saying which other chosen terms it also has, and last the <b>steps of the model</b> that name each term, with the papers behind them. Claims are shown as the papers state them. <kbd>Esc</kbd> closes the panel, a second one clears the filter.</p>`],
     ["search", "Terms in the search", () => `<p>The search box finds terms by their name or another of their names, shown first under <b>Terms</b>. A query that is the name of a term also finds the papers and claims that name the term in other words: <i>rigidity</i> finds the claims on substrate stiffness, <i>aging</i> those on ageing. Narrower terms are not added there: the term's panel adds them on request.</p>
       <p>The terms you open appear in <b>Recently viewed</b>, with the papers and claims. Terms are not starred.</p>`],
     ["sources", "Definitions and sources", () => `<p>The terms and their definitions are the atlas's own; the other vocabularies are pointers: each match says whether their term is the same concept, a close match, a wider or a narrower one, or related. Terms without a match say why.</p>${glossaryCredits()}`],
@@ -3098,6 +3164,7 @@ function cardHtml(id) {
     <p class="tdef">${esc(t.definition)}</p>
     ${(t.aliases || []).length ? `<p class="tal">Also: ${t.aliases.map(esc).join(", ")}</p>` : ""}
     <div class="tfoot"><button type="button" class="btn" data-tc="open">${plural(n, "claim")} in ${plural(np, "paper")} →</button>
+      <button type="button" class="btn" data-tc="map" title="Fade everything on the map that does not carry this term">Show on the map</button><button type="button" class="btn" data-tc="cmp" title="Pick other terms to compare it with">Compare with…</button>
       ${xs.map(([src, r]) => `<a href="${esc(XURL[src](r.id))}" target="_blank" rel="noopener" title="${esc(r.label)}: ${esc(XMATCH[r.match] || r.match)}">${XNAME[src]} ↗</a>`).join("")}</div>`;
 }
 function openCard(id, anchor, pinned) {
@@ -3182,8 +3249,10 @@ $("termcard").addEventListener("click", e => {
   if (!b) return;
   const id = TC.id;
   closeCard();
+  if (b.getAttribute("data-tc") === "map") return showOnMap(id);
+  if (b.getAttribute("data-tc") === "cmp") return startCompare(id);
   history.replaceState({ ...(history.state || {}), scroll: $("pbody").scrollTop }, "");
-  panelFrom = S.term ? "term:" + S.term : S.ext || S.sel || S.view.focus || "";
+  panelFrom = tfFrom();
   try { showTerm(id); } finally { panelFrom = null; }
 });
 document.addEventListener("pointerdown", e => {
@@ -3196,7 +3265,7 @@ document.addEventListener("pointerdown", e => {
 function showTerm(id) {
   if (!TERM.has(id) || (S.term === id && !S.ext)) return;
   closeCard();
-  S.term = id; S.ext = null; S.termWide = false; S.termAll = false;
+  S.term = id; S.ext = null; S.cmp = false; S.termWide = false; S.termAll = false;
   pushUrl();
   refreshUi();
   say(`${TERM.get(id).label}: a term of the glossary, shown in the panel.`);
@@ -3235,6 +3304,7 @@ function termPanel(id) {
     <p class="lead">${esc(t.definition)}</p>
     ${(t.aliases || []).length ? `<p class="meta">Also: ${t.aliases.map(esc).join(", ")}</p>` : ""}
     ${lv.length ? `<p class="meta">On the chain: ${lv.map(esc).join(", ")} <a class="hl" href="#help/claims/model" data-help="claims/model">ⓘ</a></p>` : ""}
+    <p class="tact"><button type="button" class="btn" data-act="tfset" data-id="${esc(id)}" aria-pressed="${S.tf.includes(id)}" title="Fade everything on the map that does not carry this term">${S.tf.includes(id) ? "✓ On the map" : "Show on the map"}</button><button type="button" class="btn" data-act="tfcmp" data-id="${esc(id)}" title="Pick other terms to compare it with">Compare with…</button></p>
     ${rel.map(([w, xs]) => `<p class="tchips"><span class="w">${w}</span>${xs.filter(y => TERM.has(y)).map(y => termChip(y)).join("")}</p>`).join("")}
     <h3>In other vocabularies <a class="hl" href="#help/glossary/sources" data-help="glossary/sources">ⓘ</a></h3>
     ${xr.length ? `<ul class="xrefs">${xr.join("")}</ul>` : `<p class="note">No external id. ${esc(t.xref_note || "")}</p>`}
@@ -3246,7 +3316,7 @@ function termPanel(id) {
 }
 
 // the glossary: every term, A to Z, by category, searchable; a term picked opens in the panel
-const GD = { cat: null };
+const GD = { cat: null, pick: false };
 const letterOf = t => { const c = fold(t.label).charAt(0).toUpperCase(); return /[A-Z]/.test(c) ? c : "#"; };
 function glossaryCredits() {
   const src = GL.sources || {};
@@ -3268,21 +3338,34 @@ function renderGlossary() {
     `<button type="button" class="tchip" data-cat="${esc(id)}" aria-pressed="${String((GD.cat || "") === id)}">${esc(label)}</button>`).join("");
   $("gaz").innerHTML = [..."#ABCDEFGHIJKLMNOPQRSTUVWXYZ"].map(L => `<button type="button" data-az="${L}"${by.has(L) ? "" : " disabled"} aria-label="Terms under ${L === "#" ? "a digit" : L}">${L}</button>`).join("");
   $("glist").innerHTML = (ts.length ? [...by].map(([L, xs]) => `<section class="gl" id="gl-${L === "#" ? "0" : L}"><h3>${L}</h3><ul>${xs.map(t => {
-    const n = termClaims.get(t.id).size;
-    return `<li><button type="button" data-pick="${esc(t.id)}"><span class="gt"><b>${esc(t.label)}</b> <span class="gc">${esc(TCAT.get(t.category) || "")}</span></span><span class="gd">${esc(t.definition)}</span><span class="n" title="Claims that name it">${n}</span></button></li>`;
+    const n = termClaims.get(t.id).size, on = S.tf.includes(t.id), L = esc(t.label);
+    return `<li${on ? ` class="on"` : ""}><button type="button" class="gmain" data-pick="${esc(t.id)}"${GD.pick ? ` aria-pressed="${on}"` : ""}><span class="gt"><b>${L}</b> <span class="gc">${esc(TCAT.get(t.category) || "")}</span></span><span class="gd">${esc(t.definition)}</span><span class="n" title="Claims that name it">${n}</span></button>${GD.pick ? "" : `<span class="gact"><button type="button" class="btn" data-gf="${esc(t.id)}" aria-pressed="${on && S.tf.length === 1}" title="Show only this term on the map" aria-label="Show ${L} on the map">On the map</button><button type="button" class="btn" data-gc="${esc(t.id)}" title="Pick other terms to compare it with" aria-label="Compare ${L} with other terms">Compare with…</button></span>`}</li>`;
   }).join("")}</ul></section>`).join("") : `<p class="lead">No term found.</p>`) +
     `<section class="gl gcred"><h3>Sources and licences</h3>${glossaryCredits()}</section>`;
   $("gcount").textContent = q || GD.cat ? `${ts.length} of ${TERMS.length} terms` : `${TERMS.length} terms`;
+  renderPick();
 }
-function openGlossary() {
+// pick mode ("Compare with…"): the terms chosen so far, a click on a term adds or removes it, the list stays open
+function renderPick() {
+  const el = $("gpick");
+  el.hidden = !GD.pick;
+  if (!GD.pick) return;
+  const n = S.tf.length;
+  el.innerHTML = `<span class="tbl">Compare</span>${S.tf.map(id => `<span class="tbc"><button type="button" data-gp="term" data-id="${esc(id)}" tabindex="-1">${esc(tlabel(id))}</button><button type="button" class="tbx" data-gp="del" data-id="${esc(id)}" aria-label="Remove ${esc(tlabel(id))}">×</button></span>`).join("")}
+    <span class="w">${n < 2 ? "Click the other terms to compare it with." : "Click terms to add or remove them."}</span>
+    <button type="button" class="btn primary" data-gp="show"${n < 2 ? " disabled" : ""}>Show the comparison</button><button type="button" class="btn" data-gp="done">Done</button>`;
+}
+function openGlossary(o) {
   closeCard();
   $("results").hidden = true;
+  GD.pick = !!(o && o.pick === true);
   const d = $("gloss");
   renderGlossary();
   if (!d.open) { if (d.showModal) d.showModal(); else d.setAttribute("open", ""); }
   if ($("gsearch").focus) $("gsearch").focus();
 }
-function closeGlossary() { const d = $("gloss"); if (d.open) { if (d.close) d.close(); else d.removeAttribute("open"); } }
+function closeGlossary() { const d = $("gloss"); GD.pick = false; renderPick(); if (d.open) { if (d.close) d.close(); else d.removeAttribute("open"); } }
+$("gloss").addEventListener("close", () => { GD.pick = false; renderPick(); });
 $("glossbtn").addEventListener("click", openGlossary);
 $("gclose").addEventListener("click", closeGlossary);
 $("gloss").addEventListener("click", e => {
@@ -3290,11 +3373,204 @@ $("gloss").addEventListener("click", e => {
   const t = e.target.closest ? e.target : null;
   if (!t) return;
   const pick = t.closest("[data-pick]"), cat = t.closest("[data-cat]"), az = t.closest("[data-az]");
-  if (pick) { closeGlossary(); showTerm(pick.getAttribute("data-pick")); }
+  const gf = t.closest("[data-gf]"), gc = t.closest("[data-gc]"), gp = t.closest("[data-gp]");
+  if (gp) {
+    const act = gp.getAttribute("data-gp");
+    if (act === "del") removeFromFilter(gp.getAttribute("data-id"));
+    else if (act === "show") openCompare();
+    else if (act === "done") closeGlossary();
+  }
+  else if (gf) { const id = gf.getAttribute("data-gf"); closeGlossary(); showOnMap(id); }
+  else if (gc) {
+    const id = gc.getAttribute("data-gc");
+    addToFilter(id); GD.pick = true; renderGlossary();
+    const again = $("glist").querySelector && $("glist").querySelector(`[data-pick="${id}"]`);
+    if (again && again.focus) again.focus();
+  }
+  else if (pick && GD.pick) {
+    const id = pick.getAttribute("data-pick");
+    if (S.tf.includes(id)) removeFromFilter(id); else addToFilter(id);
+    renderGlossary();
+    const again = $("glist").querySelector && $("glist").querySelector(`[data-pick="${id}"]`);
+    if (again && again.focus) again.focus();
+  }
+  else if (pick) { closeGlossary(); showTerm(pick.getAttribute("data-pick")); }
   else if (cat) { GD.cat = cat.getAttribute("data-cat") || null; renderGlossary(); }
   else if (az) { const s = document.getElementById("gl-" + (az.getAttribute("data-az") === "#" ? "0" : az.getAttribute("data-az"))); if (s && s.scrollIntoView) s.scrollIntoView({ block: "start" }); }
 });
 $("gsearch").addEventListener("input", renderGlossary);
+
+// ---------- the term filter and the comparison ----------
+// Terms picked as a filter (S.tf, in the address as tf=): the map fades every paper and claim that carries none of
+// them. A claim carries a term as a hand-checked tag, as a mark in its text or as the term of a step of its model; a
+// paper carries it through its claims, its title, its gap or its aim. A term includes its narrower terms (S.tfWide,
+// on unless the address says tn=0). One term is a filter; two or more are a comparison: what carries all of them is
+// "shared" (a ring on the map) and comes first in the panel, which lists each term's own claims and the steps of
+// the model that name it (S.cmp, in the address as cp=1). Nothing is removed from the map, and the filter is kept
+// while you move about (Back does not undo it, as with Starred only); Esc, × or Clear remove it.
+const TF_FADE = 0.13;
+const tfSets = (index, id) => { const s = new Set(index.get(id)); if (S.tfWide) for (const x of belowOf(id)) for (const y of index.get(x)) s.add(y); return s; };
+let TFC = { key: null };
+function tfData() {
+  const key = S.tf.join(",") + (S.tfWide ? "+" : "-");
+  if (TFC.key === key) return TFC;
+  const claims = S.tf.map(id => tfSets(termClaims, id)), papers = S.tf.map(id => tfSets(termPapers, id));
+  const all = sets => new Set(sets.length ? [...sets[0]].filter(x => sets.every(s => s.has(x))) : []);
+  const any = sets => new Set(sets.flatMap(s => [...s]));
+  return (TFC = { key, claims, papers, cAll: all(claims), pAll: all(papers), cAny: any(claims), pAny: any(papers) });
+}
+const tfMatch = id => !S.tf.length || (isClaim(id) ? tfData().cAny.has(id) : tfData().pAny.has(id));
+const tfShared = id => S.tf.length > 1 && (isClaim(id) ? tfData().cAll.has(id) : tfData().pAll.has(id));
+const tfFade = id => tfMatch(id) ? 1 : TF_FADE;
+const tlabel = id => TERM.get(id).label;
+const tfFrom = () => S.term ? "term:" + S.term : S.cmp ? "cmp" : S.ext || S.sel || S.view.focus || "";   // the panel a step leaves, for its back link
+function tfCounts() {
+  const d = tfData(), n = S.tf.length;
+  return n > 1 ? `${d.cAll.size} shared claims · ${plural(d.pAll.size, "paper")}`
+    : `${plural(d.cAny.size, "claim")} · ${plural(d.pAny.size, "paper")}`;
+}
+function updateTermBar(focusFirst) {
+  const bar = $("termbar"), n = S.tf.length;
+  document.body.classList.toggle("tfon", n > 0);
+  bar.hidden = !n;
+  if (!n) { bar.innerHTML = ""; document.body.style.setProperty("--tbh", "0px"); return; }
+  const chips = S.tf.map(id => `<span class="tbc"><button type="button" data-tb="term" data-id="${esc(id)}" title="${esc(tlabel(id))}: open in the panel">${esc(tlabel(id))}</button><button type="button" class="tbx" data-tb="del" data-id="${esc(id)}" aria-label="Remove ${esc(tlabel(id))} from the filter" title="Remove">×</button></span>`).join("");
+  const narrow = S.tf.some(id => belowOf(id).length);
+  bar.innerHTML = `<div class="tbr"><span class="tbl">${n > 1 ? "Comparing" : "Only"}</span>${chips}<button type="button" class="btn" data-tb="add" title="Pick more terms to compare">+ Compare</button></div>
+    <div class="tbr"><span class="tbn"${n > 1 ? ` title="With any of the terms: ${plural(tfData().cAny.size, "claim")} in ${plural(tfData().pAny.size, "paper")}"` : ""}>${tfCounts()}</span>${narrow ? `<label class="twide" title="Count the narrower terms of each term too"><input type="checkbox" data-tb="wide"${S.tfWide ? " checked" : ""}> narrower</label>` : ""}<button type="button" class="btn" data-tb="details" title="${n > 1 ? "The comparison" : "The term"} in the panel">Details ▸</button><button type="button" class="ib tbclear" data-tb="clear" aria-label="Clear the term filter (Esc)" title="Clear (Esc)">×</button></div>`;
+  document.body.style.setProperty("--tbh", (bar.offsetHeight || 60) + "px");
+  if (focusFirst && bar.querySelector) { const b = bar.querySelector(focusFirst === "wide" ? "[data-tb=wide]" : "button"); if (b && b.focus) b.focus(); }
+}
+function tfChanged(msg, o = {}) {
+  TFC.key = null;
+  if (!S.tf.length) S.cmp = false;
+  updateTermBar(o.focus);
+  draw();
+  syncUrl();
+  if (S.cmp || S.term) { const y = $("pbody").scrollTop; renderPanel(); $("pbody").scrollTop = y; }
+  if (S.list) renderList();
+  renderPick();
+  if (msg) say(msg);
+}
+const tfNow = () => S.tf.length === 1 ? `${tlabel(S.tf[0])}: ${tfCounts()}.` : `Comparing ${S.tf.map(tlabel).join(", ")}. ${tfCounts()}.`;
+function setTermFilter(ids, o = {}) {
+  const next = [...new Set(ids.filter(x => TERM.has(x)))];
+  if (next.join() === S.tf.join()) return;
+  S.tf = next;
+  tfChanged(next.length ? tfNow() : "The term filter is off.", o);
+}
+const addToFilter = (id, o) => { if (TERM.has(id) && !S.tf.includes(id)) setTermFilter([...S.tf, id], o); };
+const removeFromFilter = (id, o) => { if (S.tf.includes(id)) setTermFilter(S.tf.filter(x => x !== id), o); };
+// without the comparison panel, Esc, × and Clear all end here; with it, closing the panel steps back first
+function clearTermFilter() {
+  if (!S.tf.length) return;
+  const wasCmp = S.cmp;
+  S.tf = [];
+  tfChanged("The term filter is off.");
+  if (wasCmp) { S.cmp = true; closeCompare(); }
+}
+function setTfWide(on, key) {
+  S.tfWide = !!on;
+  tfChanged(S.tf.length ? tfNow() : "", { focus: key ? "wide" : false });
+}
+// "Show on the map" (in a card, a term's panel or the glossary): this term alone as the filter, or off if it was the filter
+function showOnMap(id) {
+  if (!TERM.has(id)) return;
+  if (S.list) setList(false);
+  if (PHONE.matches && document.body.dataset.sheet === "full") setSheet("peek");
+  if (S.tf.length === 1 && S.tf[0] === id) return setTermFilter([]);
+  setTermFilter([id]);
+}
+// "Compare with…": this term joins the filter and the glossary opens to pick the others
+function startCompare(id) {
+  if (!TERM.has(id)) return;
+  closeCard();
+  addToFilter(id);
+  openGlossary({ pick: true });
+}
+function openCompare() {
+  if (!S.tf.length) return;
+  closeCard();
+  closeGlossary();
+  if (S.cmp) { if (PHONE.matches) setSheet("full"); else if (!DESK.matches) openPanel("open"); return; }
+  history.replaceState({ ...(history.state || {}), scroll: $("pbody").scrollTop }, "");
+  panelFrom = tfFrom();
+  try { S.cmp = true; S.term = null; S.ext = null; S.cmpAll = new Set(); pushUrl(); } finally { panelFrom = null; }
+  refreshUi();
+  say(S.tf.length > 1 ? `Comparison of ${S.tf.map(tlabel).join(", ")}, shown in the panel.` : `${tlabel(S.tf[0])}: the term filter, shown in the panel.`);
+  if (PHONE.matches) setSheet("full");
+  else if (!DESK.matches) openPanel("open");
+}
+function closeCompare() {
+  if (!S.cmp) return;
+  if (history.state && typeof history.state.from === "string") return history.back();
+  S.cmp = false;
+  syncUrl();
+  refreshUi();
+}
+$("termbar").addEventListener("click", e => {
+  const b = e.target.closest ? e.target.closest("[data-tb]") : null;
+  if (!b) return;
+  const act = b.getAttribute("data-tb"), id = b.getAttribute("data-id"), key = e.detail === 0;   // detail 0: by keyboard
+  if (act === "del") removeFromFilter(id, { focus: key });
+  else if (act === "clear") clearTermFilter();
+  else if (act === "add") openGlossary({ pick: true });
+  else if (act === "wide") setTfWide(!S.tfWide, key);
+  else if (act === "term") showTerm(id);
+  else if (act === "details") { if (S.tf.length > 1) openCompare(); else showTerm(S.tf[0]); }
+});
+// the panel of a comparison (or of a filter of one term, with the hint to pick another)
+function comparePanel() {
+  const ids = S.tf, n = ids.length, d = tfData();
+  const lab = id => esc(tlabel(id));
+  const close = `<button type="button" class="ib xclose" data-act="cclose" aria-label="Close the comparison" title="Close the comparison">×</button>`;
+  const head = `<div class="ph"><span class="fpath"><span class="gtag">${n > 1 ? "term comparison" : "term filter"}</span></span>${close}</div>
+    <div class="peekline"><div class="pt"><b>${ids.map(lab).join(" · ")}</b>${n > 1 ? ` · ${plural(d.cAll.size, "claim")} with all of them` : ` · ${tfCounts()}`}</div>
+      <div class="pa"><button type="button" class="btn primary" data-act="expand">Details ▴</button><button type="button" class="ib" data-act="cclose" aria-label="Close the comparison">×</button></div></div>`;
+  const row = (cid, extra = "") => { const c = C.get(cid); return `<li><button type="button" data-act="select" data-id="${esc(cid)}"><span class="sw dia" style="--c:${colour(P.get(c.paper).field)}"></span><span class="t"><b>${esc(clabel(cid))}</b> · ${esc(c.text)}${extra}</span></button></li>`; };
+  const prow = k => `<li><button type="button" data-act="select" data-id="${esc(k)}"><span class="sw" style="--c:${colour(P.get(k).field)}"></span><span class="t">${esc(plabel(k))} · ${esc(P.get(k).title)}</span></button></li>`;
+  const list = (key, items, mk) => {
+    const shown = S.cmpAll.has(key) ? items : items.slice(0, TERM_ROWS);
+    return `<ul class="plist">${shown.map(mk).join("")}</ul>${items.length > shown.length ? `<p><button type="button" class="btn" data-act="call" data-k="${esc(key)}">Show all ${items.length}</button></p>` : ""}`;
+  };
+  const narrow = ids.some(id => belowOf(id).length);
+  const table = `<table class="cmpt"><thead><tr><th scope="col">Term</th><th scope="col">Claims</th><th scope="col">Papers</th></tr></thead><tbody>
+    ${ids.map((id, i) => `<tr><th scope="row">${lab(id)}</th><td>${d.claims[i].size}</td><td>${d.papers[i].size}</td></tr>`).join("")}
+    ${n > 1 ? `<tr class="all"><th scope="row">All ${n} together</th><td>${d.cAll.size}</td><td>${d.pAll.size}</td></tr>` : ""}</tbody></table>`;
+  let body = "";
+  if (n > 1) {
+    const shared = [...d.cAll].sort(newestFirst);
+    const pOnly = [...d.pAll].filter(k => !(claimsOf.get(k) || []).some(c => d.cAll.has(c.id))).sort(newestFirst);
+    body += `<h3>Claims with all ${n} terms (${shared.length})</h3>${shared.length ? list("shared", shared, c => row(c)) : `<p class="lead">No claim carries all of them.</p>`}`;
+    if (pOnly.length) body += `<h3>Papers with all of them, but not together in one claim (${pOnly.length})</h3><p class="note">The terms are in different claims of the paper, or in its title, gap or aim.</p>${list("ponly", pOnly, prow)}`;
+  }
+  ids.forEach((id, i) => {
+    const own = [...d.claims[i]].filter(c => n < 2 || !d.cAll.has(c)).sort(newestFirst);
+    const other = c => { const w = ids.filter((x, j) => j !== i && d.claims[j].has(c)); return w.length ? `<span class="xnote">also with ${w.map(lab).join(", ")}</span>` : ""; };
+    body += `<h3>${n > 1 ? `With ${lab(id)}, not all together` : "Claims"} (${own.length})</h3>${own.length ? list("own" + i, own, c => row(c, other(c))) : `<p class="lead">${n > 1 ? "None." : "No claim of the atlas names it yet."}</p>`}`;
+  });
+  ids.forEach((id, i) => {
+    const set = new Set([id, ...(S.tfWide ? belowOf(id) : [])]), steps = [];
+    for (const cid of [...d.claims[i]].sort(newestFirst)) {
+      const m = C.get(cid).model;
+      if (m) for (const k of ["from", "to", "measures"]) if (m[k] && m[k].term && set.has(m[k].term)) steps.push({ cid, k, sl: m[k] });
+    }
+    const papers = [...new Set(steps.map(x => C.get(x.cid).paper))].sort(newestFirst);
+    const lv = sl => LEVEL.has(sl.level) ? LEVEL.get(sl.level).label : sl.level;
+    body += `<h3>Steps of the model that name ${lab(id)} (${steps.length})</h3>`;
+    body += steps.length ? `<p class="note">${plural(steps.length, "step")} in ${plural(papers.length, "paper")}: ${papers.slice(0, 12).map(k => `<button type="button" class="cid" data-act="select" data-id="${esc(k)}">${esc(plabel(k))}</button>`).join(", ")}${papers.length > 12 ? `, and ${papers.length - 12} more` : ""}</p>
+      ${list("steps" + i, steps, x => `<li><button type="button" data-act="select" data-id="${esc(x.cid)}"><span class="sw dia" style="--c:${colour(P.get(C.get(x.cid).paper).field)}"></span><span class="t"><b>${esc(clabel(x.cid))}</b> · <span class="role">${x.k}</span> ${esc(x.sl.what || "")}<span class="xnote">${esc(lv(x.sl))}${x.sl.term !== id ? ` · by the narrower term ${esc(tlabel(x.sl.term))}` : ""}</span></span></button></li>`)}`
+      : `<p class="lead">No step of the model names it.</p>`;
+  });
+  return `${head}
+    <h2>${n > 1 ? "Comparing " + ids.map(lab).join(" and ") : "Term filter: " + lab(ids[0])}</h2>
+    <p class="tchips"><span class="w">Terms</span>${ids.map(id => `<span class="tbc"><button type="button" data-act="term" data-id="${esc(id)}">${lab(id)}</button><button type="button" class="tbx" data-act="tfdel" data-id="${esc(id)}" aria-label="Remove ${lab(id)} from the filter">×</button></span>`).join("")}</p>
+    <p class="tact"><button type="button" class="btn" data-act="tfadd">+ Add a term</button><button type="button" class="btn" data-act="tfclear">Clear the filter</button></p>
+    ${narrow ? `<p class="lead"><label class="twide"><input type="checkbox" data-act="tfwide"${S.tfWide ? " checked" : ""}> with the narrower terms</label></p>` : ""}
+    ${n < 2 ? `<p class="note">One term is a filter of the map. Add a second term to compare: the claims and papers with both come first.</p>` : ""}
+    <p class="note">The map fades what carries none of the terms${n > 1 ? " and rings what carries all of them" : ""}.</p>
+    ${table}${body}`;
+}
 
 // the search: terms by their name or another name (a group of their own, first), and the papers and claims that
 // name a term the query names exactly, whichever of its names they use (narrower terms only in the term's panel)
@@ -3332,7 +3608,8 @@ document.addEventListener("keydown", e => {
     if (PHONE.matches && document.body.dataset.sheet === "full") return setSheet("peek");
     if (S.ext) return closeExternal();
     if (S.term) return closeTerm();
-    if (S.sel) unselect(); else if (S.view.focus) up(); else closePanel();
+    if (S.cmp) return closeCompare();
+    if (S.sel) unselect(); else if (S.tf.length) clearTermFilter(); else if (S.view.focus) up(); else closePanel();
     return;
   }
   if (typing || e.metaKey || e.ctrlKey || e.altKey) return;
@@ -3358,6 +3635,7 @@ function applyScreen() {
   else $("panel").style.removeProperty("--sheet");
   fit();
   if (S.frame) draw();
+  if (S.tf.length) updateTermBar();
 }
 let resizeT = null;
 window.addEventListener("resize", () => { clearTimeout(resizeT); resizeT = setTimeout(applyScreen, 120); });
@@ -3392,8 +3670,9 @@ DARK.addEventListener && DARK.addEventListener("change", applyTheme);     // fol
   $("starbar").hidden = $("zoombar").hidden = $("depthbar").hidden = S.list;
   if (!history.state || typeof history.state.mga !== "number") history.replaceState({ mga: 0 }, "", location.href);
   const hash0 = location.hash;                              // the address's #fig/<id>, before the view rewrites the address
-  go(st.view, { ext: st.ext, term: st.term });
-  if ((S.sel || S.ext || S.term) && !DESK.matches && !PHONE.matches) openPanel("open");
+  S.tf = st.tf; S.tfWide = st.tfWide; updateTermBar();
+  go(st.view, { ext: st.ext, term: st.term, cmp: st.cmp });
+  if ((S.sel || S.ext || S.term || S.cmp) && !DESK.matches && !PHONE.matches) openPanel("open");
   openFromHash();
   figFromHash(hash0);
 })();
@@ -3401,11 +3680,13 @@ DARK.addEventListener && DARK.addEventListener("change", applyTheme);     // fol
 // test hook
 window.__mga = {
   version: VERSION, data: D, layout: (v, m) => LAYOUT.layout(D, v, m || S.mode),
-  state: () => ({ view: { ...S.view }, mode: S.mode, sel: S.sel, ext: S.ext, term: S.term, level: S.level, list: S.list, order: `${S.sort}-${S.sortDir}`, depth: S.depth, depthMax: DEPTH_MAX, z: { ...S.z }, query: stateQuery() }),
+  state: () => ({ view: { ...S.view }, mode: S.mode, sel: S.sel, ext: S.ext, term: S.term, tf: [...S.tf], tfWide: S.tfWide, cmp: S.cmp, cur: S.cur, level: S.level, list: S.list, order: `${S.sort}-${S.sortDir}`, depth: S.depth, depthMax: DEPTH_MAX, z: { ...S.z }, query: stateQuery() }),
   frame: () => S.frame, resetAll, showExternal, closeExternal, select, focus, drill, up, fullAtlas, setMode, setList, setLevel, moveCursor, setHover, setDepth, setSort, pictureSvg, pictureName, pictureCaption, disc: () => ({ x: S.cx + S.z.px, y: S.cy + S.z.py, r: R * sc() }), search: searchAll,
+  setTermFilter, addToFilter, removeFromFilter, clearTermFilter, setTfWide, showOnMap, startCompare, openCompare, closeCompare, tfMatch, tfShared, tfData: () => { const d = tfData(); return { cAll: [...d.cAll], pAll: [...d.pAll], cAny: [...d.cAny], pAny: [...d.pAny] }; },
   showTerm, closeTerm, openGlossary, closeGlossary, setMarks, openCard, closeCard, searchTerms, searchAll, marks: () => S.marks,
   card: () => ({ id: TC.id, pinned: TC.pinned, open: !$("termcard").hidden }), termClaims: id => [...(termClaims.get(id) || [])],
   openHelp, closeHelp, helpTargets, toggleStar, setStarOnly, loadStars, stars: () => [...STARS], starOnly: () => !!S.starOnly, recent: () => RECENT.map(r => ({ ...r })), loadRecent, showRecent, ago,
+  dim: id => { const d = pool.dot.get(id) || pool.cdot.get(id); return d ? { shown: d.g.getAttribute("display") !== "none", op: +d.g.getAttribute("opacity"), shared: d.dot.classList.contains("tsh") } : null; },
   fav: id => { const d = pool.dot.get(id) || pool.cdot.get(id), ch = pool.chip.get(id); return { ring: !!d && d.ring.getAttribute("display") !== "none", dot: d ? d.dot.getAttribute("class") : null, chip: ch && ch.g.getAttribute("display") !== "none" ? ch.g.getAttribute("class") : null, star: !!ch && ch.st.getAttribute("display") !== "none" && ch.st.textContent === "★", width: ch ? +ch.rect.getAttribute("width") : 0, name: ch ? ch.nm.textContent : "" }; }, openFig, closeFig, stepFig, figure: () => ({ id: LB.id, fit: LB.fit, open: $("lightbox").open, list: [...LB.list] }), paperPanel, claimPanel, stateQuery, readUrl, labels: () => [...pool.chip].filter(([, e]) => e.g.getAttribute("display") !== "none").map(([id]) => id),
 };
 </script>
