@@ -3203,8 +3203,15 @@ window.MGA = {
    "openalex": "W2003244991",
    "field": "tgfb/signalling",
    "role": "other",
+   "gap_aim": {
+    "gap": "TGF-beta and its receptors are ubiquitous and the receptors mediate the many responses to TGF-beta, but how the type I and II receptors are synthesized, processed and regulated by ligand was not well understood.",
+    "aim": "To characterize the biosynthesis and processing of the TGF-beta type I and II receptors and how the ligand regulates them.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "18,44,52"
+    "title": "18,44,52",
+    "gap": "0,8,52",
+    "aim": "55,63,52"
    }
   },
   {
@@ -3245,8 +3252,15 @@ window.MGA = {
    "openalex": "W2021400005",
    "field": "tgfb/responses",
    "role": "other",
+   "gap_aim": {
+    "gap": "Unlike the TGF-beta1 and beta2 isoforms, TGF-beta3 can downregulate scarring and fibrosis in vivo under some conditions, but its direct effects on human dermal fibroblasts, and whether they depend on TGF-beta1, were not established.",
+    "aim": "To determine the direct effects of TGF-beta3 on cultured human dermal fibroblasts (DNA, collagen and procollagen synthesis) and test whether they act through TGF-beta1-dependent or independent mechanisms, using TGF-beta1 knockout fibroblasts.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "0,6,52;32,40,73"
+    "title": "0,6,52;32,40,73",
+    "gap": "11,20,52;55,67,36;68,76,48;153,159,65;160,171,79",
+    "aim": "35,44,52;63,69,65;70,81,79;88,96,73;101,112,74"
    }
   },
   {
@@ -3275,8 +3289,15 @@ window.MGA = {
    "openalex": "W2012180376",
    "field": "tgfb/signalling",
    "role": "other",
+   "gap_aim": {
+    "gap": "TGF-beta activity can be modulated by matrix polysaccharides, but whether the three TGF-beta isoforms differ in how they bind heparin and heparan sulfate had not been compared.",
+    "aim": "To compare the binding of TGF-beta1, -beta2 and -beta3 to heparin and heparan sulfate and test how these polysaccharides affect their biological activity.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "23,49,52"
+    "title": "23,49,52",
+    "gap": "0,8,52",
+    "aim": "26,35,52"
    }
   },
   {
@@ -3325,8 +3346,15 @@ window.MGA = {
    "openalex": "W2101314011",
    "field": "tgfb/in-vivo",
    "role": "other",
+   "gap_aim": {
+    "gap": "Several TGF-beta isoforms exist and TGF-beta1 and beta3 knockouts had defined some roles, but the developmental functions specific to TGF-beta2, and whether they overlap the other isoforms, were unknown.",
+    "aim": "To generate TGF-beta2 knockout mice and characterize their developmental defects, comparing them with the phenotypes of the other TGF-beta knockouts.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "0,5,52"
+    "title": "0,5,52",
+    "gap": "8,16,52",
+    "aim": "12,21,52"
    }
   },
   {
@@ -3371,8 +3399,15 @@ window.MGA = {
    "openalex": "W1993886329",
    "field": "skin/epidermis",
    "role": "other",
+   "gap_aim": {
+    "gap": "Skin pigmentation and epidermal thickness are considered the main factors in human UV sensitivity, but their relationship to constitutive photosensitivity in UV-unexposed skin had not been quantified together.",
+    "aim": "To measure, in UV-unexposed buttock skin of Caucasian adults, how constitutive UV sensitivity relates to skin pigmentation and to the thickness of the stratum corneum and cellular epidermis.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "0,19,71;21,25,63"
+    "title": "0,19,71;21,25,63",
+    "gap": "0,4,63;22,41,71",
+    "aim": "36,40,63;44,53,82;151,166,69;180,189,64"
    }
   },
   {
@@ -3413,8 +3448,15 @@ window.MGA = {
    "openalex": "W2016238697",
    "field": "tgfb/responses",
    "role": "other",
+   "gap_aim": {
+    "gap": "A suitable animal model of skin fibrosis induced by exogenous growth factors, and the cooperative action of TGF-beta with other factors in producing persistent fibrosis, was lacking.",
+    "aim": "To build a newborn-mouse model of subcutaneous fibrosis by injecting TGF-beta alone or with basic fibroblast growth factor, and to examine CTGF expression in the fibrotic tissue.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "13,25,70;33,41,48;61,87,52;126,136,79"
+    "title": "13,25,70;33,41,48;61,87,52;126,136,79",
+    "gap": "27,31,63;32,40,48;108,116,52",
+    "aim": "34,46,70;47,55,48;69,77,52;98,108,79"
    }
   },
   {
@@ -3434,7 +3476,12 @@ window.MGA = {
    "pmid": "9329009",
    "openalex": "W1971378522",
    "field": "skin/hypodermis",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "The ultrastructure and microanatomical organization of the cutaneous microcirculation, and how its findings tie to functional measurements such as laser Doppler flowmetry, were scattered across the literature.",
+    "aim": "To review the ultrastructure and microanatomical organization of the cutaneous microcirculation and relate it to its physiological and functional behaviour.",
+    "basis": "inferred"
+   }
   },
   {
    "key": "nakao1997smad",
@@ -3494,8 +3541,15 @@ window.MGA = {
    "openalex": "W2150073419",
    "field": "tgfb/signalling",
    "role": "other",
+   "gap_aim": {
+    "gap": "How the TGF-beta type II receptor activates the type I receptor was fairly well understood, but little was known about the intracellular events that follow receptor activation, including how Smad2, Smad3 and Smad4 transmit the signal.",
+    "aim": "To show how the TGF-beta type I receptor, once phosphorylated by the type II receptor, recruits and phosphorylates Smad2 and Smad3, which then form complexes with Smad4 to carry the TGF-beta signal.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "43,48,55"
+    "title": "43,48,55",
+    "gap": "8,16,52;191,196,55",
+    "aim": "16,24,52;47,61,60;115,120,55"
    }
   },
   {
@@ -3556,8 +3610,15 @@ window.MGA = {
    "openalex": "W1553444759",
    "field": "tgfb/signalling",
    "role": "other",
+   "gap_aim": {
+    "gap": "Smad2 and Smad3 transmit TGF-beta signals, but how TGF-beta family signalling is switched off was unclear.",
+    "aim": "To identify Smad7 and test whether it acts as an intracellular antagonist of TGF-beta signalling.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "18,23,55;27,31,52"
+    "title": "18,23,55;27,31,52",
+    "gap": "0,5,55;25,33,52",
+    "aim": "12,17,55;77,85,52"
    }
   },
   {
@@ -3582,6 +3643,11 @@ window.MGA = {
    "openalex": "W2086335524",
    "field": "transport/range",
    "role": "other",
+   "gap_aim": {
+    "gap": "Intercellular signalling by secreted cyto- and chemokines depends on both transport and cellular secretion rates, but these two had not been analysed together quantitatively to define the limits of such signalling.",
+    "aim": "To combine transport physics with secretion kinetics in a quantitative analysis that defines characteristic length and time scales, and the key dimensionless parameter groups, of intercellular signalling.",
+    "basis": "stated"
+   },
    "marks": {
     "title": "127,136,95"
    }
@@ -3607,8 +3673,15 @@ window.MGA = {
    "openalex": "W2083876734",
    "field": "physics/molecules",
    "role": "group",
+   "gap_aim": {
+    "gap": "Attaching an individual DNA molecule at a chosen position on a substrate, needed for polymer interconnects and submicron device fabrication, and then stretching it to measure its mechanics, had not been achieved.",
+    "aim": "To use an optical tweezer to graft a single DNA-tethered bead to an atomic-force-microscope cantilever at a localized site and measure the DNA's force-extension behaviour.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "63,75,91;94,109,92"
+    "title": "63,75,91;94,109,92",
+    "gap": "85,92,100",
+    "aim": "10,25,92"
    }
   },
   {
@@ -3645,8 +3718,15 @@ window.MGA = {
    "openalex": "W1978081956",
    "field": "tgfb/signalling",
    "role": "other",
+   "gap_aim": {
+    "gap": "The biological activities of TGF-beta1 were extensively studied, but how its own expression is regulated remained obscure.",
+    "aim": "To test whether insulin-like growth factor-1 induces TGF-beta1 expression in dermal fibroblasts and to suggest a mechanism.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "13,39,52;78,84,65;85,96,79"
+    "title": "13,39,52;78,84,65;85,96,79",
+    "gap": "29,38,52",
+    "aim": "53,62,52;77,83,65;84,95,79"
    }
   },
   {
@@ -3673,7 +3753,12 @@ window.MGA = {
    "doi": "10.1063/1.121798",
    "openalex": "W2064071893",
    "field": "physics/molecules",
-   "role": "group"
+   "role": "group",
+   "gap_aim": {
+    "gap": "Measuring the flexibility and small-force fluctuations of a single DNA molecule needed better force resolution than existing force-extension assays provided.",
+    "aim": "To develop a light-backscattering technique on an optically tethered bead that detects its Brownian fluctuations and so probes DNA flexibility and entropic elasticity at high force resolution.",
+    "basis": "stated"
+   }
   },
   {
    "key": "shivashankar1998lithography",
@@ -3695,7 +3780,12 @@ window.MGA = {
    "doi": "10.1063/1.121852",
    "openalex": "W2073844342",
    "field": "physics/molecules",
-   "role": "group"
+   "role": "group",
+   "gap_aim": {
+    "gap": "A direct, maskless way to pattern specific biomolecules at submicron resolution for ligand-receptor and DNA recognition, suitable for biochips and bioelectronics, was lacking.",
+    "aim": "To use a focused near-infrared laser to ablate submicron patterns in a thin gold film and localize biomolecule-coated particles (avidin, single-stranded DNA) along them for specific biomolecular recognition.",
+    "basis": "inferred"
+   }
   },
   {
    "key": "serini1998eda",
@@ -3739,8 +3829,15 @@ window.MGA = {
    "openalex": "W2018128871",
    "field": "tgfb/responses",
    "role": "other",
+   "gap_aim": {
+    "gap": "TGF-beta1 promotes myofibroblast differentiation and the de novo expression of ED-A fibronectin, but whether ED-A fibronectin itself is required for TGF-beta1 to induce the myofibroblast phenotype was unknown.",
+    "aim": "To test, in granulation tissue in vivo and in fibroblasts in vitro, whether ED-A fibronectin deposition is necessary for TGF-beta1 induction of alpha-smooth muscle actin, using an anti-ED-A antibody.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "4,15,77;43,58,47;82,108,52"
+    "title": "4,15,77;43,58,47;82,108,52",
+    "gap": "0,9,52;19,32,47;33,48,40;84,95,77",
+    "aim": "46,57,79;81,92,77;121,130,52;150,169,47"
    }
   },
   {
@@ -3781,8 +3878,15 @@ window.MGA = {
    "openalex": "W2012297781",
    "field": "tgfb/activation",
    "role": "other",
+   "gap_aim": {
+    "gap": "TGF-beta drives matrix synthesis and is upregulated in fibrosis and wound healing, and the extracellular matrix might store it, but where latent TGF-beta and its binding protein LTBP-1 sit on skin matrix elements was not known.",
+    "aim": "To map the in situ distribution of LTBP-1 and latent TGF-beta1 on extracellular-matrix elements of normal and regenerating human skin and test whether the microfibrillar apparatus is a repository for latent TGF- beta1.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "55,81,52;103,107,53"
+    "title": "55,81,52;103,107,53",
+    "gap": "0,8,52;40,51,36;55,63,48;68,73,49;91,111,76;138,148,53;192,196,63",
+    "aim": "35,39,53;129,133,63"
    }
   },
   {
@@ -3802,8 +3906,15 @@ window.MGA = {
    "openalex": "W2029375419",
    "field": "transport/diffusion",
    "role": "other",
+   "gap_aim": {
+    "gap": "Many mathematical models had been proposed for how hydrogels restrict solute diffusion, but which of the prevalent models actually predicts measured diffusion well had not been systematically assessed.",
+    "aim": "To review the most prevalent models of solute diffusion in hydrogels and compare their predictions against diffusion data from the literature to judge their predictive ability.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "7,16,95"
+    "title": "7,16,95",
+    "gap": "77,86,95",
+    "aim": "46,55,95"
    }
   },
   {
@@ -3828,8 +3939,15 @@ window.MGA = {
    "openalex": "W1973944706",
    "field": "skin/thickness",
    "role": "other",
+   "gap_aim": {
+    "gap": "Skin ageing splits into chronological ageing and photoageing, but measuring the degree of each separately in living human skin was difficult.",
+    "aim": "To evaluate 20 MHz ultrasonography for quantifying chronological ageing and photoageing in vivo by comparing echogenicity and thickness across sun-exposed and non-exposed skin sites in adults across the age range.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "41,47,46;85,89,63"
+    "title": "41,47,46;85,89,63",
+    "gap": "0,4,63;5,11,46",
+    "aim": "15,18,83;65,71,46;171,175,63"
    }
   },
   {
@@ -3850,8 +3968,15 @@ window.MGA = {
    "venue": "Acta dermato-venereologica",
    "field": "skin/thickness",
    "role": "other",
+   "gap_aim": {
+    "gap": "The quantitative pattern of facial-skin reflectivity on ultrasound had not been described, and site- and age-related variation of facial skin thickness and echogenicity had drawn little attention.",
+    "aim": "To measure site- and age-dependent variation in facial skin thickness and echogenicity at twelve facial sites in women of different ages using a 20 MHz B-scanner.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "21,35,71"
+    "title": "21,35,71",
+    "gap": "35,39,63;56,66,83;137,151,71",
+    "aim": "55,69,71;148,151,83"
    }
   },
   {
@@ -3868,8 +3993,14 @@ window.MGA = {
    "venue": "The Rockefeller University",
    "field": "physics/molecules",
    "role": "group",
+   "gap_aim": {
+    "gap": "Single-molecule micromanipulation had not been brought to bear on DNA as both a polymer and a molecular code: a way to graft and stretch an individual DNA, to resolve small forces on it, and to watch a protein assemble on it was lacking.",
+    "aim": "To develop a combined atomic-force-microscope, optical-tweezer and light-backscattering method that grafts and stretches single DNA molecules, measures their entropic elasticity at high force resolution, follows RecA polymerization on DNA, and builds biochips by localized-light lithography.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "5,12,100"
+    "title": "5,12,100",
+    "gap": "0,15,94;80,87,100;173,179,1"
    }
   },
   {
@@ -3918,8 +4049,15 @@ window.MGA = {
    "openalex": "W2076541697",
    "field": "tgfb/responses",
    "role": "other",
+   "gap_aim": {
+    "gap": "TGF-beta1 curbs normal melanocyte growth in an autocrine way while melanoma cells may escape it, but the expression and growth-controlling potency of the TGF-beta2 and TGF-beta3 isoforms in melanoma were largely unknown.",
+    "aim": "To measure mRNA and protein of all three TGF-beta isoforms and test their antiproliferative action across a panel of melanoma cell lines from primary and metastatic tumours.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "19,27,50;47,55,52"
+    "title": "19,27,50;47,55,52",
+    "gap": "0,9,52;23,33,81;67,75,50",
+    "aim": "11,15,36;41,49,52;117,125,50"
    }
   },
   {
@@ -3984,8 +4122,15 @@ window.MGA = {
    "openalex": "W1998975199",
    "field": "tgfb/activation",
    "role": "other",
+   "gap_aim": {
+    "gap": "TGF-beta is secreted latent, bound to its latency-associated peptide, and its extracellular activation in vivo is critical but was incompletely understood.",
+    "aim": "To show that the integrin alpha-v-beta6 binds the TGF-beta1 latency-associated peptide and locally activates TGF-beta1, and to test whether this explains the inflammation and fibrosis phenotypes of integrin-null mice.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "54,62,48;68,76,8;102,112,53"
+    "title": "54,62,48;68,76,8;102,112,53",
+    "gap": "0,8,52;42,49,53",
+    "aim": "17,25,8;50,59,52;60,67,53;175,183,48"
    }
   },
   {
@@ -4014,8 +4159,15 @@ window.MGA = {
    "openalex": "W1977815598",
    "field": "tgfb/responses",
    "role": "other",
+   "gap_aim": {
+    "gap": "Myofibroblasts drive wound contraction as resistance to contractile force rises, suggesting their differentiation by cytokines may depend on how much the matrix resists deformation, which had not been directly tested.",
+    "aim": "To examine how the compliance of collagen substrates regulates TGF-beta1 induction of alpha-smooth muscle actin in fibroblasts, culturing cells in collagen gels of differing stiffness and tension.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "18,26,73;42,68,52;86,105,47;109,120,79"
+    "title": "18,26,73;42,68,52;86,105,47;109,120,79",
+    "gap": "0,14,47;21,26,49;56,73,1;98,113,40;117,126,57",
+    "aim": "33,41,73;63,72,52;92,111,47;115,126,79;174,183,2"
    }
   },
   {
@@ -4048,8 +4200,14 @@ window.MGA = {
    "openalex": "W2084856116",
    "field": "physics/molecules",
    "role": "group",
+   "gap_aim": {
+    "gap": "RecA's role in recombination is well documented, but the molecular kinetics of how it polymerizes on a single double-stranded DNA and changes the DNA's elasticity had not been measured directly.",
+    "aim": "To measure RecA polymerization on an optically trapped single lambda-DNA molecule by force-extension and hydrodynamic recoil, with and without ATP hydrolysis, and model the assembly.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "23,38,37;52,67,94"
+    "title": "23,38,37;52,67,94",
+    "gap": "110,125,37"
    }
   },
   {
@@ -4074,8 +4232,15 @@ window.MGA = {
    "openalex": "W1999286435",
    "field": "delivery/cell-therapy",
    "role": "other",
+   "gap_aim": {
+    "gap": "Cell therapy often uses fetal or young cells for their benefits, but the survival, distribution and host tolerance of transplanted fetal fibroblasts in adult dermis, next to adult fibroblast sources, was not characterized.",
+    "aim": "To track fluorescently labelled fetal rabbit, adult rabbit (autogenic and allogenic) and adult pig (xenogenic) fibroblasts injected into adult rabbit dermis over eight weeks and compare their survival and distribution.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "19,30,79;84,90,65"
+    "title": "19,30,79;84,90,65",
+    "gap": "137,148,79;158,164,65",
+    "aim": "111,122,79;150,156,65"
    }
   },
   {
@@ -4128,8 +4293,15 @@ window.MGA = {
    "openalex": "W2087027548",
    "field": "tgfb/responses",
    "role": "other",
+   "gap_aim": {
+    "gap": "Skin fibrosis is thought to develop under growth factors such as TGF-beta, bFGF and CTGF, but an animal model reproducing persistent fibrosis by exogenous growth factors, clarifying their interaction, was lacking.",
+    "aim": "To build a mouse skin-fibrosis model by injecting TGF-beta, CTGF and bFGF into newborn subcutis and test how TGF-beta and CTGF together induce and maintain fibrosis.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "61,87,52;107,115,48"
+    "title": "61,87,52;107,115,48",
+    "gap": "0,4,63;5,13,48;65,73,52",
+    "aim": "17,21,63;22,30,48;50,58,52"
    }
   },
   {
@@ -4174,8 +4346,15 @@ window.MGA = {
    "openalex": "W2089390998",
    "field": "skin/hormones",
    "role": "other",
+   "gap_aim": {
+    "gap": "The relative amounts of collagen I and III set the skin's mechanical properties, but how postmenopausal loss of oestrogen, separate from ageing, changes skin collagen content had not been clearly established.",
+    "aim": "To evaluate how ageing and postmenopausal hypoestrogenism affect skin collagen types I and III and their ratio, by immunohistochemistry and image analysis of biopsies from pre- and postmenopausal women.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "45,49,63;50,58,73"
+    "title": "45,49,63;50,58,73",
+    "gap": "24,34,74;51,55,63;112,121,62;137,143,46;158,166,73",
+    "aim": "16,22,46;65,69,63;70,78,73;158,166,87"
    }
   },
   {
@@ -4211,8 +4390,15 @@ window.MGA = {
    "openalex": "W1971424661",
    "field": "skin/thickness",
    "role": "other",
+   "gap_aim": {
+    "gap": "Children's skin differs structurally from adults' by histology, especially in the first years, but little instrumental study had mapped its thickness and echogenicity across body sites.",
+    "aim": "To measure skin thickness and echogenicity at eight body sites in children aged 2 to 13 by 20 MHz ultrasound and compare them with young adults.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "34,38,63;69,72,83"
+    "title": "34,38,63;69,72,83",
+    "gap": "11,15,63;53,62,87",
+    "aim": "11,25,71;94,97,83"
    }
   },
   {
@@ -4252,8 +4438,15 @@ window.MGA = {
    "openalex": "W2011817013",
    "field": "skin/ethnicity",
    "role": "other",
+   "gap_aim": {
+    "gap": "Age-related changes in ultrasonic skin echogenicity had been reported for Caucasian skin but hardly for Asian skin, although skin ageing differs between the two.",
+    "aim": "To measure age-related echogenicity by B-mode ultrasound in three facial sites and the forearm of 130 Japanese women aged 18 to 83, scoring the dermis in upper, middle and lower layers.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "52,56,63"
+    "title": "52,56,63",
+    "gap": "34,38,63;74,83,82;130,136,46",
+    "aim": "46,56,83;144,150,65"
    }
   },
   {
@@ -4278,8 +4471,15 @@ window.MGA = {
    "openalex": "W2013450605",
    "field": "skin/ethnicity",
    "role": "other",
+   "gap_aim": {
+    "gap": "In women, race helps set bone density, and some studies link skin thickness to bone density, but whether race also determines skin thickness was not known.",
+    "aim": "To test whether non-sun-exposed forearm skin thickness, measured by Harpenden caliper, differs between black and white women across ages 20 to 69.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "17,31,71"
+    "title": "17,31,71",
+    "gap": "61,75,71",
+    "aim": "40,54,71"
    }
   },
   {
@@ -4303,8 +4503,15 @@ window.MGA = {
    "openalex": "W4294352168",
    "field": "tgfb/activation",
    "role": "other",
+   "gap_aim": {
+    "gap": "MMPs promote extracellular-matrix breakdown and tumour invasion, but how they escape TIMP inhibition and how their activity links to TGF-beta activation was unclear.",
+    "aim": "To show that cell-surface MMP-9, localized via CD44, proteolytically activates latent TGF-beta and thereby promotes tumour invasion and angiogenesis.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "30,47,56;76,81,52;95,100,50"
+    "title": "30,47,56;76,81,52;95,100,50",
+    "gap": "0,4,56;48,54,50;133,141,52",
+    "aim": "26,29,56;79,89,53;116,122,50"
    }
   },
   {
@@ -4337,8 +4544,15 @@ window.MGA = {
    "openalex": "W1845412871",
    "field": "tgfb/responses",
    "role": "other",
+   "gap_aim": {
+    "gap": "Mast cells gather at sites of inflammation, but the chemotaxins that attract them were largely undefined, and whether TGF-beta isoforms act as human mast cell chemotaxins was not known.",
+    "aim": "To compare the chemotactic potency of the three TGF-beta isoforms on human mast cells, test their effect on proliferation, and characterize the TGF-beta receptors the cells express.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "16,25,14;56,82,52"
+    "title": "16,25,14;56,82,52",
+    "gap": "118,126,52",
+    "aim": "48,56,52;108,121,38"
    }
   },
   {
@@ -4402,7 +4616,16 @@ window.MGA = {
    "pmid": "10744631",
    "openalex": "W2156458099",
    "field": "tgfb/responses",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "TGF-beta1 was proposed to help drive catagen, the apoptosis-driven regression of the hair follicle, from its peak expression at late anagen and catagen onset, but its causal role in catagen control had not been demonstrated.",
+    "aim": "To test TGF-beta1's role in catagen by comparing spontaneous catagen entry in TGF-beta1-null and wild-type mice and by injecting TGF-beta1 into anagen follicles in vivo.",
+    "basis": "stated"
+   },
+   "marks": {
+    "gap": "0,9,52;50,59,39",
+    "aim": "8,17,52"
+   }
   },
   {
    "key": "verrecchia2000tnf",
@@ -4434,8 +4657,15 @@ window.MGA = {
    "openalex": "W2033624423",
    "field": "tgfb/signalling",
    "role": "other",
+   "gap_aim": {
+    "gap": "TNF-alpha antagonizes TGF-beta, which matters physiopathologically, but the molecular mechanism of that antagonism in human dermal fibroblasts was not understood.",
+    "aim": "To determine how TNF-alpha blocks TGF-beta/Smad gene transactivation in human dermal fibroblasts, testing roles for inhibitory Smad7, AP-1 factors c-Jun and Jun-B, and the co-activator p300.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "0,5,50;33,59,52;63,67,55;87,93,65;94,105,79"
+    "title": "0,5,50;33,59,52;63,67,55;87,93,65;94,105,79",
+    "gap": "22,30,52;124,130,65;131,142,79",
+    "aim": "34,42,52;43,47,55;78,84,65;85,96,79"
    }
   },
   {
@@ -4484,8 +4714,15 @@ window.MGA = {
    "openalex": "W2160911470",
    "field": "skin/matrix",
    "role": "other",
+   "gap_aim": {
+    "gap": "Many devices measure skin mechanics under suction, but their outputs were descriptive indices tied to the apparatus rather than the intrinsic elastic constants of skin, which a model combining suction with thickness measurement could provide.",
+    "aim": "To develop a suction-chamber and ultrasound method with an elastic-membrane model that yields intrinsic skin parameters (Young's modulus, initial stress, non-elasticity) and test it on forearm skin of 10 volunteers.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "56,60,63"
+    "title": "56,60,63",
+    "gap": "21,25,63",
+    "aim": "33,43,83;104,108,63;121,136,2"
    }
   },
   {
@@ -4530,8 +4767,15 @@ window.MGA = {
    "openalex": "W2009396278",
    "field": "tgfb/signalling",
    "role": "other",
+   "gap_aim": {
+    "gap": "Ubiquitin-mediated proteolysis controls many receptor systems, but the molecular mechanisms regulating turnover of the serine/threonine-kinase TGF-beta receptors were unknown.",
+    "aim": "To identify Smurf2 as a ubiquitin ligase and show that Smad7 recruits it to the activated TGF-beta receptor to target the receptor and Smad7 for degradation.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "0,5,55;70,83,54"
+    "title": "0,5,55;70,83,54",
+    "gap": "143,151,52",
+    "aim": "55,60,55;90,98,52"
    }
   },
   {
@@ -4552,8 +4796,15 @@ window.MGA = {
    "openalex": "W1993651535",
    "field": "transport/diffusion",
    "role": "other",
+   "gap_aim": {
+    "gap": "Existing models of hindered diffusion of macromolecules in hydrogels either used an effective-medium (Brinkman) approach or explicit hydrodynamic calculations for fibre arrays, but not a model that avoids the effective-medium approximation.",
+    "aim": "To combine elements of both approaches into a hydrodynamic treatment of restricted macromolecular diffusion that avoids any effective-medium step, and to test it against published data.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "34,43,95"
+    "title": "34,43,95",
+    "gap": "28,37,95",
+    "aim": "98,107,95"
    }
   },
   {
@@ -4594,8 +4845,15 @@ window.MGA = {
    "openalex": "W2143177569",
    "field": "senescence/markers",
    "role": "other",
+   "gap_aim": {
+    "gap": "Subcytotoxic oxidative stress drives human diploid fibroblasts into stress-induced premature senescence with several senescence biomarkers, but whether TGF-beta1 mediates the appearance of those biomarkers was not established.",
+    "aim": "To test whether TGF-beta1 is involved in stress-induced premature senescence, by following its release after H2O2 and its effect on senescence morphology, SA-beta-galactosidase and senescence-associated transcripts.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "47,73,52;115,125,45;143,154,79"
+    "title": "47,73,52;115,125,45;143,154,79",
+    "gap": "51,62,79;93,103,45;152,161,52",
+    "aim": "16,25,52;66,76,45"
    }
   },
   {
@@ -4636,8 +4894,15 @@ window.MGA = {
    "openalex": "W1975931490",
    "field": "skin/epidermis",
    "role": "other",
+   "gap_aim": {
+    "gap": "Counting Langerhans cells per skin surface area gave conflicting results because it ignored the varying thickness of the epidermis, and the unbiased optical disector method had not been applied to human epidermis.",
+    "aim": "To combine the optical disector with confocal laser scanning microscopy to count, in human skin, the Langerhans cells against the keratinocytes around them and test whether their ratio is constant.",
+    "basis": "inferred"
+   },
    "marks": {
-    "title": "70,79,64;95,99,63;163,171,85"
+    "title": "70,79,64;95,99,63;163,171,85",
+    "gap": "30,34,63;121,130,64",
+    "aim": "37,45,85;91,95,63;130,143,80"
    }
   },
   {
@@ -4670,8 +4935,15 @@ window.MGA = {
    "openalex": "W2051009121",
    "field": "skin/thickness",
    "role": "other",
+   "gap_aim": {
+    "gap": "Skin acts as a water reservoir and takes part in whole-body fluid balance, yet no method had been established to quantify fluid shifts in superficial tissue.",
+    "aim": "To gauge, by 20 MHz ultrasound, the thickness and echodensity of the dermis and subcutis at forehead and lower leg in volunteers under conditions that shift body water (posture, exercise, fluid infusion).",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "40,54,71;90,100,83"
+    "title": "40,54,71;90,100,83",
+    "gap": "0,4,63",
+    "aim": "16,19,83;69,75,65"
    }
   },
   {
@@ -4708,8 +4980,15 @@ window.MGA = {
    "openalex": "W2031459560",
    "field": "tgfb/responses",
    "role": "other",
+   "gap_aim": {
+    "gap": "Myofibroblast differentiation and granulation-tissue contractility were associated with mechanical tension, but whether tension is required to maintain the myofibroblast phenotype, and whether releasing it reverses the change, was not shown.",
+    "aim": "To control mechanical tension in rat granulation tissue by splinting and release and relate contractile activity to myofibroblast markers (alpha-SMA, ED-A fibronectin, TGF-beta and its receptor).",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "47,58,4;72,85,47;86,101,40"
+    "title": "47,58,4;72,85,47;86,101,40",
+    "gap": "0,13,47;14,29,40;53,66,4",
+    "aim": "92,103,4;116,129,47;155,166,77;168,176,52"
    }
   },
   {
@@ -4762,8 +5041,15 @@ window.MGA = {
    "openalex": "W2019380163",
    "field": "skin/matrix",
    "role": "other",
+   "gap_aim": {
+    "gap": "Many non-invasive techniques measure skin mechanics in vivo, but their results were mostly descriptive indices that depend on the experimental conditions, rather than intrinsic physical constants, and had not been tracked across the whole lifespan.",
+    "aim": "To derive intrinsic mechanical parameters (Young's modulus, initial stress, non-elasticity) from pressure- displacement curves measured by 20 MHz echography on the forearm of 206 subjects aged 6 months to 90 years.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "0,4,63;5,11,46"
+    "title": "0,4,63;5,11,46",
+    "gap": "37,41,63",
+    "aim": "43,58,2;142,145,83"
    }
   },
   {
@@ -4792,8 +5078,15 @@ window.MGA = {
    "venue": "Current Science",
    "field": "physics/molecules",
    "role": "group",
+   "gap_aim": {
+    "gap": "Single-molecule studies of DNA and proteins demanded an optical-tweezer instrument with better spatial and temporal force resolution, combined with micromanipulation, than was readily available.",
+    "aim": "To build and calibrate a modular home-made optical tweezer with sub-piconewton force sensitivity, combined with micropipette manipulation and laser-backscattering position detection, and demonstrate it on single-DNA force-extension and DNA-membrane integration.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "18,33,92"
+    "title": "18,33,92",
+    "gap": "0,15,94",
+    "aim": "43,58,92"
    }
   },
   {
@@ -4818,8 +5111,15 @@ window.MGA = {
    "openalex": "W2075674528",
    "field": "skin/ethnicity",
    "role": "other",
+   "gap_aim": {
+    "gap": "Skin thickness varies with race, age, sex and body region, and a few studies had mapped it across body regions, but no detailed study of regional skin thickness had been done on Asian skin.",
+    "aim": "To measure epidermal and dermal thickness in 28 body regions from 452 biopsies of Korean men and women by light microscopy.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "0,14,71"
+    "title": "0,14,71",
+    "gap": "0,14,71;178,183,82;184,188,63",
+    "aim": "11,20,64;25,41,71;70,78,87"
    }
   },
   {
@@ -4864,8 +5164,15 @@ window.MGA = {
    "openalex": "W2100749804",
    "field": "skin/thickness",
    "role": "other",
+   "gap_aim": {
+    "gap": "In vivo confocal laser scanning microscopy could image human skin non-invasively, but quantitative histometric parameters to measure and compare age-related changes in the living epidermis had not been established.",
+    "aim": "To develop histometric parameters from in vivo confocal microscopy and use them to compare epidermal thickness, cell size and dermal papillae between younger and older volunteers.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "29,33,63;80,88,85"
+    "title": "29,33,63;80,88,85",
+    "gap": "8,16,85;61,65,63;179,188,64",
+    "aim": "47,55,85;91,110,71;126,141,72"
    }
   },
   {
@@ -4884,7 +5191,16 @@ window.MGA = {
    "doi": "10.1007/s12043-002-0027-8",
    "openalex": "W3193125529",
    "field": "physics",
-   "role": "group"
+   "role": "group",
+   "gap_aim": {
+    "gap": "The design principles of biomolecular machines that operate at mesoscopic scales, where lengths are nanometric and energies near thermal, were only beginning to be explored at the single-molecule level.",
+    "aim": "To give a qualitative outlook on mesoscopic biology, drawing together single-molecule physics of the forces, stochasticity and spatio-temporal dynamics of biomolecular machines and their potential applications.",
+    "basis": "inferred"
+   },
+   "marks": {
+    "gap": "180,195,94",
+    "aim": "70,85,94;101,107,1"
+   }
   },
   {
    "key": "taylor2002color",
@@ -4904,8 +5220,15 @@ window.MGA = {
    "openalex": "W2073471880",
    "field": "skin/ethnicity",
    "role": "other",
+   "gap_aim": {
+    "gap": "Data on racial and ethnic differences in the structure, physiology and function of skin and hair were scarce, drawn from small and often methodologically flawed studies, so few firm conclusions could be reached.",
+    "aim": "To survey what is known of the structure, physiology and function of pigmented (skin-of-colour) skin and hair and how these differences bear on dermatologic disease.",
+    "basis": "inferred"
+   },
    "marks": {
-    "title": "0,4,63"
+    "title": "0,4,63",
+    "gap": "19,25,82;83,87,63;102,108,48",
+    "aim": "80,84,63"
    }
   },
   {
@@ -4958,8 +5281,15 @@ window.MGA = {
    "openalex": "W2132024007",
    "field": "transport/skin",
    "role": "other",
+   "gap_aim": {
+    "gap": "Tight junctions seal simple epithelia through claudins, but they were not thought to matter for the barrier of stratified epithelia such as the epidermis, and claudin-1's role at the whole-body level was unknown.",
+    "aim": "To generate claudin-1-deficient mice and test, by dehydration and water-loss assays, tracer diffusion and electron microscopy, whether claudin tight junctions are needed for the epidermal barrier.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "60,69,64"
+    "title": "60,69,64",
+    "gap": "144,153,64",
+    "aim": "92,101,95;178,187,64"
    }
   },
   {
@@ -5012,8 +5342,15 @@ window.MGA = {
    "openalex": "W1931073059",
    "field": "tgfb/activation",
    "role": "other",
+   "gap_aim": {
+    "gap": "Integrins can bind the RGD motif in latent TGF-beta and so control its activation locally, but the function of the epithelial integrin alpha-v-beta8 had not been studied for want of a system, and whether it activates TGF-beta was unknown.",
+    "aim": "To test whether alpha-v-beta8 binds latent TGF-beta1 and, via MT1-MMP, releases active TGF-beta that regulates epithelial cell growth and matrix production.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "4,12,8;62,65,56;90,96,52"
+    "title": "4,12,8;62,65,56;90,96,52",
+    "gap": "0,9,8;36,46,53;217,225,52",
+    "aim": "36,46,53;66,69,56;87,95,52"
    }
   },
   {
@@ -5054,8 +5391,15 @@ window.MGA = {
    "openalex": "W2026620093",
    "field": "tgfb/signalling",
    "role": "other",
+   "gap_aim": {
+    "gap": "TGF-beta drives excessive matrix deposition in fibrosis including systemic sclerosis, but the role of p38 MAPK in TGF-beta regulation of collagen gene expression, and whether it is dysregulated in scleroderma fibroblasts, was unclear.",
+    "aim": "To test whether p38 MAPK cooperates with TGF-beta in collagen type I production in dermal fibroblasts and to compare p38 levels and activation in systemic sclerosis and healthy fibroblasts.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "20,46,52;64,72,73;111,117,65;118,129,79"
+    "title": "20,46,52;64,72,73;111,117,65;118,129,79",
+    "gap": "0,8,52;47,55,48;137,145,73;146,161,36;209,220,79",
+    "aim": "41,49,52;53,68,74;83,89,65;90,101,79"
    }
   },
   {
@@ -5100,8 +5444,15 @@ window.MGA = {
    "openalex": "W2078234180",
    "field": "tgfb/activation",
    "role": "other",
+   "gap_aim": {
+    "gap": "TGF-beta1 drives fibroproliferative skin disorders after injury, but what native latent TGF-beta1 made by keratinocytes does during wound healing was open; the latent complex had been proposed to localize the cytokine and let it be freed gradually.",
+    "aim": "To overexpress latent TGF-beta1 in basal keratinocytes of transgenic mice under the keratin 14 promoter, characterize the animals, and test how their full-thickness excisional wounds heal.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "35,40,49;76,102,52"
+    "title": "35,40,49;76,102,52",
+    "gap": "0,9,52;36,40,63;81,91,53;106,119,80;132,137,49;209,217,57",
+    "aim": "15,25,53;41,54,80;176,182,49"
    }
   },
   {
@@ -5130,8 +5481,15 @@ window.MGA = {
    "openalex": "W2054186917",
    "field": "tgfb/responses",
    "role": "other",
+   "gap_aim": {
+    "gap": "TGF-beta1 was linked to catagen in mice, but which TGF-beta isoform drives catagen in the human hair cycle, and whether blocking it prevents catagen, was not established.",
+    "aim": "To test, in human hair follicle organ culture and in vivo, whether TGF-beta2 induces catagen and whether a neutralizing antibody or the antagonist fetuin prolongs anagen.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "15,41,52"
+    "title": "15,41,52",
+    "gap": "0,9,52",
+    "aim": "67,76,52"
    }
   },
   {
@@ -5168,8 +5526,15 @@ window.MGA = {
    "openalex": "W2061422048",
    "field": "tgfb/responses",
    "role": "other",
+   "gap_aim": {
+    "gap": "TGF-beta and its Smad pathway control cell growth and extracellular matrix, yet how UV irradiation affects the TGF-beta/Smad signalling pathway in human skin in vivo had not been systematically investigated.",
+    "aim": "To measure TGF-beta ligands, receptors and Smad transcription factors in human skin in vivo after UVB and solar-simulated irradiation, and relate the changes to photoageing.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "31,57,52;60,64,55;82,86,63"
+    "title": "31,57,52;60,64,55;82,86,63",
+    "gap": "0,8,52;17,21,55;54,74,76;153,157,63",
+    "aim": "11,19,52;43,47,55;48,69,35;79,83,63;112,121,97;161,172,46"
    }
   },
   {
@@ -5200,7 +5565,12 @@ window.MGA = {
    "doi": "10.1088/0960-1317/12/5/312",
    "openalex": "W2142303686",
    "field": "delivery/microneedles",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "Making ultra-thick (millimetre-scale) SU-8 microfluidic structures by standard UV lithography was hard: spin coating gives edge beads and poor uniformity, and thick exposed resist cracks and distorts during baking and development.",
+    "aim": "To develop a constant-volume-injection coating that yields uniform millimetre-thick SU-8 films in one coat, with baking and photomask designs that avoid cracking, and to demonstrate two microfluidic devices.",
+    "basis": "stated"
+   }
   },
   {
    "key": "ramanujan2002collagen",
@@ -5240,8 +5610,15 @@ window.MGA = {
    "openalex": "W2100627342",
    "field": "transport/diffusion",
    "role": "other",
+   "gap_aim": {
+    "gap": "Transport through tumour interstitial matrix hinders drug delivery, but collagen organization varies within tumours, so the contribution of collagen itself to diffusion and convection was hard to isolate from in vivo data.",
+    "aim": "To measure diffusion and hydraulic permeability in pure collagen type I gels of graded concentration and compare them directly with published tumour measurements and with transport models.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "0,9,95;28,36,73;77,82,50"
+    "title": "0,9,95;28,36,73;77,82,50",
+    "gap": "18,24,50;72,80,73;159,168,95",
+    "aim": "11,20,95;56,71,74;142,148,50"
    }
   },
   {
@@ -5290,8 +5667,15 @@ window.MGA = {
    "openalex": "W2117889420",
    "field": "skin/matrix",
    "role": "other",
+   "gap_aim": {
+    "gap": "How intrinsic ageing and sun exposure each change the epidermis and the dermal collagen and elastic fibres, decade by decade, had not been set side by side across the human lifespan.",
+    "aim": "To compare sun-exposed and protected skin biopsies from the first to the ninth decade by histology with image analysis, immunostaining for type I and III collagen and elastin, and electron microscopy.",
+    "basis": "inferred"
+   },
    "marks": {
-    "title": "10,15,46;115,119,63"
+    "title": "10,15,46;115,119,63",
+    "gap": "14,20,46;54,63,64;72,78,65;79,87,73;92,106,75",
+    "aim": "37,41,63;42,50,87;154,162,73;167,174,75"
    }
   },
   {

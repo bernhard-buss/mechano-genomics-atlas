@@ -2,6 +2,12 @@
 
 Newest version first. Each entry says what you can do or see differently.
 
+## 0.11.3 — 2026-12-03
+
+Data:
+
+- **Gap and aim for 1997 to 2002.** The 56 papers from 1997 to 2002 now show their *Gap and aim*, completing the series back to the start of the corpus: single-molecule DNA physics with the optical tweezer, atomic force microscope and light backscattering, and the first biochip lithography; TGF-β activation by integrins and MMPs, Smad signalling and its Smurf2/Smad7 brakes, and TGF-β in fibrosis, scarring, senescence and the hair cycle; myofibroblasts and mechanical tension; skin thickness, echogenicity and ethnic and age differences measured by ultrasound and microscopy; photoageing and collagen loss; and diffusion and transport through gels and tissue. 50 state their gap and aim themselves; for 6 the gap or aim is read from the paper and marked *inferred*.
+
 ## 0.11.2 — 2026-12-03
 
 Data:
