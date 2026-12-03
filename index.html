@@ -749,6 +749,7 @@ const within = LAYOUT.inside(D.fields);
 const P = new Map(D.papers.map(p => [p.key, p]));
 const F = new Map(D.fields.map(f => [f.id, f]));
 const C = new Map(D.claims.map(c => [c.id, c]));
+const SAME = new Map(Object.entries(D.same_as || {}));      // the old id of a merged claim → the claim it went into (old links keep working)
 const listMap = () => new Map();
 const push = (m, k, v) => { if (!m.has(k)) m.set(k, []); m.get(k).push(v); };
 const claimsOf = listMap(), builtOnBy = listMap(), citesOut = listMap(), citesIn = listMap();
@@ -1650,6 +1651,7 @@ function claimCard(c, o = {}) {
     <p class="ct">${esc(c.text)}</p>
     ${o.compact ? "" : `<div class="model">${modelSvg(c)}</div>${mw}`}
     <p class="where">Read in ${esc(c.where)} · checked ${esc(c.checked || "")}</p>
+    ${c.caveat ? `<p class="note caveat"><b>Caveat:</b> ${esc(c.caveat)}</p>` : ""}
     ${o.compact ? "" : pre + postHtml + extRefsHtml(c)}
   </article>`;
 }
@@ -1774,6 +1776,7 @@ const xClaimCard = c => `<article class="claim xclaim${c.id === S.ext ? " on" : 
       <a class="kind" href="#help/claims/kinds" data-help="claims/kinds">${esc(c.kind)}</a><span class="xtag" title="Not a dot on the map">outside the atlas</span></header>
     <p class="ct">${esc(c.text)}</p>
     <p class="where">Read in ${esc(c.where)} · checked ${esc(c.checked || "")}</p>
+    ${c.caveat ? `<p class="note caveat"><b>Caveat:</b> ${esc(c.caveat)}</p>` : ""}
   </article>`;
 // the papers and claims of the atlas that cite an outside work (at the place given) or list it as background
 function usedByHtml(id) {
@@ -2259,7 +2262,7 @@ function pushUrl() {
 function readUrl() {
   const q = new URLSearchParams(location.search);
   const f = q.get("f"), c = q.get("c"), s = q.get("s"), lv = q.get("lv"), x = q.get("x"), d = Math.round(+q.get("d"));
-  const ok = id => id && (P.has(id) || C.has(id)) ? id : null;
+  const ok = id => (id = SAME.get(id) || id) && (P.has(id) || C.has(id)) ? id : null;
   const focus = ok(c);
   // settings: the address overrides what this browser keeps
   const v = q.get("v"), m = q.get("m"), t = q.get("t");

@@ -500,6 +500,33 @@ window.MGA = {
    "role": "other"
   },
   {
+   "key": "blumenkrantz1975collagen",
+   "first": "Blumenkrantz",
+   "authors": [
+    [
+     "Blumenkrantz",
+     "N"
+    ],
+    [
+     "Ullman",
+     "S"
+    ],
+    [
+     "Asboe-Hansen",
+     "G."
+    ]
+   ],
+   "year": 1975,
+   "month": 3,
+   "title": "Parallel studies on collagen hydroxyproline and hydroxylysine in human skin biopsies",
+   "venue": "Acta Dermato-Venereologica",
+   "doi": "10.2340/00015555569398",
+   "pmid": "58530",
+   "openalex": "W189200050",
+   "field": "skin/matrix",
+   "role": "other"
+  },
+  {
    "key": "elias1975permeability",
    "first": "Elias",
    "authors": [
@@ -642,6 +669,29 @@ window.MGA = {
    "pmid": "206629",
    "openalex": "W2049655737",
    "field": "transport/skin",
+   "role": "other"
+  },
+  {
+   "key": "alexander1979pulsed",
+   "first": "Alexander",
+   "authors": [
+    [
+     "Alexander",
+     "Harold"
+    ],
+    [
+     "Miller",
+     "D L"
+    ]
+   ],
+   "year": 1979,
+   "month": 1,
+   "title": "Determining Skin Thickness with Pulsed Ultra Sound",
+   "venue": "Journal of Investigative Dermatology",
+   "doi": "10.1111/1523-1747.ep12530104",
+   "pmid": "762445",
+   "openalex": "W2003043712",
+   "field": "skin/thickness",
    "role": "other"
   },
   {
@@ -1067,6 +1117,49 @@ window.MGA = {
    "title": "Effects of growth factors in vivo. I. Cell ingrowth into porous subcutaneous chambers",
    "venue": "The American journal of pathology",
    "field": "tgfb/signalling",
+   "role": "other"
+  },
+  {
+   "key": "brincat1987oestradiol",
+   "first": "Brincat",
+   "authors": [
+    [
+     "Brincat",
+     "M."
+    ],
+    [
+     "Versi",
+     "E."
+    ],
+    [
+     "O'Dowd",
+     "T."
+    ],
+    [
+     "Moniz",
+     "C.F."
+    ],
+    [
+     "Magos",
+     "A."
+    ],
+    [
+     "Kabalan",
+     "S."
+    ],
+    [
+     "Studd",
+     "J.W.W."
+    ]
+   ],
+   "year": 1987,
+   "month": 4,
+   "title": "Skin collagen changes in post-menopausal women receiving oestradiol gel",
+   "venue": "Maturitas",
+   "doi": "10.1016/0378-5122(87)90045-4",
+   "pmid": "3600420",
+   "openalex": "W2007453240",
+   "field": "skin/hormones",
    "role": "other"
   },
   {
@@ -2338,6 +2431,49 @@ window.MGA = {
    "role": "other"
   },
   {
+   "key": "maheux1994estrogens",
+   "first": "Maheux",
+   "authors": [
+    [
+     "Maheux",
+     "Rodolphe"
+    ],
+    [
+     "Naud",
+     "Françoise"
+    ],
+    [
+     "Rioux",
+     "Michel"
+    ],
+    [
+     "Grenier",
+     "Raynald"
+    ],
+    [
+     "Lemay",
+     "André"
+    ],
+    [
+     "Guy",
+     "Jocelyne"
+    ],
+    [
+     "Langevin",
+     "Mylaine"
+    ]
+   ],
+   "year": 1994,
+   "month": 2,
+   "title": "A randomized, double-blind, placebo-controlled study on the effect of conjugated estrogens on skin thickness",
+   "venue": "American Journal of Obstetrics and Gynecology",
+   "doi": "10.1016/s0002-9378(94)70242-x",
+   "pmid": "8116726",
+   "openalex": "W1997170157",
+   "field": "skin/hormones",
+   "role": "other"
+  },
+  {
    "key": "vitellaro1994stereology",
    "first": "Vitellaro‐Zuccarello",
    "authors": [
@@ -2570,6 +2706,33 @@ window.MGA = {
    "doi": "10.1111/j.1600-0846.1995.tb00022.x",
    "pmid": "27328387",
    "openalex": "W1532010693",
+   "field": "skin/thickness",
+   "role": "other"
+  },
+  {
+   "key": "olsen1995ultrasound",
+   "first": "Olsen",
+   "authors": [
+    [
+     "Olsen",
+     "L. Overgaard"
+    ],
+    [
+     "Takiwaki",
+     "H."
+    ],
+    [
+     "Serup",
+     "J."
+    ]
+   ],
+   "year": 1995,
+   "month": 5,
+   "title": "High‐frequency ultrasound characterization of normal skin. Skin thickness and echographic density of 22 anatomical sites",
+   "venue": "Skin Research and Technology",
+   "doi": "10.1111/j.1600-0846.1995.tb00021.x",
+   "pmid": "27328386",
+   "openalex": "W2063650333",
    "field": "skin/thickness",
    "role": "other"
   },
@@ -3940,6 +4103,53 @@ window.MGA = {
    "role": "other"
   },
   {
+   "key": "diridollou2000suction",
+   "first": "Diridollou",
+   "authors": [
+    [
+     "Diridollou",
+     "S."
+    ],
+    [
+     "Patat",
+     "F."
+    ],
+    [
+     "Gens",
+     "F."
+    ],
+    [
+     "Vaillant",
+     "L."
+    ],
+    [
+     "Black",
+     "D."
+    ],
+    [
+     "Lagarde",
+     "J. M."
+    ],
+    [
+     "Gall",
+     "Y."
+    ],
+    [
+     "Berson",
+     "M."
+    ]
+   ],
+   "year": 2000,
+   "month": 11,
+   "title": "In vivo model of the mechanical properties of the human skin under suction",
+   "venue": "Skin Research and Technology",
+   "doi": "10.1034/j.1600-0846.2000.006004214.x",
+   "pmid": "11428960",
+   "openalex": "W2160911470",
+   "field": "skin/matrix",
+   "role": "other"
+  },
+  {
    "key": "kavsak2000smurf2",
    "first": "Kavsak",
    "authors": [
@@ -4080,6 +4290,37 @@ window.MGA = {
    "role": "other"
   },
   {
+   "key": "eisenbeiss2001water",
+   "first": "Eisenbeiss",
+   "authors": [
+    [
+     "Eisenbeiss",
+     "C."
+    ],
+    [
+     "Welzel",
+     "J."
+    ],
+    [
+     "Eichler",
+     "W."
+    ],
+    [
+     "Klotz",
+     "K."
+    ]
+   ],
+   "year": 2001,
+   "month": 5,
+   "title": "Influence of body water distribution on skin thickness: measurements using high-frequency ultrasound",
+   "venue": "British Journal of Dermatology",
+   "doi": "10.1046/j.1365-2133.2001.04180.x",
+   "pmid": "11359379",
+   "openalex": "W2051009121",
+   "field": "skin/thickness",
+   "role": "other"
+  },
+  {
    "key": "hinz2001tension",
    "first": "Hinz",
    "authors": [
@@ -4191,6 +4432,29 @@ window.MGA = {
    "venue": "Current Science",
    "field": "physics/molecules",
    "role": "group"
+  },
+  {
+   "key": "lee2002korean",
+   "first": "Y.",
+   "authors": [
+    [
+     "Y.",
+     "Lee"
+    ],
+    [
+     "K.",
+     "Hwang"
+    ]
+   ],
+   "year": 2002,
+   "month": 1,
+   "title": "Skin thickness of Korean adults",
+   "venue": "Surgical and Radiologic Anatomy",
+   "doi": "10.1007/s00276-002-0034-5",
+   "pmid": "12375070",
+   "openalex": "W2075674528",
+   "field": "skin/ethnicity",
+   "role": "other"
   },
   {
    "key": "sauermann2002clsm",
@@ -4632,6 +4896,28 @@ window.MGA = {
    "pmid": "12366692",
    "openalex": "W2117889420",
    "field": "skin/matrix",
+   "role": "other"
+  },
+  {
+   "key": "wesley2003racial",
+   "first": "Wesley",
+   "authors": [
+    [
+     "Wesley",
+     "Naissan O"
+    ],
+    [
+     "Maibach",
+     "Howard I"
+    ]
+   ],
+   "year": 2003,
+   "title": "Racial (Ethnic) Differences in Skin Properties",
+   "venue": "American Journal of Clinical Dermatology",
+   "doi": "10.2165/00128071-200304120-00004",
+   "pmid": "14640777",
+   "openalex": "W365962133",
+   "field": "skin/ethnicity",
    "role": "other"
   },
   {
@@ -5409,6 +5695,37 @@ window.MGA = {
    "role": "other"
   },
   {
+   "key": "ha2005facial",
+   "first": "Ha",
+   "authors": [
+    [
+     "Ha",
+     "Richard Y."
+    ],
+    [
+     "Nojima",
+     "Kimihiro"
+    ],
+    [
+     "Adams",
+     "William P."
+    ],
+    [
+     "Brown",
+     "Spencer A."
+    ]
+   ],
+   "year": 2005,
+   "month": 5,
+   "title": "Analysis of Facial Skin Thickness: Defining the Relative Thickness Index",
+   "venue": "Plastic and Reconstructive Surgery",
+   "doi": "10.1097/01.prs.0000161682.63535.9b",
+   "pmid": "15861089",
+   "openalex": "W2017915274",
+   "field": "skin/thickness",
+   "role": "other"
+  },
+  {
    "key": "belyakov2005skin",
    "first": "Belyakov",
    "authors": [
@@ -5453,6 +5770,29 @@ window.MGA = {
    "pmid": "16162670",
    "openalex": "W2104999329",
    "field": "transport/range",
+   "role": "other"
+  },
+  {
+   "key": "waller2005aging",
+   "first": "Waller",
+   "authors": [
+    [
+     "Waller",
+     "Jeanette M."
+    ],
+    [
+     "Maibach",
+     "Howard I."
+    ]
+   ],
+   "year": 2005,
+   "month": 11,
+   "title": "Age and skin structure and function, a quantitative approach (I): blood flow, pH, thickness, and ultrasound echogenicity",
+   "venue": "Skin Research and Technology",
+   "doi": "10.1111/j.0909-725x.2005.00151.x",
+   "pmid": "16221138",
+   "openalex": "W2053566915",
+   "field": "skin/thickness",
    "role": "other"
   },
   {
@@ -5637,6 +5977,25 @@ window.MGA = {
    "role": "group"
   },
   {
+   "key": "rawlings2006ethnic",
+   "first": "Rawlings",
+   "authors": [
+    [
+     "Rawlings",
+     "A. V."
+    ]
+   ],
+   "year": 2006,
+   "month": 4,
+   "title": "Ethnic skin types: are there differences in skin structure and function? 1",
+   "venue": "International Journal of Cosmetic Science",
+   "doi": "10.1111/j.1467-2494.2006.00302.x",
+   "pmid": "18492142",
+   "openalex": "W2026209513",
+   "field": "skin/ethnicity",
+   "role": "other"
+  },
+  {
    "key": "serpero2006polyp",
    "first": "Serpero",
    "authors": [
@@ -5677,6 +6036,49 @@ window.MGA = {
    "pmid": "16481045",
    "openalex": "W1983409792",
    "field": "tgfb/responses",
+   "role": "other"
+  },
+  {
+   "key": "varani2006collagen",
+   "first": "Varani",
+   "authors": [
+    [
+     "Varani",
+     "James"
+    ],
+    [
+     "Dame",
+     "Michael K."
+    ],
+    [
+     "Rittie",
+     "Laure"
+    ],
+    [
+     "Fligiel",
+     "Suzanne E.G."
+    ],
+    [
+     "Kang",
+     "Sewon"
+    ],
+    [
+     "Fisher",
+     "Gary J."
+    ],
+    [
+     "Voorhees",
+     "John J."
+    ]
+   ],
+   "year": 2006,
+   "month": 6,
+   "title": "Decreased Collagen Production in Chronologically Aged Skin",
+   "venue": "The American Journal of Pathology",
+   "doi": "10.2353/ajpath.2006.051302",
+   "pmid": "16723701",
+   "openalex": "W1631191622",
+   "field": "skin/matrix",
    "role": "other"
   },
   {
@@ -6449,6 +6851,33 @@ window.MGA = {
    "role": "other"
   },
   {
+   "key": "fisher2008lookingolder",
+   "first": "Fisher",
+   "authors": [
+    [
+     "Fisher",
+     "Gary J."
+    ],
+    [
+     "Varani",
+     "James"
+    ],
+    [
+     "Voorhees",
+     "John J."
+    ]
+   ],
+   "year": 2008,
+   "month": 5,
+   "title": "Looking Older",
+   "venue": "Archives of Dermatology",
+   "doi": "10.1001/archderm.144.5.666",
+   "pmid": "18490597",
+   "openalex": "W2155238230",
+   "field": "skin/matrix",
+   "role": "other"
+  },
+  {
    "key": "thorne2008lactoferrin",
    "first": "Thorne",
    "authors": [
@@ -6739,6 +7168,57 @@ window.MGA = {
    "openalex": "W2122417755",
    "field": "nucleus/structure",
    "role": "group"
+  },
+  {
+   "key": "fisher2009fragmentation",
+   "first": "Fisher",
+   "authors": [
+    [
+     "Fisher",
+     "Gary J."
+    ],
+    [
+     "Quan",
+     "Taihao"
+    ],
+    [
+     "Purohit",
+     "Trupta"
+    ],
+    [
+     "Shao",
+     "Yuan"
+    ],
+    [
+     "Cho",
+     "Moon Kyun"
+    ],
+    [
+     "He",
+     "Tianyuan"
+    ],
+    [
+     "Varani",
+     "James"
+    ],
+    [
+     "Kang",
+     "Sewon"
+    ],
+    [
+     "Voorhees",
+     "John J."
+    ]
+   ],
+   "year": 2009,
+   "month": 1,
+   "title": "Collagen Fragmentation Promotes Oxidative Stress and Elevates Matrix Metalloproteinase-1 in Fibroblasts in Aged Human Skin",
+   "venue": "The American Journal of Pathology",
+   "doi": "10.2353/ajpath.2009.080599",
+   "pmid": "19116368",
+   "openalex": "W1983125814",
+   "field": "skin/matrix",
+   "role": "other"
   },
   {
    "key": "shiwen2009tak1",
@@ -8553,6 +9033,33 @@ window.MGA = {
    "role": "group"
   },
   {
+   "key": "girardeauhubert2012papillary",
+   "first": "Girardeau‐Hubert",
+   "authors": [
+    [
+     "Girardeau‐Hubert",
+     "Sarah"
+    ],
+    [
+     "Pageon",
+     "Hervé"
+    ],
+    [
+     "Asselineau",
+     "Daniel"
+    ]
+   ],
+   "year": 2012,
+   "month": 11,
+   "title": "In vivo and in vitro approaches in understanding the differences between Caucasian and African skin types: specific involvement of the papillary dermis",
+   "venue": "International Journal of Dermatology",
+   "doi": "10.1111/j.1365-4632.2012.05553.x",
+   "pmid": "23210936",
+   "openalex": "W1528291192",
+   "field": "skin/ethnicity",
+   "role": "other"
+  },
+  {
    "key": "gupta2012deformation",
    "first": "Gupta",
    "authors": [
@@ -9381,6 +9888,57 @@ window.MGA = {
    "pmid": "24851206",
    "openalex": "W2150760778",
    "field": "skin/hypodermis",
+   "role": "other"
+  },
+  {
+   "key": "derraik2014thickness",
+   "first": "Derraik",
+   "authors": [
+    [
+     "Derraik",
+     "José G. B."
+    ],
+    [
+     "Rademaker",
+     "Marius"
+    ],
+    [
+     "Cutfield",
+     "Wayne S."
+    ],
+    [
+     "Pinto",
+     "Teresa E."
+    ],
+    [
+     "Tregurtha",
+     "Sheryl"
+    ],
+    [
+     "Faherty",
+     "Ann"
+    ],
+    [
+     "Peart",
+     "Jane M."
+    ],
+    [
+     "Drury",
+     "Paul L."
+    ],
+    [
+     "Hofman",
+     "Paul L."
+    ]
+   ],
+   "year": 2014,
+   "month": 1,
+   "title": "Effects of Age, Gender, BMI, and Anatomical Site on Skin Thickness in Children and Adults with Diabetes",
+   "venue": "PLoS ONE",
+   "doi": "10.1371/journal.pone.0086637",
+   "pmid": "24466182",
+   "openalex": "W2091447598",
+   "field": "skin/thickness",
    "role": "other"
   },
   {
@@ -10393,6 +10951,41 @@ window.MGA = {
    "role": "group"
   },
   {
+   "key": "barcaui2015anatomy",
+   "first": "Barcaui",
+   "authors": [
+    [
+     "Barcaui",
+     "Elisa de Oliveira"
+    ],
+    [
+     "Carvalho",
+     "Antonio Carlos Pires"
+    ],
+    [
+     "Piñeiro-Maceira",
+     "Juan"
+    ],
+    [
+     "Barcaui",
+     "Carlos Baptista"
+    ],
+    [
+     "Moraes",
+     "Heleno"
+    ]
+   ],
+   "year": 2015,
+   "month": 10,
+   "title": "Study of the skin anatomy with high-frequency (22 MHz) ultrasonography and histological correlation",
+   "venue": "Radiologia Brasileira",
+   "doi": "10.1590/0100-3984.2014.0028",
+   "pmid": "26543285",
+   "openalex": "W2137128602",
+   "field": "skin/thickness",
+   "role": "other"
+  },
+  {
    "key": "boone2015hdoct",
    "first": "Boone",
    "authors": [
@@ -10630,6 +11223,29 @@ window.MGA = {
    "pmid": "26599624",
    "openalex": "W2199965127",
    "field": "transport/engineered-tissue",
+   "role": "other"
+  },
+  {
+   "key": "kruglikov2016dermal",
+   "first": "Kruglikov",
+   "authors": [
+    [
+     "Kruglikov",
+     "Ilja L."
+    ],
+    [
+     "Scherer",
+     "Philipp E."
+    ]
+   ],
+   "year": 2016,
+   "month": 1,
+   "title": "Dermal Adipocytes: From Irrelevance to Metabolic Targets?",
+   "venue": "Trends in Endocrinology & Metabolism",
+   "doi": "10.1016/j.tem.2015.11.002",
+   "pmid": "26643658",
+   "openalex": "W2183121784",
+   "field": "skin/hypodermis",
    "role": "other"
   },
   {
@@ -11295,6 +11911,57 @@ window.MGA = {
    "role": "group"
   },
   {
+   "key": "vanmulder2017ultrasound",
+   "first": "Van Mulder",
+   "authors": [
+    [
+     "Van Mulder",
+     "T.J.S."
+    ],
+    [
+     "de Koeijer",
+     "M."
+    ],
+    [
+     "Theeten",
+     "H."
+    ],
+    [
+     "Willems",
+     "D."
+    ],
+    [
+     "Van Damme",
+     "P."
+    ],
+    [
+     "Demolder",
+     "M."
+    ],
+    [
+     "De Meyer",
+     "G."
+    ],
+    [
+     "Beyers",
+     "K.C.L."
+    ],
+    [
+     "Vankerckhoven",
+     "V."
+    ]
+   ],
+   "year": 2017,
+   "month": 3,
+   "title": "High frequency ultrasound to assess skin thickness in healthy adults",
+   "venue": "Vaccine",
+   "doi": "10.1016/j.vaccine.2016.07.039",
+   "pmid": "27496276",
+   "openalex": "W2506030309",
+   "field": "skin/thickness",
+   "role": "other"
+  },
+  {
    "key": "jagielska2017oligodendrocyte",
    "first": "Jagielska",
    "authors": [
@@ -11596,6 +12263,29 @@ window.MGA = {
    "openalex": "W2745454214",
    "field": "genome/intermingling",
    "role": "group"
+  },
+  {
+   "key": "mizukoshi2016fibers",
+   "first": "Mizukoshi",
+   "authors": [
+    [
+     "Mizukoshi",
+     "K."
+    ],
+    [
+     "Hirayama",
+     "K."
+    ]
+   ],
+   "year": 2017,
+   "month": 8,
+   "title": "Age‐related changes in dermal fiber‐like structures in facial cheeks",
+   "venue": "Skin Research and Technology",
+   "doi": "10.1111/srt.12337",
+   "pmid": "27868233",
+   "openalex": "W2552888925",
+   "field": "skin/matrix",
+   "role": "other"
   },
   {
    "key": "pomreinke2017bmp",
@@ -12050,6 +12740,28 @@ window.MGA = {
    "role": "group"
   },
   {
+   "key": "sapudom2018collagen",
+   "first": "Sapudom",
+   "authors": [
+    [
+     "Sapudom",
+     "Jiranuwat"
+    ],
+    [
+     "Pompe",
+     "Tilo"
+    ]
+   ],
+   "year": 2018,
+   "title": "Biomimetic tumor microenvironments based on collagen matrices",
+   "venue": "Biomaterials Science",
+   "doi": "10.1039/c8bm00303c",
+   "pmid": "29999062",
+   "openalex": "W2810114673",
+   "field": "skin/matrix",
+   "role": "other"
+  },
+  {
    "key": "krishnan2018runx3",
    "first": "Krishnan",
    "authors": [
@@ -12347,6 +13059,45 @@ window.MGA = {
    "role": "group"
   },
   {
+   "key": "vitral2018neonatal",
+   "first": "Vitral",
+   "authors": [
+    [
+     "Vitral",
+     "Gabriela Luiza Nogueira"
+    ],
+    [
+     "Aguiar",
+     "Regina Amélia P. Lopes"
+    ],
+    [
+     "de Souza",
+     "Ingrid Michelle Fonseca"
+    ],
+    [
+     "Rego",
+     "Maria Albertina Santiago"
+    ],
+    [
+     "Guimarães",
+     "Rodney Nascimento"
+    ],
+    [
+     "Reis",
+     "Zilma Silveira Nogueira"
+    ]
+   ],
+   "year": 2018,
+   "month": 4,
+   "title": "Skin thickness as a potential marker of gestational age at birth despite different fetal growth profiles: A feasibility study",
+   "venue": "PLOS ONE",
+   "doi": "10.1371/journal.pone.0196542",
+   "pmid": "29698511",
+   "openalex": "W2800969268",
+   "field": "skin/thickness",
+   "role": "other"
+  },
+  {
    "key": "roy2018confined",
    "first": "Roy",
    "authors": [
@@ -12596,6 +13347,31 @@ window.MGA = {
    "role": "other"
   },
   {
+   "key": "rashed2019head",
+   "first": "Rashed",
+   "authors": [
+    [
+     "Rashed",
+     "Essam A."
+    ],
+    [
+     "Gomez-Tames",
+     "Jose"
+    ],
+    [
+     "Hirata",
+     "Akimasa"
+    ]
+   ],
+   "year": 2019,
+   "title": "Human Head Skin Thickness Modeling for Electromagnetic Dosimetry",
+   "venue": "IEEE Access",
+   "doi": "10.1109/access.2019.2904743",
+   "openalex": "W2922048200",
+   "field": "skin/thickness",
+   "role": "other"
+  },
+  {
    "key": "haydont2019dermis",
    "first": "Haydont",
    "authors": [
@@ -12778,6 +13554,99 @@ window.MGA = {
    "role": "group"
   },
   {
+   "key": "venkatesh2019aging",
+   "first": "Venkatesh",
+   "authors": [
+    [
+     "Venkatesh",
+     "Samantha"
+    ],
+    [
+     "Maymone",
+     "Mayra B.C."
+    ],
+    [
+     "Vashi",
+     "Neelam A."
+    ]
+   ],
+   "year": 2019,
+   "month": 7,
+   "title": "Aging in skin of color",
+   "venue": "Clinics in Dermatology",
+   "doi": "10.1016/j.clindermatol.2019.04.010",
+   "pmid": "31345323",
+   "openalex": "W2940599872",
+   "field": "skin/ethnicity",
+   "role": "other"
+  },
+  {
+   "key": "souza2019fetal",
+   "first": "de‐Souza",
+   "authors": [
+    [
+     "de‐Souza",
+     "Ingrid Michelle Fonseca"
+    ],
+    [
+     "Vitral",
+     "Gabriela Luiza Nogueira"
+    ],
+    [
+     "Reis",
+     "Zilma Silveira Nogueira"
+    ]
+   ],
+   "year": 2019,
+   "month": 11,
+   "title": "Skin thickness dimensions in histological section measurement during late‐fetal and neonatal developmental period: A systematic review",
+   "venue": "Skin Research and Technology",
+   "doi": "10.1111/srt.12719",
+   "pmid": "31119813",
+   "openalex": "W2945865560",
+   "field": "skin/thickness",
+   "role": "other"
+  },
+  {
+   "key": "maiti2020mapping",
+   "first": "Maiti",
+   "authors": [
+    [
+     "Maiti",
+     "Raman"
+    ],
+    [
+     "Duan",
+     "Mengqui"
+    ],
+    [
+     "Danby",
+     "Simon G."
+    ],
+    [
+     "Lewis",
+     "Roger"
+    ],
+    [
+     "Matcher",
+     "Stephen J."
+    ],
+    [
+     "Carré",
+     "Matthew J."
+    ]
+   ],
+   "year": 2020,
+   "month": 2,
+   "title": "Morphological parametric mapping of 21 skin sites throughout the body using optical coherence tomography",
+   "venue": "Journal of the Mechanical Behavior of Biomedical Materials",
+   "doi": "10.1016/j.jmbbm.2019.103501",
+   "pmid": "31877514",
+   "openalex": "W2981514249",
+   "field": "skin/thickness",
+   "role": "other"
+  },
+  {
    "key": "idda2020senescence",
    "first": "Idda",
    "authors": [
@@ -12818,6 +13687,72 @@ window.MGA = {
    "pmid": "32160592",
    "openalex": "W3010870651",
    "field": "senescence/markers",
+   "role": "other"
+  },
+  {
+   "key": "lin2019aging",
+   "first": "Lin",
+   "authors": [
+    [
+     "Lin",
+     "Kuan‐Hung"
+    ],
+    [
+     "Liao",
+     "Yi‐Hua"
+    ],
+    [
+     "Wei",
+     "Ming‐Liang"
+    ],
+    [
+     "Sun",
+     "Chi‐Kuang"
+    ]
+   ],
+   "year": 2020,
+   "month": 4,
+   "title": "Comparative analysis of intrinsic skin aging between Caucasian and Asian subjects by slide‐free in vivo harmonic generation microscopy",
+   "venue": "Journal of Biophotonics",
+   "doi": "10.1002/jbio.201960063",
+   "pmid": "31747129",
+   "openalex": "W2989987324",
+   "field": "skin/ethnicity",
+   "role": "other"
+  },
+  {
+   "key": "shimojo2020asian",
+   "first": "Shimojo",
+   "authors": [
+    [
+     "Shimojo",
+     "Yu"
+    ],
+    [
+     "Nishimura",
+     "Takahiro"
+    ],
+    [
+     "Hazama",
+     "Hisanao"
+    ],
+    [
+     "Ozawa",
+     "Toshiyuki"
+    ],
+    [
+     "Awazu",
+     "Kunio"
+    ]
+   ],
+   "year": 2020,
+   "month": 4,
+   "title": "Measurement of absorption and reduced scattering coefficients in Asian human epidermis, dermis, and subcutaneous fat tissues in the 400- to 1100-nm wavelength range for optical penetration depth and energy deposition analysis",
+   "venue": "Journal of Biomedical Optics",
+   "doi": "10.1117/1.jbo.25.4.045002",
+   "pmid": "32356424",
+   "openalex": "W3023157917",
+   "field": "skin/ethnicity",
    "role": "other"
   },
   {
@@ -13164,6 +14099,53 @@ window.MGA = {
    "role": "group"
   },
   {
+   "key": "mccabe2020matrix",
+   "first": "McCabe",
+   "authors": [
+    [
+     "McCabe",
+     "Maxwell C."
+    ],
+    [
+     "Hill",
+     "Ryan C."
+    ],
+    [
+     "Calderone",
+     "Kenneth"
+    ],
+    [
+     "Cui",
+     "Yilei"
+    ],
+    [
+     "Yan",
+     "Yan"
+    ],
+    [
+     "Quan",
+     "Taihao"
+    ],
+    [
+     "Fisher",
+     "Gary J."
+    ],
+    [
+     "Hansen",
+     "Kirk C."
+    ]
+   ],
+   "year": 2020,
+   "month": 11,
+   "title": "Alterations in extracellular matrix composition during aging and photoaging of the skin",
+   "venue": "Matrix Biology Plus",
+   "doi": "10.1016/j.mbplus.2020.100041",
+   "pmid": "33543036",
+   "openalex": "W3036810437",
+   "field": "skin/matrix",
+   "role": "other"
+  },
+  {
    "key": "monnier2020lcoct",
    "first": "Monnier",
    "authors": [
@@ -13235,6 +14217,43 @@ window.MGA = {
    "doi": "10.1111/jdv.16857",
    "pmid": "32786124",
    "openalex": "W3048662378",
+   "field": "skin/thickness",
+   "role": "other"
+  },
+  {
+   "key": "kumar2021sole",
+   "first": "Kumar",
+   "authors": [
+    [
+     "Kumar",
+     "Pankaj Arvind"
+    ],
+    [
+     "Kaweri",
+     "Dande"
+    ],
+    [
+     "Anita",
+     "Rani"
+    ],
+    [
+     "Jyoti",
+     "Chopra"
+    ],
+    [
+     "Archana",
+     "Rani"
+    ],
+    [
+     "Saurabh",
+     "Srivastav"
+    ]
+   ],
+   "year": 2021,
+   "title": "Gender Differences in the Microanatomy of Skin of Sole in Humans",
+   "venue": "International Journal of Current Research and Review",
+   "doi": "10.31782/ijcrr.2021.132422",
+   "openalex": "W4205133164",
    "field": "skin/thickness",
    "role": "other"
   },
@@ -13600,6 +14619,84 @@ window.MGA = {
    "role": "other"
   },
   {
+   "key": "alexis2021ethnic",
+   "first": "Alexis",
+   "authors": [
+    [
+     "Alexis",
+     "Andrew"
+    ],
+    [
+     "Woolery-Lloyd",
+     "Heather"
+    ],
+    [
+     "Williams",
+     "Kiyanna"
+    ],
+    [
+     "Andriessen",
+     "Anneke"
+    ],
+    [
+     "Desai",
+     "Seemal"
+    ],
+    [
+     "Han",
+     "George"
+    ],
+    [
+     "Perez",
+     "Maritza"
+    ],
+    [
+     "Roberts",
+     "Wendy"
+    ],
+    [
+     "Taylor",
+     "Susan"
+    ]
+   ],
+   "year": 2021,
+   "month": 9,
+   "title": "Racial/Ethnic Variations in Skin Barrier: Implications for Skin Care Recommendations in Skin of Color",
+   "venue": "Journal of Drugs in Dermatology",
+   "doi": "10.36849/jdd.6312",
+   "pmid": "34491028",
+   "openalex": "W3197902393",
+   "field": "skin/ethnicity",
+   "role": "other"
+  },
+  {
+   "key": "vergilio2021ultrasound",
+   "first": "Vergilio",
+   "authors": [
+    [
+     "Vergilio",
+     "Mariane Massufero"
+    ],
+    [
+     "Vasques",
+     "Louise Idalgo"
+    ],
+    [
+     "Leonardi",
+     "Gislaine Ricci"
+    ]
+   ],
+   "year": 2021,
+   "month": 9,
+   "title": "Characterization of skin aging through high‐frequency ultrasound imaging as a technique for evaluating the effectiveness of anti‐aging products and procedures: A review",
+   "venue": "Skin Research and Technology",
+   "doi": "10.1111/srt.13033",
+   "pmid": "33788312",
+   "openalex": "W3144616314",
+   "field": "skin/thickness",
+   "role": "other"
+  },
+  {
    "key": "hachmo2021papillary",
    "first": "Hachmo",
    "authors": [
@@ -13761,6 +14858,103 @@ window.MGA = {
    "role": "other"
   },
   {
+   "key": "kilbreath2021breast",
+   "first": "Kilbreath",
+   "authors": [
+    [
+     "Kilbreath",
+     "Sharon L."
+    ],
+    [
+     "Fearn",
+     "Nicola R."
+    ],
+    [
+     "Dylke",
+     "Elizabeth S."
+    ]
+   ],
+   "year": 2022,
+   "month": 1,
+   "title": "Ultrasound: Assessment of breast dermal thickness: Reliability, responsiveness to change, and relationship to patient‐reported outcomes",
+   "venue": "Skin Research and Technology",
+   "doi": "10.1111/srt.13100",
+   "pmid": "34455642",
+   "openalex": "W3197324950",
+   "field": "skin/thickness",
+   "role": "other"
+  },
+  {
+   "key": "lynch2022mechanics",
+   "first": "Lynch",
+   "authors": [
+    [
+     "Lynch",
+     "Barbara"
+    ],
+    [
+     "Pageon",
+     "Hervé"
+    ],
+    [
+     "Le Blay",
+     "Heiva"
+    ],
+    [
+     "Brizion",
+     "Sébastien"
+    ],
+    [
+     "Bastien",
+     "Philippe"
+    ],
+    [
+     "Bornschlögl",
+     "Thomas"
+    ],
+    [
+     "Domanov",
+     "Yegor"
+    ]
+   ],
+   "year": 2022,
+   "month": 1,
+   "title": "A mechanistic view on the aging human skin through ex vivo layer-by-layer analysis of mechanics and microstructure of facial and mammary dermis",
+   "venue": "Scientific Reports",
+   "doi": "10.1038/s41598-022-04767-1",
+   "pmid": "35039567",
+   "openalex": "W4205638523",
+   "field": "skin/matrix",
+   "role": "other"
+  },
+  {
+   "key": "ezure2022adipose",
+   "first": "Ezure",
+   "authors": [
+    [
+     "Ezure",
+     "Tomonobu"
+    ],
+    [
+     "Amano",
+     "Satoshi"
+    ],
+    [
+     "Matsuzaki",
+     "Kyoichi"
+    ]
+   ],
+   "year": 2022,
+   "month": 3,
+   "title": "Infiltration of subcutaneous adipose layer into the dermal layer with aging",
+   "venue": "Skin Research and Technology",
+   "doi": "10.1111/srt.13133",
+   "pmid": "35020969",
+   "openalex": "W4206173805",
+   "field": "skin/hypodermis",
+   "role": "other"
+  },
+  {
    "key": "uhler2022integration",
    "first": "Uhler",
    "authors": [
@@ -13781,6 +14975,69 @@ window.MGA = {
    "openalex": "W4226178999",
    "field": "learning",
    "role": "group"
+  },
+  {
+   "key": "mellody2022menopause",
+   "first": "Mellody",
+   "authors": [
+    [
+     "Mellody",
+     "K.T."
+    ],
+    [
+     "Kendall",
+     "A.C."
+    ],
+    [
+     "Wray",
+     "J.R."
+    ],
+    [
+     "Foster",
+     "A.R."
+    ],
+    [
+     "Langton",
+     "A.K."
+    ],
+    [
+     "Costello",
+     "P."
+    ],
+    [
+     "Newton",
+     "V.L."
+    ],
+    [
+     "Bell",
+     "M."
+    ],
+    [
+     "Griffiths",
+     "C.E.M."
+    ],
+    [
+     "Nicolaou",
+     "A."
+    ],
+    [
+     "Watson",
+     "R.E.B."
+    ],
+    [
+     "Pilkington",
+     "S.M."
+    ]
+   ],
+   "year": 2022,
+   "month": 7,
+   "title": "Influence of menopause and hormone replacement therapy on epidermal ageing and skin biomechanical function",
+   "venue": "Journal of the European Academy of Dermatology and Venereology",
+   "doi": "10.1111/jdv.18071",
+   "pmid": "35279892",
+   "openalex": "W4220797694",
+   "field": "skin/hormones",
+   "role": "other"
   },
   {
    "key": "lintzeri2022epidermis",
@@ -13811,6 +15068,61 @@ window.MGA = {
    "pmid": "35366353",
    "openalex": "W4223451523",
    "field": "skin/epidermis",
+   "role": "other"
+  },
+  {
+   "key": "pena2022multiphoton",
+   "first": "Pena",
+   "authors": [
+    [
+     "Pena",
+     "Ana-Maria"
+    ],
+    [
+     "Baldeweck",
+     "Thérèse"
+    ],
+    [
+     "Decencière",
+     "Etienne"
+    ],
+    [
+     "Koudoro",
+     "Serge"
+    ],
+    [
+     "Victorin",
+     "Steeve"
+    ],
+    [
+     "Raynaud",
+     "Edouard"
+    ],
+    [
+     "Ngo",
+     "Blandine"
+    ],
+    [
+     "Bastien",
+     "Philippe"
+    ],
+    [
+     "Brizion",
+     "Sébastien"
+    ],
+    [
+     "Tancrède-Bohin",
+     "Emmanuelle"
+    ]
+   ],
+   "year": 2022,
+   "month": 9,
+   "title": "In vivo multiphoton multiparametric 3D quantification of human skin aging on forearm and face",
+   "venue": "Scientific Reports",
+   "doi": "10.1038/s41598-022-18657-z",
+   "pmid": "36050338",
+   "openalex": "W4294024838",
+   "field": "skin/thickness",
    "role": "other"
   },
   {
@@ -13933,6 +15245,49 @@ window.MGA = {
    "openalex": "W4306291665",
    "field": "cell-state/reprogramming",
    "role": "group"
+  },
+  {
+   "key": "santiago2022percentiles",
+   "first": "Santiago",
+   "authors": [
+    [
+     "Santiago",
+     "Tânia"
+    ],
+    [
+     "Santos",
+     "Eduardo José Ferreira"
+    ],
+    [
+     "Luis",
+     "Mariana"
+    ],
+    [
+     "Gaspar",
+     "Catarina"
+    ],
+    [
+     "Lima",
+     "João"
+    ],
+    [
+     "Caramelo",
+     "Francisco"
+    ],
+    [
+     "da Silva",
+     "Jose Antonio Pereira"
+    ]
+   ],
+   "year": 2022,
+   "month": 11,
+   "title": "Normal percentile reference curves for skin ultrasound thickness and stiffness at Rodnan sites",
+   "venue": "RMD Open",
+   "doi": "10.1136/rmdopen-2022-002577",
+   "pmid": "36323485",
+   "openalex": "W4307925812",
+   "field": "skin/thickness",
+   "role": "other"
   },
   {
    "key": "das2022enzymatic",
@@ -14205,6 +15560,175 @@ window.MGA = {
    "role": "other"
   },
   {
+   "key": "chen2023multiphoton",
+   "first": "Chen",
+   "authors": [
+    [
+     "Chen",
+     "Ke‐Jun"
+    ],
+    [
+     "Wang",
+     "Zi‐Yi"
+    ],
+    [
+     "Han",
+     "Yang"
+    ],
+    [
+     "Cui",
+     "Yong"
+    ]
+   ],
+   "year": 2023,
+   "month": 5,
+   "title": "In vivo detection of healthy skin: Comparison of multiphoton microscopy and reflectance confocal microscopy",
+   "venue": "Skin Research and Technology",
+   "doi": "10.1111/srt.13340",
+   "pmid": "37231920",
+   "openalex": "W4378347563",
+   "field": "skin/thickness",
+   "role": "other"
+  },
+  {
+   "key": "costello2023morphometric",
+   "first": "Costello",
+   "authors": [
+    [
+     "Costello",
+     "Lydia"
+    ],
+    [
+     "Goncalves",
+     "Kirsty"
+    ],
+    [
+     "De Los Santos Gomez",
+     "Paola"
+    ],
+    [
+     "Simpson",
+     "Amy"
+    ],
+    [
+     "Maltman",
+     "Victoria"
+    ],
+    [
+     "Ritchie",
+     "Pamela"
+    ],
+    [
+     "Tasseff",
+     "Ryan"
+    ],
+    [
+     "Isfort",
+     "Robert"
+    ],
+    [
+     "Dicolandrea",
+     "Teresa"
+    ],
+    [
+     "Wei",
+     "Xingtao"
+    ],
+    [
+     "Määttä",
+     "Arto"
+    ],
+    [
+     "Karakesisoglou",
+     "Iakowos"
+    ],
+    [
+     "Markiewicz",
+     "Ewa"
+    ],
+    [
+     "Bascom",
+     "Charles C."
+    ],
+    [
+     "Przyborski",
+     "Stefan"
+    ]
+   ],
+   "year": 2023,
+   "month": 5,
+   "title": "Quantitative morphometric analysis of intrinsic and extrinsic skin ageing in individuals with Fitzpatrick skin types II–III",
+   "venue": "Experimental Dermatology",
+   "doi": "10.1111/exd.14754",
+   "pmid": "36695185",
+   "openalex": "W4317934223",
+   "field": "skin/thickness",
+   "role": "other"
+  },
+  {
+   "key": "huang2023nanohistology",
+   "first": "Huang",
+   "authors": [
+    [
+     "Huang",
+     "Sophia"
+    ],
+    [
+     "Strange",
+     "Adam"
+    ],
+    [
+     "Maeva",
+     "Anna"
+    ],
+    [
+     "Siddiqui",
+     "Samera"
+    ],
+    [
+     "Bastien",
+     "Phillipe"
+    ],
+    [
+     "Aguayo",
+     "Sebastian"
+    ],
+    [
+     "Vaez",
+     "Mina"
+    ],
+    [
+     "Montagu-Pollock",
+     "Hubert"
+    ],
+    [
+     "Ghibaudo",
+     "Marion"
+    ],
+    [
+     "Potter",
+     "Anne"
+    ],
+    [
+     "Pageon",
+     "Herve"
+    ],
+    [
+     "Bozec",
+     "Laurent"
+    ]
+   ],
+   "year": 2023,
+   "month": 5,
+   "title": "Quantitative nanohistology of aging dermal collagen",
+   "venue": "Frontiers in Aging",
+   "doi": "10.3389/fragi.2023.1178566",
+   "pmid": "37323537",
+   "openalex": "W4378905602",
+   "field": "skin/matrix",
+   "role": "other"
+  },
+  {
    "key": "bonnier2023lcoct",
    "first": "Bonnier",
    "authors": [
@@ -14397,6 +15921,76 @@ window.MGA = {
    "role": "other"
   },
   {
+   "key": "czajkowska2023ultrasound",
+   "first": "Czajkowska",
+   "authors": [
+    [
+     "Czajkowska",
+     "Joanna"
+    ],
+    [
+     "Juszczyk",
+     "Jan"
+    ],
+    [
+     "Bugdol",
+     "Monika Natalia"
+    ],
+    [
+     "Glenc-Ambroży",
+     "Małgorzata"
+    ],
+    [
+     "Polak",
+     "Anna"
+    ],
+    [
+     "Piejko",
+     "Laura"
+    ],
+    [
+     "Pietka",
+     "Ewa"
+    ]
+   ],
+   "year": 2023,
+   "month": 10,
+   "title": "High-frequency ultrasound in anti-aging skin therapy monitoring",
+   "venue": "Scientific Reports",
+   "doi": "10.1038/s41598-023-45126-y",
+   "pmid": "37853086",
+   "openalex": "W4387745035",
+   "field": "skin/thickness",
+   "role": "other"
+  },
+  {
+   "key": "salminen2023race",
+   "first": "Salminen",
+   "authors": [
+    [
+     "Salminen",
+     "Alec T."
+    ],
+    [
+     "Manga",
+     "Prashiela"
+    ],
+    [
+     "Camacho",
+     "Luísa"
+    ]
+   ],
+   "year": 2023,
+   "month": 10,
+   "title": "Race, pigmentation, and the human skin barrier—considerations for dermal absorption studies",
+   "venue": "Frontiers in Toxicology",
+   "doi": "10.3389/ftox.2023.1271833",
+   "pmid": "37886124",
+   "openalex": "W4387534835",
+   "field": "skin/ethnicity",
+   "role": "other"
+  },
+  {
    "key": "pekec2023biomarkers",
    "first": "Pekeč",
    "authors": [
@@ -14481,6 +16075,37 @@ window.MGA = {
    "openalex": "W4389702685",
    "field": "disease/blood",
    "role": "group"
+  },
+  {
+   "key": "he2023collagen",
+   "first": "He",
+   "authors": [
+    [
+     "He",
+     "Tianyuan"
+    ],
+    [
+     "Fisher",
+     "Gary J."
+    ],
+    [
+     "Kim",
+     "Ava J."
+    ],
+    [
+     "Quan",
+     "Taihao"
+    ]
+   ],
+   "year": 2023,
+   "month": 12,
+   "title": "Age-related changes in dermal collagen physical properties in human skin",
+   "venue": "PLOS ONE",
+   "doi": "10.1371/journal.pone.0292791",
+   "pmid": "38064445",
+   "openalex": "W4389475364",
+   "field": "skin/matrix",
+   "role": "other"
   },
   {
    "key": "shivashankar2023mechanical",
@@ -14596,6 +16221,29 @@ window.MGA = {
    "role": "group"
   },
   {
+   "key": "pequeno2024ultrasound",
+   "first": "Pequeno",
+   "authors": [
+    [
+     "Pequeno",
+     "Ana Luiza Viana"
+    ],
+    [
+     "Bagatin",
+     "Ediléia"
+    ]
+   ],
+   "year": 2024,
+   "month": 2,
+   "title": "Dermatological ultrasound in assessing skin aging",
+   "venue": "Frontiers in Medicine",
+   "doi": "10.3389/fmed.2024.1353605",
+   "pmid": "38410749",
+   "openalex": "W4391750082",
+   "field": "skin/thickness",
+   "role": "other"
+  },
+  {
    "key": "roy2024implanting",
    "first": "Roy",
    "authors": [
@@ -14625,6 +16273,29 @@ window.MGA = {
    "openalex": "W4389070713",
    "field": "cell-state/ageing",
    "role": "group"
+  },
+  {
+   "key": "sadeghi2024legacy",
+   "first": "Sadeghi",
+   "authors": [
+    [
+     "Sadeghi",
+     "Nakisa B."
+    ],
+    [
+     "Adamson",
+     "Adewole S."
+    ]
+   ],
+   "year": 2024,
+   "month": 2,
+   "title": "The Problematic Legacy of Skin-Thickness Measurement in Race-Based Dermatology Research",
+   "venue": "JAMA Dermatology",
+   "doi": "10.1001/jamadermatol.2023.5018",
+   "pmid": "38091003",
+   "openalex": "W4389671920",
+   "field": "skin/ethnicity",
+   "role": "other"
   },
   {
    "key": "braunger2024aging",
@@ -14768,6 +16439,61 @@ window.MGA = {
    "role": "group"
   },
   {
+   "key": "halai2024retinoids",
+   "first": "Halai",
+   "authors": [
+    [
+     "Halai",
+     "P."
+    ],
+    [
+     "Kiss",
+     "O."
+    ],
+    [
+     "Wang",
+     "R."
+    ],
+    [
+     "Chien",
+     "A. L."
+    ],
+    [
+     "Kang",
+     "S."
+    ],
+    [
+     "O'Connor",
+     "C."
+    ],
+    [
+     "Bell",
+     "M."
+    ],
+    [
+     "Griffiths",
+     "C. E. M."
+    ],
+    [
+     "Watson",
+     "R. E. B."
+    ],
+    [
+     "Langton",
+     "A. K."
+    ]
+   ],
+   "year": 2024,
+   "month": 8,
+   "title": "Retinoids in the treatment of photoageing: A histological study of topical retinoid efficacy in black skin",
+   "venue": "Journal of the European Academy of Dermatology and Venereology",
+   "doi": "10.1111/jdv.20043",
+   "pmid": "38682699",
+   "openalex": "W4396238131",
+   "field": "skin/ethnicity",
+   "role": "other"
+  },
+  {
    "key": "assi2024asian",
    "first": "Ali",
    "authors": [
@@ -14875,6 +16601,61 @@ window.MGA = {
    "pmid": "38954026",
    "openalex": "W4400246696",
    "field": "skin/matrix",
+   "role": "other"
+  },
+  {
+   "key": "assi2024dermis",
+   "first": "Assi",
+   "authors": [
+    [
+     "Assi",
+     "Ali"
+    ],
+    [
+     "Fischman",
+     "Sébastien"
+    ],
+    [
+     "Lopez",
+     "Colombe"
+    ],
+    [
+     "Pedrazzani",
+     "Mélanie"
+    ],
+    [
+     "Grignon",
+     "Guénolé"
+    ],
+    [
+     "Missodey",
+     "Raoul"
+    ],
+    [
+     "Korichi",
+     "Rodolphe"
+    ],
+    [
+     "Cauchard",
+     "Jean-Hubert"
+    ],
+    [
+     "Ralambondrainy",
+     "Samuel"
+    ],
+    [
+     "Bonnier",
+     "Franck"
+    ]
+   ],
+   "year": 2024,
+   "month": 10,
+   "title": "Evaluating facial dermis aging in healthy Caucasian females with LC-OCT and deep learning",
+   "venue": "Scientific Reports",
+   "doi": "10.1038/s41598-024-74370-z",
+   "pmid": "39406771",
+   "openalex": "W4403436250",
+   "field": "skin/thickness",
    "role": "other"
   },
   {
@@ -15074,6 +16855,56 @@ window.MGA = {
    "openalex": "W4405024008",
    "field": "cell-state/ageing",
    "role": "group"
+  },
+  {
+   "key": "bouchelkia2025quantification",
+   "first": "Bouchelkia",
+   "authors": [
+    [
+     "Bouchelkia",
+     "Iman"
+    ],
+    [
+     "Sadacharan",
+     "Chakravarthy"
+    ]
+   ],
+   "year": 2025,
+   "month": 3,
+   "title": "Comprehensive Quantification of Collagen, Elastin, and Glycosaminoglycans in the Human Facial Dermis: Insights From a Pilot Study",
+   "venue": "Cureus",
+   "doi": "10.7759/cureus.81419",
+   "pmid": "40296941",
+   "openalex": "W4408959537",
+   "field": "skin/matrix",
+   "role": "other"
+  },
+  {
+   "key": "tuna2025sarcopenia",
+   "first": "Tuna",
+   "authors": [
+    [
+     "Tuna",
+     "Serpil"
+    ],
+    [
+     "Alan",
+     "Sevil"
+    ],
+    [
+     "Karataş",
+     "Özlem"
+    ]
+   ],
+   "year": 2025,
+   "month": 3,
+   "title": "Is skin thinning a natural consequence of aging or a result of sarcopenia?",
+   "venue": "Archives of Dermatological Research",
+   "doi": "10.1007/s00403-025-03923-7",
+   "pmid": "40105969",
+   "openalex": "W4408631843",
+   "field": "skin/thickness",
+   "role": "other"
   },
   {
    "key": "gupta2025p65",
@@ -15373,6 +17204,49 @@ window.MGA = {
    "role": "other"
   },
   {
+   "key": "li2025quantitative",
+   "first": "Li",
+   "authors": [
+    [
+     "Li",
+     "Yuzhen"
+    ],
+    [
+     "He",
+     "Bingbing"
+    ],
+    [
+     "Lang",
+     "Xun"
+    ],
+    [
+     "Shi",
+     "Guang"
+    ],
+    [
+     "Zhang",
+     "Ningtao"
+    ],
+    [
+     "Guo",
+     "Zhenyu"
+    ],
+    [
+     "Zhang",
+     "Yufeng"
+    ]
+   ],
+   "year": 2025,
+   "month": 7,
+   "title": "High-frequency quantitative ultrasound in characterizing human skin aging: an exploration of the non-modeling and modeling approaches",
+   "venue": "Quantitative Imaging in Medicine and Surgery",
+   "doi": "10.21037/qims-24-1753",
+   "pmid": "40727367",
+   "openalex": "W4411901814",
+   "field": "skin/thickness",
+   "role": "other"
+  },
+  {
    "key": "chen2025tgfbsmad",
    "first": "Chen",
    "authors": [
@@ -15413,6 +17287,146 @@ window.MGA = {
    "pmid": "40969268",
    "openalex": "W4413961296",
    "field": "tgfb/in-vivo",
+   "role": "other"
+  },
+  {
+   "key": "sung2025scalp",
+   "first": "Sung",
+   "authors": [
+    [
+     "Sung",
+     "Kun Yong"
+    ],
+    [
+     "Lee",
+     "Seung Ho"
+    ],
+    [
+     "Oh",
+     "Suk Joon"
+    ],
+    [
+     "Jeong",
+     "Chanho"
+    ],
+    [
+     "Kim",
+     "Jong Dae"
+    ],
+    [
+     "Kim",
+     "Jeong Tae"
+    ]
+   ],
+   "year": 2025,
+   "month": 9,
+   "title": "Analysis of Changes in Scalp Skin Thickness According to Age and Sex Based on Ultrasonography and Histometry",
+   "venue": "Archives of Plastic Surgery",
+   "doi": "10.1055/a-2646-8750",
+   "pmid": "40979905",
+   "openalex": "W4411936798",
+   "field": "skin/thickness",
+   "role": "other"
+  },
+  {
+   "key": "viscomi2025menopause",
+   "first": "Viscomi",
+   "authors": [
+    [
+     "Viscomi",
+     "Bianca"
+    ],
+    [
+     "Muniz",
+     "Mariana"
+    ],
+    [
+     "Sattler",
+     "Sonja"
+    ]
+   ],
+   "year": 2025,
+   "month": 9,
+   "title": "Managing Menopausal Skin Changes: A Narrative Review of Skin Quality Changes, Their Aesthetic Impact, and the Actual Role of Hormone Replacement Therapy in Improvement",
+   "venue": "Journal of Cosmetic Dermatology",
+   "doi": "10.1111/jocd.70393",
+   "pmid": "40847905",
+   "openalex": "W4413476918",
+   "field": "skin/hormones",
+   "role": "other"
+  },
+  {
+   "key": "guermazi2025imaging",
+   "first": "Guermazi",
+   "authors": [
+    [
+     "Guermazi",
+     "Dorra"
+    ],
+    [
+     "Saliba",
+     "Elie"
+    ]
+   ],
+   "year": 2025,
+   "month": 10,
+   "title": "Advanced Skin Imaging Techniques for Patients with Skin of Color: Clinical and Technological Insights",
+   "venue": "Dermatology Practical & Conceptual",
+   "doi": "10.5826/dpc.1504a5762",
+   "pmid": "41236250",
+   "openalex": "W4415737052",
+   "field": "skin/ethnicity",
+   "role": "other"
+  },
+  {
+   "key": "kemel2025fibers",
+   "first": "Kemel",
+   "authors": [
+    [
+     "Kemel",
+     "Kamilia"
+    ],
+    [
+     "Jdid",
+     "Randa"
+    ],
+    [
+     "Latreille",
+     "Julie"
+    ],
+    [
+     "Tarby",
+     "Oriane"
+    ],
+    [
+     "Gandel",
+     "Lucas"
+    ],
+    [
+     "Ponsero",
+     "Severine"
+    ],
+    [
+     "André",
+     "Nada"
+    ],
+    [
+     "Cazorla",
+     "Gabriel"
+    ],
+    [
+     "Khalifa",
+     "Youcef Ben"
+    ]
+   ],
+   "year": 2025,
+   "month": 11,
+   "title": "Assessment of dermal fiber changes associated with age ethnicity and cosmetic product use by LC-OCT and automated 3D segmentation",
+   "venue": "Scientific Reports",
+   "doi": "10.1038/s41598-025-22349-9",
+   "pmid": "41188308",
+   "openalex": "W4415885236",
+   "field": "skin/ethnicity",
    "role": "other"
   },
   {
@@ -15759,6 +17773,45 @@ window.MGA = {
    ]
   },
   {
+   "key": "cao2026photoaging",
+   "first": "Cao",
+   "authors": [
+    [
+     "Cao",
+     "Guoxiu"
+    ],
+    [
+     "Chen",
+     "Yanjie"
+    ],
+    [
+     "Guan",
+     "Shengdong"
+    ],
+    [
+     "Chen",
+     "Lin"
+    ],
+    [
+     "Yu",
+     "Rentao"
+    ],
+    [
+     "Chen",
+     "Aijun"
+    ]
+   ],
+   "year": 2026,
+   "month": 6,
+   "title": "Skin characteristics of photoaging and intrinsic aging in Southwest Chinese population: a reflectance confocal microscopy and histopathological study",
+   "venue": "Frontiers in Physiology",
+   "doi": "10.3389/fphys.2026.1848754",
+   "pmid": "42344273",
+   "openalex": "W7163990677",
+   "field": "skin/ethnicity",
+   "role": "other"
+  },
+  {
    "key": "karavelioglu2026secretomes",
    "first": "Karavelioglu",
    "authors": [
@@ -15788,6 +17841,28 @@ window.MGA = {
    "openalex": "W7166548542",
    "field": "disease/cancer",
    "role": "group"
+  },
+  {
+   "key": "anayaperez2026ultrasound",
+   "first": "Anaya-Perez",
+   "authors": [
+    [
+     "Anaya-Perez",
+     "Paula"
+    ],
+    [
+     "Bordegaray",
+     "Susana L."
+    ]
+   ],
+   "year": 2026,
+   "month": 10,
+   "title": "High-frequency ultrasound in the assessment of skin ageing: A systematic review",
+   "venue": "Indian Journal of Dermatology, Venereology and Leprology",
+   "doi": "10.25259/ijdvl_2096_2025",
+   "openalex": "W7223963703",
+   "field": "skin/thickness",
+   "role": "other"
   },
   {
    "key": "cammarata2026adhesome",
@@ -15900,6 +17975,53 @@ window.MGA = {
    "openalex": "W7203784825",
    "field": "skin/ethnicity",
    "role": "other"
+  },
+  {
+   "key": "vipulaguna2026aging",
+   "first": "Vipulaguna",
+   "authors": [
+    [
+     "Vipulaguna",
+     "Nisal"
+    ],
+    [
+     "Abdulkader",
+     "Ferdos"
+    ],
+    [
+     "Patin",
+     "Eryn"
+    ],
+    [
+     "Rao",
+     "Saroja"
+    ],
+    [
+     "Elbuluk",
+     "Nada"
+    ],
+    [
+     "Kourosh",
+     "Arianne Shadi"
+    ],
+    [
+     "Mohammad",
+     "Tasneem F."
+    ],
+    [
+     "Rodrigues",
+     "Michelle"
+    ]
+   ],
+   "year": 2026,
+   "month": 11,
+   "title": "Cutaneous Aging in Skin of Color: A Narrative Review",
+   "venue": "American Journal of Clinical Dermatology",
+   "doi": "10.1007/s40257-026-01064-9",
+   "pmid": "42627471",
+   "openalex": "W7203955398",
+   "field": "skin/ethnicity",
+   "role": "other"
   }
  ],
  "cites": [
@@ -15964,6 +18086,42 @@ window.MGA = {
    "wipff2007contraction"
   ],
   [
+   "alexis2021ethnic",
+   "corcuff1991racial"
+  ],
+  [
+   "alexis2021ethnic",
+   "montagna1991architecture"
+  ],
+  [
+   "alexis2021ethnic",
+   "muizzuddin2010barrier"
+  ],
+  [
+   "alexis2021ethnic",
+   "rawlings2006ethnic"
+  ],
+  [
+   "alexis2021ethnic",
+   "taylor2002color"
+  ],
+  [
+   "alexis2021ethnic",
+   "thomson1955pigment"
+  ],
+  [
+   "alexis2021ethnic",
+   "weigand1974negro"
+  ],
+  [
+   "alexis2021ethnic",
+   "wesley2003racial"
+  ],
+  [
+   "alexis2021ethnic",
+   "whitmore2000caliper"
+  ],
+  [
    "alisafaei2019shuttling",
    "damodaran2018condensation"
   ],
@@ -15988,6 +18146,50 @@ window.MGA = {
    "ramdas2015cytoskeletal"
   ],
   [
+   "anayaperez2026ultrasound",
+   "crisan2012ultrasound"
+  ],
+  [
+   "anayaperez2026ultrasound",
+   "firooz2017echodensity"
+  ],
+  [
+   "anayaperez2026ultrasound",
+   "gniadecka1998ageing"
+  ],
+  [
+   "anayaperez2026ultrasound",
+   "lintzeri2022epidermis"
+  ],
+  [
+   "anayaperez2026ultrasound",
+   "nicolescu2023band"
+  ],
+  [
+   "anayaperez2026ultrasound",
+   "querleux2009ethnic"
+  ],
+  [
+   "anayaperez2026ultrasound",
+   "seidenari2000children"
+  ],
+  [
+   "anayaperez2026ultrasound",
+   "tsukahara2000echogenicity"
+  ],
+  [
+   "anayaperez2026ultrasound",
+   "vergilio2021ultrasound"
+  ],
+  [
+   "anayaperez2026ultrasound",
+   "waller2005aging"
+  ],
+  [
+   "arnalforne2024dermis",
+   "costello2023morphometric"
+  ],
+  [
    "arnalforne2024dermis",
    "gunin2011dermis"
   ],
@@ -16002,6 +18204,10 @@ window.MGA = {
   [
    "arnalforne2024dermis",
    "vitellaro1994stereology"
+  ],
+  [
+   "arnalforne2024dermis",
+   "waller2005aging"
   ],
   [
    "arora1999compliance",
@@ -16025,11 +18231,23 @@ window.MGA = {
   ],
   [
    "assi2024asian",
+   "chen2023multiphoton"
+  ],
+  [
+   "assi2024asian",
+   "czajkowska2023ultrasound"
+  ],
+  [
+   "assi2024asian",
    "delriosancho2023children"
   ],
   [
    "assi2024asian",
    "kawasaki2015rcm"
+  ],
+  [
+   "assi2024asian",
+   "lin2019aging"
   ],
   [
    "assi2024asian",
@@ -16049,10 +18267,70 @@ window.MGA = {
   ],
   [
    "assi2024asian",
+   "pena2022multiphoton"
+  ],
+  [
+   "assi2024asian",
+   "vergilio2021ultrasound"
+  ],
+  [
+   "assi2024asian",
    "wang2023density"
   ],
   [
    "assi2024asian",
+   "wurm2012rcm"
+  ],
+  [
+   "assi2024dermis",
+   "bonnier2023lcoct"
+  ],
+  [
+   "assi2024dermis",
+   "chen2023multiphoton"
+  ],
+  [
+   "assi2024dermis",
+   "costello2023morphometric"
+  ],
+  [
+   "assi2024dermis",
+   "czajkowska2023ultrasound"
+  ],
+  [
+   "assi2024dermis",
+   "delriosancho2023children"
+  ],
+  [
+   "assi2024dermis",
+   "derigal1989ultrasound"
+  ],
+  [
+   "assi2024dermis",
+   "fleischer2018transcriptome"
+  ],
+  [
+   "assi2024dermis",
+   "haydont2019dermis"
+  ],
+  [
+   "assi2024dermis",
+   "he2023collagen"
+  ],
+  [
+   "assi2024dermis",
+   "nicolescu2023band"
+  ],
+  [
+   "assi2024dermis",
+   "pedrazzani2020lcoct"
+  ],
+  [
+   "assi2024dermis",
+   "pena2022multiphoton"
+  ],
+  [
+   "assi2024dermis",
    "wurm2012rcm"
   ],
   [
@@ -16149,6 +18427,10 @@ window.MGA = {
   ],
   [
    "bonnier2023lcoct",
+   "lee2002korean"
+  ],
+  [
+   "bonnier2023lcoct",
    "lintzeri2022epidermis"
   ],
   [
@@ -16165,6 +18447,10 @@ window.MGA = {
   ],
   [
    "bonnier2023lcoct",
+   "pena2022multiphoton"
+  ],
+  [
+   "bonnier2023lcoct",
    "querleux2009ethnic"
   ],
   [
@@ -16178,6 +18464,14 @@ window.MGA = {
   [
    "bonnier2023lcoct",
    "tsugita2013japanese"
+  ],
+  [
+   "bonnier2023lcoct",
+   "vergilio2021ultrasound"
+  ],
+  [
+   "bonnier2023lcoct",
+   "waller2005aging"
   ],
   [
    "bonnier2023lcoct",
@@ -16213,7 +18507,15 @@ window.MGA = {
   ],
   [
    "boone2015hdoct",
+   "waller2005aging"
+  ],
+  [
+   "boone2015hdoct",
    "wurm2012rcm"
+  ],
+  [
+   "bouchelkia2025quantification",
+   "shuster1975collagen"
   ],
   [
    "branchet1991collagen",
@@ -16260,6 +18562,14 @@ window.MGA = {
    "brincat1983hormones"
   ],
   [
+   "brincat1987oestradiol",
+   "brincat1983hormones"
+  ],
+  [
+   "brincat1987oestradiol",
+   "brincat1985thickness"
+  ],
+  [
    "cammarata2026adhesome",
    "belyaeva2017hotspots"
   ],
@@ -16280,12 +18590,44 @@ window.MGA = {
    "wang2017orientation"
   ],
   [
+   "cao2026photoaging",
+   "assi2024asian"
+  ],
+  [
+   "cao2026photoaging",
+   "chen2023multiphoton"
+  ],
+  [
+   "cao2026photoaging",
+   "lagarrigue2012papilla"
+  ],
+  [
+   "cao2026photoaging",
+   "lintzeri2022epidermis"
+  ],
+  [
+   "cao2026photoaging",
+   "mercurio2016brazilian"
+  ],
+  [
+   "cao2026photoaging",
+   "rees2010epidermal"
+  ],
+  [
+   "cao2026photoaging",
+   "stamatas2010infant"
+  ],
+  [
    "castelobranco1992hrt",
    "brincat1983hormones"
   ],
   [
    "castelobranco1992hrt",
    "brincat1985thickness"
+  ],
+  [
+   "castelobranco1992hrt",
+   "brincat1987oestradiol"
   ],
   [
    "challa2023liquidbiopsy",
@@ -16337,11 +18679,39 @@ window.MGA = {
   ],
   [
    "chan2018asian",
+   "lee2002korean"
+  ],
+  [
+   "chan2018asian",
    "tsukahara2007wrinkles"
+  ],
+  [
+   "chen2023multiphoton",
+   "czekalla2019epidermis"
+  ],
+  [
+   "chen2023multiphoton",
+   "gambichler2006epidermis"
+  ],
+  [
+   "chen2023multiphoton",
+   "lintzeri2022epidermis"
+  ],
+  [
+   "chen2023multiphoton",
+   "sandbymoller2003epidermis"
+  ],
+  [
+   "chen2023multiphoton",
+   "wang2023density"
   ],
   [
    "chopra2015face",
    "gniadecka1998ageing"
+  ],
+  [
+   "chopra2015face",
+   "ha2005facial"
   ],
   [
    "clarke2009depletion",
@@ -16376,6 +18746,42 @@ window.MGA = {
    "jeyapalan2007primates"
   ],
   [
+   "costello2023morphometric",
+   "eldomyati2002photoaging"
+  ],
+  [
+   "costello2023morphometric",
+   "kawasaki2015rcm"
+  ],
+  [
+   "costello2023morphometric",
+   "lin2019aging"
+  ],
+  [
+   "costello2023morphometric",
+   "longo2013confocal"
+  ],
+  [
+   "costello2023morphometric",
+   "neerken2004oct"
+  ],
+  [
+   "costello2023morphometric",
+   "ressler2006p16"
+  ],
+  [
+   "costello2023morphometric",
+   "sandbymoller2003epidermis"
+  ],
+  [
+   "costello2023morphometric",
+   "sauermann2002clsm"
+  ],
+  [
+   "costello2023morphometric",
+   "wurm2012rcm"
+  ],
+  [
    "crisan2012ultrasound",
    "affinito1999hypoestrogenism"
   ],
@@ -16390,6 +18796,10 @@ window.MGA = {
   [
    "crisan2012ultrasound",
    "gniadecka1998ageing"
+  ],
+  [
+   "crisan2012ultrasound",
+   "ha2005facial"
   ],
   [
    "crisan2012ultrasound",
@@ -16410,6 +18820,22 @@ window.MGA = {
   [
    "crisan2012ultrasound",
    "takema1994facial"
+  ],
+  [
+   "czajkowska2023ultrasound",
+   "gniadecka1998ageing"
+  ],
+  [
+   "czajkowska2023ultrasound",
+   "meng2022facial"
+  ],
+  [
+   "czajkowska2023ultrasound",
+   "vergilio2021ultrasound"
+  ],
+  [
+   "czajkowska2023ultrasound",
+   "waller2005aging"
   ],
   [
    "czekalla2019epidermis",
@@ -16565,6 +18991,10 @@ window.MGA = {
   ],
   [
    "delriosancho2023children",
+   "souza2019fetal"
+  ],
+  [
+   "delriosancho2023children",
    "stamatas2010infant"
   ],
   [
@@ -16580,6 +19010,42 @@ window.MGA = {
    "lovell1987collagen"
   ],
   [
+   "derraik2014thickness",
+   "gibney2010insulin"
+  ],
+  [
+   "derraik2014thickness",
+   "lasagni1995echographic"
+  ],
+  [
+   "derraik2014thickness",
+   "laurent2007needlelength"
+  ],
+  [
+   "derraik2014thickness",
+   "lee2002korean"
+  ],
+  [
+   "derraik2014thickness",
+   "olsen1995ultrasound"
+  ],
+  [
+   "derraik2014thickness",
+   "ploin2011children"
+  ],
+  [
+   "derraik2014thickness",
+   "sandbymoller2003epidermis"
+  ],
+  [
+   "derraik2014thickness",
+   "seidenari2000children"
+  ],
+  [
+   "derraik2014thickness",
+   "shuster1975collagen"
+  ],
+  [
    "desmouliere1993asma",
    "ignotz1986fibronectin"
   ],
@@ -16588,8 +19054,20 @@ window.MGA = {
    "roberts1986fibrosis"
   ],
   [
+   "diridollou2000suction",
+   "escoffier1989mechanical"
+  ],
+  [
+   "diridollou2001ageing",
+   "alexander1979pulsed"
+  ],
+  [
    "diridollou2001ageing",
    "derigal1989ultrasound"
+  ],
+  [
+   "diridollou2001ageing",
+   "diridollou2000suction"
   ],
   [
    "diridollou2001ageing",
@@ -16633,7 +19111,19 @@ window.MGA = {
   ],
   [
    "escoffier1989mechanical",
+   "alexander1979pulsed"
+  ],
+  [
+   "escoffier1989mechanical",
    "lovell1987collagen"
+  ],
+  [
+   "ezure2022adipose",
+   "escoffier1989mechanical"
+  ],
+  [
+   "ezure2022adipose",
+   "mccabe2020matrix"
   ],
   [
    "fabrikant2013tcell",
@@ -16669,7 +19159,15 @@ window.MGA = {
   ],
   [
    "fantasia2013elastin",
+   "rawlings2006ethnic"
+  ],
+  [
+   "fantasia2013elastin",
    "whitmore2000caliper"
+  ],
+  [
+   "firooz2017echodensity",
+   "alexander1979pulsed"
   ],
   [
    "firooz2017echodensity",
@@ -16693,6 +19191,10 @@ window.MGA = {
   ],
   [
    "firooz2017echodensity",
+   "olsen1995ultrasound"
+  ],
+  [
+   "firooz2017echodensity",
    "sauermann2002clsm"
   ],
   [
@@ -16700,8 +19202,44 @@ window.MGA = {
    "shuster1975collagen"
   ],
   [
+   "firooz2017echodensity",
+   "waller2005aging"
+  ],
+  [
+   "fisher2008lookingolder",
+   "fligiel2003collagen"
+  ],
+  [
+   "fisher2008lookingolder",
+   "lavker1979aged"
+  ],
+  [
+   "fisher2008lookingolder",
+   "varani2006collagen"
+  ],
+  [
+   "fisher2009fragmentation",
+   "fligiel2003collagen"
+  ],
+  [
+   "fisher2009fragmentation",
+   "quan2004uv"
+  ],
+  [
+   "fisher2009fragmentation",
+   "varani2006collagen"
+  ],
+  [
    "fisher2016size",
    "arora1999compliance"
+  ],
+  [
+   "fisher2016size",
+   "fisher2008lookingolder"
+  ],
+  [
+   "fisher2016size",
+   "fisher2009fragmentation"
   ],
   [
    "fisher2016size",
@@ -16710,6 +19248,10 @@ window.MGA = {
   [
    "fisher2016size",
    "quan2010aged"
+  ],
+  [
+   "fisher2016size",
+   "varani2006collagen"
   ],
   [
    "fligiel2003collagen",
@@ -16770,6 +19312,10 @@ window.MGA = {
   [
    "gambichler2006epidermis",
    "sauermann2002clsm"
+  ],
+  [
+   "gambichler2006epidermis",
+   "waller2005aging"
   ],
   [
    "gambichler2006epidermis",
@@ -16873,11 +19419,27 @@ window.MGA = {
   ],
   [
    "girardeau2009african",
+   "rawlings2006ethnic"
+  ],
+  [
+   "girardeau2009african",
    "weigand1974negro"
   ],
   [
    "girardeau2009african",
    "whitmore2000caliper"
+  ],
+  [
+   "girardeauhubert2012papillary",
+   "girardeau2009african"
+  ],
+  [
+   "girardeauhubert2012papillary",
+   "mine2008papillary"
+  ],
+  [
+   "girardeauhubert2012papillary",
+   "rawlings2006ethnic"
   ],
   [
    "gniadecka1998ageing",
@@ -16886,6 +19448,10 @@ window.MGA = {
   [
    "gniadecka1998ageing",
    "escoffier1989mechanical"
+  ],
+  [
+   "gniadecka1998ageing",
+   "olsen1995ultrasound"
   ],
   [
    "gniadecka1998ageing",
@@ -16948,6 +19514,14 @@ window.MGA = {
    "varga1987collagen"
   ],
   [
+   "gunin2011dermis",
+   "fisher2008lookingolder"
+  ],
+  [
+   "gunin2011dermis",
+   "varani2006collagen"
+  ],
+  [
    "gupta2012deformation",
    "mazumder2010prestressed"
   ],
@@ -17008,6 +19582,14 @@ window.MGA = {
    "marcosgarces2014collagen"
   ],
   [
+   "halai2024retinoids",
+   "langton2017dermal"
+  ],
+  [
+   "halai2024retinoids",
+   "langton2019color"
+  ],
+  [
    "hameed2009stability",
    "banerjee2006heterogeneity"
   ],
@@ -17064,6 +19646,14 @@ window.MGA = {
    "mine2008papillary"
   ],
   [
+   "haydont2019dermis",
+   "varani2006collagen"
+  ],
+  [
+   "he2014oxidative",
+   "fisher2009fragmentation"
+  ],
+  [
    "he2014oxidative",
    "kavsak2000smurf2"
   ],
@@ -17073,6 +19663,26 @@ window.MGA = {
   ],
   [
    "he2014oxidative",
+   "quan2010aged"
+  ],
+  [
+   "he2023collagen",
+   "escoffier1989mechanical"
+  ],
+  [
+   "he2023collagen",
+   "fisher2009fragmentation"
+  ],
+  [
+   "he2023collagen",
+   "fisher2016size"
+  ],
+  [
+   "he2023collagen",
+   "lynch2022mechanics"
+  ],
+  [
+   "he2023collagen",
    "quan2010aged"
   ],
   [
@@ -17094,6 +19704,18 @@ window.MGA = {
   [
    "hinz2001tension",
    "serini1998eda"
+  ],
+  [
+   "hoffmann1994sonography",
+   "alexander1979pulsed"
+  ],
+  [
+   "huang2023nanohistology",
+   "lynch2022mechanics"
+  ],
+  [
+   "huang2023nanohistology",
+   "venkatesh2019aging"
   ],
   [
    "idda2020senescence",
@@ -17173,6 +19795,10 @@ window.MGA = {
   ],
   [
    "jain2013insulin",
+   "alexander1979pulsed"
+  ],
+  [
+   "jain2013insulin",
    "laurent2007needlelength"
   ],
   [
@@ -17205,6 +19831,10 @@ window.MGA = {
   ],
   [
    "jeong2023facial",
+   "derraik2014thickness"
+  ],
+  [
+   "jeong2023facial",
    "eldomyati2002photoaging"
   ],
   [
@@ -17217,11 +19847,19 @@ window.MGA = {
   ],
   [
    "jeong2023facial",
+   "ha2005facial"
+  ],
+  [
+   "jeong2023facial",
    "mogensen2008oct"
   ],
   [
    "jeong2023facial",
    "takema1994facial"
+  ],
+  [
+   "jeong2023facial",
+   "vanmulder2017ultrasound"
   ],
   [
    "jeyapalan2007primates",
@@ -17340,8 +19978,68 @@ window.MGA = {
    "tucker1984binding"
   ],
   [
+   "kemel2025fibers",
+   "arnalforne2024dermis"
+  ],
+  [
+   "kemel2025fibers",
+   "assi2024asian"
+  ],
+  [
+   "kemel2025fibers",
+   "bonnier2023lcoct"
+  ],
+  [
+   "kemel2025fibers",
+   "delriosancho2023children"
+  ],
+  [
+   "kemel2025fibers",
+   "fantasia2013elastin"
+  ],
+  [
+   "kemel2025fibers",
+   "fligiel2003collagen"
+  ],
+  [
+   "kemel2025fibers",
+   "girardeau2009african"
+  ],
+  [
+   "kemel2025fibers",
+   "he2023collagen"
+  ],
+  [
+   "kemel2025fibers",
+   "lin2019aging"
+  ],
+  [
+   "kemel2025fibers",
+   "lynch2022mechanics"
+  ],
+  [
+   "kemel2025fibers",
+   "marcosgarces2014collagen"
+  ],
+  [
+   "kemel2025fibers",
+   "monnier2020lcoct"
+  ],
+  [
+   "kemel2025fibers",
+   "pedrazzani2020lcoct"
+  ],
+  [
+   "kemel2025fibers",
+   "rawlings2006ethnic"
+  ],
+  [
    "kern2009fibroblasts",
    "wong2008rdeb"
+  ],
+  [
+   "kilbreath2021breast",
+   "vanmulder2017ultrasound"
   ],
   [
    "klingberg2014prestress",
@@ -17372,6 +20070,18 @@ window.MGA = {
    "chopra2015face"
   ],
   [
+   "korzekwa2025face",
+   "derraik2014thickness"
+  ],
+  [
+   "korzekwa2025face",
+   "ha2005facial"
+  ],
+  [
+   "korzekwa2025face",
+   "lee2002korean"
+  ],
+  [
    "krasagakis1999melanocytes",
    "cheifetz1990isoforms"
   ],
@@ -17386,6 +20096,14 @@ window.MGA = {
   [
    "kretsos2008dermis",
    "braverman1997microcirculation"
+  ],
+  [
+   "kruglikov2016dermal",
+   "driskell2014dwat"
+  ],
+  [
+   "kruglikov2016dermal",
+   "marangoni2015adipocytes"
   ],
   [
    "kumar2012morphogenetic",
@@ -17512,6 +20230,38 @@ window.MGA = {
    "toh2015lamin"
   ],
   [
+   "kumar2021sole",
+   "chopra2015face"
+  ],
+  [
+   "kumar2021sole",
+   "derigal1989ultrasound"
+  ],
+  [
+   "kumar2021sole",
+   "kawasaki2015rcm"
+  ],
+  [
+   "kumar2021sole",
+   "lee2002korean"
+  ],
+  [
+   "kumar2021sole",
+   "neerken2004oct"
+  ],
+  [
+   "kumar2021sole",
+   "shuster1975collagen"
+  ],
+  [
+   "kumar2021sole",
+   "waller2005aging"
+  ],
+  [
+   "kumar2021sole",
+   "whitton1973epidermis"
+  ],
+  [
    "kurban1990histologic",
    "herzberg1989chronologic"
   ],
@@ -17537,6 +20287,10 @@ window.MGA = {
   ],
   [
    "lagarrigue2012papilla",
+   "rawlings2006ethnic"
+  ],
+  [
+   "lagarrigue2012papilla",
    "rees2010epidermal"
   ],
   [
@@ -17546,6 +20300,10 @@ window.MGA = {
   [
    "langton2017dermal",
    "girardeau2009african"
+  ],
+  [
+   "langton2017dermal",
+   "girardeauhubert2012papillary"
   ],
   [
    "langton2017dermal",
@@ -17569,6 +20327,10 @@ window.MGA = {
   ],
   [
    "langton2019color",
+   "girardeauhubert2012papillary"
+  ],
+  [
+   "langton2019color",
    "langton2017dermal"
   ],
   [
@@ -17581,6 +20343,10 @@ window.MGA = {
   ],
   [
    "lasagni1995echographic",
+   "alexander1979pulsed"
+  ],
+  [
+   "lasagni1995echographic",
    "derigal1989ultrasound"
   ],
   [
@@ -17590,6 +20356,10 @@ window.MGA = {
   [
    "lasagni1995echographic",
    "shuster1975collagen"
+  ],
+  [
+   "laurent2007needlelength",
+   "alexander1979pulsed"
   ],
   [
    "laurent2007needlelength",
@@ -17680,6 +20450,22 @@ window.MGA = {
    "shivashankar2011mechanosignaling"
   ],
   [
+   "li2025quantitative",
+   "chopra2015face"
+  ],
+  [
+   "li2025quantitative",
+   "kurban1990histologic"
+  ],
+  [
+   "li2025quantitative",
+   "lee2002korean"
+  ],
+  [
+   "li2025quantitative",
+   "shimojo2020asian"
+  ],
+  [
    "liang2026chinese",
    "jeong2023facial"
   ],
@@ -17748,6 +20534,18 @@ window.MGA = {
    "shah1995scarring"
   ],
   [
+   "lin2019aging",
+   "neerken2004oct"
+  ],
+  [
+   "lin2019aging",
+   "nouveaurichard2005ageing"
+  ],
+  [
+   "lin2019aging",
+   "shuster1975collagen"
+  ],
+  [
    "lintzeri2022epidermis",
    "czekalla2019epidermis"
   ],
@@ -17758,6 +20556,10 @@ window.MGA = {
   [
    "lintzeri2022epidermis",
    "girardeau2009african"
+  ],
+  [
+   "lintzeri2022epidermis",
+   "lee2002korean"
   ],
   [
    "lintzeri2022epidermis",
@@ -17860,6 +20662,10 @@ window.MGA = {
    "sauermann2002clsm"
   ],
   [
+   "longo2013confocal",
+   "waller2005aging"
+  ],
+  [
    "lopezcasillas1993betaglycan",
    "cheifetz1990isoforms"
   ],
@@ -17882,6 +20688,54 @@ window.MGA = {
   [
    "low2014yaptaz",
    "shivashankar2011mechanosignaling"
+  ],
+  [
+   "lynch2022mechanics",
+   "cua1990elastic"
+  ],
+  [
+   "lynch2022mechanics",
+   "diridollou2000suction"
+  ],
+  [
+   "lynch2022mechanics",
+   "diridollou2001ageing"
+  ],
+  [
+   "lynch2022mechanics",
+   "escoffier1989mechanical"
+  ],
+  [
+   "lynch2022mechanics",
+   "fisher2008lookingolder"
+  ],
+  [
+   "lynch2022mechanics",
+   "fisher2016size"
+  ],
+  [
+   "lynch2022mechanics",
+   "langton2019color"
+  ],
+  [
+   "lynch2022mechanics",
+   "marcosgarces2014collagen"
+  ],
+  [
+   "lynch2022mechanics",
+   "mine2008papillary"
+  ],
+  [
+   "lynch2022mechanics",
+   "neerken2004oct"
+  ],
+  [
+   "lynch2022mechanics",
+   "querleux2009ethnic"
+  ],
+  [
+   "lynch2022mechanics",
+   "varani2006collagen"
   ],
   [
    "lyon1997heparan",
@@ -17938,6 +20792,54 @@ window.MGA = {
   [
    "maharana2016intermingling",
    "talwar2014heterogeneity"
+  ],
+  [
+   "maheux1994estrogens",
+   "alexander1979pulsed"
+  ],
+  [
+   "maheux1994estrogens",
+   "brincat1983hormones"
+  ],
+  [
+   "maheux1994estrogens",
+   "brincat1985thickness"
+  ],
+  [
+   "maheux1994estrogens",
+   "castelobranco1992hrt"
+  ],
+  [
+   "maiti2020mapping",
+   "gambichler2006epidermis"
+  ],
+  [
+   "maiti2020mapping",
+   "ha2005facial"
+  ],
+  [
+   "maiti2020mapping",
+   "laurent2007needlelength"
+  ],
+  [
+   "maiti2020mapping",
+   "lee2002korean"
+  ],
+  [
+   "maiti2020mapping",
+   "lockandersen1997epidermis"
+  ],
+  [
+   "maiti2020mapping",
+   "rees2010epidermal"
+  ],
+  [
+   "maiti2020mapping",
+   "sandbymoller2003epidermis"
+  ],
+  [
+   "maiti2020mapping",
+   "tsugita2013japanese"
   ],
   [
    "makhija2016telomere",
@@ -18025,6 +20927,14 @@ window.MGA = {
   ],
   [
    "marcosgarces2014collagen",
+   "fisher2008lookingolder"
+  ],
+  [
+   "marcosgarces2014collagen",
+   "fisher2009fragmentation"
+  ],
+  [
+   "marcosgarces2014collagen",
    "gunin2011dermis"
   ],
   [
@@ -18038,6 +20948,14 @@ window.MGA = {
   [
    "marcosgarces2014collagen",
    "stamatas2010infant"
+  ],
+  [
+   "marcosgarces2014collagen",
+   "varani2006collagen"
+  ],
+  [
+   "marcosgarces2014collagen",
+   "waller2005aging"
   ],
   [
    "massague1986internalization",
@@ -18116,6 +21034,22 @@ window.MGA = {
    "mazumder2008decondensation"
   ],
   [
+   "mccabe2020matrix",
+   "fisher2009fragmentation"
+  ],
+  [
+   "mccabe2020matrix",
+   "fligiel2003collagen"
+  ],
+  [
+   "mccabe2020matrix",
+   "lavker1979aged"
+  ],
+  [
+   "mccabe2020matrix",
+   "varani2006collagen"
+  ],
+  [
    "mccollum2011avotermin",
    "shah1995scarring"
   ],
@@ -18133,11 +21067,19 @@ window.MGA = {
   ],
   [
    "meng2022facial",
+   "barcaui2015anatomy"
+  ],
+  [
+   "meng2022facial",
    "escoffier1989mechanical"
   ],
   [
    "meng2022facial",
    "shuster1975collagen"
+  ],
+  [
+   "meng2022facial",
+   "vanmulder2017ultrasound"
   ],
   [
    "mercurio2016brazilian",
@@ -18170,6 +21112,10 @@ window.MGA = {
   [
    "mine2008papillary",
    "quan2004uv"
+  ],
+  [
+   "mine2008papillary",
+   "varani2006collagen"
   ],
   [
    "mitra2017tnfa",
@@ -18210,6 +21156,26 @@ window.MGA = {
   [
    "mitra2025decompaction",
    "zeng2022nanopillar"
+  ],
+  [
+   "mizukoshi2016fibers",
+   "branchet1991collagen"
+  ],
+  [
+   "mizukoshi2016fibers",
+   "gniadecka1998ageing"
+  ],
+  [
+   "mizukoshi2016fibers",
+   "longo2013confocal"
+  ],
+  [
+   "mizukoshi2016fibers",
+   "neerken2004oct"
+  ],
+  [
+   "mizukoshi2016fibers",
+   "takema1994facial"
   ],
   [
    "mogensen2008oct",
@@ -18344,6 +21310,14 @@ window.MGA = {
    "yu2000mmp9"
   ],
   [
+   "muizzuddin2010barrier",
+   "rawlings2006ethnic"
+  ],
+  [
+   "muizzuddin2010barrier",
+   "wesley2003racial"
+  ],
+  [
    "muller2012nodal",
    "kicheva2007dpp"
   ],
@@ -18442,6 +21416,14 @@ window.MGA = {
   [
    "nicolescu2023band",
    "crisan2012ultrasound"
+  ],
+  [
+   "olsen1995ultrasound",
+   "alexander1979pulsed"
+  ],
+  [
+   "olsen1995ultrasound",
+   "hoffmann1994sonography"
   ],
   [
    "overall1989collagenase",
@@ -18568,12 +21550,52 @@ window.MGA = {
    "zeng2022nanopillar"
   ],
   [
+   "pena2022multiphoton",
+   "koehler2009multiphoton"
+  ],
+  [
+   "pena2022multiphoton",
+   "longo2013confocal"
+  ],
+  [
+   "pena2022multiphoton",
+   "lynch2022mechanics"
+  ],
+  [
+   "pena2022multiphoton",
+   "neerken2004oct"
+  ],
+  [
+   "pena2022multiphoton",
+   "querleux2009ethnic"
+  ],
+  [
+   "pena2022multiphoton",
+   "sauermann2002clsm"
+  ],
+  [
+   "pena2022multiphoton",
+   "whitton1973epidermis"
+  ],
+  [
+   "pequeno2024ultrasound",
+   "czajkowska2023ultrasound"
+  ],
+  [
+   "pequeno2024ultrasound",
+   "vergilio2021ultrasound"
+  ],
+  [
    "petrof2013erosions",
    "kirsner2012spray"
   ],
   [
    "petrof2013erosions",
    "wong2008rdeb"
+  ],
+  [
+   "petrova2025epidermis",
+   "czajkowska2023ultrasound"
   ],
   [
    "ploin2011children",
@@ -18598,6 +21620,10 @@ window.MGA = {
   [
    "ploin2011children",
    "tsukahara2000echogenicity"
+  ],
+  [
+   "ploin2011children",
+   "waller2005aging"
   ],
   [
    "pomreinke2017bmp",
@@ -18649,6 +21675,14 @@ window.MGA = {
   ],
   [
    "quan2010aged",
+   "fisher2008lookingolder"
+  ],
+  [
+   "quan2010aged",
+   "fisher2009fragmentation"
+  ],
+  [
+   "quan2010aged",
    "fligiel2003collagen"
   ],
   [
@@ -18662,6 +21696,10 @@ window.MGA = {
   [
    "quan2010aged",
    "quan2004uv"
+  ],
+  [
+   "quan2010aged",
+   "varani2006collagen"
   ],
   [
    "quan2010aged",
@@ -18698,6 +21736,10 @@ window.MGA = {
   [
    "querleux2009ethnic",
    "tsukahara2000echogenicity"
+  ],
+  [
+   "querleux2009ethnic",
+   "wesley2003racial"
   ],
   [
    "rabilloud1988albumin",
@@ -18806,6 +21848,38 @@ window.MGA = {
   [
    "rao2007trichostatin",
    "bhattacharya2006histones"
+  ],
+  [
+   "rashed2019head",
+   "chopra2015face"
+  ],
+  [
+   "rashed2019head",
+   "derraik2014thickness"
+  ],
+  [
+   "rashed2019head",
+   "lee2002korean"
+  ],
+  [
+   "rashed2019head",
+   "sandbymoller2003epidermis"
+  ],
+  [
+   "rawlings2006ethnic",
+   "corcuff1991racial"
+  ],
+  [
+   "rawlings2006ethnic",
+   "kaidbey1979photoprotection"
+  ],
+  [
+   "rawlings2006ethnic",
+   "taylor2002color"
+  ],
+  [
+   "rawlings2006ethnic",
+   "weigand1974negro"
   ],
   [
    "reed1994aged",
@@ -18957,6 +22031,10 @@ window.MGA = {
   ],
   [
    "roy2020rejuvenation",
+   "fisher2008lookingolder"
+  ],
+  [
+   "roy2020rejuvenation",
    "fisher2016size"
   ],
   [
@@ -19044,6 +22122,22 @@ window.MGA = {
    "seidenari2000children"
   ],
   [
+   "salminen2023race",
+   "alexis2021ethnic"
+  ],
+  [
+   "salminen2023race",
+   "corcuff1991racial"
+  ],
+  [
+   "salminen2023race",
+   "muizzuddin2010barrier"
+  ],
+  [
+   "salminen2023race",
+   "weigand1974negro"
+  ],
+  [
    "sandbymoller2003epidermis",
    "bergstresser1978counting"
   ],
@@ -19070,6 +22164,10 @@ window.MGA = {
   [
    "sanford1997tgfb2",
    "shull1992null"
+  ],
+  [
+   "sapudom2018collagen",
+   "yu2000mmp9"
   ],
   [
    "sato2002p38",
@@ -19420,6 +22518,14 @@ window.MGA = {
    "yuan2022lef1"
   ],
   [
+   "souza2019fetal",
+   "gambichler2006epidermis"
+  ],
+  [
+   "souza2019fetal",
+   "vitral2018neonatal"
+  ],
+  [
    "squier1976peroxidase",
    "elias1975permeability"
   ],
@@ -19446,6 +22552,10 @@ window.MGA = {
   [
    "stamatas2010infant",
    "vitellaro1994stereology"
+  ],
+  [
+   "stamatas2010infant",
+   "waller2005aging"
   ],
   [
    "starruss2014morpheus",
@@ -19478,6 +22588,14 @@ window.MGA = {
   [
    "sugiyamanakagiri2009facial",
    "nouveaurichard2005ageing"
+  ],
+  [
+   "sung2025scalp",
+   "alexander1979pulsed"
+  ],
+  [
+   "sung2025scalp",
+   "barcaui2015anatomy"
   ],
   [
    "swartz2007interstitial",
@@ -19666,6 +22784,34 @@ window.MGA = {
   [
    "tsukahara2007wrinkles",
    "nouveaurichard2005ageing"
+  ],
+  [
+   "tuna2025sarcopenia",
+   "czekalla2019epidermis"
+  ],
+  [
+   "tuna2025sarcopenia",
+   "firooz2017echodensity"
+  ],
+  [
+   "tuna2025sarcopenia",
+   "lintzeri2022epidermis"
+  ],
+  [
+   "tuna2025sarcopenia",
+   "sandbymoller2003epidermis"
+  ],
+  [
+   "tuna2025sarcopenia",
+   "vanmulder2017ultrasound"
+  ],
+  [
+   "tuna2025sarcopenia",
+   "waller2005aging"
+  ],
+  [
+   "tuna2025sarcopenia",
+   "wang2023density"
   ],
   [
    "uhler2016reprogramming",
@@ -20064,6 +23210,34 @@ window.MGA = {
    "shah1995scarring"
   ],
   [
+   "vanmulder2017ultrasound",
+   "derigal1989ultrasound"
+  ],
+  [
+   "vanmulder2017ultrasound",
+   "derraik2014thickness"
+  ],
+  [
+   "vanmulder2017ultrasound",
+   "escoffier1989mechanical"
+  ],
+  [
+   "vanmulder2017ultrasound",
+   "gibney2010insulin"
+  ],
+  [
+   "vanmulder2017ultrasound",
+   "laurent2007needlelength"
+  ],
+  [
+   "varani2006collagen",
+   "fligiel2003collagen"
+  ],
+  [
+   "varani2006collagen",
+   "lavker1979aged"
+  ],
+  [
    "varga1987collagen",
    "ignotz1986fibronectin"
   ],
@@ -20184,8 +23358,64 @@ window.MGA = {
    "venkatachalapathy2020primed"
   ],
   [
+   "venkatesh2019aging",
+   "kaidbey1979photoprotection"
+  ],
+  [
+   "venkatesh2019aging",
+   "nouveaurichard2005ageing"
+  ],
+  [
+   "venkatesh2019aging",
+   "vierkotter2016extrinsic"
+  ],
+  [
    "verbaan2007arrays",
    "martanto2006microinfusion"
+  ],
+  [
+   "vergilio2021ultrasound",
+   "crisan2012ultrasound"
+  ],
+  [
+   "vergilio2021ultrasound",
+   "derigal1989ultrasound"
+  ],
+  [
+   "vergilio2021ultrasound",
+   "firooz2017echodensity"
+  ],
+  [
+   "vergilio2021ultrasound",
+   "gniadecka1998ageing"
+  ],
+  [
+   "vergilio2021ultrasound",
+   "lasagni1995echographic"
+  ],
+  [
+   "vergilio2021ultrasound",
+   "mercurio2016brazilian"
+  ],
+  [
+   "vergilio2021ultrasound",
+   "olsen1995ultrasound"
+  ],
+  [
+   "vergilio2021ultrasound",
+   "querleux2009ethnic"
+  ],
+  [
+   "vergilio2021ultrasound",
+   "shuster1975collagen"
+  ],
+  [
+   "vergilio2021ultrasound",
+   "tsukahara2000echogenicity"
+  ],
+  [
+   "vergilio2021ultrasound",
+   "vanmulder2017ultrasound"
   ],
   [
    "verrecchia2000tnf",
@@ -20194,6 +23424,62 @@ window.MGA = {
   [
    "vierkotter2016extrinsic",
    "nouveaurichard2005ageing"
+  ],
+  [
+   "vipulaguna2026aging",
+   "herzberg1989chronologic"
+  ],
+  [
+   "vipulaguna2026aging",
+   "langton2017dermal"
+  ],
+  [
+   "vipulaguna2026aging",
+   "montagna1991architecture"
+  ],
+  [
+   "vipulaguna2026aging",
+   "taylor2002color"
+  ],
+  [
+   "vipulaguna2026aging",
+   "thomson1955pigment"
+  ],
+  [
+   "vipulaguna2026aging",
+   "venkatesh2019aging"
+  ],
+  [
+   "vipulaguna2026aging",
+   "waller2005aging"
+  ],
+  [
+   "vipulaguna2026aging",
+   "weigand1974negro"
+  ],
+  [
+   "viscomi2025menopause",
+   "affinito1999hypoestrogenism"
+  ],
+  [
+   "viscomi2025menopause",
+   "brincat1983hormones"
+  ],
+  [
+   "viscomi2025menopause",
+   "brincat1985thickness"
+  ],
+  [
+   "viscomi2025menopause",
+   "castelobranco1992hrt"
+  ],
+  [
+   "viscomi2025menopause",
+   "maheux1994estrogens"
+  ],
+  [
+   "viscomi2025menopause",
+   "mellody2022menopause"
   ],
   [
    "vishen2018inclusion",
@@ -20240,6 +23526,18 @@ window.MGA = {
    "shuster1975collagen"
   ],
   [
+   "vitral2018neonatal",
+   "crisan2012ultrasound"
+  ],
+  [
+   "vitral2018neonatal",
+   "ploin2011children"
+  ],
+  [
+   "vitral2018neonatal",
+   "seidenari2000children"
+  ],
+  [
    "waaijer2012morphometric",
    "eldomyati2002photoaging"
   ],
@@ -20254,6 +23552,10 @@ window.MGA = {
   [
    "waaijer2012morphometric",
    "montagna1991architecture"
+  ],
+  [
+   "waaijer2012morphometric",
+   "rawlings2006ethnic"
   ],
   [
    "waaijer2012p16",
@@ -20342,6 +23644,38 @@ window.MGA = {
   [
    "wakefield1990halflife",
    "wakefield1987receptor"
+  ],
+  [
+   "waller2005aging",
+   "alexander1979pulsed"
+  ],
+  [
+   "waller2005aging",
+   "denda1990facial"
+  ],
+  [
+   "waller2005aging",
+   "derigal1989ultrasound"
+  ],
+  [
+   "waller2005aging",
+   "escoffier1989mechanical"
+  ],
+  [
+   "waller2005aging",
+   "sauermann2002clsm"
+  ],
+  [
+   "waller2005aging",
+   "shuster1975collagen"
+  ],
+  [
+   "waller2005aging",
+   "takema1994facial"
+  ],
+  [
+   "waller2005aging",
+   "tsukahara2000echogenicity"
   ],
   [
    "wang2014superresolution",
@@ -20544,6 +23878,22 @@ window.MGA = {
    "lasagni1995echographic"
   ],
   [
+   "wang2023density",
+   "olsen1995ultrasound"
+  ],
+  [
+   "wang2023density",
+   "vergilio2021ultrasound"
+  ],
+  [
+   "wang2023density",
+   "vitral2018neonatal"
+  ],
+  [
+   "wang2025ultrasound",
+   "alexander1979pulsed"
+  ],
+  [
    "wang2025ultrasound",
    "firooz2017echodensity"
   ],
@@ -20554,6 +23904,10 @@ window.MGA = {
   [
    "wang2025ultrasound",
    "meng2022facial"
+  ],
+  [
+   "wang2025ultrasound",
+   "vanmulder2017ultrasound"
   ],
   [
    "wang2025ultrasound",
@@ -20572,8 +23926,36 @@ window.MGA = {
    "thomson1955pigment"
   ],
   [
+   "wesley2003racial",
+   "corcuff1991racial"
+  ],
+  [
+   "wesley2003racial",
+   "kaidbey1979photoprotection"
+  ],
+  [
+   "wesley2003racial",
+   "montagna1991architecture"
+  ],
+  [
+   "wesley2003racial",
+   "taylor2002color"
+  ],
+  [
+   "wesley2003racial",
+   "thomson1955pigment"
+  ],
+  [
+   "wesley2003racial",
+   "weigand1974negro"
+  ],
+  [
    "whitmore2000caliper",
    "derigal1989ultrasound"
+  ],
+  [
+   "whitmore2000caliper",
+   "maheux1994estrogens"
   ],
   [
    "whitmore2000caliper",
@@ -20871,6 +24253,28 @@ window.MGA = {
    "pre": []
   },
   {
+   "id": "blumenkrantz1975collagen.1",
+   "paper": "blumenkrantz1975collagen",
+   "n": 1,
+   "text": "In 253 skin biopsies from subjects aged 30–60 years (and a 9-year-old child), hydroxyproline and hydroxylysine, the two amino acids that characterise collagen, were measured in parallel per mg of dried, defatted tissue; the authors hold that both are needed because the absolute values reflect the amount of collagen and their ratio its quality. No statistically significant difference was found between clinically normal skin of the breast, thorax, axilla, thigh, hip and sacral area.",
+   "where": "Abstract; Material and Methods; Results (PDF pp. 1–2, journal pp. 93–94; the counts on the rendered page 1) (PDF p. 1)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "blumenkrantz1975collagen.2",
+   "paper": "blumenkrantz1975collagen",
+   "n": 2,
+   "text": "Collagen content, in Hyp and Hyl per 10 mg of dried defatted tissue, was lowered in chronic pemphigus (bullous pemphigoid), skin amyloidosis, scleromyxedema and at the margin of a leg ulcer, and moderately in scleroderma; in the Discussion the authors note that the ratio of Hyp to Hyl was relatively constant in human skin and that, for the 'collagen diseases' studied, no significant change of total content or ratio was found except in scleroderma, where the decrease was slight.",
+   "where": "Abstract; Results and Discussion (PDF p. 2)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "finding",
+   "pre": []
+  },
+  {
    "id": "elias1975permeability.1",
    "paper": "elias1975permeability",
    "n": 1,
@@ -20885,10 +24289,10 @@ window.MGA = {
    "id": "shuster1975collagen.1",
    "paper": "shuster1975collagen",
    "n": 1,
-   "text": "Forearm skin collagen decreased linearly with age and was less in females at all ages. Skin collagen and dermal thickness are directly related in males at all ages and in females over 60 years, but not in females under 60, whose skin thickness stays constant until the fifth decade.",
+   "text": "Forearm skin collagen and dermal thickness are directly related in males at all ages and in females over 60 years, but not in females under 60.",
    "where": "Summary; Results 1–3 and Figs. 1–3; Discussion (PDF pp. 1–4)",
    "status": "full text",
-   "checked": "2026-12-02",
+   "checked": "2026-12-03",
    "kind": "finding",
    "pre": []
   },
@@ -20955,6 +24359,28 @@ window.MGA = {
    "where": "Summary; Results, Fig. 3",
    "status": "full text",
    "checked": "2026-12-02",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "alexander1979pulsed.1",
+   "paper": "alexander1979pulsed",
+   "n": 1,
+   "text": "Skin thickness can be measured in vivo with a pulsed ultrasonic echo: a commercial pulsed-ultrasound 'biometric ruler' of the kind used for the eye (about 0.05 mm resolution in soft tissue) was modified, with an unfocused 15 MHz transducer beamed through a degassed water bath and the speed of sound in skin set to 1580 m/s. A small vacuum in the bath lifts the skin off the fat and so identifies the dermis/subcutaneous-fat echo; the resolution is too coarse to separate stratum corneum, epidermis and dermis, so the method gives full skin thickness only.",
+   "where": "Materials and Methods (PDF pp. 1–3)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "method",
+   "pre": []
+  },
+  {
+   "id": "alexander1979pulsed.2",
+   "paper": "alexander1979pulsed",
+   "n": 2,
+   "text": "In the forearm skin (radial side) of 10 healthy adults aged 24–37 years, the ultrasonic full-skin thickness agreed with the thickness on a xerographic X-ray image of the same site (the method of Dykes and Marks; mean of 7 ruler readings): correlation coefficient 0.99, rank correlation 0.91, significant at the 95 % level. On the whole the women (0.82–0.95 mm by X-ray) were thinner than the men (0.90–1.19 mm) in this small group.",
+   "where": "Results and Table I (journal p. 18; the digits of Table I were read on the rendered page, see docs/ocr-visual-checks.md) (PDF pp. 1–3)",
+   "status": "full text",
+   "checked": "2026-12-03",
    "kind": "finding",
    "pre": []
   },
@@ -21124,6 +24550,28 @@ window.MGA = {
    "pre": []
   },
   {
+   "id": "brincat1987oestradiol.1",
+   "paper": "brincat1987oestradiol",
+   "n": 1,
+   "text": "Sixteen post-menopausal women (mean age 48.9 years, on average 3.47 years after the menopause) who had never had hormone treatment applied 1.5 mg oestradiol gel per day through the skin for one year; biopsies from the abdomen and the lateral thigh at 0, 3, 6 and 12 months showed that the skin collagen content of the abdomen rose significantly (P < 0.001), while that of the thigh also rose but not significantly.",
+   "where": "Abstract; Results; Figure 1 (PDF pp. 1–2)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "brincat1987oestradiol.2",
+   "paper": "brincat1987oestradiol",
+   "n": 2,
+   "text": "In both sites the change of collagen content under oestradiol was strongly and negatively correlated with the collagen content at the start (r = −0.6780, n = 13, for the abdomen; r = −0.7244, n = 12, for the thigh), so that low-collagen skin gained most and there was no further increase once an 'optimum' collagen level was reached.",
+   "where": "Abstract; Results; Figures 2 and 3 (PDF p. 3)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "finding",
+   "pre": []
+  },
+  {
    "id": "wahl1987monocyte.1",
    "paper": "wahl1987monocyte",
    "n": 1,
@@ -21149,10 +24597,21 @@ window.MGA = {
    "id": "wakefield1987receptor.2",
    "paper": "wakefield1987receptor",
    "n": 2,
-   "text": "High-affinity TGF-β receptors per cell (Table I): normal fibroblasts 7,000 to 81,000, with Kd 13 to 60 pM; normal epithelial cells 1,500 to 10,000, with Kd 3 to 10 pM; stimulated T lymphocytes 600. The table has no keratinocytes and no dermal fibroblasts. Fewer receptors go with a higher affinity (T28), which is how the authors explain that at low concentrations all cells bind a similar number of molecules.",
+   "text": "High-affinity TGF-β receptors per cell (Table I): normal fibroblasts 7,000 to 81,000, with Kd 13 to 60 pM; normal epithelial cells 1,500 to 10,000, with Kd 3 to 10 pM; stimulated T lymphocytes 600. The table has no keratinocytes and no dermal fibroblasts.",
    "where": "Table I, PDF p. 4",
    "status": "full text",
    "checked": "2026-11-21",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "wakefield1987receptor.3",
+   "paper": "wakefield1987receptor",
+   "n": 3,
+   "text": "A representative selection of human cell lines with widely differing receptor numbers and affinities bound about the same number of TGF-β molecules per cell at any given concentration in the physiologically active range (0.1–10 pM), as the inverse relation between receptor number and affinity predicts; the rhabdomyosarcoma line A204 was the exception, binding at least 10-fold less (Fig. 4).",
+   "where": "Results and Fig. 4 (PDF p. 4)",
+   "status": "full text",
+   "checked": "2026-12-03",
    "kind": "finding",
    "pre": []
   },
@@ -21446,10 +24905,10 @@ window.MGA = {
    "id": "cheifetz1990isoforms.1",
    "paper": "cheifetz1990isoforms",
    "n": 1,
-   "text": "As a growth inhibitor of Mv1Lu mink lung epithelial cells TGF-β3 is somewhat more potent (ED50 = 0.5 pM against 2 pM) than TGF-β1 and TGF-β2. In fetal bovine heart endothelial (FBHE) cells TGF-β1 and TGF-β3 are at least 50-fold more potent than TGF-β2 (ED50 ≥ 0.5 nM). The three isoforms have similar affinity for betaglycan but differ in binding to receptors I and II; a subset with high affinity for TGF-β2 (KD about 10 pM) was found in Mv1Lu cells and not in FBHE cells. Cell lines, not skin.",
-   "where": "Abstract; Results (PDF pp. 1–6)",
+   "text": "As a growth inhibitor of Mv1Lu mink lung epithelial cells TGF-β3 is somewhat more potent (ED50 = 0.5 pM against 2 pM) than TGF-β1 and TGF-β2. In fetal bovine heart endothelial (FBHE) cells TGF-β1 and TGF-β3 are at least 50-fold more potent than TGF-β2 (ED50 ≥ 0.5 nM). The three isoforms have similar affinity for betaglycan but differ in binding to receptors I and II: in Mv1Lu cells all three radiolabelled isoforms bound receptor types I and II at 5 pM, and as a competitor for that receptor population TGF-β1, like TGF-β3, was much more potent than TGF-β2 in all cell lines tested; a subset with high affinity for TGF-β2 (KD about 10 pM) was found in Mv1Lu cells and not in FBHE cells. Cell lines, not skin.",
+   "where": "Abstract; Results, Figs. 3 and 4A (PDF pp. 1–6; binding at 5 pM on PDF p. 3)",
    "status": "full text",
-   "checked": "2026-12-02",
+   "checked": "2026-12-03",
    "kind": "finding",
    "pre": []
   },
@@ -21663,6 +25122,28 @@ window.MGA = {
    "pre": []
   },
   {
+   "id": "maheux1994estrogens.1",
+   "paper": "maheux1994estrogens",
+   "n": 1,
+   "text": "In a randomised, double-blind trial of 60 postmenopausal women aged 50–75 years given conjugated estrogens or placebo for 12 months, the ultrasound skin thickness at the great trochanter rose in the estrogen group from 2.45 ± 0.06 to 2.73 ± 0.07 mm (significant versus baseline), and in the placebo group from 2.41 ± 0.07 to 2.50 ± 0.06 mm (not significant); the other two sites (below the umbilicus, over the thyroid) did not change significantly.",
+   "where": "Abstract; Results; Figure 2 and Table II (read on the rendered page) (PDF pp. 3–4)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "maheux1994estrogens.2",
+   "paper": "maheux1994estrogens",
+   "n": 2,
+   "text": "Biopsy at the great trochanter gave a dermal thickness that rose in the estrogen group from 1.37 ± 0.10 to 1.78 ± 0.11 mm (significant) and in the placebo group from 1.51 ± 0.08 to 1.65 ± 0.08 mm (not significant); more women on estrogens than on placebo reported feeling better (13 of 28 and 4 of 26).",
+   "where": "Results; Figure 3 (read on the rendered page) (PDF pp. 3, 5)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "finding",
+   "pre": []
+  },
+  {
    "id": "vitellaro1994stereology.1",
    "paper": "vitellaro1994stereology",
    "n": 1,
@@ -21748,6 +25229,33 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-11-17",
    "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "olsen1995ultrasound.1",
+   "paper": "olsen1995ultrasound",
+   "n": 1,
+   "text": "In 18 healthy volunteers aged 24–41 years, 22 anatomical sites were scanned with a 20 MHz B-mode scanner (Dermascan C) and the thickness and the acoustic density of the dermis and the epidermal entrance echo were analysed by the built-in software. Skin thickness is not uniform: at all sites but two male skin was thicker than female, extremity skin is thinner than truncal skin (and more dense, the two forming separate clusters), thin skin is acoustically denser than thick skin, the reticular dermis is denser than the papillary dermis, and the skin of the palm, sole (with heel) and head is thick but of low density, with a broader epidermis/entrance echo on palm and sole.",
+   "where": "Abstract (PDF p. 1); Methods (PDF p. 2); Results and Discussion (PDF pp. 2–4)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "finding",
+   "pre": [
+    {
+     "id": "alexander1979pulsed.1",
+     "where": "Introduction: high-frequency ultrasound was introduced for the examination of skin by Alexander & Miller (ref. 1), after which the number of papers on the subject grew exponentially; the scanner here is a successor of that pulsed-echo technique."
+    }
+   ]
+  },
+  {
+   "id": "olsen1995ultrasound.2",
+   "paper": "olsen1995ultrasound",
+   "n": 2,
+   "text": "The authors say that at the face, palm and sole the interface between the dermis and the deeper tissue is so irregular and ill-defined (by histology as well) that a true and reproducible full-skin thickness cannot be measured by ultrasound there, and the heel could not be measured at all; they conclude that the skin differs systematically in thickness and acoustic density with sex and with body site.",
+   "where": "Abstract (PDF p. 1); Results (PDF p. 2); Discussion (PDF pp. 4–5)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "interpretation",
    "pre": []
   },
   {
@@ -22780,6 +26288,28 @@ window.MGA = {
    "pre": []
   },
   {
+   "id": "diridollou2000suction.1",
+   "paper": "diridollou2000suction",
+   "n": 1,
+   "text": "A suction chamber (6 mm aperture, maximum 100 mbar, loading and unloading over 10 s) combined with a 20 MHz echograph that follows the vertical rise of the skin surface and measures the skin thickness (speed of sound 1605 m/s) lets a thin-membrane model give the Young's modulus E, the initial stress σ0 and an unrestored-energy ratio UER of the skin in vivo; the skin rose by about 1 mm, the same order as its thickness.",
+   "where": "Abstract; Methods; Results (the equations of the text layer are garbled; the text was read on the rendered pages) (PDF pp. 3, 5, 6)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "method",
+   "pre": []
+  },
+  {
+   "id": "diridollou2000suction.2",
+   "paper": "diridollou2000suction",
+   "n": 2,
+   "text": "On the volar forearm of ten men aged 20–30 years (ten measurements each), the skin thickness (dermis plus epidermis) was 0.92 ± 0.12 mm, E 129 ± 88 kPa, σ0 13.5 ± 5 kPa and UER 0.42 ± 0.04; the coefficients of variation of repeated measurements were 5 %, 9.5 %, 12.4 % and 6.4 %. The authors note that their E is lower than most values in the literature.",
+   "where": "Abstract; Results (PDF p. 6) (PDF pp. 1, 6)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "finding",
+   "pre": []
+  },
+  {
    "id": "kavsak2000smurf2.1",
    "paper": "kavsak2000smurf2",
    "n": 1,
@@ -22821,6 +26351,28 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "eisenbeiss2001water.1",
+   "paper": "eisenbeiss2001water",
+   "n": 1,
+   "text": "In 20 healthy men aged 24–37 years, 20 MHz ultrasound showed that slight shifts of body water change the dermis: at the forehead the dermal thickness (baseline 100 %) rose to about 107 % when lying horizontal and 109 % head-down, and to 116 % thirty minutes after an infusion of 10 mL Ringer's solution per kg body weight, while echodensity fell (to 90 % lying and 85 % head-down). The effects were stronger at the forehead than on the lower leg, where skin thickness fell slightly with the legs raised and rose after the infusion.",
+   "where": "Results (forehead, lower leg) (PDF p. 2)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "eisenbeiss2001water.2",
+   "paper": "eisenbeiss2001water",
+   "n": 2,
+   "text": "The authors conclude that the fluid stored in superficial tissue sits mainly in the dermis and not in the subcutis, because the dermal thickness rose and the subcutis did not, and that 20 MHz ultrasound is a sensitive way to follow fluid intake and balance (for example during anaesthesia); at the lower leg the thickness varied by up to 6 %, comparable to the 7 % they cite for the menstrual cycle.",
+   "where": "Conclusions; Discussion (PDF pp. 1–4)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "interpretation",
    "pre": []
   },
   {
@@ -22886,6 +26438,28 @@ window.MGA = {
     "system": "DNA, membranes and cells in the dual-laser tweezer",
     "readout": "force-extension and real-time integration traces"
    },
+   "pre": []
+  },
+  {
+   "id": "lee2002korean.1",
+   "paper": "lee2002korean",
+   "n": 1,
+   "text": "In 452 biopsies from 28 regions of normal skin of Korean men and women, the thickness of epidermis plus dermis ranged from 521 to 1,977 µm: thinnest at the eyelid, prepuce and inguinal skin (521–626 µm) and thickest on the back (1,977 µm); the dermis ranged from 469 to 1,942 µm.",
+   "where": "Abstract; Results (PDF pp. 1, 2, 5)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "lee2002korean.2",
+   "paper": "lee2002korean",
+   "n": 2,
+   "text": "The epidermis ranged from 31 to 637 µm: only 31–71 µm in the prepuce, eyelid, supraclavicular and postauricular regions and axilla, 138–189 µm at the buttock, dorsum of the hand and dorsum of the foot, and thickest on the palm and sole (601–637 µm); it made up 3.7–16.8 % of the whole skin in most regions but 40.6–44.6 % on the palm and sole.",
+   "where": "Abstract; Results (PDF pp. 1, 3)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "finding",
    "pre": []
   },
   {
@@ -23083,6 +26657,28 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-11-17",
    "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "wesley2003racial.1",
+   "paper": "wesley2003racial",
+   "n": 1,
+   "text": "A review of objective studies of racial differences in skin properties finds the data minimal and often contradictory: the majority of the evidence (six of eight studies) shows a higher transepidermal water loss in Black than in White skin, whereas results for Asian skin, for water content, corneocyte desquamation, elastic recovery/extensibility, lipid content and microflora are inconclusive.",
+   "where": "Abstract; sections 1–8 and Table V (PDF p. 1)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "review",
+   "pre": []
+  },
+  {
+   "id": "wesley2003racial.2",
+   "paper": "wesley2003racial",
+   "n": 2,
+   "text": "The authors conclude that there is substantial evidence for higher TEWL, variable blood-vessel reactivity, lower surface pH and larger mast-cell granules in Black skin than in White skin, and that conclusions on the biomechanics (elastic recovery and extensibility) cannot be drawn because the studies contradict each other (differing in age range and site).",
+   "where": "Abstract; 5. Elastic recovery/extensibility; Conclusion (PDF p. 12)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "review",
    "pre": []
   },
   {
@@ -23539,6 +27135,28 @@ window.MGA = {
    "pre": []
   },
   {
+   "id": "ha2005facial.1",
+   "paper": "ha2005facial",
+   "n": 1,
+   "text": "Histometric thickness of skin biopsies taken at 15 facial sites of three fresh adult cadavers: the upper eyelid was the thinnest skin in all three, and with the upper eyelid as the denominator the skin of the nasal tip was 3.30 times and that of the brow/forehead 2.8 times as thick.",
+   "where": "Abstract; Results and Table II (PDF pp. 1, 3, 4)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "ha2005facial.2",
+   "paper": "ha2005facial",
+   "n": 2,
+   "text": "To reduce the variation between readers and between subjects, the authors express every site as a ratio to the upper eyelid within the same cadaver (each subject its own control) and average these ratios into a 'relative thickness index'; they propose this as a standardised, clinically useful way to compare skin thickness between studies that use different methods.",
+   "where": "Methods; Discussion (PDF pp. 1–4)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "method",
+   "pre": []
+  },
+  {
    "id": "belyakov2005skin.1",
    "paper": "belyakov2005skin",
    "n": 1,
@@ -23547,6 +27165,28 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "waller2005aging.1",
+   "paper": "waller2005aging",
+   "n": 1,
+   "text": "A literature review of quantitative studies of the ageing of skin (blood flow, pH, thickness of the strata, ultrasound) finds many of them conflicting. Skin pH changes little until age 70; the stratum corneum is generally accepted to keep its thickness with age, but changes of the epidermis, the dermis and the whole skin are controversial. Ultrasound shows a subepidermal low-echogenic band that thickens with age, especially at exposed sites, and a whole dermis that becomes more echogenic in the elderly.",
+   "where": "Abstract; Skin and skin strata thickness; ultrasound section (PDF pp. 1, 5, 11, 12)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "review",
+   "pre": []
+  },
+  {
+   "id": "waller2005aging.2",
+   "paper": "waller2005aging",
+   "n": 2,
+   "text": "Comparing the thickness of skin layers between individuals and between studies is hard because of large differences between people and between sites within one person; the authors close that much remains to be done before there is consensus on how age changes skin thickness.",
+   "where": "Skin and skin strata thickness; Conclusion (PDF p. 5)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "interpretation",
    "pre": []
   },
   {
@@ -23605,6 +27245,28 @@ window.MGA = {
    "pre": []
   },
   {
+   "id": "rawlings2006ethnic.1",
+   "paper": "rawlings2006ethnic",
+   "n": 1,
+   "text": "A review of ethnic skin differences states that the studies are mostly small and that in some of them the differences between individuals overwhelm the racial differences; skin colour (melanin) is the most obvious difference and the photoprotection it gives changes the rate of ageing, but all racial groups are eventually photoaged, and Caucasians generally show an earlier onset and more wrinkling and sagging.",
+   "where": "Synopsis; main text (PDF p. 1)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "review",
+   "pre": []
+  },
+  {
+   "id": "rawlings2006ethnic.2",
+   "paper": "rawlings2006ethnic",
+   "n": 2,
+   "text": "In the study it cites, forearm skin thickness was greater at the sun-exposed than at the protected site in African Americans, Hispanics and Caucasians, while extensibility fell on the exposed site in Hispanic and White but not in Black subjects, and the elastic modulus rose only on the dorsal skin of the Caucasians.",
+   "where": "Main text, biomechanics (Berardesca et al., ref. 41) (PDF p. 8)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "review",
+   "pre": []
+  },
+  {
    "id": "serpero2006polyp.1",
    "paper": "serpero2006polyp",
    "n": 1,
@@ -23613,6 +27275,28 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "varani2006collagen.1",
+   "paper": "varani2006collagen",
+   "n": 1,
+   "text": "Dermal fibroblasts isolated from the skin of young (18–29 years) donors produced more type I procollagen in vitro than those of old (80+ years) donors (82 ± 16 vs 56 ± 8 ng/ml), so part of the reduced collagen synthesis of aged skin is intrinsic to the fibroblast.",
+   "where": "Abstract; Results (PDF p. 1)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "varani2006collagen.2",
+   "paper": "varani2006collagen",
+   "n": 2,
+   "text": "In dermal sections, a larger share of the fibroblast surface was attached to collagen fibres in young than in old skin (78 ± 6 vs 58 ± 8 %) and the cells were more spread (1.0 ± 0.3 vs 0.5 ± 0.3); the authors read this as less mechanical stimulation of the cells in old skin, a second cause of the lower collagen synthesis besides fibroblast ageing.",
+   "where": "Abstract; Results; Discussion (PDF p. 1)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "interpretation",
    "pre": []
   },
   {
@@ -24123,6 +27807,28 @@ window.MGA = {
    "pre": []
   },
   {
+   "id": "fisher2008lookingolder.1",
+   "paper": "fisher2008lookingolder",
+   "n": 1,
+   "text": "Review: a major feature of aged skin is fragmentation of the dermal collagen matrix by matrix metalloproteinases, which fibroblasts cannot attach to; without attachment they do not receive mechanical information and collapse, and collapsed fibroblasts make little collagen and much collagen-degrading enzyme, a self-perpetuating cycle in which stretch is needed for balanced collagen turnover.",
+   "where": "Abstract; main text (PDF pp. 1–4)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "review",
+   "pre": []
+  },
+  {
+   "id": "fisher2008lookingolder.2",
+   "paper": "fisher2008lookingolder",
+   "n": 2,
+   "text": "Clinically proven anti-ageing treatments (topical retinoic acid, CO₂ laser resurfacing, injected crosslinked hyaluronic acid) are said to work by stimulating new, undamaged collagen to which fibroblasts attach again, which restores stretch and rebalances collagen production and degradation.",
+   "where": "Abstract; main text (PDF pp. 1, 6, 9, 13)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "review",
+   "pre": []
+  },
+  {
    "id": "thorne2008lactoferrin.1",
    "paper": "thorne2008lactoferrin",
    "n": 1,
@@ -24371,6 +28077,33 @@ window.MGA = {
    "pre": []
   },
   {
+   "id": "fisher2009fragmentation.1",
+   "paper": "fisher2009fragmentation",
+   "n": 1,
+   "text": "Fibroblasts of aged (>80 years) human skin express more of the collagen-degrading MMP-1 than those of young (21–30 years) skin in vivo, with more AP-1 and α2β1 integrin, the regulators of MMP-1; treating young skin in organ culture with MMP-1 fragments the collagen fibrils and reduces fibroblast stretch, as in aged skin, and the same happens in collagen lattices fragmented with MMP-1.",
+   "where": "Abstract; Results (PDF pp. 1–4)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "finding",
+   "pre": [
+    {
+     "id": "varani2006collagen.2",
+     "where": "Introduction: in aged human dermis the fibroblasts are collapsed and lack direct association with fragmented collagen fibrils; fibroblast contact with collagen fibrils is reduced by 80 % and cross-sectional surface area by 75 % (refs 6, 20; ref. 6 is Varani et al. 2006)."
+    }
+   ]
+  },
+  {
+   "id": "fisher2009fragmentation.2",
+   "paper": "fisher2009fragmentation",
+   "n": 2,
+   "text": "Fibroblasts grown in fragmented collagen make more MMP-1, AP-1 and α2β1 integrin and have higher intracellular oxidant levels, and the antioxidant MitoQ10 lowers the MMP-1 expression; the authors propose a self-perpetuating cycle in which MMP-1-catalysed collagen fragmentation and oxidative stress feed each other and drive skin ageing.",
+   "where": "Abstract; Results; Discussion (PDF pp. 1, 2, 8, 11)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "interpretation",
+   "pre": []
+  },
+  {
    "id": "shiwen2009tak1.1",
    "paper": "shiwen2009tak1",
    "n": 1,
@@ -24584,21 +28317,10 @@ window.MGA = {
    "id": "querleux2009ethnic.1",
    "paper": "querleux2009ethnic",
    "n": 1,
-   "text": "In 388 women (African American, Chinese, Caucasian and Mexican, ages 18–78, in the Chicago area) imaged by ultrasound at 25 and 150 MHz and by OCT: the sub-epidermal non-echogenic band is \"a sensitive marker of skin aging\"; the echo-poor band at 150 MHz, assigned to the epidermis plus the papillary dermis, did not change with age; the papillary dermis below the dermal papillae (150 MHz thickness minus the OCT level of the bottom of the papillae) was about 20 to 50 µm and not modified in aged subjects or by ethnic origin. The authors note that some report a small decrease of the papillary dermis and that \"the limited accuracy of in vivo imaging modalities could partly explain\" their null result.",
-   "where": "Abstract; Results; Discussion; PDF p. 1, 4, 6",
+   "text": "In 388 women (the abstract says about 400) of four ethnic origins (African American, Chinese, Caucasian and Mexican, ages 18–78, in the Chicago area), the papillary dermis below the dermal papillae (the 150 MHz ultrasound band minus the OCT level of the bottom of the papillae, reported for African Americans and Caucasians only) was about 20 to 50 µm and did not vary with age or ethnic origin (Fig. 10). The authors note that some report a small decrease of the papillary dermis and that \"the limited accuracy of in vivo imaging modalities could partly explain\" their null result.",
+   "where": "Abstract; Methods, Subjects; Results, Fig. 10; Discussion (PDF pp. 1, 4–6)",
    "status": "full text",
-   "checked": "2026-11-17",
-   "kind": "finding",
-   "pre": []
-  },
-  {
-   "id": "querleux2009ethnic.2",
-   "paper": "querleux2009ethnic",
-   "n": 2,
-   "text": "In 388 women (the abstract says about 400) of four ethnic groups (African American, Mexican, Caucasian, Chinese) living in the same environment, papillary dermis thickness, estimated by comparing 150 MHz ultrasound with optical coherence tomography (OCT), appeared quite constant irrespective of age or ethnic group. The OCT comparison could be reported for African Americans and Caucasians only.",
-   "where": "Abstract; Methods, Subjects; Results, Figs. 9–10 (PDF pp. 4–5)",
-   "status": "full text",
-   "checked": "2026-12-02",
+   "checked": "2026-12-03",
    "kind": "finding",
    "pre": []
   },
@@ -24606,10 +28328,21 @@ window.MGA = {
    "id": "querleux2009ethnic.3",
    "paper": "querleux2009ethnic",
    "n": 3,
-   "text": "Querleux 2009, full text: 388 women aged 18–78 years in the Chicago area of four ethnic origins (African American, Caucasian, Chinese, Mexican; parents and grandparents of the same ethnicity), 25 and 150 MHz ultrasound and OCT at the cheek and the dorsal and ventral forearm. Skin thickness by 25 MHz: \"According to the ethnic origin, no general trend could be found from the data\", and no significant variation with age (Fig. 6). The papillary dermis below the dermal papillae (150 MHz band minus OCT, African American and Caucasian only): about 20 to 50 µm, \"No variation according to the ethnic group or age was observed\" (Fig. 10). The epidermis plus papillary dermis at 150 MHz was \"thicker in African Americans compared with Caucasians (P<0.01)\" (Fig. 9). The epidermal papillae are higher in African Americans than in Caucasians at all sites (OCT, Fig. 5). The sub-epidermal non-echogenic band (SENEB) increased with age (P < 0.01); \"African Americans had the lowest SENEB while the highest one was for the Caucasians (the other two ethnic groups are between these two)\" (Fig. 8); on the forearm it increased with age in Caucasians and not in African Americans (Fig. 11).",
-   "where": "Results and Figs 5–11 read on the page images, PDF pp. 4–5",
+   "text": "388 women aged 18–78 years in the Chicago area of four ethnic origins (African American, Caucasian, Chinese, Mexican; parents and grandparents of the same ethnicity), 25 and 150 MHz ultrasound and OCT at the cheek and the dorsal and ventral forearm. Skin thickness by 25 MHz: \"According to the ethnic origin, no general trend could be found from the data\", and no significant variation with age (Fig. 6). The epidermis plus papillary dermis at 150 MHz was \"thicker in African Americans compared with Caucasians (P<0.01)\" and did not change with age (Fig. 9). The epidermal papillae are higher in African Americans than in Caucasians at all sites (OCT, Fig. 5).",
+   "where": "Results and Figs. 5, 6 and 9 read on the page images, PDF pp. 3–5",
    "status": "full text",
-   "checked": "2026-11-18",
+   "checked": "2026-12-03",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "querleux2009ethnic.4",
+   "paper": "querleux2009ethnic",
+   "n": 4,
+   "text": "In the same 388 women the sub-epidermal non-echogenic band (SENEB) increased with age (P < 0.01, Fig. 7); \"African Americans had the lowest SENEB while the highest one was for the Caucasians (the other two ethnic groups are between these two)\" (Fig. 8); on the forearm it increased with age in Caucasians, more on the dorsal than on the ventral side, and did not change in African Americans (Fig. 11a). The authors take this to confirm the SENEB as \"a sensitive marker of skin aging\".",
+   "where": "Abstract (PDF p. 1); Results, Figs. 7, 8 and 11a (PDF pp. 4–5)",
+   "status": "full text",
+   "checked": "2026-12-03",
    "kind": "finding",
    "pre": []
   },
@@ -24746,7 +28479,7 @@ window.MGA = {
    "id": "quan2010aged.2",
    "paper": "quan2010aged",
    "n": 2,
-   "text": "Human dermal fibroblasts express all three TGF-β isoforms (β1:β2:β3 mRNA 1:0.6:0.4 in dermis). Individual siRNA knockdown (~60 % per isoform) reduced CTGF and type I procollagen by 20–30 % each; combined β1/β2/β3 knockdown reduced CTGF by ~60 % and type I procollagen by 70 %, pan-TGF-β neutralising antibody by ~80 %, and TGF-β receptor kinase inhibitor SB431542 by ~90 %.",
+   "text": "Human dermal fibroblasts express all three TGF-β isoforms. Individual siRNA knockdown (~60 % per isoform) reduced CTGF and type I procollagen by 20–30 % each; combined β1/β2/β3 knockdown reduced CTGF by ~60 % and type I procollagen by 70 %, pan-TGF-β neutralising antibody by ~80 %, and TGF-β receptor kinase inhibitor SB431542 by ~90 %.",
    "where": "Results, Fig. 1 and Fig. 4–6, PDF p. 2–5",
    "status": "full text",
    "checked": "2026-12-02",
@@ -25837,6 +29570,28 @@ window.MGA = {
    "pre": []
   },
   {
+   "id": "girardeauhubert2012papillary.1",
+   "paper": "girardeauhubert2012papillary",
+   "n": 1,
+   "text": "In skin biopsies from sun-protected breast skin, the dermal–epidermal junction of African skin was more convoluted than that of Caucasian skin, and the immunostaining of type IV and VII collagen, laminin 5 and nidogen at the junction was lower in African skin.",
+   "where": "Abstract; Results; Figures 1 and 2 (PDF pp. 1–2)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "girardeauhubert2012papillary.2",
+   "paper": "girardeauhubert2012papillary",
+   "n": 2,
+   "text": "Skin equivalents built with papillary fibroblasts (from the dermis down to 0.3 mm) of Caucasian and African donors showed differences in the expression of junction proteins, which the authors take as a hint that papillary fibroblasts contribute to the ethnic differences at the junction and that reconstructed skin may serve to study them.",
+   "where": "Abstract; Results; Discussion (PDF pp. 1–4)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "interpretation",
+   "pre": []
+  },
+  {
    "id": "gupta2012deformation.1",
    "paper": "gupta2012deformation",
    "n": 1,
@@ -26369,6 +30124,28 @@ window.MGA = {
    "where": "Abstract; Results; Tables 2–3",
    "status": "full text",
    "checked": "2026-11-18",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "derraik2014thickness.1",
+   "paper": "derraik2014thickness",
+   "n": 1,
+   "text": "Ultrasound of the dermis and subcutis of abdominal and thigh skin in 103 children and adolescents (5–19 years) and 140 adults (20–85 years) with diabetes shows that both layers thicken with age during childhood, with a large pubertal rise in the subcutis of girls (+54 % at the thigh, +68 % at the abdomen), and that in adults both layers become thinner with age. Pubertal girls had a thicker subcutis than boys (16.7 vs 7.5 mm at the thigh, 16.7 vs 8.8 mm at the abdomen).",
+   "where": "Abstract; Results (PDF pp. 1, 3)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "derraik2014thickness.2",
+   "paper": "derraik2014thickness",
+   "n": 2,
+   "text": "In adults the thigh dermis was thicker in men than in women (1.89 vs 1.65 mm) while the subcutis was thicker in women (thigh 21.3 vs 17.9 mm, abdomen 17.7 vs 9.8 mm); in boys, men and women the dermis and the subcutis were thicker on the abdomen than at the thigh, and in children and in adults the skin became steadily thicker with the body mass index. The authors conclude that skin thickness depends on age, pubertal status, sex, BMI and site, and that such differences may matter when choosing sites for dermal or subcutaneous injection.",
+   "where": "Abstract; Results; Discussion (PDF pp. 1–3)",
+   "status": "full text",
+   "checked": "2026-12-03",
    "kind": "finding",
    "pre": []
   },
@@ -27592,6 +31369,28 @@ window.MGA = {
    "pre": []
   },
   {
+   "id": "barcaui2015anatomy.1",
+   "paper": "barcaui2015anatomy",
+   "n": 1,
+   "text": "With a 22 MHz ultrasound scanner and H&E histology of skin specimens, the epidermis appears as a hyperechoic line, the dermis as a less bright hyperechoic band and the subcutis as a hypoechoic layer with hyperechoic fibrous septa; the echogenicity of each layer follows its main component (keratin, collagen, fat lobules). The echogenicity and thickness of the dermis vary with age.",
+   "where": "Introduction; Histology and ultrasound of normal skin; Figure 1B and Figure 2 (PDF pp. 1–3)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "review",
+   "pre": []
+  },
+  {
+   "id": "barcaui2015anatomy.2",
+   "paper": "barcaui2015anatomy",
+   "n": 2,
+   "text": "In very old or strongly sun-damaged skin an hypoechoic subepidermal low-echogenic band is seen between the epidermis and the dermis, which the authors take to be the sonographic form of elastosis and oedema in the papillary dermis; in neonates the dermis is slightly hypoechoic.",
+   "where": "Dermis and its ageing; Figure 2 (PDF p. 2)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "review",
+   "pre": []
+  },
+  {
    "id": "boone2015hdoct.1",
    "paper": "boone2015hdoct",
    "n": 1,
@@ -27749,6 +31548,28 @@ window.MGA = {
    "pre": []
   },
   {
+   "id": "kruglikov2016dermal.1",
+   "paper": "kruglikov2016dermal",
+   "n": 1,
+   "text": "Dermal white adipose tissue (dWAT), the layer of adipocytes in the lower dermis, is distinct from the subcutaneous fat depot: its cells turn over quickly, change their phenotype readily, and can convert to myofibroblast-like cells (adipocyte–myofibroblast transition, AMT) that are suspected to contribute to scarring; they also take part in hair-follicle cycling and in the insulation of the skin.",
+   "where": "Summary and Trends; text on AMT, hair follicles and insulation (PDF pp. 1, 3, 4, 5)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "review",
+   "pre": []
+  },
+  {
+   "id": "kruglikov2016dermal.2",
+   "paper": "kruglikov2016dermal",
+   "n": 2,
+   "text": "dWAT reacts to mild cold with a marked thickening (up to fourfold, in mice), whereas the subcutaneous fat responds with release of fatty acids and browning; a model of heat conduction in the same paper puts the heat loss through a 40 µm intradermal fat layer, typical of syndecan-1-null mice, at 1.8 times that through the 200 µm layer of wild-type mice.",
+   "where": "Text on cold exposure and insulation (refs 15 and 40) (PDF p. 7)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "review",
+   "pre": []
+  },
+  {
    "id": "makhija2016telomere.1",
    "paper": "makhija2016telomere",
    "n": 1,
@@ -27891,21 +31712,10 @@ window.MGA = {
    "id": "fisher2016size.1",
    "paper": "fisher2016size",
    "n": 1,
-   "text": "Human dermal fibroblasts in unrestrained collagen lattices: reduced size and mechanical force specifically down-regulates TβRII (mRNA decreased 57 %, protein 72 %), giving 90 % loss of TGF-β binding and lower Smad3 activity and lower type I collagen, fibronectin and CTGF/CCN2. Restoring size or force reversed it. In aged (80+ y) vs young (21–30 y) buttocks skin dermal fibroblasts, TβRII mRNA was reduced nearly 60 % in association with reduced cell size.",
-   "where": "Abstract; Results, Figs. 3A–D and 6A–D (PDF pp. 2, 5)",
+   "text": "Human dermal fibroblasts in unrestrained collagen lattices: reduced size and mechanical force specifically down-regulates TβRII (mRNA decreased 57 %, protein 72 %), giving 90 % loss of TGF-β binding and lower Smad3 activity and lower type I collagen, fibronectin and CTGF/CCN2. Restoring size or force reversed it. In sun-protected buttock skin of aged (80+ years; N = 12, mean 83 ± 4 years) against young (21–30 years; N = 12, mean 26 ± 3 years) volunteers, laser-captured dermal fibroblasts had nearly 60 % less TβRII mRNA, in association with reduced cell size.",
+   "where": "Abstract; Results, Figs. 3A–D and 6A–D (PDF pp. 2, 5); Methods, human skin samples and laser capture microdissection (PDF p. 7)",
    "status": "full text",
-   "checked": "2026-12-02",
-   "kind": "finding",
-   "pre": []
-  },
-  {
-   "id": "fisher2016size.2",
-   "paper": "fisher2016size",
-   "n": 2,
-   "text": "Chronological skin ageing cohort in Fisher 2016: young donors aged 21–30 years (N = 12, mean 26 ± 3 years) versus aged donors 80+ years (N = 12, mean 83 ± 4 years), where aged dermal fibroblasts show nearly 60 % TβRII mRNA loss in vivo and low-tension 3D collagen lattices reproduce up to 90 % loss of cell-surface [¹²⁵I]TGF-β1 binding.",
-   "where": "Abstract; Materials and Methods, p. 302–304",
-   "status": "full text",
-   "checked": "2026-12-02",
+   "checked": "2026-12-03",
    "kind": "finding",
    "pre": []
   },
@@ -28489,6 +32299,33 @@ window.MGA = {
    "pre": []
   },
   {
+   "id": "vanmulder2017ultrasound.1",
+   "paper": "vanmulder2017ultrasound",
+   "n": 1,
+   "text": "By high-frequency ultrasound of healthy adults aged 18–65 years, the mean skin thickness was 1.19 mm at the proximal ventral forearm, 1.44 mm at the proximal dorsal forearm and 2.12 mm at the deltoid (upper values 1.55, 1.84 and 3.19 mm).",
+   "where": "Abstract; Results (PDF pp. 1–2)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "vanmulder2017ultrasound.2",
+   "paper": "vanmulder2017ultrasound",
+   "n": 2,
+   "text": "Thickness differed between men and women at all three sites and rose with the body mass index at all three; age had an effect only at the deltoid. For the dorsal forearm a needle length of 1.0 mm is the best option for an injection into the dermis (VAX-ID device).",
+   "where": "Abstract; Results; Discussion (PDF pp. 1, 5, 6)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "finding",
+   "pre": [
+    {
+     "id": "derraik2014thickness.2",
+     "where": "Discussion: Derraik et al. (ref. 19) also found significant sex differences in skin thickness, and concluded that a slight decrease of dermal thickness was associated with age (20–81 years), at other body sites than here."
+    }
+   ]
+  },
+  {
    "id": "jagielska2017oligodendrocyte.1",
    "paper": "jagielska2017oligodendrocyte",
    "n": 1,
@@ -28927,6 +32764,17 @@ window.MGA = {
    ]
   },
   {
+   "id": "mizukoshi2016fibers.1",
+   "paper": "mizukoshi2016fibers",
+   "n": 1,
+   "text": "Confocal laser microscopy images of the dermal fibrous structure of the face of 90 Japanese women aged 20–60 years were reduced by image analysis (short-line-segment matching, spatial-frequency analysis) and principal component analysis to two characteristics, clearness and directionality; the clearness of the fibres decreased and the isotropy of their direction increased with age.",
+   "where": "Abstract; Methods; Results (PDF pp. 1, 4)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "finding",
+   "pre": []
+  },
+  {
    "id": "pomreinke2017bmp.1",
    "paper": "pomreinke2017bmp",
    "n": 1,
@@ -29098,7 +32946,7 @@ window.MGA = {
    "paper": "radhakrishnan2017machinelearning",
    "n": 1,
    "text": "A convolutional-neural-net pipeline applied to fluorescence images of nuclei discriminated normal versus human breast-cancer cell lines (fibrocystic and metastatic states) and normal versus cancer cells in tissue slices with high accuracy, aiming to catch morphometric changes earlier than conventional late-stage nuclear scoring.",
-   "where": "Abstract",
+   "where": "Abstract (PDF p. 1)",
    "status": "full text",
    "checked": "2026-12-01",
    "kind": "method",
@@ -29117,7 +32965,7 @@ window.MGA = {
    "paper": "radhakrishnan2017machinelearning",
    "n": 2,
    "text": "The same pipeline detected subtle nuclear alterations in normal cells subjected to small mechano-chemical perturbations that mimic tumor microenvironments, and it provided interpretable features intended to aid pathological inspection. The authors present the assay as a route to early disease diagnostics and drug discovery.",
-   "where": "Abstract",
+   "where": "Abstract (PDF p. 1)",
    "status": "full text",
    "checked": "2026-12-01",
    "kind": "finding",
@@ -29141,7 +32989,7 @@ window.MGA = {
    "paper": "radhakrishnan2017machinelearning",
    "n": 3,
    "text": "Validation accuracies of the neural model showed that mouse versus human cell lines and normal versus cancer cell lines could be discriminated with a large margin; NIH/3T3 versus BJ nuclei, for example, reached 96.1% validation accuracy.",
-   "where": "Results, Fig. 2a and associated accuracy tables",
+   "where": "Results, Fig. 2a and associated accuracy tables (PDF pp. 3–4)",
    "status": "full text",
    "checked": "2026-12-01",
    "kind": "finding",
@@ -29152,6 +33000,121 @@ window.MGA = {
     },
     "system": "NIH/3T3, BJ and human breast normal and cancer cell lines",
     "readout": "neural-model validation accuracy"
+   },
+   "pre": []
+  },
+  {
+   "id": "radhakrishnan2017machinelearning.4",
+   "paper": "radhakrishnan2017machinelearning",
+   "n": 4,
+   "text": "In a regularized logistic regression on morphometric features, texture features were most discriminative for mouse versus human fibroblasts and for the three breast cancer cell lines, whereas shape features were most discriminative for BJ versus MCF10A nuclei; the linear model reached slightly lower accuracy than the neural model.",
+   "where": "Results, \"SCENMED platform applied to patches provides interpretable features\", Table 1 (PDF p. 4)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "finding",
+   "model": {
+    "measures": {
+     "level": "nucleus",
+     "what": "texture versus shape features that separate cell types and normal from cancer nuclei"
+    },
+    "system": "NIH/3T3, BJ, MCF10A, MCF7 and MDA-MB-231 nuclei (DAPI)",
+    "readout": "regularized logistic regression with feature ablation"
+   },
+   "pre": []
+  },
+  {
+   "id": "radhakrishnan2017machinelearning.5",
+   "paper": "radhakrishnan2017machinelearning",
+   "n": 5,
+   "text": "Classifying small nuclear patches (PatchNet) lowered accuracy only slightly (NIH/3T3 versus BJ 90.9% validation; BJ versus MCF10A 81.8%), and the patch features pointed to heterochromatin foci in NIH/3T3 nuclei and to heterochromatin–euchromatin interfaces in MCF10A nuclei. BJ patches around CENP-A marks of pericentromeric heterochromatin were mostly misclassified as MCF10A, which the authors read as the classifier identifying heterochromatin regions as early cancer biomarkers.",
+   "where": "Results, Figs 3–4 (PDF pp. 5–6)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "finding",
+   "model": {
+    "from": {
+     "level": "chromatin",
+     "what": "heterochromatin foci and heterochromatin–euchromatin interfaces in nuclear patches"
+    },
+    "to": {
+     "level": "cell-state",
+     "what": "normal versus cancer-like nuclear identity"
+    },
+    "effect": "predicts",
+    "system": "NIH/3T3, BJ and MCF10A nuclei, CENP-A staining in BJ",
+    "readout": "PatchNet patch classification, CENP-A versus non-CENP-A patches"
+   },
+   "pre": []
+  },
+  {
+   "id": "radhakrishnan2017machinelearning.6",
+   "paper": "radhakrishnan2017machinelearning",
+   "n": 6,
+   "text": "Nuclei of breast adenocarcinoma tissue slices had a higher heterochromatin-to-euchromatin (HC/EC) ratio than nuclei of normal breast tissue slices (n = 217 normal, 286 cancer nuclei), and the pipeline classified cancer versus normal tissue nuclei with 89.6% validation and 97.0% training accuracy. The normal slices were 10% glandular epithelium, 20% stroma and 70% adipose tissue, the cancer slices 100% cancer cells.",
+   "where": "Results, Fig. 5 (PDF pp. 5, 7)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "finding",
+   "model": {
+    "from": {
+     "level": "chromatin",
+     "what": "higher HC/EC ratio of nuclei"
+    },
+    "to": {
+     "level": "tissue",
+     "what": "breast adenocarcinoma versus normal breast tissue slices"
+    },
+    "effect": "predicts",
+    "system": "DAPI-stained human breast tissue slices (100x)",
+    "readout": "HC/EC ratio and neural classification of cropped nuclei"
+   },
+   "pre": []
+  },
+  {
+   "id": "radhakrishnan2017machinelearning.7",
+   "paper": "radhakrishnan2017machinelearning",
+   "n": 7,
+   "text": "In BJ fibroblasts, compressive load of the order of micronewtons per cell for one hour raised the HC/EC ratio (chromatin compaction), and the ratio returned to its original value one hour after load removal, which the authors read as an inherent structural memory of chromatin organization. Accordingly the classifier confused recovered with control nuclei most often when sorting control, load and recovered nuclei (validation accuracy 55.8% on full nuclei, 45.4% on patches; nearly half of control patches were called recovered).",
+   "where": "Results, Fig. 6 and Table 2 (PDF pp. 7–9)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "finding",
+   "model": {
+    "from": {
+     "level": "environment",
+     "what": "compressive load of the order of micronewtons per cell for one hour"
+    },
+    "to": {
+     "level": "chromatin",
+     "what": "HC/EC ratio of BJ nuclei (chromatin compaction), reversible within one hour"
+    },
+    "effect": "increases",
+    "system": "BJ fibroblasts under load, then recovery",
+    "readout": "HC/EC ratio and neural classification of control, load and recovered nuclei"
+   },
+   "pre": []
+  },
+  {
+   "id": "radhakrishnan2017machinelearning.8",
+   "paper": "radhakrishnan2017machinelearning",
+   "n": 8,
+   "text": "Thirty minutes of TNF-α did not significantly raise the HC/EC ratio of BJ nuclei, yet the pipeline separated control from TNF-α-treated nuclei (validation accuracy 86.1% on full nuclei and 79.4% on patches; n = 364 control, 308 treated), which the authors take as sensitivity to subtle chromatin change usable as a model of disease progression.",
+   "where": "Results, Fig. 6 and Table 2 (PDF pp. 8–9)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "finding",
+   "model": {
+    "from": {
+     "level": "environment",
+     "what": "tumor necrosis factor α for 30 minutes"
+    },
+    "to": {
+     "level": "chromatin",
+     "what": "nuclear texture of BJ cells, detectable by the classifier although the HC/EC ratio is unchanged"
+    },
+    "effect": "alters",
+    "system": "BJ fibroblasts",
+    "readout": "neural classification of control versus TNF-α nuclei and patches"
    },
    "pre": []
   },
@@ -29363,6 +33326,17 @@ window.MGA = {
     "system": "NIH3T3 cells on magnetic micropillars",
     "readout": "nuclear morphology and H2B/MKL imaging under 0.1 Hz stimulation"
    },
+   "pre": []
+  },
+  {
+   "id": "sapudom2018collagen.1",
+   "paper": "sapudom2018collagen",
+   "n": 1,
+   "text": "Review of collagen matrices for tumour models: in reconstituted type I collagen gels the fibril diameter, pore size and stiffness can be set independently through the monomer concentration and pH during fibril formation; the Young's modulus of such matrices (about 20–120 Pa) is governed mainly by the mean pore size (13–6 µm), not by the fibril diameter, and type V collagen in the gel lowers the fibril diameter and the network elasticity.",
+   "where": "Text on tuning matrix properties (refs 114, 147, 168) (PDF p. 7)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "review",
    "pre": []
   },
   {
@@ -29652,6 +33626,28 @@ window.MGA = {
     "system": "clinical and experimental cancer samples (review)",
     "readout": "digital nuclear morphometrics"
    },
+   "pre": []
+  },
+  {
+   "id": "vitral2018neonatal.1",
+   "paper": "vitral2018neonatal",
+   "n": 1,
+   "text": "In 222 newborns (preterm and term in the ratio 1:1), the epidermal thickness on the forearm, measured by high-frequency ultrasound, correlated with gestational age: GA (weeks) = −28.0 + 12.8·ln(thickness) − 4.4·(incubator stay), R² = 0.604. The dermal thickness on the forearm and the plantar surface correlated negatively and moderately with GA (R = −0.370 and −0.421).",
+   "where": "Abstract; Results (PDF pp. 1, 6, 7)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "vitral2018neonatal.2",
+   "paper": "vitral2018neonatal",
+   "n": 2,
+   "text": "The authors take skin thickness, whose relation to gestational age was not changed by the fetal-growth standard (the growth term was statistically null), as a marker of newborn maturity that can complement postnatal scores where obstetric ultrasound is lacking, but say that larger samples, other designs and refinement of the model are needed before any clinical proposal.",
+   "where": "Abstract; Discussion and Conclusions (PDF pp. 3–5)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "interpretation",
    "pre": []
   },
   {
@@ -30087,6 +34083,17 @@ window.MGA = {
    "pre": []
   },
   {
+   "id": "rashed2019head.1",
+   "paper": "rashed2019head",
+   "n": 1,
+   "text": "A head model in which the skin is rebuilt voxel by voxel with region-wise thickness values (dermis and epidermis, 31 regions, from a published measurement study) shows that the in situ electric field for uniform magnetic-field exposure changes by at most 5 % with skin thickness and model resolution, but by about 11 % in the skin during transcranial magnetic stimulation and a simulated electric shaver.",
+   "where": "Abstract; Methods; Results (PDF pp. 1, 2, 3, 9)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "model",
+   "pre": []
+  },
+  {
    "id": "haydont2019dermis.1",
    "paper": "haydont2019dermis",
    "n": 1,
@@ -30239,7 +34246,7 @@ window.MGA = {
    "paper": "damodaran2019morphometrics",
    "n": 1,
    "text": "A portable fluorescence mobile microscope was built to acquire high-resolution images of the nucleus and chromatin. Nuclear morphometric and chromatin-texture features extracted from these images discriminated normal from cancer cells with similar accuracy to wide-field fluorescence microscopy.",
-   "where": "Abstract",
+   "where": "Abstract (PDF p. 1)",
    "status": "full text",
    "checked": "2026-12-01",
    "kind": "method",
@@ -30251,6 +34258,7 @@ window.MGA = {
     "system": "normal and cancer cells imaged on a portable mobile microscope",
     "readout": "classification from nuclear and chromatin features"
    },
+   "caveat": "CAVEAT (abstract versus Results). The paper says (abstract, PDF p. 1): nuclear morphometric and chromatin-texture features from the mobile microscope \"discriminated normal from cancer cells with similar accuracy\" to wide-field microscopy. What is wrong: the Results give no accuracy value for either microscope. The comparison is a PCA separation of three cell lines (BJ, HME1 and MCF7) on both microscopes, with about 83% (wide-field) and about 75% (mobile) of the variance in three components (claims .4 and .5), not a normal-versus-cancer classifier with a stated accuracy. Correct reading: similar separation by PCA, not a measured classification accuracy. The claim keeps the abstract’s wording.",
    "pre": [
     {
      "id": "radhakrishnan2017machinelearning.1",
@@ -30263,7 +34271,7 @@ window.MGA = {
    "paper": "damodaran2019morphometrics",
    "n": 2,
    "text": "The same portable system detected subtle changes in nuclear and chromatin features in cells subjected to compressive forces, cytoskeletal perturbations or cytokine stimulation, underscoring its sensitivity. The authors present nuclear morphometrics and chromatin condensation as physical biomarkers for point-of-care diagnostics.",
-   "where": "Abstract",
+   "where": "Abstract (PDF pp. 1, 11–13)",
    "status": "full text",
    "checked": "2026-12-01",
    "kind": "finding",
@@ -30288,6 +34296,146 @@ window.MGA = {
    ]
   },
   {
+   "id": "damodaran2019morphometrics.3",
+   "paper": "damodaran2019morphometrics",
+   "n": 3,
+   "text": "The mobile fluorescence microscope is a 10.5 × 15.5 × 16 cm box in which a 60X oil-immersion objective and a Nurugo Micro lens sit in front of a smartphone camera behind a DAPI emission filter, with a UV LED as source. Calibration on a 10 µm ruler and on 1 µm and 10 µm beads gave a pixel size of about 0.04 µm, which the authors describe as sufficient to capture chromatin texture at submicron resolution in intact nuclei.",
+   "where": "Methods, \"Lens system\"; Results, \"Implementation of fluorescent imaging of nuclei on a mobile microscope\", Fig. 2 (PDF pp. 3, 8–9)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "method",
+   "model": {
+    "measures": {
+     "level": "chromatin",
+     "what": "chromatin texture of intact nuclei at submicron resolution on a smartphone microscope"
+    },
+    "system": "DAPI-stained nuclei of BJ, HME1 and MCF7 cells",
+    "readout": "calibrated mobile fluorescence images (pixel size about 0.04 µm)"
+   },
+   "pre": []
+  },
+  {
+   "id": "damodaran2019morphometrics.4",
+   "paper": "damodaran2019morphometrics",
+   "n": 4,
+   "text": "Nine nuclear morphometric and chromatin-texture parameters (projected area, aspect ratio, perimeter, shape factor, relative concavity, centre–centroid mismatch, entropy, SD of normalized intensities and autocorrelation length-scale) from wide-field DAPI images placed nuclei of normal fibroblasts (BJ), normal mammary epithelial cells (HME1) and metastatic breast cancer cells (MCF7) in distinct regions of a PCA feature space (about 83% of the variance in three components; 300, 389 and 321 nuclei). No single parameter separated all three: projected area did not separate BJ from MCF7, and the autocorrelation length-scale of BJ overlapped with both other lines.",
+   "where": "Results, \"Nuclear morphometric and chromatin textural features discriminate different cell types imaged on a conventional wide-field microscope\", Fig. 1 and Table 1 (PDF pp. 6–7)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "finding",
+   "model": {
+    "from": {
+     "level": "chromatin",
+     "what": "combined nuclear morphometric and chromatin-texture features"
+    },
+    "to": {
+     "level": "cell-state",
+     "what": "cell type: normal fibroblast, normal epithelial or metastatic cancer cell"
+    },
+    "effect": "predicts",
+    "system": "BJ, HME1 and MCF7 nuclei on a wide-field microscope",
+    "readout": "PCA of nine features with loading coefficients on PC1"
+   },
+   "pre": []
+  },
+  {
+   "id": "damodaran2019morphometrics.5",
+   "paper": "damodaran2019morphometrics",
+   "n": 5,
+   "text": "Run through the same pipeline, nuclei imaged with the mobile microscope also occupied distinct regions of the PCA feature space by cell type (about 75% of the variance in three components, against about 83% for wide-field; 54, 83 and 53 nuclei). The top PC1 loadings were perimeter and the autocorrelation length-scale, which differed slightly from the wide-field data, a difference the authors attribute to illumination, optics, camera sensitivity and image processing.",
+   "where": "Results, \"Nuclear morphometric and chromatin textural features discriminate different cell types imaged on the mobile microscope\", Fig. 3 (PDF pp. 8, 11)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "finding",
+   "model": {
+    "from": {
+     "level": "chromatin",
+     "what": "combined nuclear morphometric and chromatin-texture features from smartphone images"
+    },
+    "to": {
+     "level": "cell-state",
+     "what": "cell type: normal fibroblast, normal epithelial or metastatic cancer cell"
+    },
+    "effect": "predicts",
+    "system": "BJ, HME1 and MCF7 nuclei on the mobile microscope",
+    "readout": "PCA of nine features with loading coefficients on PC1"
+   },
+   "pre": []
+  },
+  {
+   "id": "damodaran2019morphometrics.6",
+   "paper": "damodaran2019morphometrics",
+   "n": 6,
+   "text": "On the mobile microscope, BJ and MCF7 cells given Cytochalasin D (1 nM, 30 min), TNF-α (0.4 nM, 30 min) or a compressive load (21.9 µN per cell by the authors’ calculation, from a 23 g nut) were discriminated from untreated controls in PCA of the same features (BJ: 54 control, 36 TNF-α, 40 CytoD and 54 load nuclei). The features with the largest PC1 loadings differed by cell type and treatment (BJ: SD of normalized intensities and projected area for TNF-α, entropy and SD for CytoD, relative concavity and aspect ratio for load; MCF7: centre–centroid mismatch and projected area for TNF-α, SD and entropy for both CytoD and load), which the authors take as a reason to measure many morphometric and textural features together.",
+   "where": "Results, \"Sensitivity of the mobile system assessed by extracellular cues-induced subtle nuclear changes\", Figs 4–5 (PDF pp. 3–4, 9, 11–13; the force value is hand-verified on the page image, docs/hand-verified/damodaran2019morphometrics.txt)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "finding",
+   "model": {
+    "from": {
+     "level": "environment",
+     "what": "Cytochalasin D, TNF-α or compressive load"
+    },
+    "to": {
+     "level": "nucleus",
+     "what": "nuclear morphometric and chromatin-texture features, with treatment- and cell-type-specific top features"
+    },
+    "effect": "alters",
+    "system": "BJ and MCF7 cells on the mobile microscope",
+    "readout": "PCA separation of treated and control nuclei and PC1 loading coefficients"
+   },
+   "pre": []
+  },
+  {
+   "id": "venkatesh2019aging.1",
+   "paper": "venkatesh2019aging",
+   "n": 1,
+   "text": "A review of ageing in Caucasian, African American, East Asian and Hispanic skin finds that all share dyspigmentation, rhytides and skin laxity, that the greater melanin content of skin of colour predisposes to more hyperpigmentation, and that its greater skin thickness may protect against wrinkles.",
+   "where": "Abstract; main text (PDF pp. 1–4)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "review",
+   "pre": []
+  },
+  {
+   "id": "souza2019fetal.1",
+   "paper": "souza2019fetal",
+   "n": 1,
+   "text": "A systematic review of histological skin thickness in the late fetal and neonatal period screened 59 studies (11 more from other sources) and could use six; the sampling sites, slide preparation and layers measured differed so much that the values could not be summarised, and the authors report that no reliable dimensions exist for this tissue.",
+   "where": "Abstract; Results (PDF pp. 1, 6)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "review",
+   "pre": [
+    {
+     "id": "vitral2018neonatal.1",
+     "where": "Discussion: in the study of Vitral et al. (222 newborns of 24–41 weeks) the mean epidermal thickness at the sole was similar to that of the forearm and the median dermal thickness higher at the sole."
+    }
+   ]
+  },
+  {
+   "id": "maiti2020mapping.1",
+   "paper": "maiti2020mapping",
+   "n": 1,
+   "text": "Optical coherence tomography (VivoSight) of 21 sites on 12 volunteers (18–35 years, Fitzpatrick I–III) shows that the stratum corneum is thicker at load-bearing sites: fingertip 297 µm, heel 311 µm and foot 601 µm, compared with the non-load-bearing sites.",
+   "where": "Results, differences between load-bearing and non-load-bearing sites (PDF pp. 6, 7, 10)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "maiti2020mapping.2",
+   "paper": "maiti2020mapping",
+   "n": 2,
+   "text": "Posture changes the measured thickness: overextension of the joints reduced the stratum corneum of the foot from 450 to 347 µm and the epidermis of the back of the knee from 115 to 86 µm, of the neck from 127 to 102 µm and of the hand from 130 to 107 µm; the authors report the undulation of the dermal–epidermal junction (Ra) for the first time.",
+   "where": "Results, effect of posture (PDF p. 7)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "finding",
+   "pre": []
+  },
+  {
    "id": "idda2020senescence.1",
    "paper": "idda2020senescence",
    "n": 1,
@@ -30310,6 +34458,50 @@ window.MGA = {
    "pre": []
   },
   {
+   "id": "lin2019aging.1",
+   "paper": "lin2019aging",
+   "n": 1,
+   "text": "Slide-free harmonic generation microscopy of the forearm skin of Caucasian and Han Chinese volunteers shows that the cellular and nuclear areas of the basal cells rise with age at the same rate in both groups (a score of intrinsic age), whereas the maximum thickness of the viable epidermis, the dermal-papilla volume per unit area and the depth of the dermal-papilla zone fall faster in Caucasians than in Asians.",
+   "where": "Abstract; Results (PDF pp. 1, 2, 5, 6)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "lin2019aging.2",
+   "paper": "lin2019aging",
+   "n": 2,
+   "text": "In Caucasians the minimum thickness of the viable epidermis did not differ between the age groups (32.36 ± 14.78 µm at 19–29, 33.52 ± 17.70 µm at 30–59 and 31.54 ± 5.71 µm at 60–79 years), so the thinning of the epidermis with age is that of its maximum thickness, i.e. of the dermal papillae.",
+   "where": "Results (PDF p. 9)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "interpretation",
+   "pre": []
+  },
+  {
+   "id": "shimojo2020asian.1",
+   "paper": "shimojo2020asian",
+   "n": 1,
+   "text": "Optical properties of Asian skin were measured by a double-integrating-sphere system and an inverse Monte Carlo method in the 400–1100 nm range on 15 epidermis, 20 dermis and 15 subcutaneous fat samples from surgery (thickness 0.09–0.32 mm, 1.03–2.10 mm and 1.21–1.90 mm).",
+   "where": "Methods; Results (PDF p. 3)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "method",
+   "pre": []
+  },
+  {
+   "id": "shimojo2020asian.2",
+   "paper": "shimojo2020asian",
+   "n": 2,
+   "text": "The absorption coefficient of the epidermis differs among ethnic groups, whereas the absorption of dermis and fat and the reduced scattering of all layers hardly differ; with these data a layered tissue model gives the penetration depth and energy deposition of light for photodynamic therapy and laser heating.",
+   "where": "Abstract; Results; Discussion (PDF pp. 2, 3, 8)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "finding",
+   "pre": []
+  },
+  {
    "id": "soleboldo2020priming.1",
    "paper": "soleboldo2020priming",
    "n": 1,
@@ -30325,7 +34517,7 @@ window.MGA = {
    "paper": "venkatachalapathy2020primed",
    "n": 1,
    "text": "In an engineered 3D fibroblast–tumor coculture, high-resolution images were used to quantify geometry-sensitive nuclear morphology and chromatin organization and to map those features onto fibroblast activation, measured as nuclear megakaryoblastic leukemia (MKL/MRTF) abundance and protein levels of its target αSMA. The authors propose that intrinsic geometric heterogeneity of fibroblasts modulates nuclear mechanotransduction and thereby selective activation in the stromal niche.",
-   "where": "Abstract",
+   "where": "Abstract (PDF p. 1)",
    "status": "full text",
    "checked": "2026-12-01",
    "kind": "method",
@@ -30353,7 +34545,7 @@ window.MGA = {
    "paper": "venkatachalapathy2020primed",
    "n": 2,
    "text": "Activation-primed cell geometries already showed higher activation levels, which were further enhanced by stimuli from cancer cells. Enriching the primed geometric states, either by increasing matrix rigidity or by micropatterning primed shapes, raised fibroblast activation. The authors conclude that specific geometric states select for fibroblast activation in a heterogeneous tumor microenvironment.",
-   "where": "Abstract; Results",
+   "where": "Abstract; Results (PDF pp. 1, 6–8)",
    "status": "full text",
    "checked": "2026-12-01",
    "kind": "finding",
@@ -30376,23 +34568,95 @@ window.MGA = {
    "id": "venkatachalapathy2020primed.3",
    "paper": "venkatachalapathy2020primed",
    "n": 3,
-   "text": "After 72 h in the 3D coculture, nuclear MKL abundance was about 40% higher in cocultured fibroblasts than in controls, and the relationship between cellular αSMA and nuclear MKL increased by about 40%. Activation-primed geometries were enriched using rectangular (1800 µm², aspect ratio 1:5) and circular (500 µm²) micropatterns as well as by increasing matrix rigidity.",
-   "where": "Results on coculture activation and geometry enrichment; Fig. 1 and associated quantifications",
+   "text": "After 72 h in the 3D MCF7 spheroid–NIH3T3 coculture, a larger fraction of fibroblasts was αSMA-positive and nuclear MKL abundance was about 40% higher than in control fibroblasts; nuclear MKL correlated positively with cellular αSMA, and the cocultured population also showed a larger variance (a long-tailed distribution), so only a subset of fibroblasts was strongly activated.",
+   "where": "Results, \"Fibroblast activation in engineered 3D fibroblast tumor coculture system\", Fig. 1 and Supplemental Fig. S1 (PDF pp. 2–3)",
    "status": "full text",
    "checked": "2026-12-01",
    "kind": "finding",
    "model": {
     "from": {
      "level": "environment",
-     "what": "3D tumor coculture and micropatterned or rigidity-tuned primed geometries"
+     "what": "3D coculture with MCF7 cancer spheroids"
     },
     "to": {
      "level": "molecule",
-     "what": "nuclear MKL abundance and its coupling to αSMA (about 40% higher in coculture)"
+     "what": "nuclear MKL abundance (about 40% higher) and αSMA-positive fraction of fibroblasts"
     },
     "effect": "increases",
-    "system": "fibroblasts in 3D coculture or on 1800 µm² rectangles versus 500 µm² circles",
-    "readout": "nuclear MKL and αSMA after 72 h"
+    "system": "NIH3T3 fibroblasts in 3D collagen, with or without MCF7 spheroids, after 72 h",
+    "readout": "nuclear MKL and αSMA immunostaining"
+   },
+   "pre": []
+  },
+  {
+   "id": "venkatachalapathy2020primed.4",
+   "paper": "venkatachalapathy2020primed",
+   "n": 4,
+   "text": "A set of nuclear-morphology and chromatin-organization parameters, reduced by PCA (first three components about 85% of variance) and classified by linear discriminant analysis, separated fibroblasts on rectangular (1800 µm², aspect ratio 1:5) from those on circular (500 µm²) micropatterns (training accuracy 94%, validation 95.4%), and each parameter group alone gave test accuracies above 80%. The authors conclude that nuclear morphology and chromatin organization are sensitive to cell geometry and can mark geometric states.",
+   "where": "Results, \"Multivariate analysis for mapping cell shape to fibroblast activation levels\", Supplemental Fig. S2 (PDF p. 2)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "finding",
+   "model": {
+    "from": {
+     "level": "environment",
+     "what": "cell geometry set by micropatterns (rectangle versus circle)"
+    },
+    "to": {
+     "level": "nucleus",
+     "what": "nuclear morphology and chromatin-organization features"
+    },
+    "effect": "alters",
+    "system": "NIH3T3 fibroblasts on micropatterns",
+    "readout": "PCA and linear discriminant analysis of nuclear and heterochromatin-node parameters"
+   },
+   "pre": []
+  },
+  {
+   "id": "venkatachalapathy2020primed.5",
+   "paper": "venkatachalapathy2020primed",
+   "n": 5,
+   "text": "In the 3D collagen gel, fibroblast nuclei binned into ten deciles of nuclear MKL could be separated in the linear-discriminant space of the geometry parameters, with MKL-enriched nuclei overlapping little with MKL-depleted nuclei; nuclear morphological features discriminated best. The authors conclude that cell geometry is coupled to nuclear MKL levels.",
+   "where": "Results, Supplemental Fig. S2H–J (PDF pp. 2–3)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "finding",
+   "model": {
+    "from": {
+     "level": "nucleus",
+     "what": "geometry-sensitive nuclear morphology and chromatin organization"
+    },
+    "to": {
+     "level": "molecule",
+     "what": "nuclear MKL abundance"
+    },
+    "effect": "correlates",
+    "system": "NIH3T3 fibroblasts in 3D collagen",
+    "readout": "decile subpopulations of nuclear MKL separated by LDA"
+   },
+   "pre": []
+  },
+  {
+   "id": "venkatachalapathy2020primed.6",
+   "paper": "venkatachalapathy2020primed",
+   "n": 6,
+   "text": "The first linear discriminant of the geometry parameters served as a cell morphology index (CMI), and nuclear MKL rose linearly with CMI; the slope increased by about 40% in cocultured fibroblasts, while cells with low CMI stayed low even with cancer cells present. The authors infer that geometric states with CMI above 0 are primed for activation: αSMA-positive cells had a higher CMI, and high-CMI nuclei were larger, with a smooth boundary and centrally placed heterochromatin nodes. Conditioned medium from MCF7 cells reproduced the coculture results.",
+   "where": "Results, \"Fibroblast activation level is coupled to cell geometric states\", Fig. 3 and Supplemental Fig. S3 (PDF pp. 4–5)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "finding",
+   "model": {
+    "from": {
+     "level": "nucleus",
+     "what": "cell and nuclear geometric state (cell morphology index) of the fibroblast"
+    },
+    "to": {
+     "level": "molecule",
+     "what": "nuclear MKL abundance, with a steeper rise under cancer-cell signals"
+    },
+    "effect": "correlates",
+    "system": "NIH3T3 fibroblasts in 3D coculture with MCF7 spheroids or conditioned medium",
+    "readout": "LD1 (CMI) versus nuclear MKL slope in control and coculture"
    },
    "pre": []
   },
@@ -30900,6 +35164,28 @@ window.MGA = {
    "pre": []
   },
   {
+   "id": "mccabe2020matrix.1",
+   "paper": "mccabe2020matrix",
+   "n": 1,
+   "text": "Proteomics (global, n = 3 per group; targeted, n = 6 per group) and second-harmonic/two-photon imaging of sun-protected skin of young (22–30 years) and aged (80–88 years) donors, and of photoexposed forearm skin, show that both intrinsic ageing and photoageing lower ECM-supporting proteoglycans and collagen and increase collagen fibril fragmentation; the collagen fibres in the images became shorter and narrower with age.",
+   "where": "Abstract; Methods; Results (matrisome, imaging) (PDF pp. 3–5)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "mccabe2020matrix.2",
+   "paper": "mccabe2020matrix",
+   "n": 2,
+   "text": "Intrinsic ageing alone lowers elastic fibre and crosslinking-enzyme abundance, whereas photoageing raises elastic-fibre-associated proteins and pro-inflammatory proteases, and these photoageing signatures are already present in the sun-exposed forearm skin of young (mid-20s) donors, decades before clinical signs.",
+   "where": "Abstract; Results (PDF pp. 1, 6, 7, 8)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "finding",
+   "pre": []
+  },
+  {
    "id": "monnier2020lcoct.1",
    "paper": "monnier2020lcoct",
    "n": 1,
@@ -30907,6 +35193,28 @@ window.MGA = {
    "where": "full text (the location is not recorded in the register row)",
    "status": "full text",
    "checked": "2026-11-17",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "kumar2021sole.1",
+   "paper": "kumar2021sole",
+   "n": 1,
+   "text": "Sole skin of six formalin-fixed cadavers (three men, three women, 60–70 years) had a very thick stratum corneum, 470 µm in women and 484 µm in men; the epidermis measured 866 µm in women and 562 µm in men, the papillary dermis 182 and 100 µm and the reticular dermis 871.20 and 829.76 µm. The authors conclude that women had the thicker epidermis and dermis.",
+   "where": "Abstract; Results (Table 1) (PDF pp. 1, 3)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "kumar2021sole.2",
+   "paper": "kumar2021sole",
+   "n": 2,
+   "text": "The rete pegs were more numerous but shallower in women (11.41 pegs, depth 62.89 µm) than in men (10.81 pegs, depth 103.04 µm).",
+   "where": "Abstract; Results (PDF pp. 1, 3)",
+   "status": "full text",
+   "checked": "2026-12-03",
    "kind": "finding",
    "pre": []
   },
@@ -31110,6 +35418,28 @@ window.MGA = {
    "pre": []
   },
   {
+   "id": "alexis2021ethnic.1",
+   "paper": "alexis2021ethnic",
+   "n": 1,
+   "text": "A literature review with panel discussions finds that studies comparing the skin barrier between ethnic groups report differences in transepidermal water loss, skin lipids, pH and mast-cell granule size, but are mostly small, methodologically flawed and conflicting; ethnic categories are poorly defined, and data for Hispanic/LatinX and South Asian skin are lacking.",
+   "where": "Abstract; Results (PDF pp. 1, 6)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "review",
+   "pre": []
+  },
+  {
+   "id": "vergilio2021ultrasound.1",
+   "paper": "vergilio2021ultrasound",
+   "n": 1,
+   "text": "A review of high-frequency ultrasound studies of skin ageing, including the effect of sex, age and ethnicity and of anti-ageing products, finds a trend of ageing effects that is not unanimous across studies and differs between men and women; it names the dermal thickness, the echogenicity, the skin texture and the subepidermal low-echogenic band as the parameters used, and concludes that the technique is a useful way to evaluate the effect of anti-ageing products.",
+   "where": "Abstract; sections on age, sex and ethnicity (PDF pp. 1, 3, 4, 5)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "review",
+   "pre": []
+  },
+  {
    "id": "hachmo2021papillary.1",
    "paper": "hachmo2021papillary",
    "n": 1,
@@ -31191,6 +35521,61 @@ window.MGA = {
    "pre": []
   },
   {
+   "id": "kilbreath2021breast.1",
+   "paper": "kilbreath2021breast",
+   "n": 1,
+   "text": "In 82 women with unilateral breast oedema after breast-cancer treatment, ultrasound dermal thickness of the unaffected breast, measured 3–4 cm from the nipple at four positions, was reliable: ICC 0.66 (lateral) to 0.84 (superior), standard error of measurement 9–13 %, smallest real difference 0.34–0.41 mm; the dermal thickness of the affected breast was not to poorly associated with the symptom questionnaires (EORTC BR23, LSIDS).",
+   "where": "Abstract; Results (PDF pp. 1, 4)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "lynch2022mechanics.1",
+   "paper": "lynch2022mechanics",
+   "n": 1,
+   "text": "In freshly excised mammary skin the median storage modulus G′ fell from 4.9 kPa in the youngest to 1.6 kPa in the oldest age group, and in facial (cheek) skin from 3.3 kPa (mid-aged) to 2.4 kPa (oldest); the median G′ fell by about 40 % from the youngest to the oldest group in both the papillary and the reticular dermis, isolated by keratome.",
+   "where": "Results; Figures 2 and 3 (PDF p. 2)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "lynch2022mechanics.2",
+   "paper": "lynch2022mechanics",
+   "n": 2,
+   "text": "In mammary skin the mechanical decline began earlier in the superficial papillary dermis than in the deeper reticular dermis, and was linked to changes of the collagen and elastic networks in staining and advanced imaging; the authors conclude that with age the first changes arise in the top layers and spread deeper, which would give preventive topical treatments a target at the papillary dermis.",
+   "where": "Abstract; Results; Discussion (PDF pp. 1–4)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "interpretation",
+   "pre": []
+  },
+  {
+   "id": "ezure2022adipose.1",
+   "paper": "ezure2022adipose",
+   "n": 1,
+   "text": "In abdominal skin of 10 young (25–39 years) and 10 older (61–71 years) donors, matched for body mass index (average 25.2 in both groups), histology showed ectopic fat in the lower reticular dermis of the old skin; X-ray micro-CT (2.6 µm resolution) reconstructed the three layers in 3D and showed that all this fat, also the 'isolated' fat seen in sections, is connected to the subcutaneous fat layer.",
+   "where": "Methods; Results 3.1–3.2; Table 1; Figure 1 (PDF p. 2)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "ezure2022adipose.2",
+   "paper": "ezure2022adipose",
+   "n": 2,
+   "text": "The fat infiltration reaches closer to the epidermis in old skin than in young skin (the distance from the epidermis to the nearest point of infiltrated fat falls significantly with age), so the authors conclude that subcutaneous fat infiltrates the dermis with age, which fits the sagging and loss of elasticity attributed to the subcutaneous layer.",
+   "where": "Results 3.3; Discussion (PDF pp. 3, 5)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "interpretation",
+   "pre": []
+  },
+  {
    "id": "uhler2022integration.1",
    "paper": "uhler2022integration",
    "n": 1,
@@ -31210,6 +35595,135 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "review",
+   "pre": [
+    {
+     "id": "belyaeva2017hotspots.2",
+     "where": "Introduction: \"some of the key regulatory genes that define a cell type are often found to be spatially clustered in the cell nucleus, thereby facilitating their efficient transcription and coregulation\" (ref. 15, Belyaeva et al. 2017)"
+    }
+   ]
+  },
+  {
+   "id": "uhler2022integration.3",
+   "paper": "uhler2022integration",
+   "n": 3,
+   "text": "Geometric control of cellular architecture on micropatterns gives cells distinct gene-expression profiles, and cells with different architectures respond differently to the same signal; the authors tie this coupling of architecture to expression to the packing of DNA in the nucleus (Fig. 1b–d, adapted from their earlier work).",
+   "where": "Introduction, Fig. 1b–d and caption (PDF p. 2)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "review",
+   "pre": [
+    {
+     "id": "jain2013modular.1",
+     "where": "Fig. 1 caption: \"Figures adapted from our works\" (ref. 16, Jain et al. 2013) on geometric control of cell architecture and gene expression"
+    },
+    {
+     "id": "uhler2017mechanotransduction.1",
+     "where": "Introduction: the coupling between cellular architecture and gene expression \"is intimately linked to\" packing of DNA (ref. 9, Uhler and Shivashankar 2017), and the same Fig. 1 caption"
+    }
+   ]
+  },
+  {
+   "id": "uhler2022integration.4",
+   "paper": "uhler2022integration",
+   "n": 4,
+   "text": "DNA packing follows two principles: cell-state-specific condensation, in which genes for proteins not needed in a cell type are highly condensed and genes to be transcribed lie in more open regions, and spatial proximity of specific DNA sequences. The authors argue that this makes DNA packing a window onto cell state, and that changes in packing mark many diseases.",
+   "where": "Introduction (PDF p. 2)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "review",
+   "pre": []
+  },
+  {
+   "id": "uhler2022integration.5",
+   "paper": "uhler2022integration",
+   "n": 5,
+   "text": "The authors’ autoencoder framework integrates unpaired imaging and sequencing data by giving each modality its own network (convolutional networks for images, fully connected networks for sequencing, graph networks for Hi-C data) and aligning the latent spaces, which allows translation between imaging and sequencing modalities.",
+   "where": "Section IV, autoencoder framework (PDF p. 12)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "review",
+   "pre": []
+  },
+  {
+   "id": "uhler2022integration.6",
+   "paper": "uhler2022integration",
+   "n": 6,
+   "text": "Case Study 1: naive T cells show two DNA-packing patterns, centrally and peripherally condensed, in about equal proportions, and activation makes the central pattern dominant; cells with central condensation are more pliable and more prone to activation. Single-cell RNA-seq showed two naive subclusters, one closer to activated cells, and translation between the two data types identified marker genes specific to the packing patterns.",
+   "where": "Section IV, Case Study 1 (PDF p. 12)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "review",
+   "pre": [
+    {
+     "id": "yang2021translation.2",
+     "where": "Case Study 1: \"we identified two distinct subclusters\" of naive T cells by single-cell RNA-seq and used the autoencoder framework to translate between imaging and sequencing (ref. 119, Yang et al. 2021)"
+    },
+    {
+     "id": "gupta2012packaging.2",
+     "where": "Case Study 1: studies showed that naive T cells exhibit two DNA-packing patterns, and \"cells with centrally condensed DNA were more mechanically pliable and prone to activation\" (ref. 125, Gupta et al. 2012)"
+    },
+    {
+     "id": "gupta2012packaging.1",
+     "where": "Same Case Study 1 passage (ref. 125): two packing patterns in naive T cells"
+    }
+   ]
+  },
+  {
+   "id": "uhler2022integration.7",
+   "paper": "uhler2022integration",
+   "n": 7,
+   "text": "Case Study 2: DAPI images of cell lines modeling breast-cancer progression (normal, fibrocystic, cancerous and metastatic) were embedded with an autoencoder and optimal transport, which gave pseudo-lineages along progression and DNA-packing features that the authors propose as biomarkers of progression. They also state that morphometric features of DNA packing can serve as powerful disease diagnostics.",
+   "where": "Section IV, Case Study 2 (PDF pp. 12–14)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "review",
+   "pre": [
+    {
+     "id": "yang2020lineages.2",
+     "where": "Case Study 2: an approach \"that we proposed to infer pseudo-lineages from DAPI-stained single-cell images during breast cancer progression\" (ref. 138, Yang et al. 2020)"
+    },
+    {
+     "id": "radhakrishnan2017machinelearning.1",
+     "where": "Section IV: \"morphometric features of DNA packing can be identified and used as powerful disease diagnostic measures\" (ref. 123, Radhakrishnan et al. 2017)"
+    }
+   ]
+  },
+  {
+   "id": "uhler2022integration.8",
+   "paper": "uhler2022integration",
+   "n": 8,
+   "text": "Case Study 3: the authors view perturbation screens as a partially observed matrix of perturbations by domains, so that transferring a perturbation effect to a new domain, or predicting the effect of an unseen intervention in a fixed domain (for example new molecules from cell-painting screens), are causal-imputation problems of completing columns or rows of the matrix.",
+   "where": "Section V, Case Study 3, Fig. 6 (PDF pp. 14–15)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "review",
+   "pre": [
+    {
+     "id": "belyaeva2021causal.2",
+     "where": "Section V: Fig. 6 caption \"Figures adapted from\" ref. 140 (Belyaeva et al. 2021), with the SARS-CoV-2 drug-repurposing example of transferring perturbation effects between domains"
+    }
+   ]
+  },
+  {
+   "id": "mellody2022menopause.1",
+   "paper": "mellody2022menopause",
+   "n": 1,
+   "text": "In a small cohort (pre-menopausal n = 7; post-menopausal without HRT n = 11 and with HRT n = 10; age-matched men n = 29), the epidermis of post-menopausal women was thinner and the stratum corneum thicker than in pre-menopausal women, and the stratum corneum thickness was partly normalised under hormone replacement therapy; CD44 expression fell and ceramide abundance was lower after the menopause.",
+   "where": "Letter, results (PDF pp. 2–3; the PDF starts with the end of another letter) (PDF pp. 2, 4)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "mellody2022menopause.2",
+   "paper": "mellody2022menopause",
+   "n": 2,
+   "text": "Cutometry showed a loss of total skin deformation in the post-menopausal group and a higher viscoelastic-to-elastic ratio R6 (1.2-fold versus pre-menopausal), about 10 % lower under HRT; R6 correlated with lower serum oestrogen and with age in women but not in men, and a lower epidermis/stratum-corneum thickness ratio went with higher R6, so the authors suggest that the viscoelastic change after the menopause is partly caused by altered epidermal morphology and is reversible by HRT.",
+   "where": "Letter, results; Figures 1 and 2 (PDF pp. 2, 4)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "interpretation",
    "pre": []
   },
   {
@@ -31253,6 +35767,17 @@ window.MGA = {
    "where": "Table 4 read on the page image, PDF p. 8",
    "status": "full text",
    "checked": "2026-11-18",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "pena2022multiphoton.1",
+   "paper": "pena2022multiphoton",
+   "n": 1,
+   "text": "In vivo multiphoton imaging of the forearms and face quantifies three features of ageing in 3D: epidermal atrophy, flattening of the dermal–epidermal junction and dermal elastosis. The epidermal changes are late and only visible between extreme age groups, melanin accumulation in suprabasal layers appears earlier, and the superficial dermis shows an increase of elastin density but no clear change of collagen density (SHG-to-2PEF ratio and SAAID falling, ImbrN rising), strongest in the second 20 µm sub-layer that follows the junction.",
+   "where": "Abstract; Results (PDF pp. 1, 2, 3, 5)",
+   "status": "full text",
+   "checked": "2026-12-03",
    "kind": "finding",
    "pre": []
   },
@@ -31479,6 +36004,17 @@ window.MGA = {
     "system": "fibroblasts on fibronectin micropatterns",
     "readout": "Oct4 and Lef1 nuclear intensity over days 4–10"
    },
+   "pre": []
+  },
+  {
+   "id": "santiago2022percentiles.1",
+   "paper": "santiago2022percentiles",
+   "n": 1,
+   "text": "In 140 healthy volunteers aged 20–79 years stratified by sex and decade, ultrasound dermal thickness and shear-wave stiffness at the 17 modified-Rodnan skin sites were higher in men than in women (except the chest for thickness); age had an effect at only some sites, and the authors give percentile curves by sex and age for each site (online calculator).",
+   "where": "Abstract; Results (PDF pp. 1, 2, 3, 7)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "finding",
    "pre": []
   },
   {
@@ -31768,6 +36304,66 @@ window.MGA = {
    "pre": []
   },
   {
+   "id": "chen2023multiphoton.1",
+   "paper": "chen2023multiphoton",
+   "n": 1,
+   "text": "In 56 volunteers imaged at the cheek, volar forearm and back with reflectance confocal microscopy and multiphoton microscopy, the epidermis was thicker at the cheek than at the other two sites, the multiphoton values were lower than the confocal ones, and epidermal thickness was lower in people over 40 years at almost all sites.",
+   "where": "Abstract; Results 3.3 (PDF p. 1)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "chen2023multiphoton.2",
+   "paper": "chen2023multiphoton",
+   "n": 2,
+   "text": "The second harmonic to autofluorescence ageing index of the dermis (SAAID) fell with age, faster in women, and was lower at the cheeks than at the other sites.",
+   "where": "Abstract; Results 3.4 (PDF pp. 1–4)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "costello2023morphometric.1",
+   "paper": "costello2023morphometric",
+   "n": 1,
+   "text": "Histomorphometry of the photoprotected buttock and the photoexposed dorsal forearm of 20 young and ageing women (Fitzpatrick II–III) showed that the minimum viable epidermis stays constant while the maximum viable epidermis falls with age and with photoexposure, so the loss of epidermal thickness comes from the dermal–epidermal junction; the interdigitation index and the height of rete ridges and dermal papillae also fall, and young photoexposed skin resembled aged skin.",
+   "where": "Abstract; Results (PDF pp. 1, 4, 6, 7)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "huang2023nanohistology.1",
+   "paper": "huang2023nanohistology",
+   "n": 1,
+   "text": "Atomic-force-microscopy nanohistology of unfixed cryosections of skin from 30 female Caucasian donors (420 images of 10 × 10 µm², cut into 42,000 images of 1 × 1 µm² and classified by four empirical structural biomarkers: interfibrillar gaps, undefined structure, and registered or unregistered dense fibrillar network with D-banding) found that the percentage of these biomarkers in the papillary versus the reticular dermis separates the donors by age and by site (cheek or breast).",
+   "where": "Abstract; Methods; Results (PDF pp. 1–3)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "method",
+   "pre": []
+  },
+  {
+   "id": "huang2023nanohistology.2",
+   "paper": "huang2023nanohistology",
+   "n": 2,
+   "text": "A case of abnormal biological ageing was picked out by the markers, which the authors take as validation of the approach and as a sign that chronological and biological ageing differ in their dermal collagen phenotype; ~1,000 nanoindentation curves per section (30,000 in all) complemented the structural analysis.",
+   "where": "Abstract; Results; Discussion (PDF pp. 1, 3)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "interpretation",
+   "pre": [
+    {
+     "id": "lynch2022mechanics.2",
+     "where": "Discussion: the finding supports the recent result of Lynch et al. (2022), who established that the mechanical property of the papillary dermis decreases before that of the reticular dermis with age, the earliest microstructural and mechanical changes occurring in the top-most layers of the dermis."
+    }
+   ]
+  },
+  {
    "id": "bonnier2023lcoct.1",
    "paper": "bonnier2023lcoct",
    "n": 1,
@@ -31927,6 +36523,38 @@ window.MGA = {
    "pre": []
   },
   {
+   "id": "czajkowska2023ultrasound.1",
+   "paper": "czajkowska2023ultrasound",
+   "n": 1,
+   "text": "In a randomised trial of 46 postmenopausal women (four treatments one week apart, then three months of follow-up), a trichloroacetic-acid peel increased the epidermal (entry echo) thickness and the intensity of the upper dermis in the high-frequency ultrasound images, which the authors say might indicate slowed thinning and a reduced photoageing effect; the fully automatic image selection and layer segmentation is presented as a tool to assess anti-ageing therapy.",
+   "where": "Abstract; Results; Discussion (PDF pp. 1, 2, 3, 5)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "finding",
+   "pre": [
+    {
+     "id": "vergilio2021ultrasound.1",
+     "where": "Introduction: Vergilio et al. (refs 6, 15, 17) widely explore the correlations of skin parameters (SLEB, thickness, echogenicity) with age and sex and the ultrasound assessment of anti-ageing products."
+    }
+   ]
+  },
+  {
+   "id": "salminen2023race.1",
+   "paper": "salminen2023race",
+   "n": 1,
+   "text": "A review of skin permeation in relation to race and pigmentation finds that the data linking barrier function to race often conflict, probably because of the range of experimental approaches and controls, and points to reconstructed pigmented human skin models, with melanocytes from donors of different pigmentation, as a way to standardise dermal absorption studies.",
+   "where": "Abstract; Introduction (PDF pp. 1, 6, 7, 8)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "review",
+   "pre": [
+    {
+     "id": "alexis2021ethnic.1",
+     "where": "Section 2: studies aimed at relating race and the human skin barrier exist, but they often lack consensus in their findings (Alexis et al., 2021)."
+    }
+   ]
+  },
+  {
    "id": "pekec2023biomarkers.1",
    "paper": "pekec2023biomarkers",
    "n": 1,
@@ -32046,7 +36674,7 @@ window.MGA = {
    "paper": "challa2023liquidbiopsy",
    "n": 1,
    "text": "An imaging and machine-learning pipeline was applied to DAPI-stained PBMCs from liquid biopsies of 10 healthy controls and 40 patients of various tumor groups, including patients undergoing proton therapy sampled at three time points over an on-average 6-week course. PBMCs were also stained for γH2AX, Lamin A/C and the surface markers CD3, CD4 and CD8, and chrometric features of nuclear morphology and chromatin organization were extracted from confocal images.",
-   "where": "Results, opening and Fig. 1",
+   "where": "Results, opening and Fig. 1 (PDF pp. 2–3)",
    "status": "full text",
    "checked": "2026-12-01",
    "kind": "method",
@@ -32058,14 +36686,35 @@ window.MGA = {
     "system": "10 healthy controls and 40 tumor patients, including proton-therapy cohorts",
     "readout": "confocal chromatin and protein images; RandomForest classifiers"
    },
-   "pre": []
+   "pre": [
+    {
+     "id": "radhakrishnan2017machinelearning.2",
+     "where": "Introduction: \"Machine learning approaches combined with such fluorescent imaging have recently provided novel possibilities to detect even subtle, signal-induced chromatin structure alterations of PBMCs\" (refs. 37–41; ref. 37 is Radhakrishnan et al. 2017)"
+    },
+    {
+     "id": "damodaran2019morphometrics.1",
+     "where": "Same Introduction sentence (ref. 38: nuclear morphometrics and chromatin texture on a mobile microscope)"
+    },
+    {
+     "id": "yang2021translation.1",
+     "where": "Same Introduction sentence (ref. 39: multi-domain translation of single-cell imaging and sequencing)"
+    },
+    {
+     "id": "venkatachalapathy2021biomarkers.1",
+     "where": "Same Introduction sentence (ref. 40: single-cell imaging-based chromatin biomarkers for tumor progression)"
+    },
+    {
+     "id": "venkatachalapathy2020primed.2",
+     "where": "Same Introduction sentence (ref. 41: signal-induced, geometry-dependent chromatin alterations of fibroblasts)"
+    }
+   ]
   },
   {
    "id": "challa2023liquidbiopsy.2",
    "paper": "challa2023liquidbiopsy",
    "n": 2,
    "text": "In a balanced set of 1850 PBMCs from 10 healthy controls and 1850 from 10 pan-tumor patients, chromatin states differed (including more fragmented nuclei in the tumor group) and did not cluster by donor. A RandomForest classifier on chrometric features achieved average leave-one- patient-out single-cell accuracy of 0.74 (±0.10), specificity 0.76 (±0.12) and sensitivity 0.72 (±0.08); even with one control and one tumor patient for training, held-out single-cell accuracy was 0.70 (±0.03). Patient-level majority vote classified all 20 patients correctly.",
-   "where": "Results; Fig. 2 and Supplementary Fig. 2",
+   "where": "Results; Fig. 2 and Supplementary Fig. 2 (PDF pp. 3–5)",
    "status": "full text",
    "checked": "2026-12-01",
    "kind": "finding",
@@ -32089,7 +36738,7 @@ window.MGA = {
    "paper": "challa2023liquidbiopsy",
    "n": 3,
    "text": "Features of nuclear volume, shape and heterochromatin content were the most important for separating control and pan-tumor PBMCs. Lamin A/C was decreased and DNA-damage (γH2AX) content was significantly higher in tumor-population PBMCs than in controls, consistent with exposure of circulating immune cells to tumor-derived signals.",
-   "where": "Results; Fig. 2d–g",
+   "where": "Results; Fig. 2d–g (PDF pp. 3–5)",
    "status": "full text",
    "checked": "2026-12-01",
    "kind": "finding",
@@ -32112,8 +36761,8 @@ window.MGA = {
    "id": "challa2023liquidbiopsy.4",
    "paper": "challa2023liquidbiopsy",
    "n": 4,
-   "text": "Extending the pipeline to 30 proton-therapy patients in three tumor groups, a leave-one- patient-out RandomForest on chrometric profiles distinguished meningioma, glioma and head-and- neck tumor PBMCs with average single-cell accuracy of 0.70 (±0.29). Head-and-neck PBMCs were identified with accuracy of 0.77, meningioma 59% and glioma 69%, with frequent confusion of the two brain-tumor groups. At the patient level, 17 of 20 tumor patients (85%) were assigned correctly by majority vote.",
-   "where": "Results; Fig. 3; Abstract (77% accuracy)",
+   "text": "Extending the pipeline to 30 proton-therapy patients in three tumor groups (20 of them with sufficient cells: 8 glioma, 4 meningioma and 8 head-and-neck), a leave-one-patient-out RandomForest on chrometric profiles distinguished meningioma, glioma and head-and-neck tumor PBMCs with average single-cell accuracy of 0.70 (±0.29). Head-and-neck PBMCs were identified with accuracy of 0.77, meningioma 59% and glioma 69%, with frequent confusion of the two brain-tumor groups. At the patient level, 17 of 20 tumor patients (85%) were assigned correctly by majority vote.",
+   "where": "Results; Fig. 3; Abstract (77% accuracy) (PDF pp. 1, 3, 6)",
    "status": "full text",
    "checked": "2026-12-01",
    "kind": "finding",
@@ -32137,7 +36786,7 @@ window.MGA = {
    "paper": "challa2023liquidbiopsy",
    "n": 5,
    "text": "Tumor-group information in PBMC chromatin was sequentially lost during proton therapy: the same classifier identified tumor group with 70% accuracy on PBMCs collected before therapy but was no longer significantly better than chance at the end of treatment (n=3132 PBMCs per tumor group per comparison). CD3+ and CD3− subsets alone gave slightly lower balanced accuracies of 0.67 (±0.30) and 0.61 (±0.32).",
-   "where": "Results; Fig. 4f; Supplementary Fig. 5",
+   "where": "Results; Fig. 4f; Supplementary Fig. 5 (PDF pp. 5–7)",
    "status": "full text",
    "checked": "2026-12-01",
    "kind": "finding",
@@ -32154,6 +36803,68 @@ window.MGA = {
     "system": "meningioma, glioma and head-and-neck patients on proton therapy",
     "readout": "time-stratified RandomForest accuracy versus chance"
    },
+   "pre": []
+  },
+  {
+   "id": "challa2023liquidbiopsy.6",
+   "paper": "challa2023liquidbiopsy",
+   "n": 6,
+   "text": "Over proton therapy, a RandomForest distinguished the treatment time points from PBMC chromatin with accuracy 0.73 (±0.10) for meningioma, 0.82 (±0.12) for glioma and 0.53 (±0.14) for head-and-neck patients; the authors read the confusion of before-therapy with during-therapy samples in meningioma and head-and-neck, but not glioma, as a delayed rather than immediate reflection of treatment in PBMC chromatin. Nuclear volume, heterochromatin content and the variability of nuclear curvature differed most between time points and fell towards the end of therapy, while Lamin A/C recovered and DNA-damage content fell, opposite to the tumor-versus-control differences.",
+   "where": "Results, Fig. 4b–e and Supplementary Fig. 4 (PDF pp. 4–5)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "finding",
+   "model": {
+    "from": {
+     "level": "environment",
+     "what": "proton radiation therapy of the patient"
+    },
+    "to": {
+     "level": "chromatin",
+     "what": "PBMC nuclear volume, heterochromatin content and nuclear-boundary curvature"
+    },
+    "effect": "decreases",
+    "system": "PBMCs of meningioma, glioma and head-and-neck patients before, during and at the end of proton therapy",
+    "readout": "chrometric features and RandomForest time-point classification"
+   },
+   "pre": []
+  },
+  {
+   "id": "challa2023liquidbiopsy.7",
+   "paper": "challa2023liquidbiopsy",
+   "n": 7,
+   "text": "Tumor patients had fewer CD4-positive and more CD4-negative CD8-positive cytotoxic PBMCs than healthy donors, yet CD3-positive and CD3-negative PBMCs also had distinct chromatin states (RandomForest accuracy 0.74 ± 0.03), and the tumor and treatment signatures in Lamin A/C and γH2AX appeared in both subsets. The authors conclude that the alterations are not explained by cell-type composition and that all PBMC subsets reflect changes in the concentration and composition of tumor secretome signals.",
+   "where": "Results, \"Reflection of cell-type-specific effects of proton therapy…\", Fig. 5 and Supplementary Fig. 5 (PDF p. 5)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "he2023collagen.1",
+   "paper": "he2023collagen",
+   "n": 1,
+   "text": "Atomic force microscopy and nanoindentation of dermal collagen from sun-protected hip skin of young (25 ± 5 years, N = 6) and aged (about 75 years, N = 6) donors show that the fibril surface is rougher and the fibre bundles stiffer and harder in the aged dermis, and the reticular dermis is rougher, stiffer and harder than the papillary dermis.",
+   "where": "Abstract; Methods; Results (PDF pp. 1, 2, 4, 6)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "finding",
+   "pre": [
+    {
+     "id": "lynch2022mechanics.1",
+     "where": "Introduction: age-related changes in the physical attributes of human skin have been reported (refs 7, 10–14, among them Lynch et al., ref. 14) but there is no consensus, which this study addresses at the level of dermal collagen."
+    }
+   ]
+  },
+  {
+   "id": "he2023collagen.2",
+   "paper": "he2023collagen",
+   "n": 2,
+   "text": "The authors attribute the rougher collagen to the age-related rise of MMP-1 and the stiffer, harder collagen to advanced glycation end products, and they find the physical properties of collagen fibrils changing with age across 18 donors aged 22–89 years.",
+   "where": "Abstract; Results; Discussion (PDF pp. 1, 2, 4, 8)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "interpretation",
    "pre": []
   },
   {
@@ -32299,6 +37010,22 @@ window.MGA = {
     {
      "id": "das2022enzymatic.1",
      "where": "Introduction, p. 1: the earlier study showed that transient-link-and-pass activity of enzymes like Topoisomerase-II affects the microphase-separation structure of heterochromatin and euchromatin (ref. 13)"
+    }
+   ]
+  },
+  {
+   "id": "pequeno2024ultrasound.1",
+   "paper": "pequeno2024ultrasound",
+   "n": 1,
+   "text": "A review of ultrasound in dermatology names skin thickness, the subepidermal low-echogenic band and the dermal echogenicity as the ultrasound parameters for skin ageing: the band is a low-echogenic zone below the epidermis of sun-damaged skin whose thickness rises linearly with age (it reflects water-binding proteoglycans accumulating in the papillary dermis), and it disappeared after six months of 0.05 % tretinoin on the forearm in one study.",
+   "where": "Principles; Skin ageing, SLEB (PDF pp. 2–4)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "review",
+   "pre": [
+    {
+     "id": "alexander1979pulsed.1",
+     "where": "Introduction: the first application of ultrasound in dermatology is credited to Alexander and Miller, whose 15 MHz one-dimensional equipment measured skin thickness (ref. 2)."
     }
    ]
   },
@@ -32545,6 +37272,17 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "sadeghi2024legacy.1",
+   "paper": "sadeghi2024legacy",
+   "n": 1,
+   "text": "A viewpoint on the history of race-based skin-thickness research notes that the idea of thicker Black skin goes back to 17th–19th-century US physicians and is false, yet in a 2016 study about 40 % of White first- and second-year medical students believed it; a 2022 meta-analysis of 133 studies found any difference in epidermal thickness of healthy skin minor, and there is no consensus on how to measure skin thickness.",
+   "where": "Historical ideas; Contemporary ideas (PDF p. 1)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "review",
    "pre": []
   },
   {
@@ -32845,6 +37583,28 @@ window.MGA = {
    "pre": []
   },
   {
+   "id": "halai2024retinoids.1",
+   "paper": "halai2024retinoids",
+   "n": 1,
+   "text": "In photoaged black volunteers over 45 years, extensor forearm skin was occluded for 4 days with 0.025 % all-trans retinoic acid (n = 6) or for 12 days with retinol at 0.3 % (n = 6) or 1 % (n = 6); biopsies against occluded untreated skin showed acanthosis, more keratinocyte proliferation (Ki67), dispersal of epidermal melanin and restoration of fibrillin-rich microfibrils at the dermal–epidermal junction.",
+   "where": "Abstract; Methods; Results (PDF pp. 1, 2, 3, 10)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "halai2024retinoids.2",
+   "paper": "halai2024retinoids",
+   "n": 2,
+   "text": "The authors conclude that topical ATRA can repair photoaged black skin and that retinol gives comparable epidermal and dermal remodelling over a longer time, similar to what is reported for white photoaged skin (conserved biology of repair of UV damage); the short-term patch protocol (4 and 12 days) with 6 volunteers per arm is exploratory and they call for studies of daily use.",
+   "where": "Abstract; Discussion (PDF pp. 1, 2, 6, 7)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "interpretation",
+   "pre": []
+  },
+  {
    "id": "assi2024asian.1",
    "paper": "assi2024asian",
    "n": 1,
@@ -32889,17 +37649,6 @@ window.MGA = {
    "pre": []
   },
   {
-   "id": "arnalforne2024dermis.3",
-   "paper": "arnalforne2024dermis",
-   "n": 3,
-   "text": "Total cellularity is 2714.00 ± 450.50 cells/mm² of section in the papillary dermis and 246.50 ± 85.72 in the reticular, in donors aged 55 and over, and falls with age in both layers (papillary 4556.00 → 2714.00, reticular 1462.00 → 246.50 from childhood).",
-   "where": "Table 5",
-   "status": "full text",
-   "checked": "2026-11-06",
-   "kind": "finding",
-   "pre": []
-  },
-  {
    "id": "arnalforne2024dermis.4",
    "paper": "arnalforne2024dermis",
    "n": 4,
@@ -32914,10 +37663,10 @@ window.MGA = {
    "id": "arnalforne2024dermis.5",
    "paper": "arnalforne2024dermis",
    "n": 5,
-   "text": "Per age group (photoprotected periumbilical skin, mean ± SD): 0–12 years (n = 5) papillary dermis 77.18 ± 14.82 µm, total cellularity 4556.00 ± 700.70 cells/mm² papillary and 1462.00 ± 788.80 reticular; 13–25 years (n = 5) papillary dermis 70.95 ± 4.65 µm, total cellularity 3446.00 ± 647.10 cells/mm² papillary and 358.10 ± 48.85 reticular; 26–54 years (n = 10) 74.85 ± 13.50 µm, 3017.00 ± 591.20 and 343.00 ± 158.10; 55 years and over (n = 5) 101.2 ± 21.43 µm, 2714.00 ± 450.50 and 246.50 ± 85.72. Mast cells in the papillary dermis: 81.44 ± 27.46 to 134.10 ± 31.25 cells/mm².",
+   "text": "Per age group (photoprotected periumbilical skin, mean ± SD): 0–12 years (n = 5) papillary dermis 77.18 ± 14.82 µm, total cellularity 4556.00 ± 700.70 cells/mm² papillary and 1462.00 ± 788.80 reticular; 13–25 years (n = 5) papillary dermis 70.95 ± 4.65 µm, total cellularity 3446.00 ± 647.10 cells/mm² papillary and 358.10 ± 48.85 reticular; 26–54 years (n = 10) 74.85 ± 13.50 µm, 3017.00 ± 591.20 and 343.00 ± 158.10; 55 years and over (n = 5) 101.2 ± 21.43 µm, 2714.00 ± 450.50 and 246.50 ± 85.72. Total cellularity thus falls with age in both layers. Mast cells in the papillary dermis: 81.44 ± 27.46 to 134.10 ± 31.25 cells/mm².",
    "where": "Table 5",
    "status": "full text",
-   "checked": "2026-11-07",
+   "checked": "2026-12-03",
    "kind": "finding",
    "pre": []
   },
@@ -32941,6 +37690,17 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "method",
+   "pre": []
+  },
+  {
+   "id": "assi2024dermis.1",
+   "paper": "assi2024dermis",
+   "n": 1,
+   "text": "A 3D ResNet-18 network trained on line-field confocal OCT of the papillary dermis (the region between the segmented dermal–epidermal junction and the superficial dermis) of 100 healthy Caucasian women aged 20–70 predicted chronological age with a mean absolute error of 4.2 years and Pearson r = 0.937; the predicted age correlated with a clinical score of firmness, elasticity, density and wrinkles (r = 0.87).",
+   "where": "Abstract; Results (PDF pp. 1, 3, 4, 5)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "finding",
    "pre": []
   },
   {
@@ -33252,6 +38012,39 @@ window.MGA = {
     "system": "rejuvenated GM08401 fibroblasts over three passages, in vitro",
     "readout": "pMLC immunofluorescence and qPCR of activation and aging markers"
    },
+   "pre": []
+  },
+  {
+   "id": "bouchelkia2025quantification.1",
+   "paper": "bouchelkia2025quantification",
+   "n": 1,
+   "text": "In skin from the under-eye and forehead of 24 cadavers aged 59–87 years, stained for collagen (trichrome), elastic fibres (van Gieson) and glycosaminoglycans (alcian blue), the glycosaminoglycans were higher in horizontal than in vertical sections in both regions, with no difference for collagen or elastic fibres; in vertical sections the forehead had more collagen and more glycosaminoglycans than the under-eye region.",
+   "where": "Abstract; Results (PDF pp. 1–2)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "bouchelkia2025quantification.2",
+   "paper": "bouchelkia2025quantification",
+   "n": 2,
+   "text": "The authors report that the matrix content changed significantly with age but not with gender, and they conclude that the distribution of collagen, elastic fibres and glycosaminoglycans in the facial dermis depends on the region and the plane of the section.",
+   "where": "Abstract; Results; Discussion (PDF pp. 1, 2, 6, 7)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "interpretation",
+   "pre": []
+  },
+  {
+   "id": "tuna2025sarcopenia.1",
+   "paper": "tuna2025sarcopenia",
+   "n": 1,
+   "text": "In a case-control study of 66 people aged 40–80 years, the total (epidermis plus dermis) skin thickness measured by ultrasound at the leg, hand, forearm and upper arm was lower in the 33 people with sarcopenia than in 33 controls in every region, also after adjustment for age, sex and body mass index; the BMI correlated with skin thickness only at the leg, and age and sex were not related to it in this age range.",
+   "where": "Abstract; Results (PDF pp. 2–3)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "finding",
    "pre": []
   },
   {
@@ -33577,21 +38370,10 @@ window.MGA = {
    "id": "dilger2025concentration.1",
    "paper": "dilger2025concentration",
    "n": 1,
-   "text": "In primary human knee fibroblasts, collagen deposition was consistent across 0.5–40 ng/mL TGF-β1, while α-SMA protein and SMAD2 phosphorylation were induced at 1 ng/mL and robust ACTA2 transcription required 5 ng/mL.",
-   "where": "Abstract; Results, Figs. 3–4 (PDF p. 7)",
+   "text": "In primary human knee fibroblasts (one patient with primary and one with revision total knee arthroplasty) treated with TGF-β1 at 0.5 to 40 ng/ml, collagen deposition measured by picrosirius red staining was consistent across 0.5–40 ng/mL; α-SMA (ACTA2) protein and SMAD2 phosphorylation were induced at 1 ng/mL, whereas robust ACTA2 mRNA transcription, replicating the 10 ng/mL fibrotic profile, required 5 ng/mL.",
+   "where": "Abstract (PDF p. 1, journal p. 527); Results and Figs. 1b, 2c, 3, 4 and 5 (PDF pp. 6–7, journal pp. 532–533)",
    "status": "full text",
-   "checked": "2026-12-02",
-   "kind": "finding",
-   "pre": []
-  },
-  {
-   "id": "dilger2025concentration.2",
-   "paper": "dilger2025concentration",
-   "n": 2,
-   "text": "Primary human knee fibroblasts treated with TGF-β1 (0.5 to 40 ng/ml): collagen deposition measured by Picrosirius Red staining was consistent across 0.5 to 40 ng/ml; ACTA2 (α-SMA) protein and SMAD2 phosphorylation were induced at 1 ng/ml, whereas robust ACTA2 mRNA transcription replicated the 10 ng/ml fibrotic profile starting at 5 ng/ml.",
-   "where": "Abstract; Results, Fig. 1 and 3, PDF p. 527, 531–533",
-   "status": "full text",
-   "checked": "2026-12-02",
+   "checked": "2026-12-03",
    "kind": "finding",
    "pre": []
   },
@@ -33773,7 +38555,7 @@ window.MGA = {
    "paper": "paysan2025image2reg",
    "n": 1,
    "text": "Image2Reg learns aligned embeddings of 3D chromatin organization (from Hoechst images) and gene regulation, then a map between them, so that perturbed gene modules can be predicted from single-cell chromatin images, including conditions never seen in training, and so that compound targets can be predicted without matching genetic-perturbation images of those targets.",
-   "where": "Abstract; Introduction, Figure 1A–B",
+   "where": "Abstract; Introduction, Figure 1A–B (PDF pp. 1–3)",
    "status": "full text",
    "checked": "2026-12-01",
    "kind": "method",
@@ -33790,14 +38572,31 @@ window.MGA = {
     "system": "U2OS cells; overexpression, CRISPR knockout and JUMP-CP compound screens",
     "readout": "CNN image embeddings, graph-convolutional regulatory embeddings, neural tangent kernel map"
    },
-   "pre": []
+   "pre": [
+    {
+     "id": "yang2021translation.1",
+     "where": "Introduction: \"our recent work showed that deep learning methods can be used to translate between single-cell chromatin images and … transcriptional profiles\" (ref. 22, Yang et al. 2021)"
+    },
+    {
+     "id": "radhakrishnan2017machinelearning.2",
+     "where": "Introduction: \"Recently, machine learning methods have been applied to identify subtle alterations in the chromatin organization\" (refs. 20, 21; ref. 20 is Radhakrishnan et al. 2017)"
+    },
+    {
+     "id": "venkatachalapathy2021biomarkers.1",
+     "where": "Same Introduction sentence (ref. 21, Venkatachalapathy et al. 2021)"
+    },
+    {
+     "id": "uhler2022integration.7",
+     "where": "Introduction: \"Chromatin imaging has been found to be a highly informative and easily accessible biomarker of cell states and fates in health and disease\" (ref. 10, Uhler and Shivashankar 2022)"
+    }
+   ]
   },
   {
    "id": "paysan2025image2reg.2",
    "paper": "paysan2025image2reg",
    "n": 2,
    "text": "A CNN was trained on a U2OS overexpression chromatin-imaging set after quality filtering: 1,533 control fields of view (102,376 single cells) and 14,428 fields covering 190 single-gene transcription-factor overexpression conditions (896,427 cells). Each cell was represented by its segmented nucleus plus a 448 × 448 pixel neighborhood. Ranking perturbations by control-versus-perturbed classification accuracy (threshold from the mean and standard deviation over four runs) identified 41 of 190 conditions that alter chromatin organization. A classifier among those 41 perturbations and control reached 26.27% accuracy (± 0.8%), versus a 2.38% random baseline.",
-   "where": "Results, \"Convolutional neural network provides gene perturbation embedding…\", Fig. 2 and Fig. S1; Methods M.3–M.5",
+   "where": "Results, \"Convolutional neural network provides gene perturbation embedding…\", Fig. 2 and Fig. S1; Methods M.3–M.5 (PDF pp. 3–4)",
    "status": "full text",
    "checked": "2026-12-01",
    "kind": "finding",
@@ -33820,8 +38619,8 @@ window.MGA = {
    "id": "paysan2025image2reg.3",
    "paper": "paysan2025image2reg",
    "n": 3,
-   "text": "A U2OS-specific gene-interaction network was cut from a protein-protein interactome of 181,955 interactions among 15,759 proteins by a prize-collecting Steiner tree informed by U2OS bulk and single-cell RNA-seq, yielding 249 genes and 526 interactions enriched for chromatin-state processes (cell-cycle control, DNA-damage repair and signaling). A graph convolutional autoencoder on this network, with U2OS single-cell expression as node features, produced a molecular gene embedding; hierarchical clustering found 8 clusters, 6 of them GO-enriched, including the same CASP8–BCL2L11 and JUN–CEBPA–ERG groupings seen in the image embedding.",
-   "where": "Results, network and GCAE sections, Fig. 3A–C, Fig. S3 and Table S1; Methods M.12–M.18",
+   "text": "A U2OS-specific gene-interaction network was cut from a protein-protein interactome of 181,955 interactions among 15,759 proteins by a prize-collecting Steiner tree informed by U2OS bulk and single-cell RNA-seq, yielding 249 genes and 526 interactions enriched for chromatin-state processes (cell-cycle control, DNA-damage repair and signaling). A graph convolutional autoencoder on this network, with U2OS single-cell expression as node features, produced a molecular gene embedding; hierarchical clustering found 8 clusters, 6 of them enriched for at least one GO term; the two clusters without significant enrichment were the same CASP8–BCL2L11 and JUN–CEBPA–ERG groupings seen in the image embedding.",
+   "where": "Results, network and GCAE sections, Fig. 3A–C, Fig. S3 and Table S1; Methods M.12–M.18 (PDF pp. 5–6)",
    "status": "full text",
    "checked": "2026-12-01",
    "kind": "method",
@@ -33839,8 +38638,8 @@ window.MGA = {
    "id": "paysan2025image2reg.4",
    "paper": "paysan2025image2reg",
    "n": 4,
-   "text": "A neural-tangent-kernel map sends a chromatin-image embedding (as a weighted average of the 41 perturbation embeddings) into the 249-gene GCAE space, where the nearest neighbor is the predicted gene. In leave-one-perturbation-out training (held-out images used in neither the CNN nor the map), the held-out gene was often near the prediction, with MAPK/ERK, JUN/ERG and TGF-β genes identified most accurately, outperforming a random baseline and two GCAE-mean baselines. After training on 31 of the 41 overexpression conditions in JUMP-CP, the pipeline predicted 76 never-seen perturbation settings; the authors report 35% accuracy for the true single-perturbation target within the top ten predictions.",
-   "where": "Results, \"Aligning the image-based and molecular gene embeddings…\", Fig. 4A–C and Fig. S4; Methods M.19–M.26",
+   "text": "A neural-tangent-kernel map sends a chromatin-image embedding (as a weighted average of the 41 perturbation embeddings) into the 249-gene GCAE space, where the nearest neighbor is the predicted gene. In leave-one-perturbation-out training (held-out images used in neither the CNN nor the map), the held-out gene was often near the prediction, with MAPK/ERK, JUN/ERG and TGF-β genes identified most accurately, outperforming a random baseline and two GCAE-mean baselines. After training on 31 of the 41 overexpression conditions in JUMP-CP, the pipeline predicted 76 never-seen perturbation settings; the authors estimate that, if this generalization held, the method would be 35% accurate for the true single-perturbation target within the top ten predictions.",
+   "where": "Results, \"Aligning the image-based and molecular gene embeddings…\", Fig. 4A–C and Fig. S4; Methods M.19–M.26 (PDF pp. 6–7)",
    "status": "full text",
    "checked": "2026-12-01",
    "kind": "finding",
@@ -33863,8 +38662,8 @@ window.MGA = {
    "id": "paysan2025image2reg.5",
    "paper": "paysan2025image2reg",
    "n": 5,
-   "text": "Trained only on JUMP-CP CRISPR-Cas9 knockout images of 97 chromatin-altering genes that are not targets of the tested compounds, Image2Reg was applied to 95 compound conditions whose known targets lie among the 249 network genes. Image embeddings separated by gene target rather than batch. The NTK map placed the correct target in the top 10 predictions for 60% of compounds. All 6 AURKA-targeting compounds were correctly predicted (8,194 images for that target; median 27 images per target gene), and accuracy remained above the random baseline after AURKA compounds were excluded.",
-   "where": "Results, \"Image2Reg identifies the gene targets of compounds\", Fig. 5A–E, Fig. S5 and Tables S4–S5",
+   "text": "Trained only on JUMP-CP CRISPR-Cas9 knockout images of 97 chromatin-altering genes that are not targets of the tested compounds, Image2Reg was applied to 95 compound conditions whose known targets lie among the 249 network genes. Image embeddings separated by gene target rather than batch. The authors state that, if the top 10 predicted targets are analyzed, the NTK map would give the correct gene target for 60% of compounds. All 6 AURKA-targeting compounds were correctly predicted (8,194 images for that target; median 27 images per target gene), and accuracy remained above the random baseline after AURKA compounds were excluded.",
+   "where": "Results, \"Image2Reg identifies the gene targets of compounds\", Fig. 5A–E, Fig. S5 and Tables S4–S5 (PDF pp. 7–8)",
    "status": "full text",
    "checked": "2026-12-01",
    "kind": "finding",
@@ -33881,6 +38680,103 @@ window.MGA = {
     "system": "U2OS JUMP-CP knockout and compound images",
     "readout": "top-10 nearest-neighbor target accuracy, including an AURKA-excluded control"
    },
+   "pre": []
+  },
+  {
+   "id": "paysan2025image2reg.6",
+   "paper": "paysan2025image2reg",
+   "n": 6,
+   "text": "Features learned by a convolutional neural network from the chromatin images were more informative than handcrafted morphological profiles, with a significant boost in classification sensitivity across the 190 overexpression conditions. Giving the network the larger region image around each nucleus, with its texture and context features, also helped compared with single-nucleus images alone.",
+   "where": "Results, \"Convolutional neural network provides gene perturbation embedding…\", Fig. S1C–F and S1M–P (PDF p. 4)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "finding",
+   "model": {
+    "measures": {
+     "level": "chromatin",
+     "what": "CNN-learned image features of nuclei and their surroundings versus handcrafted morphological profiles"
+    },
+    "system": "U2OS cells, overexpression imaging screen",
+    "readout": "classification sensitivity across 190 overexpression conditions"
+   },
+   "pre": []
+  },
+  {
+   "id": "paysan2025image2reg.7",
+   "paper": "paysan2025image2reg",
+   "n": 7,
+   "text": "Hierarchical clustering of the image-based embedding of 41 gene perturbations gave 11 clusters, of which 7 of the 9 non-singleton clusters were enriched for a GO term. The two without enrichment grouped CEBPA with JUN and ERG and CASP8 with BCL2L11 (the latter explained by reduced cell density), and BRAF, RAF1, MAP3K2 and MAP3K9, all in the MAPK/ERK pathway, clustered together. The image-based clusters overlapped significantly with clusters from morphological profiles and from CMap gene-expression changes (p < 10–5).",
+   "where": "Results, Fig. 2E and Fig. S1Q–S (PDF pp. 4–5)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "finding",
+   "model": {
+    "from": {
+     "level": "transcription",
+     "what": "overexpression of functionally co-regulated genes"
+    },
+    "to": {
+     "level": "chromatin",
+     "what": "similar single-cell chromatin organization (image embedding)"
+    },
+    "effect": "correlates",
+    "system": "U2OS cells, 41 overexpressed genes",
+    "readout": "hierarchical clustering of CNN image embeddings, GO enrichment, overlap with CMap clusters"
+   },
+   "pre": []
+  },
+  {
+   "id": "paysan2025image2reg.8",
+   "paper": "paysan2025image2reg",
+   "n": 8,
+   "text": "In the JUMP-CP set of 97 chromatin-altering gene knockouts, image-based embeddings again clustered genes by function: the largest cluster held DNA-damage-response and transcriptional or metabolic regulators, and the second largest mitotic regulation, TGF-β and MAPK signaling and extracellular-matrix remodeling genes.",
+   "where": "Results, Fig. 5B and Table S4 (PDF p. 8)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "finding",
+   "model": {
+    "from": {
+     "level": "transcription",
+     "what": "CRISPR-Cas9 knockout of co-regulated genes"
+    },
+    "to": {
+     "level": "chromatin",
+     "what": "similar single-cell chromatin organization (image embedding)"
+    },
+    "effect": "correlates",
+    "system": "U2OS cells, JUMP-CP knockout images of 97 genes",
+    "readout": "hierarchical clustering of image embeddings and GO enrichment"
+   },
+   "pre": []
+  },
+  {
+   "id": "paysan2025image2reg.9",
+   "paper": "paysan2025image2reg",
+   "n": 9,
+   "text": "A held-out gene was predicted accurately when either the gene-interaction network or the cluster objective ensured a similar cluster assignment of that gene in the image-based and the molecular (GCAE) embeddings, and training the GCAE with an objective that preserves clusters from the image embedding or from CMap perturbation data was important for performance.",
+   "where": "Results, \"Aligning the image-based and molecular gene embeddings…\", Fig. S4A–B and S4J (PDF p. 7)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "finding",
+   "model": {
+    "measures": {
+     "level": "transcription",
+     "what": "agreement of cluster assignments between image-based and network-based gene embeddings"
+    },
+    "system": "U2OS cells, leave-one-perturbation-out training",
+    "readout": "prediction accuracy against cluster-preserving versus plain GCAE objectives"
+   },
+   "pre": []
+  },
+  {
+   "id": "paysan2025image2reg.10",
+   "paper": "paysan2025image2reg",
+   "n": 10,
+   "text": "The authors conclude that overexpression or knockout of co-regulated genes induced similar alterations in chromatin organization and expression, underscoring a tight link between chromatin organization, gene regulation and expression. They demonstrate the pipeline only in U2OS cells with genetic and compound perturbations and expect, without showing it, that it applies to other cell types or imaging settings with perturbation data.",
+   "where": "Discussion (PDF p. 9)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "interpretation",
    "pre": []
   },
   {
@@ -33928,6 +38824,17 @@ window.MGA = {
    "pre": []
   },
   {
+   "id": "li2025quantitative.1",
+   "paper": "li2025quantitative",
+   "n": 1,
+   "text": "In the facial skin of 70 women aged 24–57 years, ultrasound backscatter at 42 MHz gave parameters (envelope amplitude, small-window entropy, Nakagami m and Ω) that correlate linearly with age at scanning depths of 1 and 1.5 mm; the Nakagami parameter m correlates best (r² = 0.84 and 0.65) and has the largest area under the ROC curve.",
+   "where": "Abstract; Results (PDF pp. 1, 8, 9)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "finding",
+   "pre": []
+  },
+  {
    "id": "chen2025tgfbsmad.1",
    "paper": "chen2025tgfbsmad",
    "n": 1,
@@ -33947,6 +38854,81 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "review",
+   "pre": []
+  },
+  {
+   "id": "sung2025scalp.1",
+   "paper": "sung2025scalp",
+   "n": 1,
+   "text": "In 102 Korean patients having hairy scalp skin taken for split-thickness grafts, the mean preoperative ultrasound thickness of the scalp skin was 1.71 mm (SD 0.41) and the histometric thickness of a 3-mm punch biopsy (61 patients) 1.93 mm (SD 0.47), a significant difference; thickness increased with age up to 20 years and did not change significantly after, with no difference by sex.",
+   "where": "Abstract; Results (PDF pp. 1–4)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "viscomi2025menopause.1",
+   "paper": "viscomi2025menopause",
+   "n": 1,
+   "text": "A review of menopause, hormones and skin: the fall of oestrogen at the menopause goes with less collagen production, less elasticity and more dryness and wrinkling, and most studies report that hormone replacement therapy improves menopausal skin ageing, though not consistently; clinical guidelines do not support HRT for estrogen-deficient skin alone because robust skin-specific trials are lacking.",
+   "where": "Abstract; main text (PDF pp. 1–3)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "review",
+   "pre": [
+    {
+     "id": "maheux1994estrogens.1",
+     "where": "Review text: in a randomized, double-blind, placebo-controlled trial of 60 postmenopausal French-Canadian nuns, Maheux et al. (ref. 55) showed that 12 months of systemic conjugated estrogens increased the thickness of the skin by 11.5 % (p < 0.01) and the dermis by 33 % (p < 0.05)."
+    },
+    {
+     "id": "mellody2022menopause.1",
+     "where": "Review text: a recent small study evaluated how menopause and HRT influence epidermal and dermal ageing markers, structure and biomechanical function (ref. 13), in pre-menopausal (n = 7) and post-menopausal women."
+    }
+   ]
+  },
+  {
+   "id": "viscomi2025menopause.2",
+   "paper": "viscomi2025menopause",
+   "n": 2,
+   "text": "The authors find that few aesthetic studies analyse their data by menopausal status or HRT use, although demand for aesthetic treatment in this group is growing, and that many women are unaware of the skin effects of the menopause.",
+   "where": "Abstract; Results (PDF pp. 1, 8, 9)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "review",
+   "pre": []
+  },
+  {
+   "id": "guermazi2025imaging.1",
+   "paper": "guermazi2025imaging",
+   "n": 1,
+   "text": "A narrative review of skin imaging in skin of colour holds that variations in melanin content and skin structure create technical and diagnostic challenges for optical and other imaging methods, and calls for inclusive research and imaging methods suited to the whole range of human skin.",
+   "where": "Abstract; Introduction (PDF pp. 1, 2, 3, 5)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "review",
+   "pre": []
+  },
+  {
+   "id": "kemel2025fibers.1",
+   "paper": "kemel2025fibers",
+   "n": 1,
+   "text": "Three-dimensional line-field confocal OCT with an automated segmentation algorithm extracts dermal fibre metrics in vivo from the cheekbone region of Caucasian and Asian women: ageing correlates with shorter fibre length and more anisotropy, Asian skin has a denser fibre network than Caucasian skin, and mean fibre length and anisotropy are comparable between the two groups.",
+   "where": "Abstract; Results (PDF pp. 1–4)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "kemel2025fibers.2",
+   "paper": "kemel2025fibers",
+   "n": 2,
+   "text": "Anti-ageing skincare products significantly raised fibre length, node count and network density and reduced anisotropy after one and three months.",
+   "where": "Abstract; Results (PDF pp. 1, 2, 3, 5)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "finding",
    "pre": []
   },
   {
@@ -34153,7 +39135,7 @@ window.MGA = {
    "paper": "afarani2026pbmc",
    "n": 1,
    "text": "Live peripheral-blood mononuclear cells from a cohort of 57 people (healthy, prediabetic and type 2 diabetic; ages 25 to 80 years; about 40% female and 60% male) were imaged in a 12 μm-deep microfluidic channel after Hoechst and DRAQ7 staining. From 48,027 segmented nuclei, diabetic PBMCs had larger nuclear sizes than prediabetic and healthy cells.",
-   "where": "Results, \"Chromatin imaging of live PBMCs in patients with Type 2 Diabetes Mellitus (T2DM)\", Fig. 1 and SI Appendix, Fig. S6A–C; Methods, \"Quantitative chromatin state representation\" (N = 48,027)",
+   "where": "Results, \"Chromatin imaging of live PBMCs in patients with Type 2 Diabetes Mellitus (T2DM)\", Fig. 1 and SI Appendix, Fig. S6A–C; Methods, \"Quantitative chromatin state representation\" (N = 48,027) (PDF pp. 3–6)",
    "status": "full text",
    "checked": "2026-12-01",
    "kind": "method",
@@ -34165,14 +39147,19 @@ window.MGA = {
     "system": "live PBMCs from 57 donors (healthy, prediabetic, diabetic), in vitro microfluidic imaging",
     "readout": "confocal Hoechst imaging in a 12 μm microchannel; nuclear segmentation"
    },
-   "pre": []
+   "pre": [
+    {
+     "id": "challa2023liquidbiopsy.2",
+     "where": "Introduction: \"We recently demonstrated that chromatin imaging of liquid biopsies can provide novel ways of detecting and evaluating interventional efficacy in various cancer types\" (refs. 34, 35; ref. 34 is Challa et al. 2023)"
+    }
+   ]
   },
   {
    "id": "afarani2026pbmc.2",
    "paper": "afarani2026pbmc",
    "n": 2,
    "text": "A variational autoencoder followed by consensus Leiden clustering grouped nuclei into 9 CVAE chromatin clusters (adjusted Rand index 0.85 ± 0.10; 7.07% of cells unclustered). Clusters 6, 7 and 8 were enriched in diabetic samples, cluster 1 in prediabetic samples and cluster 4 in healthy samples; handcrafted-feature (CHFE) clustering gave 15 clusters (ARI 0.91 ± 0.01). Heterochromatin radial position and its separation from the nuclear boundary ranked among the most important handcrafted descriptors of disease stage.",
-   "where": "Results, \"PBMC subpopulations identified through embedding live chromatin images distinguish the stages of T2DM\", Fig. 2 and SI Appendix, Fig. S9",
+   "where": "Results, \"PBMC subpopulations identified through embedding live chromatin images distinguish the stages of T2DM\", Fig. 2 and SI Appendix, Fig. S9 (PDF pp. 5–8)",
    "status": "full text",
    "checked": "2026-12-01",
    "kind": "finding",
@@ -34189,14 +39176,31 @@ window.MGA = {
     "system": "live PBMCs from the 57-donor T2DM cohort, in vitro",
     "readout": "VAE latent features, consensus Leiden clustering, GINI feature importance"
    },
-   "pre": []
+   "pre": [
+    {
+     "id": "zhang2024representation.2",
+     "where": "Results: representation-learning techniques \"that have previously been shown to predict gene expression profiles and disease progression across various diseases\" (refs. 35, 37); the VAE follows the architecture of previous studies (refs. 35, 37, 38)"
+    },
+    {
+     "id": "zhang2022graph.1",
+     "where": "Same Results sentence and Methods (\"VAE architecture as reported previously\", ref. 37)"
+    },
+    {
+     "id": "yang2021translation.1",
+     "where": "Same Results sentence (ref. 38: multi-domain translation with autoencoders)"
+    },
+    {
+     "id": "venkatachalapathy2020primed.1",
+     "where": "Methods: \"The feature list used for calculating chromatin and nuclear morphometric features is the same as was described previously\" (ref. 39)"
+    }
+   ]
   },
   {
    "id": "afarani2026pbmc.3",
    "paper": "afarani2026pbmc",
    "n": 3,
    "text": "Patient-level random-forest classifiers trained on CVAE or CHFE cluster-enrichment profiles distinguished T2DM stages in two-way tasks: diabetic versus healthy with balanced accuracy 0.58 (CVAE) and 0.72 (CHFE, AROC 0.65); diabetic versus prediabetic with balanced accuracy 84% and AROC 0.70 (CVAE) or AROC 0.85 (CHFE); and healthy versus prediabetic with balanced accuracy 0.7 and AROC 0.77 (CHFE). CVAE cluster 1 was enriched in prediabetic patients and cluster 6 in diabetic patients (nDiab = 14, nHealthy = 18, nPreDiab = 21).",
-   "where": "Results, \"PBMC subpopulations identified from embedded chromatin images predict patient-level changes in chromatin states\", Fig. 3 and SI Appendix, Figs. S10–S12",
+   "where": "Results, \"PBMC subpopulations identified from embedded chromatin images predict patient-level changes in chromatin states\", Fig. 3 and SI Appendix, Figs. S10–S12 (PDF pp. 7–8)",
    "status": "full text",
    "checked": "2026-12-01",
    "kind": "finding",
@@ -34220,7 +39224,7 @@ window.MGA = {
    "paper": "afarani2026pbmc",
    "n": 4,
    "text": "On an independent random split of the cohort, the same enrichment-vector classifier reached balanced accuracies of 75% (prediabetic versus diabetic) and 77.5% (healthy versus diabetic) at default thresholds. With training thresholds set to a target sensitivity of 0.8 for diabetic and prediabetic donors and a target specificity of 0.8 for healthy donors, the independent test distinguished diabetic individuals with specificity 0.78 (CI 0.4–0.972) and sensitivity 0.75 (CI 0.194–0.994).",
-   "where": "Results, independent-set analysis, SI Appendix, Fig. S13 and Supplementary Table S4",
+   "where": "Results, independent-set analysis, SI Appendix, Fig. S13 and Supplementary Table S4 (PDF pp. 8–9)",
    "status": "full text",
    "checked": "2026-12-01",
    "kind": "finding",
@@ -34244,7 +39248,7 @@ window.MGA = {
    "paper": "afarani2026pbmc",
    "n": 5,
    "text": "In a 5 μm microchannel compression assay, live PBMC viability was 90% in the control channel and 86% under compression. Compressed nuclei showed chromatin condensation (higher mean Hoechst intensity) and increased projected area; diabetic donors showed marked nuclear deformation under compression, and prediabetic donors showed greater chromatin condensation.",
-   "where": "Results, \"Mechanical and functional characterization of PBMCs during T2DM progression\", Fig. 4 and SI Appendix, Fig. S14",
+   "where": "Results, \"Mechanical and functional characterization of PBMCs during T2DM progression\", Fig. 4 and SI Appendix, Fig. S14 (PDF p. 9)",
    "status": "full text",
    "checked": "2026-12-01",
    "kind": "finding",
@@ -34268,7 +39272,7 @@ window.MGA = {
    "paper": "afarani2026pbmc",
    "n": 6,
    "text": "In immunofluorescence of PBMCs from selected healthy and diabetic donors (3 individuals per group), Lamin A/C intensity was significantly lower in diabetic than in healthy cells. The authors report a heterogeneous increase in the CD25-positive (IL-2 receptor α-chain) fraction and a marginal increase in nuclear H3K9me3 in diabetic versus healthy PBMCs.",
-   "where": "Results, Fig. 5 and SI Appendix, Fig. S15",
+   "where": "Results, Fig. 5 and SI Appendix, Fig. S15 (PDF pp. 9–10)",
    "status": "full text",
    "checked": "2026-12-01",
    "kind": "finding",
@@ -34285,14 +39289,19 @@ window.MGA = {
     "system": "PBMCs from 3 healthy and 3 diabetic donors, in vitro",
     "readout": "Lamin A/C, CD25 and H3K9me3 immunofluorescence"
    },
-   "pre": []
+   "pre": [
+    {
+     "id": "gupta2012packaging.3",
+     "where": "Results: \"the increase in nuclear size may, in part, be attributed to enhanced activation of immune cells, as noted in our previous study\" (ref. 47, Gupta et al. 2012)"
+    }
+   ]
   },
   {
    "id": "afarani2026pbmc.7",
    "paper": "afarani2026pbmc",
    "n": 7,
    "text": "The authors conclude that chromatin-image representations of PBMCs from liquid biopsies of 57 individuals can serve as a scalable adjunct biomarker of T2DM-associated immune-cell chromatin and mechanical alterations, while noting that the classifiers were developed in a single cohort and still need multi-centre validation, and that the assay does not resolve immune subsets or include functional cytokine or activation assays.",
-   "where": "Discussion, opening summary and \"Nevertheless, several limitations should be noted\"",
+   "where": "Discussion, opening summary and \"Nevertheless, several limitations should be noted\" (PDF pp. 10–11)",
    "status": "full text",
    "checked": "2026-12-01",
    "kind": "interpretation",
@@ -34309,6 +39318,17 @@ window.MGA = {
     "system": "human PBMCs from a single 57-donor T2DM cohort",
     "readout": "microfluidic chromatin imaging and representation learning"
    },
+   "pre": []
+  },
+  {
+   "id": "afarani2026pbmc.8",
+   "paper": "afarani2026pbmc",
+   "n": 8,
+   "text": "In the immunofluorescence subset (three healthy and three diabetic individuals), the CD25-positive fraction showed a heterogeneous increase in diabetes that was not significant (Mann–Whitney p = 0.7), and the Lamin A/C and H3K9me3 comparisons were tested across single cells from the same three individuals per group, so they carry the usual limits of pooled single-cell tests.",
+   "where": "Results, Fig. 5C–F (PDF pp. 9–10)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "finding",
    "pre": []
   },
   {
@@ -34537,7 +39557,7 @@ window.MGA = {
    "id": "liao2026chromatin.9",
    "paper": "liao2026chromatin",
    "n": 9,
-   "text": "In the tensed matrix, TGF-β upregulated 1,124 genes in young fibroblasts (YRT vs YRC) versus 229 in old fibroblasts (ORT vs ORC). In relaxed matrices the same comparison yielded 323 upregulated genes (YNT vs YNC) and 386 (ONT vs ONC). Of the tensed-matrix upregulated genes, 208 overlapped with the young relaxed-matrix set and 183 with the old relaxed-matrix set, indicating that mechanical tension has less impact on the TGF-β signaling response of old cells than of young cells.",
+   "text": "In the tensed matrix, TGF-β upregulated 1,124 genes in young fibroblasts (YRT vs YRC) versus 229 in old fibroblasts (ORT vs ORC). In relaxed matrices the same comparison yielded 323 upregulated genes (YNT vs YNC) and 386 (ONT vs ONC). Of the tensed-matrix upregulated genes, 208 overlapped with the young relaxed-matrix set and 183 with the old relaxed-matrix set.",
    "where": "Results, \"Matrix Tension Promotes Young Fibroblasts' Response to TGF-β\", Fig. 2F",
    "status": "full text",
    "checked": "2026-12-01",
@@ -34593,11 +39613,49 @@ window.MGA = {
    "pre": []
   },
   {
+   "id": "liao2026chromatin.12",
+   "paper": "liao2026chromatin",
+   "n": 12,
+   "text": "From how the TGF-β-upregulated genes of tensed and relaxed matrices overlap in young and in old fibroblasts, the authors infer that matrix tension changes the TGF-β signalling response of old cells less than that of young ones; they report the same for the downregulated genes.",
+   "where": "Results, \"Matrix Tension Promotes Young Fibroblasts' Response to TGF-β\", Fig. 2F and SI Appendix, Fig. S3E (PDF p. 5)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "interpretation",
+   "pre": []
+  },
+  {
+   "id": "cao2026photoaging.1",
+   "paper": "cao2026photoaging",
+   "n": 1,
+   "text": "In 150 healthy Southwest Chinese volunteers (50 each at 18–35, 45–55 and ≥65 years), reflectance confocal microscopy of the zygoma and the volar forearm showed that the epidermis of the forearm was thinner in the old than in the young group, whereas facial epidermal thickness was non-linear: 49.0 ± 8.35 µm in the middle-aged vs 45.3 ± 5.44 µm in the young and 42.0 ± 6.44 µm in the old group.",
+   "where": "Abstract; Results (PDF pp. 1–3)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "finding",
+   "pre": [
+    {
+     "id": "chen2023multiphoton.1",
+     "where": "Discussion: consistent with previous reports (Chen et al., 2023), facial epidermis was thicker than volar forearm epidermis across all age groups in this cohort."
+    }
+   ]
+  },
+  {
+   "id": "cao2026photoaging.2",
+   "paper": "cao2026photoaging",
+   "n": 2,
+   "text": "Facial polycyclic rings rose from 4 % in the young to 50 % in the old group, and outdoor work went with more pronounced facial ageing markers (collagen loss, papillary flattening) in the middle-aged and old groups; histology agreed with the confocal findings, and the authors regard the parameters as a basis for separating intrinsic ageing from photoageing but ask for prospective validation.",
+   "where": "Abstract; Results; Discussion (PDF pp. 1, 3, 4, 7)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "interpretation",
+   "pre": []
+  },
+  {
    "id": "karavelioglu2026secretomes.1",
    "paper": "karavelioglu2026secretomes",
    "n": 1,
    "text": "T cells and stromal fibroblasts were exposed to blood-derived secretome (20% concentration) from three healthy volunteers and three prostate-cancer patients (three biological replicates unless stated), and 220 nuclear-geometry and chromatin features were used to train a random-forest classifier of healthy versus cancer-associated secretome. The authors frame the assay as a chromatin-based functional biosensor of tumor secretome signals in liquid biopsies.",
-   "where": "Results, opening paragraphs and Fig. 1; Abstract",
+   "where": "Results, opening paragraphs and Fig. 1; Abstract (PDF pp. 2–3)",
    "status": "full text",
    "checked": "2026-12-01",
    "kind": "method",
@@ -34613,6 +39671,14 @@ window.MGA = {
     {
      "id": "afarani2026pbmc.7",
      "where": "Introduction, paragraph on living-cell chromatin readouts: PBMC chromatin-state alterations can also reflect metabolic disease-associated changes in type 2 diabetes mellitus (ref. 22)"
+    },
+    {
+     "id": "challa2023liquidbiopsy.2",
+     "where": "Introduction: \"We previously demonstrated that chromatin features of circulating peripheral blood mononuclear cells (PBMCs) can be used to detect tumor-associated signals and discriminate between cancer types\" (ref. 21)"
+    },
+    {
+     "id": "challa2023liquidbiopsy.4",
+     "where": "Same Introduction sentence (ref. 21): discrimination between cancer types from PBMC chromatin features"
     }
    ]
   },
@@ -34621,7 +39687,7 @@ window.MGA = {
    "paper": "karavelioglu2026secretomes",
    "n": 2,
    "text": "T cells exposed to cancer-associated secretome showed higher and more variable CD25 intensity and were more proliferative than T cells given healthy secretome, but chromatin-feature classification reached a mean accuracy of only 61.1% (57.3% at a higher secretome concentration). CD3/CD28 bead activation raised mean chromatin classification accuracy to 69.2% and increased CD25 and DNA-intensity variability; 3D collagen culture did not improve discrimination, and 2D compression improved it only slightly.",
-   "where": "Results, \"T cell chromatin and functional responses to cancer-associated secretome treatment\", Fig. 2 and Supplementary Figs. 1–11",
+   "where": "Results, \"T cell chromatin and functional responses to cancer-associated secretome treatment\", Fig. 2 and Supplementary Figs. 1–11 (PDF pp. 2–4)",
    "status": "full text",
    "checked": "2026-12-01",
    "kind": "finding",
@@ -34645,7 +39711,7 @@ window.MGA = {
    "paper": "karavelioglu2026secretomes",
    "n": 3,
    "text": "Young-donor fibroblasts in 2D culture reached a mean classification accuracy of 66.7% for healthy versus cancer-associated secretome; cells given healthy secretome had larger minor-axis lengths (mean 0.048 versus −0.027, p < 0.0001). Cancer secretome significantly raised α-SMA and actin intensity, consistent with a myofibroblast-like state, and 3D culture did not improve classifier accuracy.",
-   "where": "Results, \"Moderate chromatin state responses in fibroblasts\", Fig. 3a–d and Supplementary Figs. 14–18",
+   "where": "Results, \"Moderate chromatin state responses in fibroblasts\", Fig. 3a–d and Supplementary Figs. 14–18 (PDF pp. 5–7)",
    "status": "full text",
    "checked": "2026-12-01",
    "kind": "finding",
@@ -34662,6 +39728,7 @@ window.MGA = {
     "system": "young-donor human stromal fibroblasts, in vitro",
     "readout": "random-forest accuracy, nuclear minor-axis length, α-SMA and actin immunofluorescence"
    },
+   "caveat": "CAVEAT (Fig. 3d). The paper says: the caption of Fig. 3 (PDF p. 7) describes panel d as \"Quantification of the mean α-SMA intensity in the cytoplasm for young (top) and aged (bottom) fibroblasts\". What is wrong: the printed panels (PDF p. 6, checked at 300 dpi) are titled \"mean_Asma_cyto by condition\" (top) and \"mean_Actin_cyto by condition\" (bottom), each with the conditions CTRL, Healthy and ProstateStage4, and have no young/aged split; the Results text agrees with the panels (\"Fig. 3c and d-top\" for α-SMA, \"Fig. 3d, bottom\" for actin). Correct reading: top = cytoplasmic α-SMA, bottom = cytoplasmic actin, both in young-donor fibroblasts (as in panel c); the caption’s \"young (top) and aged (bottom)\" is a caption error. This claim follows the panels and the text.",
    "pre": []
   },
   {
@@ -34669,7 +39736,7 @@ window.MGA = {
    "paper": "karavelioglu2026secretomes",
    "n": 4,
    "text": "Fibroblasts from aged donors reached a mean accuracy of 77.2%, with both healthy and cancer conditions classified at >70% accuracy; the chromatin intensity-distribution feature i80_i20 was the dominant predictor and UMAP showed clearer separation than in young cells. Cancer-associated secretome significantly increased mean nuclear H3K9ac in aged fibroblasts (p < 0.0001), whereas in young fibroblasts the discriminative signal was the shape of the H3K9ac distribution rather than the mean.",
-   "where": "Results, \"Fibroblast aging enhances chromatin responsiveness to cancer-associated secretomes\", Fig. 3e–g and Supplementary Figs. 19–20",
+   "where": "Results, \"Fibroblast aging enhances chromatin responsiveness to cancer-associated secretomes\", Fig. 3e–g and Supplementary Figs. 19–20 (PDF pp. 5–7)",
    "status": "full text",
    "checked": "2026-12-01",
    "kind": "finding",
@@ -34693,7 +39760,7 @@ window.MGA = {
    "paper": "karavelioglu2026secretomes",
    "n": 5,
    "text": "A microfluidic chip isolated blood secretome through 10 μm micropillar arrays with gaps tapering from 8 μm to 1 μm (C-shaped 40 μm hooks at the inlet; effective cell-free separation around the 4 μm gaps) and delivered it to a chamber of about 200 pre-seeded fibroblasts, of which 97.6% remained live (2.4% dead). 1:9 diluted whole blood from three healthy donors and two prostate-cancer patients was processed on two chips per donor without additional reagents.",
-   "where": "Results, \"Implementing the chromatin imaging biomarkers on a chip\", Fig. 4",
+   "where": "Results, \"Implementing the chromatin imaging biomarkers on a chip\", Fig. 4 (PDF pp. 7–8)",
    "status": "full text",
    "checked": "2026-12-01",
    "kind": "method",
@@ -34712,7 +39779,7 @@ window.MGA = {
    "paper": "karavelioglu2026secretomes",
    "n": 6,
    "text": "Aged fibroblasts exposed on-chip to secretome isolated from healthy versus prostate-cancer blood were classified with a mean accuracy of 78.2% (both conditions at over 70% precision) and a cross-validated mean AUC of 0.89 ± 0.01. Kurtosis of the 3D DNA-intensity distribution was the top feature, with global skewness, minimum DNA intensity and heterochromatin/euchromatin area ratios also highly ranked.",
-   "where": "Results, Fig. 5",
+   "where": "Results, Fig. 5 (PDF pp. 7–9)",
    "status": "full text",
    "checked": "2026-12-01",
    "kind": "finding",
@@ -34732,11 +39799,78 @@ window.MGA = {
    "pre": []
   },
   {
+   "id": "karavelioglu2026secretomes.7",
+   "paper": "karavelioglu2026secretomes",
+   "n": 7,
+   "text": "Adding H3K9 acetylation (H3K9ac) features raised the classification accuracy to 79.8% for young and 82.8% for aged fibroblasts, and across individual donors the mean H3K9ac of aged fibroblasts was higher with cancer-associated than with healthy secretome.",
+   "where": "Results, Fig. 3h and Supplementary Figs. 21–23; Discussion (PDF pp. 6, 10)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "finding",
+   "model": {
+    "from": {
+     "level": "environment",
+     "what": "cancer-associated blood secretome"
+    },
+    "to": {
+     "level": "chromatin",
+     "what": "H3K9 acetylation of fibroblast nuclei"
+    },
+    "effect": "alters",
+    "system": "young and aged primary fibroblasts exposed to secretome of healthy donors or prostate-cancer patients",
+    "readout": "H3K9ac immunofluorescence features added to the chromatin classifier"
+   },
+   "pre": []
+  },
+  {
+   "id": "karavelioglu2026secretomes.8",
+   "paper": "karavelioglu2026secretomes",
+   "n": 8,
+   "text": "The authors call the study an exploratory proof of concept based on secretome of only three healthy donors and three prostate-cancer patients and name the small cohort a major limitation. They hypothesize that age-associated epigenetic alterations and a more permissive chromatin state in aged fibroblasts underlie their greater sensitivity to cancer-associated secretome, but donor- or cell-line-specific effects cannot be excluded because one young (10-year-old) and one aged (75-year-old) male fibroblast line were used.",
+   "where": "Discussion and Methods (PDF pp. 10–11)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "interpretation",
+   "pre": []
+  },
+  {
+   "id": "karavelioglu2026secretomes.9",
+   "paper": "karavelioglu2026secretomes",
+   "n": 9,
+   "text": "The authors state that their previous studies on PBMC chromatin states had cohorts of 150 patients for cancer detection (ref. 21) and 60 patients for the detection of metabolic disorders (ref. 22), and that the present study was designed instead to test whether cancer-associated secretomes can be detected directly on an in vitro microfluidic chip.",
+   "where": "Discussion (PDF p. 10)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "review",
+   "caveat": "CAVEAT (prior cohorts, claim kept as the paper states it). The paper says: ref. 21 (Challa et al. 2023, challa2023liquidbiopsy) had 150 patients for cancer detection and ref. 22 (Afarani et al. 2026, afarani2026pbmc) 60 patients for metabolic disorders (Discussion, PDF p. 10, digits checked on a 300 dpi crop). What is wrong: Challa et al. studied 10 healthy controls and 40 patients (10 healthy and 10 pan-tumor patients for the control-versus-tumor step, and 30 proton-therapy patients; challa2023liquidbiopsy claims .1 and .2); no cohort of 150 appears in that paper. A cohort of 150 cancer patients and 50 healthy volunteers is that of Schlüter et al. 2026 (schluter2026trajectories claim .1), which this paper does not cite (it is not in the reference list), so no pre edge to it is possible. Ref. 22 has 57 people (afarani2026pbmc claim .1), so \"60\" looks like rounding. Correct statement: previous PBMC cohorts were 50 people (10 controls, 40 patients) in ref. 21 and 57 in ref. 22.",
+   "pre": []
+  },
+  {
+   "id": "anayaperez2026ultrasound.1",
+   "paper": "anayaperez2026ultrasound",
+   "n": 1,
+   "text": "A systematic review of 22 studies of high-frequency ultrasound in skin ageing finds a consistent reduction of epidermal thickness and a site-dependent pattern of dermal thickness, an upper dermis whose echogenicity falls and a deeper dermis whose echogenicity rises, and the subepidermal low-echogenic band as a sensitive marker of photoageing (influenced by physiological factors); the studies were too heterogeneous for a quantitative synthesis.",
+   "where": "Abstract; Results (PDF pp. 1, 2, 4, 5)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "review",
+   "pre": [
+    {
+     "id": "waller2005aging.1",
+     "where": "Results, age and thickness: Waller et al. reported heterogeneous, site-dependent changes of skin thickness with age and no consistent overall pattern in non-photoexposed skin (ref. 7)."
+    },
+    {
+     "id": "vergilio2021ultrasound.1",
+     "where": "Discussion, comparison with earlier reviews: Vergilio et al. reviewed 112 articles on high-frequency ultrasound characterisation of skin ageing and anti-ageing products (ref. 6)."
+    }
+   ]
+  },
+  {
    "id": "cammarata2026adhesome.1",
    "paper": "cammarata2026adhesome",
    "n": 1,
    "text": "Of 222 adhesome genes examined in IMR-90 fetal lung fibroblasts (from an adhesome.org network of 150 intrinsic and 82 associated components), 202 were classified as active from regulatory profiles of 25,959 genes and were distributed across all 22 autosomes. Active adhesome genes had significantly higher RNA-seq expression than inactive adhesome genes.",
-   "where": "Results, \"Adhesome genes are active and spatially clustered in the nucleus of IMR-90 cells\", Fig. 1A–C; Methods, \"Adhesome data\"",
+   "where": "Results, \"Adhesome genes are active and spatially clustered in the nucleus of IMR-90 cells\", Fig. 1A–C; Methods, \"Adhesome data\" (PDF pp. 8–9)",
    "status": "full text",
    "checked": "2026-12-01",
    "kind": "finding",
@@ -34752,6 +39886,10 @@ window.MGA = {
     {
      "id": "roy2018confined.1",
      "where": "Introduction, paragraph on interchromosomal clustering of functional gene groups: interchromosomal spatial clustering could reinforce co-regulation of these gene groups in a cell type-specific manner (refs. 39, 40)"
+    },
+    {
+     "id": "belyaeva2017hotspots.2",
+     "where": "Introduction: \"interchromosomal genomic clusters that are both spatially colocalized and coregulated were identified in the IMR-90 cell line\" (ref. 34, Belyaeva et al. 2017)"
     }
    ]
   },
@@ -34759,8 +39897,8 @@ window.MGA = {
    "id": "cammarata2026adhesome.2",
    "paper": "cammarata2026adhesome",
    "n": 2,
-   "text": "Interchromosomal Hi-C contacts among the 202 active adhesome loci were significantly higher than among active non-adhesome loci or between adhesome and non-adhesome loci (Wilcoxon rank-sum p-value ≤ 3 · 10–308). The top-percentile proximity network contained 74 genes on 18 chromosomes linked by 321 edges. The same enrichment held for 134 adhesome TADs (132 active adhesome genes among 4,443 TADs called at 5 kb resolution), but not at the intrachromosomal level, where active adhesome genes rarely share TADs.",
-   "where": "Results, Fig. 1D–E and SI Appendix, Figs. S13–S15",
+   "text": "Interchromosomal Hi-C contacts among active adhesome loci (the loci containing the 202 active adhesome genes) were significantly higher than among active non-adhesome loci or between adhesome and non-adhesome loci (Wilcoxon rank-sum p-value ≤ 3 · 10–308). The top-percentile proximity network contained 74 genes on 18 chromosomes linked by 321 edges. The same enrichment held for 134 adhesome TADs (132 active adhesome genes among 4,443 TADs called at 5 kb resolution), but not at the intrachromosomal level, where active adhesome genes rarely share TADs.",
+   "where": "Results, Fig. 1D–E and SI Appendix, Figs. S13–S15 (PDF pp. 9–10)",
    "status": "full text",
    "checked": "2026-12-01",
    "kind": "finding",
@@ -34784,7 +39922,7 @@ window.MGA = {
    "paper": "cammarata2026adhesome",
    "n": 3,
    "text": "Pearson correlations of regulatory profiles (RNA-seq plus 47 cistromic marks; 48 features in Fig. 2) were significantly higher among the 202 active adhesome genes than among 202 chromosome-matched active non-adhesome genes (Wilcoxon p-value ≤ 3 · 10–308). Scaled Hi-C contact and regulatory correlation were only weakly associated (Pearson 0.054 for adhesome pairs, 0.073 for non-adhesome pairs), yet the two joint distributions differed (permutation p-value ≤ 0.01).",
-   "where": "Results, \"The adhesome genes that are co-clustered in the cell nucleus are transcriptionally co-regulated\", Fig. 2 and SI Appendix, Fig. S6",
+   "where": "Results, \"The adhesome genes that are co-clustered in the cell nucleus are transcriptionally co-regulated\", Fig. 2 and SI Appendix, Fig. S6 (PDF pp. 10–11)",
    "status": "full text",
    "checked": "2026-12-01",
    "kind": "finding",
@@ -34808,7 +39946,7 @@ window.MGA = {
    "paper": "cammarata2026adhesome",
    "n": 4,
    "text": "From hTFtarget links in lung-fibroblast lines, 26 of 28 active transcription regulators targeted at least one active adhesome gene; 13 of these TRs were enriched for adhesome targets (hypergeometric test, 5% FWER), and POLR2A, CTCF, MAZ, CEBPB and LMNB1 each targeted more than 80% of active adhesome genes. The 29 adhesome-TR loci were significantly closer in interchromosomal Hi-C to their active adhesome targets than to other active non-target loci (p-value ≤ 4 · 10–90).",
-   "where": "Results, \"Transcription regulators targeting adhesome genes in IMR-90 cells are co-clustered with active adhesome genes\", Fig. 3 and SI Appendix, Figs. S17–S20",
+   "where": "Results, \"Transcription regulators targeting adhesome genes in IMR-90 cells are co-clustered with active adhesome genes\", Fig. 3 and SI Appendix, Figs. S17–S20 (PDF pp. 12–13)",
    "status": "full text",
    "checked": "2026-12-01",
    "kind": "finding",
@@ -34832,7 +39970,7 @@ window.MGA = {
    "paper": "cammarata2026adhesome",
    "n": 5,
    "text": "The LAS algorithm, seeded in active adhesome loci, called 24,809 interchromosomal large-average submatrices, 5,540 of them containing adhesome or adhesome-TR genes. After pruning to the top 15% of regulatory correlations (Hi-C average already above 2), the adhesome LAS network had 92 nodes (100 adhesome genes) and 338 edges (average degree 7.3), including 14 adhesome TRs, of which MAZ and POLR2A targeted 100% of genes in the network. LAS also found 2,826 active non-adhesome genes that interact and co-regulate with adhesome regions, enriched for ubiquitin-proteasome and vesicle-transport functions.",
-   "where": "Results, \"Clustering analysis identifies interactions of closely localized and co-regulated adhesome genes and their transcription regulators\", Fig. 4 and SI Appendix, Figs. S21–S25",
+   "where": "Results, \"Clustering analysis identifies interactions of closely localized and co-regulated adhesome genes and their transcription regulators\", Fig. 4 and SI Appendix, Figs. S21–S25 (PDF pp. 14–15)",
    "status": "full text",
    "checked": "2026-12-01",
    "kind": "finding",
@@ -34844,14 +39982,19 @@ window.MGA = {
     "system": "IMR-90 interchromosomal Hi-C",
     "readout": "LAS submatrices pruned by regulatory correlation; pathway enrichment"
    },
-   "pre": []
+   "pre": [
+    {
+     "id": "belyaeva2017hotspots.1",
+     "where": "Results: \"we ran the LAS algorithm\" (refs. 34, 56); Methods: the LAS version implemented in ref. 34 (Belyaeva et al. 2017)"
+    }
+   ]
   },
   {
    "id": "cammarata2026adhesome.6",
    "paper": "cammarata2026adhesome",
    "n": 6,
    "text": "In published DNA-MERFISH data, 82 adhesome-associated probe loci (500 kb window) covered 95 active adhesome or adhesome-TR genes (42% of that set) and were significantly closer than 82 chromosome-matched active non-adhesome probes (Wilcoxon p-value ≤ 3 · 10–308). MERFISH proximity correlated with scaled Hi-C (Pearson 0.494 interchromosomal, 0.787 intrachromosomal). A joint Hi-C/MERFISH core of 24 LAS nodes comprised 26 adhesome genes on 7 chromosomes and 169 edges.",
-   "where": "Results, \"FISH experiments suggest the spatial proximity of adhesome gene sub-clusters and their transcription regulators\", Fig. 5 and SI Appendix, Figs. S26–S29",
+   "where": "Results, \"FISH experiments suggest the spatial proximity of adhesome gene sub-clusters and their transcription regulators\", Fig. 5 and SI Appendix, Figs. S26–S29 (PDF pp. 15–17)",
    "status": "full text",
    "checked": "2026-12-01",
    "kind": "finding",
@@ -34875,7 +40018,7 @@ window.MGA = {
    "paper": "cammarata2026adhesome",
    "n": 7,
    "text": "DNA-FISH of 26 core adhesome genes and 29 transcriptionally active non-adhesome controls in human dermal fibroblasts (GM09503) showed that adhesome loci lay closer together than control loci and were significantly enriched for Ser-phosphorylated RNA polymerase II within 500 nm, despite the two sets lying on 7 and 14 chromosomes respectively.",
-   "where": "Results, Fig. 6 and SI Appendix, Fig. S30",
+   "where": "Results, Fig. 6 and SI Appendix, Fig. S30 (PDF pp. 17–18)",
    "status": "full text",
    "checked": "2026-12-01",
    "kind": "finding",
@@ -34895,11 +40038,94 @@ window.MGA = {
    "pre": []
   },
   {
+   "id": "cammarata2026adhesome.8",
+   "paper": "cammarata2026adhesome",
+   "n": 8,
+   "text": "In the non-adherent lymphoblastoid cell line GM12878 only 172 adhesome genes were active, against 202 in IMR-90 lung fibroblasts, and many remained active because adhesome genes also serve other pathways (63 of 81 B-cell-receptor pathway genes were active).",
+   "where": "Results, \"Adhesome gene activity across cell types\", Supplementary Figs. S11–S12 (PDF p. 8)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "finding",
+   "model": {
+    "from": {
+     "level": "cell-state",
+     "what": "adherent (IMR-90) versus non-adherent (GM12878) cell type"
+    },
+    "to": {
+     "level": "transcription",
+     "what": "number of active adhesome genes (202 versus 172)"
+    },
+    "effect": "alters",
+    "system": "IMR-90 and GM12878 cells",
+    "readout": "RNA-seq activity of adhesome genes"
+   },
+   "pre": []
+  },
+  {
+   "id": "cammarata2026adhesome.9",
+   "paper": "cammarata2026adhesome",
+   "n": 9,
+   "text": "Several of the transcription regulators enriched at active adhesome genes in lung fibroblasts, namely LMNB1, RB1, RCOR1 and BRCA1 and to a lesser degree MAZ and CEBPB, target lower proportions of adhesome genes in A549, HepG2, HEK293 and GM12878 cells, whereas only CTCF targets a high proportion (at least 86%) of adhesome genes in all cell lines examined.",
+   "where": "Results, \"Transcription regulators of the adhesome\", Supplementary Fig. S20 (PDF pp. 12–13)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "finding",
+   "model": {
+    "from": {
+     "level": "cell-state",
+     "what": "lung-fibroblast versus other cell identity"
+    },
+    "to": {
+     "level": "transcription",
+     "what": "proportion of adhesome genes targeted by each transcription regulator"
+    },
+    "effect": "alters",
+    "system": "IMR-90, A549, HepG2, HEK293 and GM12878 cells",
+    "readout": "ChIP-seq targets of regulators at adhesome genes"
+   },
+   "pre": []
+  },
+  {
+   "id": "cammarata2026adhesome.10",
+   "paper": "cammarata2026adhesome",
+   "n": 10,
+   "text": "Mapped to MERFISH probes, the LAS-predicted non-adhesome partners (135 active genes with 61 probes) lay close to the 17 active adhesome genes (16 probes) that were measured, which the authors read as support for their co-clustering (Wilcoxon p ≤ 2 · 10–29). A bipartite network of the closest pairs had 52 nodes (10 adhesome and 42 non-adhesome genes) and 50 edges.",
+   "where": "Results, \"Experimental validation by multiplexed imaging\", Fig. 5 and Supplementary Fig. S28 (PDF pp. 16–17)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "finding",
+   "model": {
+    "from": {
+     "level": "genome",
+     "what": "LAS-predicted interchromosomal interactions of non-adhesome with adhesome genes"
+    },
+    "to": {
+     "level": "genome",
+     "what": "spatial proximity of the genes in single cells"
+    },
+    "effect": "correlates",
+    "system": "IMR-90 MERFISH chromatin tracing data",
+    "readout": "3D distances between probes of predicted gene pairs"
+   },
+   "pre": []
+  },
+  {
+   "id": "cammarata2026adhesome.11",
+   "paper": "cammarata2026adhesome",
+   "n": 11,
+   "text": "The authors caution that the clustering of adhesome genes could be a secondary consequence of transcription, for example through local condensation of RNA polymerase II and associated factors; adhesome loci had higher transcription and polymerase occupancy, but the data cannot separate clustering as cause from consequence, and a role in rapid cellular response remains to be tested.",
+   "where": "Discussion (PDF p. 19)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "interpretation",
+   "pre": []
+  },
+  {
    "id": "schluter2026trajectories.1",
    "paper": "schluter2026trajectories",
    "n": 1,
    "text": "Liquid biopsies were collected from 150 patients (CNS, head-and-neck, chordoma and chondrosarcoma, sarcoma, and lymphoma) at five time points — before, during (median 3 weeks), at the end of (median 6 weeks), and twice after proton radiation therapy (about 6 weeks and 6 months) — plus single-time-point samples from 50 healthy volunteers, with clinical follow-up to 1,044 days. After segmentation this yielded about 200,000 nuclear crops per treatment time point, imaged across 16 plates (UMAP used 126 cancer patients and 32 healthy volunteers with enough cells).",
-   "where": "Results, \"A time-resolved chromatin imaging dataset…\", Fig. 1; Introduction (cohort compared with the 40-patient, 10-control pilot)",
+   "where": "Results, \"A time-resolved chromatin imaging dataset…\", Fig. 1; Introduction (cohort compared with the 40-patient, 10-control pilot) (PDF pp. 3–4)",
    "status": "full text",
    "checked": "2026-12-01",
    "kind": "method",
@@ -34911,14 +40137,32 @@ window.MGA = {
     "system": "PBMCs from 150 cancer patients and 50 healthy volunteers",
     "readout": "confocal DNA-stained nuclear crops on 16 imaging plates"
    },
-   "pre": []
+   "caveat": "CAVEAT (version). The PDF in the repository is the Article-in-Press version (PDF p. 1: \"Article in Press\", early release): page and figure numbers in the `where` fields of this paper refer to it and may change in the final version; the text of the claims follows this version.",
+   "pre": [
+    {
+     "id": "challa2023liquidbiopsy.2",
+     "where": "Introduction: \"In our previous pilot study, we reported that chromatin imaging of PBMCs combined with machine learning classifiers could be potentially used to discriminate cancer patients from healthy individuals\" (ref. 9); the cohort is expanded from 40 to 150 patients and 10 to 50 controls"
+    },
+    {
+     "id": "paysan2025image2reg.1",
+     "where": "Introduction: chromatin images, \"an inexpensive and high-throughput data modality, which has been shown to be useful for various applications\" (refs. 9–11; ref. 10 is Paysan et al. 2025)"
+    },
+    {
+     "id": "yang2021translation.1",
+     "where": "Same Introduction sentence (ref. 11)"
+    },
+    {
+     "id": "venkatachalapathy2020primed.1",
+     "where": "Introduction: \"it is possible to extract hand-crafted features with computational packages\" (refs. 12, 13; ref. 12 is Venkatachalapathy et al. 2020)"
+    }
+   ]
   },
   {
    "id": "schluter2026trajectories.2",
    "paper": "schluter2026trajectories",
    "n": 2,
    "text": "Cell-level classifiers based on a pre-trained ResNet-18 distinguished PBMC nuclei of healthy volunteers from those of cancer patients before therapy on held-out plates, except plates 1, 15 and 16 (balanced accuracy < 0.7). Cancer and healthy cells occupied mixed Leiden clusters, and cell-level models did not reliably separate cancer types, which the authors attribute in part to few plates per diagnosis (4 for head-and-neck; 3 each for meningioma and chordoma/chondrosarcoma).",
-   "where": "Results, Fig. 2 and SI Appendix, Fig. S2",
+   "where": "Results, Fig. 2 and SI Appendix, Fig. S2 (PDF pp. 4–6)",
    "status": "full text",
    "checked": "2026-12-01",
    "kind": "finding",
@@ -34941,8 +40185,8 @@ window.MGA = {
    "id": "schluter2026trajectories.3",
    "paper": "schluter2026trajectories",
    "n": 3,
-   "text": "An attention-based multiple-instance-learning model, taking bags of nuclear crops and predicting a bag-level healthy versus cancer label, improved patient-level classification over cell-level and median-feature baselines, especially for head-and-neck cancer, though that diagnosis was still only 58% correctly predicted in the cancer-type task. High-attention nuclei for the healthy label had a high hetero- to euchromatin area ratio, and those for the cancer label a low ratio.",
-   "where": "Results, \"A multiple instance learning framework comparing bags of cells enhances classification across patients\", Fig. 3 and SI Appendix, Fig. S3",
+   "text": "Patient-level aggregation by majority vote of cell-level predictions, or by median nuclei embeddings, improved healthy-versus-cancer classification over the cell-level classifiers but did not resolve cancer types (the median-embedding classifier improved them only slightly, for head-and-neck). An attention-based multiple-instance-learning model on bags of nuclear crops, which learns which cells matter, classified all held-out healthy samples correctly and most cancer samples; in the harder three-cancer-type task it did well only for healthy (100% correct) and head-and-neck samples (58% correct), which the authors suggest may reflect too few usable samples for the other types (17 and 21 against 31). High-attention nuclei for the healthy label had a high hetero- to euchromatin area ratio, and those for the cancer label a low ratio.",
+   "where": "Results, \"A multiple instance learning framework comparing bags of cells enhances classification across conditions by identifying important cells\", Fig. 3 and SI Appendix, Figs. S2b–c and S3 (PDF pp. 6–7)",
    "status": "full text",
    "checked": "2026-12-01",
    "kind": "finding",
@@ -34966,7 +40210,7 @@ window.MGA = {
    "paper": "schluter2026trajectories",
    "n": 4,
    "text": "A similarity-to-healthy score — the fraction of a sample’s cells called healthy, divided by the same fraction for held-out healthy volunteers — was used to define three trajectory classes from scores at time points 1 and 5 (threshold 0.5): “high” (S1 ≥ 0.5 and S5 ≥ 0.5), “up” (S1 < 0.5 and S5 ≥ 0.5) and “low” (S5 < 0.5), assigned only for plates 2–14 and samples with at least 100 usable cells. All three classes appeared across most cancer types; scores at time points 2–4 were set aside because radiation side effects can lower similarity during and just after treatment.",
-   "where": "Results, Fig. 4a–c; Methods, trajectory-class definitions",
+   "where": "Results, Fig. 4a–c; Methods, trajectory-class definitions (PDF pp. 9–10, 18)",
    "status": "full text",
    "checked": "2026-12-01",
    "kind": "finding",
@@ -34984,8 +40228,8 @@ window.MGA = {
    "id": "schluter2026trajectories.5",
    "paper": "schluter2026trajectories",
    "n": 5,
-   "text": "Among 97 patients with assigned trajectories, follow-up recorded 4 local failures, 7 distant failures and 1 death; only one patient in each of the “high” and “up” classes had a failure, whereas failures were more frequent in the “low” class. Failure-free survival after the end of therapy differed by trajectory class (log-rank test; the authors report the p-value remains small under alternative score thresholds and leave-one-patient-out checks). Resection was more common in “high” and “up” patients but did not by itself define the classes.",
-   "where": "Results, \"Trajectory classes were aligned with preliminary outcome data\", Fig. 5 and SI Appendix, Fig. S5",
+   "text": "Among 97 patients with assigned trajectories, follow-up recorded 4 local failures, 7 distant failures and 1 death; only one patient in each of the “high” and “up” classes had a failure, whereas failures were more frequent in the “low” class (any failure in 7 of 41 “low”, 1 of 39 “up” and 1 of 14 “high” patients with follow-up; three of the 97 had none). Failure-free survival after the end of therapy was significantly worse for the “low” than for the “up” class (log-rank p = 0.0307); the authors report that this remains small under other score thresholds and when single patients are left out. Resection was more common in “high” and “up” patients but did not by itself define the classes.",
+   "where": "Results, \"Trajectory classes were aligned with preliminary outcome data\", Fig. 5b and 5d and SI Appendix, Fig. S5 (PDF pp. 10–11; Fig. 5b counts and log-rank p verified on the page image, docs/hand-verified/schluter2026trajectories.txt)",
    "status": "full text",
    "checked": "2026-12-01",
    "kind": "finding",
@@ -35009,7 +40253,7 @@ window.MGA = {
    "paper": "schluter2026trajectories",
    "n": 6,
    "text": "Attention-based MIL trained on pre-treatment (time point 1) bags, and evaluated leave-one-patient-out within head-and-neck cancer, correctly predicted the “up” trajectory for 11 of 14 held-out patients, a distinction that a simple threshold on the time-point-1 similarity-to-healthy score did not achieve consistently across cancer types.",
-   "where": "Results, Fig. 4d–i and SI Appendix, Fig. S4",
+   "where": "Results, Fig. 4d–i and SI Appendix, Fig. S4 (PDF p. 10)",
    "status": "full text",
    "checked": "2026-12-01",
    "kind": "finding",
@@ -35029,6 +40273,28 @@ window.MGA = {
    "pre": []
   },
   {
+   "id": "schluter2026trajectories.7",
+   "paper": "schluter2026trajectories",
+   "n": 7,
+   "text": "Cells from time point 1 of patients who later had a failure mixed in the UMAP with cells from other patients and from healthy volunteers, which the authors take to mean that identifying patients likely to fail from earlier PBMC time points is a non-trivial task.",
+   "where": "Results, \"Trajectory classes were aligned with preliminary outcome data\", Supplementary Fig. 5a–c (PDF p. 10)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "schluter2026trajectories.8",
+   "paper": "schluter2026trajectories",
+   "n": 8,
+   "text": "The authors present the trajectory classes as preliminary evidence motivating further study of PBMC chromatin images as a candidate biomarker for detection, treatment monitoring and response prediction. They note that dataset heterogeneity prevented conclusive statistics within single cancer subtypes, that a larger multicentre study is needed, and that integrating samples from new patients with the training data is an open challenge.",
+   "where": "Discussion (PDF pp. 12–13)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "interpretation",
+   "pre": []
+  },
+  {
    "id": "liang2026chinese.1",
    "paper": "liang2026chinese",
    "n": 1,
@@ -35038,9 +40304,26 @@ window.MGA = {
    "checked": "2026-11-18",
    "kind": "finding",
    "pre": []
+  },
+  {
+   "id": "vipulaguna2026aging.1",
+   "paper": "vipulaguna2026aging",
+   "n": 1,
+   "text": "A narrative review states that cutaneous ageing in skin of colour (Fitzpatrick III–VI) follows a different course from lighter skin: the epidermal melanin gives partial photoprotection and often delays rhytides, but pigmentary sequelae (mottled hyperpigmentation, solar lentigines, melasma, post-inflammatory hyperpigmentation) dominate; long-wavelength UVA (UVA1) and visible light can cause oxidative stress and persistent pigmentation that ordinary sunscreens may not stop, so broad-spectrum protection with visible-light cover (tinted sunscreens with iron oxides) is the cornerstone.",
+   "where": "Abstract; main text (PDF pp. 1, 2, 3, 5)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "review",
+   "pre": []
   }
  ],
  "external": [],
+ "same_as": {
+  "arnalforne2024dermis.3": "arnalforne2024dermis.5",
+  "dilger2025concentration.2": "dilger2025concentration.1",
+  "fisher2016size.2": "fisher2016size.1",
+  "querleux2009ethnic.2": "querleux2009ethnic.1"
+ },
  "vocab": {
   "levels": [
    {

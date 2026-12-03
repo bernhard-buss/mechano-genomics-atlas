@@ -62,6 +62,7 @@ for (const c of D.claims) {
   if (c.status !== "placeholder" && !/^\d{4}-\d{2}-\d{2}$/.test(c.checked || "")) fail(`claim ${c.id}: no date checked`);
   if (!c.text || !c.where) fail(`claim ${c.id}: text or location missing`);
   if (!kinds.has(c.kind)) fail(`claim ${c.id}: kind ${c.kind}`);
+  if ("caveat" in c && !(typeof c.caveat === "string" && c.caveat.trim())) fail(`claim ${c.id}: empty caveat`);
   const m = c.model;
   if (m) {
     for (const end of ["from", "to", "measures"]) if (m[end] && !levels.has(m[end].level)) fail(`claim ${c.id}: level ${m[end].level}`);
@@ -85,6 +86,12 @@ const visit = id => {
   return false;
 };
 for (const id of claims.keys()) if (!state.get(id) && visit(id)) break;
+// same_as (optional): the old id of a merged claim → a claim of the same paper; an old id is no claim itself
+for (const [old, id] of Object.entries(D.same_as || {})) {
+  if (claims.has(old)) fail(`same_as ${old}: still a claim`);
+  if (!claims.has(id)) fail(`same_as ${old}: ${id} is no claim`);
+  else if (old.replace(/\.\d+$/, "") !== claims.get(id).paper) fail(`same_as ${old}: ${id} is a claim of another paper`);
+}
 
 // outside the atlas: papers that are no node of the map (no field, no role), with their checked claims; what the
 // papers and claims of the atlas build on there (cited, with the place) and their background (a reason) point at them

@@ -26,6 +26,8 @@ line on why each is there, their checked claims), which are never map nodes, wit
 `builds_on_external` and `background` links to them on papers and claims.
 The claims of every paper are exported once they are checked against its full text; only the thesis's own claims and the thesis itself stay private. No abstracts, no notes, no lab data.
 
+Optional per claim (additive, `schema` stays 1): `caveat`, a public comment where the paper itself is wrong or misleading: the claim keeps what the paper says, the caveat says what is wrong and what holds instead. The viewer shows it under the claim's source location. Optional top-level `same_as` (additive): `{old claim id: claim id}` for claims merged into another claim of the same paper; the old id is never reused and is no claim of `claims`, and an address that names it opens the claim it went into.
+
 `node tests/data.mjs` checks the rules the viewer relies on.
 
 Optional top-level `start` (a field id): the field the viewer opens on at a bare address; absent, the whole atlas (additive, `schema` stays 1).
