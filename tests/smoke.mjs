@@ -11,6 +11,7 @@ import vm from "node:vm";
 
 const root = fileURLToPath(new URL("..", import.meta.url));
 const html = readFileSync(join(root, "index.html"), "utf8");
+const html0 = html;
 const dataJs = readFileSync(join(root, "data", "atlas.js"), "utf8");
 const changelog = readFileSync(join(root, "CHANGELOG.md"), "utf8");
 const scripts = [...html.matchAll(/<script(?![^>]*\bsrc=)[^>]*>([\s\S]*?)<\/script>/gi)].map(m => m[1]);
@@ -983,6 +984,163 @@ function run(screen, opts = {}) {
       if (byId.get("gloss").open || st().term !== "lamina") fail(`${screen}: a term picked in the glossary does not open in the panel`);
       gs.value = "";
       M.closeTerm(); await drain(); M.select(null); await drain();
+    }
+    // the term filter and the comparison: terms picked in a card, a term's panel or the glossary fade what does not
+    // carry them (nothing is removed), one term filters, two or more compare (shared first), chips at the map's lower
+    // left; the filter survives Back, Starred only and Recently viewed; Esc closes the panel, then clears it
+    {
+      const G = D.glossary.terms, TB = byId.get("termbar"), pb = byId.get("pbody"), gl = byId.get("gloss"), card = byId.get("termcard"), gpick = byId.get("gpick");
+      const belowM = new Map(), below = id => { if (belowM.has(id)) return belowM.get(id); const out = new Set(), qq = [id]; while (qq.length) { const x = qq.pop(); for (const t of G) if ((t.broader || []).includes(x) && !out.has(t.id)) { out.add(t.id); qq.push(t.id); } } belowM.set(id, out); return out; };
+      const marksOf = s => !s ? [] : s.split(";").map(x => x.split(",").map(Number)).filter(m => m.length === 3).map(m => G[m[2]].id);
+      const claimT = c => { const s = new Set([...(c.terms || []), ...marksOf(c.marks)]); for (const k of ["from", "to", "measures"]) if (c.model && c.model[k] && c.model[k].term) s.add(c.model[k].term); return s; };
+      const CT = new Map(D.claims.map(c => [c.id, claimT(c)]));
+      const PT = new Map(D.papers.map(p => { const m = p.marks || {}, s = new Set([...marksOf(m.title), ...marksOf(m.gap), ...marksOf(m.aim)]); return [p.key, s]; }));
+      for (const c of D.claims) for (const x of CT.get(c.id)) PT.get(c.paper).add(x);
+      const has = (ts, id, wide) => ts.has(id) || (wide && [...below(id)].some(x => ts.has(x)));
+      const expect = (ids, wide) => {
+        const cl = D.claims.map(c => c.id), pk = D.papers.map(p => p.key);
+        const pick = (all, T, any) => all.filter(k => (any ? ids.some(i => has(T.get(k), i, wide)) : ids.every(i => has(T.get(k), i, wide)))).sort();
+        return { cAll: pick(cl, CT, false), cAny: pick(cl, CT, true), pAll: pick(pk, PT, false), pAny: pick(pk, PT, true) };
+      };
+      const same = (ids, wide, what) => {
+        const e = expect(ids, wide), g = M.tfData();
+        for (const k of Object.keys(e)) if (JSON.stringify(e[k]) !== JSON.stringify([...g[k]].sort())) { fail(`${screen}: term filter ${what} (${ids}, wide ${wide}): ${k} is ${g[k].length}, expected ${e[k].length}`); break; }
+        return e;
+      };
+      const [a, b] = ["chromatin", "nuclear-shape"];
+      if (!G.some(t => t.id === a && below(a).size) || !G.some(t => t.id === b)) fail(`${screen}: terms for the filter test are missing`);
+      M.select(null); await drain();
+      // no filter: the bar is hidden, no dot faded
+      if (!TB.hidden || st().tf.length || M.dim(D.papers[0].key).op < 0.99) fail(`${screen}: the term bar shows without a filter`);
+      const nodes0 = M.frame().nodes.size;
+      // one term: the filter, with its narrower terms
+      M.setTermFilter([a]); await drain();
+      let e1 = same([a], true, "one term");
+      if (TB.hidden || !TB.innerHTML.includes(`data-id="${a}"`) || !TB.innerHTML.includes(`${e1.cAny.length} claims`) || !/data-tb="add"/.test(TB.innerHTML) || !/data-tb="clear"/.test(TB.innerHTML)) fail(`${screen}: the term bar of one term (${TB.innerHTML.slice(0, 200)})`);
+      if (!/data-tb="wide" checked/.test(TB.innerHTML)) fail(`${screen}: the narrower terms are not on by default`);
+      if (!st().query.includes(`tf=${a}`) || st().query.includes("tn=")) fail(`${screen}: the filter is not in the address (${st().query})`);
+      if (M.frame().nodes.size !== nodes0) fail(`${screen}: the filter changed which papers are on the map`);
+      const faded = [...M.frame().nodes.keys()].filter(k => !M.tfMatch(k));
+      let bad = 0;
+      for (const k of M.frame().nodes.keys()) { const d = M.dim(k); if (!d.shown || (M.tfMatch(k) ? d.op < 0.99 : Math.abs(d.op - 0.13) > 0.01)) bad++; }
+      if (bad || !faded.length || faded.length === nodes0) fail(`${screen}: the map does not fade exactly what lacks the term (${bad} wrong, ${faded.length} of ${nodes0} faded)`);
+      if (!M.labels().every(id => M.tfMatch(id) || id === st().cur)) fail(`${screen}: a faded paper has a name on the map`);   // the keyboard cursor keeps its name
+      // narrower terms off
+      M.setTfWide(false); await drain();
+      let e1n = same([a], false, "one term, no narrower terms");
+      if (e1n.cAny.length >= e1.cAny.length || !st().query.includes("tn=0") || /data-tb="wide" checked/.test(TB.innerHTML)) fail(`${screen}: the narrower terms switch does nothing (${e1n.cAny.length} / ${e1.cAny.length}, ${st().query})`);
+      M.setTfWide(true); await drain();
+      // the claims view fades claims
+      M.setMode("claims"); await drain();
+      bad = 0;
+      for (const k of M.frame().claims.keys()) { const d = M.dim(k); if (!d.shown || (M.tfMatch(k) ? d.op < 0.99 : Math.abs(d.op - 0.13) > 0.01)) bad++; }
+      if (bad || !M.frame().claims.size) fail(`${screen}: the claims view does not fade the claims without the term (${bad})`);
+      M.setMode("papers"); await drain();
+      // two terms: a comparison, shared first
+      M.addToFilter(b); await drain();
+      let e2 = same([a, b], true, "two terms");
+      if (!e2.cAll.length || e2.cAll.length >= e2.cAny.length) fail(`${screen}: the two terms share no claims, or all of them`);
+      if (!/Comparing/.test(TB.innerHTML) || !TB.innerHTML.includes(`${e2.cAll.length} shared claims`) || !st().query.includes(`tf=${a},${b}`)) fail(`${screen}: the term bar of the comparison (${TB.innerHTML.slice(0, 300)})`);
+      const sh = [...M.frame().nodes.keys()].filter(k => M.dim(k).shared);
+      if (sh.length !== e2.pAll.filter(k => M.frame().nodes.has(k)).length) fail(`${screen}: the shared papers are not ringed on the map (${sh.length})`);
+      M.openCompare(); await drain();
+      const html = pb.innerHTML;
+      if (!st().cmp || !st().query.includes("cp=1") || !html.includes(`Claims with all 2 terms (${e2.cAll.length})`) || !/data-act="tfadd"/.test(html) || !/data-act="tfclear"/.test(html)) fail(`${screen}: the comparison panel (${st().cmp}, ${st().query})`);
+      if (html.indexOf("Claims with all 2 terms") > html.indexOf("not all together") || html.indexOf("not all together") > html.indexOf("Steps of the model that name")) fail(`${screen}: the comparison panel is not in the order shared, own claims, steps`);
+      for (const [i, id] of [a, b].entries()) {
+        const tset = new Set([id, ...below(id)]), anyOf = new Set(expect([id], true).cAny), nSteps = D.claims.filter(c => anyOf.has(c.id)).reduce((n, c) => n + ["from", "to", "measures"].filter(k => c.model && c.model[k] && tset.has(c.model[k].term)).length, 0);
+        if (!html.includes(`Steps of the model that name ${D.glossary.terms.find(t => t.id === id).label} (${nSteps})`)) fail(`${screen}: the model steps naming ${id} are not ${nSteps} in the panel`);
+        const own = anyOf.size - e2.cAll.filter(c => anyOf.has(c)).length;
+        if (!html.includes(`(${own})</h3>`)) fail(`${screen}: the claims with ${id} but not all terms are not ${own}`);
+      }
+      // a row of the panel leaves the comparison; Back returns to it, the filter stays
+      const row = document.createElement("button"); row.setAttribute("data-act", "select"); row.setAttribute("data-id", e2.cAll[0]); row.parentNode = pb;
+      pb.fire("click", { target: row }); await drain();
+      if (st().cmp || st().sel !== e2.cAll[0] || st().tf.length !== 2 || !/the term comparison/.test(pb.innerHTML)) fail(`${screen}: a claim picked in the comparison (${st().cmp}, ${st().sel}, ${st().tf})`);
+      byId.get("backbtn").fire("click"); await drain();
+      if (!st().cmp || st().tf.length !== 2) fail(`${screen}: Back does not return to the comparison with the filter (${st().cmp}, ${st().tf})`);
+      // Starred only keeps both
+      const star0 = e2.cAll[0];
+      M.toggleStar(star0); await drain();
+      M.setStarOnly(true); await drain();
+      if (!st().cmp || st().tf.length !== 2 || !M.tfMatch(star0)) fail(`${screen}: Starred only drops the comparison or the filter`);
+      M.setStarOnly(false); M.toggleStar(star0); await drain();
+      // Recently viewed with a filter
+      byId.get("q").value = ""; M.showRecent();
+      if (!byId.get("results").innerHTML.includes("role=\"option\"") && !/Nothing viewed/.test(byId.get("results").innerHTML)) fail(`${screen}: Recently viewed is empty or broken with a filter`);
+      byId.get("results").hidden = true;
+      // the chips of the bar: a term opens in the panel, × removes one, the switch, Clear
+      const tbBtn = (act, id) => { const x = document.createElement("button"); x.setAttribute("data-tb", act); if (id) x.setAttribute("data-id", id); x.parentNode = TB; return x; };
+      TB.fire("click", { target: tbBtn("term", b) }); await drain();
+      if (st().term !== b || st().cmp) fail(`${screen}: a chip of the bar does not open its term (${st().term})`);
+      M.closeTerm(); await drain();
+      TB.fire("click", { target: tbBtn("del", b) }); await drain();
+      if (st().tf.join() !== a || !M.tfData().cAny.length) fail(`${screen}: × on a chip does not remove the term (${st().tf})`);
+      TB.fire("click", { target: tbBtn("add") }); await drain();
+      if (!gl.open || gpick.hidden || !/Show the comparison/.test(gpick.innerHTML) || !/data-gp="show" disabled/.test(gpick.innerHTML)) fail(`${screen}: + Compare does not open the glossary to pick terms`);
+      // pick mode: a click on a term adds it, the list stays, Show the comparison opens the panel
+      const gpk = id => { const x = document.createElement("button"); x.setAttribute("data-pick", id); return x; };
+      gl.fire("click", { target: gpk(b) }); await drain();
+      if (!gl.open || st().tf.join() !== `${a},${b}` || /data-gp="show" disabled/.test(gpick.innerHTML)) fail(`${screen}: a term picked in pick mode is not added (${st().tf})`);
+      gl.fire("click", { target: gpk("lamina") }); gl.fire("click", { target: gpk("lamina") }); await drain();
+      if (st().tf.join() !== `${a},${b}`) fail(`${screen}: a term picked twice in pick mode is not removed again (${st().tf})`);
+      const gpb = act => { const x = document.createElement("button"); x.setAttribute("data-gp", act); return x; };
+      gl.fire("click", { target: gpb("show") }); await drain();
+      if (gl.open || !st().cmp) fail(`${screen}: Show the comparison does not close the glossary and open the panel`);
+      // Esc: on a phone first the expanded sheet; then the panel; then the filter
+      if (phone && document.body.dataset.sheet === "full") { document.fire("keydown", { key: "Escape" }); await drain(); }
+      document.fire("keydown", { key: "Escape" }); await drain();
+      if (st().cmp || st().tf.length !== 2) fail(`${screen}: Esc does not close the comparison panel alone (${st().cmp}, ${st().tf})`);
+      document.fire("keydown", { key: "Escape" }); await drain();
+      if (st().tf.length || !TB.hidden || M.dim(D.papers[0].key).op < 0.99 || /tf=/.test(st().query)) fail(`${screen}: Esc does not clear the filter (${st().tf}, ${st().query})`);
+      // the entry points: a term's card, its panel, the glossary
+      M.openCard(a, null, true);
+      const tcb = act => { const x = document.createElement("button"); x.setAttribute("data-tc", act); return x; };
+      if (!/data-tc="map"/.test(card.innerHTML) || !/data-tc="cmp"/.test(card.innerHTML)) fail(`${screen}: the card has no "Show on the map" and "Compare with…"`);
+      card.fire("click", { target: tcb("map") }); await drain();
+      if (st().tf.join() !== a || M.card().open) fail(`${screen}: the card's "Show on the map" (${st().tf})`);
+      M.openCard(b, null, true);
+      card.fire("click", { target: tcb("cmp") }); await drain();
+      if (st().tf.join() !== `${a},${b}` || !gl.open || gpick.hidden) fail(`${screen}: the card's "Compare with…" does not add the term and open the picker (${st().tf})`);
+      gl.fire("click", { target: gpb("done") }); await drain();
+      if (gl.open || st().tf.length !== 2) fail(`${screen}: Done does not close the picker and keep the terms`);
+      M.clearTermFilter(); await drain();
+      M.showTerm(a); await drain();
+      if (!/data-act="tfset"/.test(pb.innerHTML) || !/data-act="tfcmp"/.test(pb.innerHTML)) fail(`${screen}: the term's panel has no map and compare buttons`);
+      const act = (name, id) => { const x = document.createElement("button"); x.setAttribute("data-act", name); if (id) x.setAttribute("data-id", id); x.parentNode = pb; return x; };
+      pb.fire("click", { target: act("tfset", a) }); await drain();
+      if (st().tf.join() !== a || !/aria-pressed="true"[^>]*>✓ On the map/.test(pb.innerHTML)) fail(`${screen}: "Show on the map" in a term's panel (${st().tf})`);
+      pb.fire("click", { target: act("tfset", a) }); await drain();
+      if (st().tf.length) fail(`${screen}: "Show on the map" again does not turn the filter off`);
+      pb.fire("click", { target: act("tfcmp", a) }); await drain();
+      if (st().tf.join() !== a || !gl.open || gpick.hidden) fail(`${screen}: a term panel's "Compare with…" (${st().tf})`);
+      gl.fire("click", { target: gpb("done") }); await drain();
+      M.clearTermFilter(); M.closeTerm(); await drain();
+      document.fire("keydown", { key: "g" }); await drain();
+      const gf = document.createElement("button"); gf.setAttribute("data-gf", b); const gcm = document.createElement("button"); gcm.setAttribute("data-gc", a);
+      if (!/data-gf="/.test(byId.get("glist").innerHTML) || !/data-gc="/.test(byId.get("glist").innerHTML)) fail(`${screen}: the glossary rows have no map and compare buttons`);
+      gl.fire("click", { target: gf }); await drain();
+      if (gl.open || st().tf.join() !== b) fail(`${screen}: the glossary's "On the map" (${st().tf})`);
+      document.fire("keydown", { key: "g" }); await drain();
+      gl.fire("click", { target: gcm }); await drain();
+      if (!gl.open || gpick.hidden || st().tf.join() !== `${b},${a}`) fail(`${screen}: the glossary's "Compare with…" (${st().tf})`);
+      M.closeGlossary(); await drain();
+      if (!gpick.hidden) fail(`${screen}: the picker stays after the glossary is closed`);
+      // the address: read, bad terms dropped, a comparison needs a filter; the home link clears it
+      const was = location.search;
+      location.search = `?tf=${a},bogus,${b}&tn=0&cp=1`;
+      let r = M.readUrl();
+      if (r.tf.join() !== `${a},${b}` || r.tfWide !== false || !r.cmp) fail(`${screen}: readUrl of a filter (${JSON.stringify([r.tf, r.tfWide, r.cmp])})`);
+      location.search = "?cp=1";
+      if (M.readUrl().cmp || M.readUrl().tf.length) fail(`${screen}: cp=1 without a filter is read as a comparison`);
+      location.search = was;
+      byId.get("home").fire("click", { button: 0, preventDefault() {} }); await drain();
+      if (st().tf.length || !TB.hidden || st().cmp) fail(`${screen}: the home link does not clear the filter`);
+      // the bar sits at the map's lower left with the star toggle, not in the header; it must fit a phone
+      const hdr = html0.slice(html0.indexOf('<header id="top">'), html0.indexOf("</header>"));
+      if (/termbar/.test(hdr) || !/<div id="starbar" class="overlay"><div id="termbar"/.test(html0)) fail(`${screen}: the term bar is not in the map's lower left`);
+      if (!/#termbar\{max-width:min\(540px,calc\(100vw - 70px\)\)/.test(html0) || !/@media \(max-height:500px\)\{#termbar\{/.test(html0) || !/body\.tfon #hovercard\{bottom:/.test(html0)) fail(`${screen}: the term bar's width limit, landscape rule or hover card offset is missing`);
+      M.select(null); await drain();
     }
     for (const pp of D.papers) M.focus(pp.key);
     for (const c of D.claims) M.focus(c.id);
