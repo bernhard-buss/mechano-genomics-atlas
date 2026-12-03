@@ -2,6 +2,12 @@
 
 Newest version first. Each entry says what you can do or see differently.
 
+## 0.12.1 — 2026-12-03
+
+Data:
+
+- **Figures now reach back to 2010, and 40 more papers have them.** Papers from 2010 on (before, from 2020) can show their main figure, and a second one where it supports a claim. The newest papers, 2023 to 2026, come first: 47 papers in all now have figures, 41 shown as images (the open CC BY papers) and 26 as link cards to the publisher's article, each with a short caption; the rest follow in the coming releases. Papers whose figure is borrowed from another source, and papers without a suitable figure, show none.
+
 ## 0.12.0 — 2026-12-03
 
 Glossary:

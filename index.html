@@ -646,7 +646,7 @@ body.tfon #hovercard{bottom:calc(54px + var(--tbh,60px))}
 <script src="data/atlas.js"></script>
 <script>
 "use strict";
-const VERSION = "0.12.0";
+const VERSION = "0.12.1";
 
 // >>> layout
 // Pure functions: the same data and view give the same picture (tests/layout.mjs runs this block).
@@ -2028,7 +2028,7 @@ function gapHtml(key) {
     `<p><b>Gap.</b> ${marked(g.gap, (P.get(key).marks || {}).gap)}</p><p><b>Aim.</b> ${marked(g.aim, (P.get(key).marks || {}).aim)}</p></section>`;
 }
 // ---------- figures ----------
-// A paper's figures (papers from 2020 on): `img` only where the licence allows it on this site (CC BY, CC BY-SA,
+// A paper's figures (papers from 2010 on): `img` only where the licence allows it on this site (CC BY, CC BY-SA,
 // CC0, not third-party material: the export decides); every other figure is a link card that opens the publisher in a
 // new tab. In one panel a figure appears once: later claims that show it get a chip pointing at it.
 const FIG = new Map(), claimFigs = new Map();

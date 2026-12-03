@@ -19614,6 +19614,21 @@ window.MGA = {
     "aim": "To map epidermal and dermal thickness and echo density at 13 body sites in 189 healthy Chinese volunteers with 22 or 75 MHz ultrasound, and to assess the effects of sex, age and site.",
     "basis": "inferred"
    },
+   "figures": [
+    {
+     "id": "wang2023density.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "wang2023density.1"
+     ],
+     "licence": "cc-by-nc-nd",
+     "link": "https://doi.org/10.1111/srt.13219",
+     "link_level": "paper",
+     "caption": "Epidermal and dermal thickness and density at the different body sites, measured by high-frequency ultrasound.",
+     "caption_source": "own"
+    }
+   ],
    "marks": {
     "title": "13,27,73;90,100,86",
     "gap": "0,8,88;24,41,87;143,147,63",
@@ -19711,6 +19726,21 @@ window.MGA = {
     "aim": "To compare image clarity and epidermal thickness between multiphoton and reflectance confocal microscopy at the cheek, volar forearm and back of 56 volunteers, and to grade skin ageing with these tools.",
     "basis": "inferred"
    },
+   "figures": [
+    {
+     "id": "chen2023multiphoton.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "chen2023multiphoton.1"
+     ],
+     "licence": "cc-by-nc-nd",
+     "link": "https://doi.org/10.1111/srt.13340",
+     "link_level": "paper",
+     "caption": "Reflectance confocal microscopy (upper row) and multiphoton microscopy (lower row) features of each skin layer.",
+     "caption_source": "own"
+    }
+   ],
    "marks": {
     "title": "29,33,63;49,60,89;88,96,88",
     "gap": "43,55,90;73,77,63;87,98,89;115,123,88;173,182,64",
@@ -19938,6 +19968,26 @@ window.MGA = {
     "aim": "To identify quantitative markers of facial skin ageing in 100 healthy Caucasian women aged 20–70 with 3D LC- OCT and AI-based quantification at the temple, cheekbone and mandible.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "bonnier2023lcoct.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "bonnier2023lcoct.1"
+     ],
+     "licence": "cc-by",
+     "link": "https://www.nature.com/articles/s41598-023-40340-0#Fig1",
+     "link_level": "figure",
+     "caption": "Line-field confocal OCT coupled to AI applied to healthy facial skin: a three-dimensional stack and representative views.",
+     "caption_source": "own",
+     "img": "data/figures/bonnier2023lcoct.f1.png",
+     "thumb": "data/figures/bonnier2023lcoct.f1.thumb.webp",
+     "w": 1770,
+     "h": 2100,
+     "attribution": "Bonnier et al., Scientific Reports (2023), Fig. 1, doi:10.1038/s41598-023-40340-0, CC BY 4.0"
+    }
+   ],
    "marks": {
     "title": "11,19,88;20,37,87;143,147,63;148,154,46",
     "gap": "28,32,63;50,60,86;75,81,65;96,99,87;129,138,64",
@@ -19991,6 +20041,21 @@ window.MGA = {
     "aim": "To measure skin thickness by ultrasound at eight facial points where procedures are done, and to see how age, sex and body mass index can be used to estimate it.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "jeong2023facial.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "jeong2023facial.1"
+     ],
+     "licence": "cc-by-nc-nd",
+     "link": "https://doi.org/10.1111/srt.13426",
+     "link_level": "paper",
+     "caption": "Ultrasound image that separates the epidermis, dermis and subcutaneous fat layer of facial skin.",
+     "caption_source": "own"
+    }
+   ],
    "marks": {
     "title": "0,16,86;36,50,73",
     "gap": "56,62,65;91,95,63;119,133,73;152,158,48",
@@ -20154,6 +20219,26 @@ window.MGA = {
     "aim": "To build a fully automated pipeline that selects good ultrasound images, segments the entry echo layer and estimates dermal parameters, and to use it to assess a TCA peel.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "czajkowska2023ultrasound.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "czajkowska2023ultrasound.1"
+     ],
+     "licence": "cc-by",
+     "link": "https://www.nature.com/articles/s41598-023-45126-y#Fig1",
+     "link_level": "figure",
+     "caption": "Summary of the patient groups and treatment steps of the randomised trial.",
+     "caption_source": "own",
+     "img": "data/figures/czajkowska2023ultrasound.f1.png",
+     "thumb": "data/figures/czajkowska2023ultrasound.f1.thumb.webp",
+     "w": 4014,
+     "h": 2084,
+     "attribution": "Czajkowska et al., Scientific Reports (2023), Fig. 1, doi:10.1038/s41598-023-45126-y, CC BY 4.0"
+    }
+   ],
    "marks": {
     "title": "15,25,86;34,39,46;40,44,63",
     "gap": "15,25,86;118,124,46;125,129,63",
@@ -20248,6 +20333,40 @@ window.MGA = {
     "aim": "To use chromatin organization, imaged cheaply, to identify subpopulations in 3D cancer co-cultures that respond differently to radiotherapy and chemotherapy.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "pekec2023biomarkers.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "pekec2023biomarkers.1"
+     ],
+     "licence": "cc-by",
+     "link": "https://www.nature.com/articles/s41598-023-47287-2#Fig1",
+     "link_level": "figure",
+     "caption": "Engineered three-dimensional in-vitro skin cancer model for testing the efficacy of radiotherapy.",
+     "caption_source": "own",
+     "third_party": true
+    },
+    {
+     "id": "pekec2023biomarkers.f4",
+     "label": "Fig. 4",
+     "role": "claim",
+     "claims": [
+      "pekec2023biomarkers.5"
+     ],
+     "licence": "cc-by",
+     "link": "https://www.nature.com/articles/s41598-023-47287-2#Fig4",
+     "link_level": "figure",
+     "caption": "Targeting chromatin structure raises the susceptibility of the cells to radiotherapy.",
+     "caption_source": "own",
+     "img": "data/figures/pekec2023biomarkers.f4.png",
+     "thumb": "data/figures/pekec2023biomarkers.f4.thumb.webp",
+     "w": 2007,
+     "h": 1376,
+     "attribution": "Pekeč et al., Scientific Reports (2023), Fig. 4, doi:10.1038/s41598-023-47287-2, CC BY 4.0"
+    }
+   ],
    "marks": {
     "title": "48,54,50;73,82,21",
     "gap": "0,6,50",
@@ -20297,6 +20416,44 @@ window.MGA = {
     "aim": "To build an imaging and AI pipeline that characterizes the 3D chromatin of blood mononuclear cells from patients before, during and after proton therapy, for diagnosis and treatment evaluation.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "challa2023liquidbiopsy.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "challa2023liquidbiopsy.1"
+     ],
+     "licence": "cc-by",
+     "link": "https://www.nature.com/articles/s41698-023-00484-8#Fig1",
+     "link_level": "figure",
+     "caption": "Overview of the study populations whose blood samples were imaged: healthy controls and tumour patients.",
+     "caption_source": "own",
+     "img": "data/figures/challa2023liquidbiopsy.f1.png",
+     "thumb": "data/figures/challa2023liquidbiopsy.f1.thumb.webp",
+     "w": 2000,
+     "h": 2395,
+     "attribution": "Challa et al., npj Precision Oncology (2023), Fig. 1, doi:10.1038/s41698-023-00484-8, CC BY 4.0"
+    },
+    {
+     "id": "challa2023liquidbiopsy.f3",
+     "label": "Fig. 3",
+     "role": "claim",
+     "claims": [
+      "challa2023liquidbiopsy.4"
+     ],
+     "licence": "cc-by",
+     "link": "https://www.nature.com/articles/s41698-023-00484-8#Fig3",
+     "link_level": "figure",
+     "caption": "Single-nucleus images of blood mononuclear cells from meningioma, glioma and head and neck tumour patients.",
+     "caption_source": "own",
+     "img": "data/figures/challa2023liquidbiopsy.f3.png",
+     "thumb": "data/figures/challa2023liquidbiopsy.f3.thumb.webp",
+     "w": 1983,
+     "h": 2002,
+     "attribution": "Challa et al., npj Precision Oncology (2023), Fig. 3, doi:10.1038/s41698-023-00484-8, CC BY 4.0"
+    }
+   ],
    "marks": {
     "title": "21,30,21;91,99,90",
     "gap": "24,30,50",
@@ -20338,6 +20495,44 @@ window.MGA = {
     "aim": "To measure how rough, stiff and hard the collagen of the dermis is in sun-protected hip skin of young and aged adults, 6 of each, by atomic force microscopy and nanoindentation.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "he2023collagen.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "he2023collagen.1"
+     ],
+     "licence": "cc-by",
+     "link": "https://doi.org/10.1371/journal.pone.0292791",
+     "link_level": "paper",
+     "caption": "Rougher collagen fibril surface in aged dermis, with histology of young and aged skin.",
+     "caption_source": "own",
+     "img": "data/figures/he2023collagen.f1.png",
+     "thumb": "data/figures/he2023collagen.f1.thumb.webp",
+     "w": 1709,
+     "h": 2610,
+     "attribution": "He et al., PLOS ONE (2023), Fig. 1, doi:10.1371/journal.pone.0292791, CC BY 4.0"
+    },
+    {
+     "id": "he2023collagen.f3",
+     "label": "Fig. 3",
+     "role": "claim",
+     "claims": [
+      "he2023collagen.2"
+     ],
+     "licence": "cc-by",
+     "link": "https://doi.org/10.1371/journal.pone.0292791",
+     "link_level": "paper",
+     "caption": "Age-related rise of MMP-1 and its link to the rougher surface of collagen fibrils.",
+     "caption_source": "own",
+     "img": "data/figures/he2023collagen.f3.png",
+     "thumb": "data/figures/he2023collagen.f3.thumb.webp",
+     "w": 1944,
+     "h": 2282,
+     "attribution": "He et al., PLOS ONE (2023), Fig. 3, doi:10.1371/journal.pone.0292791, CC BY 4.0"
+    }
+   ],
    "marks": {
     "title": "23,29,65;30,38,75;68,72,63",
     "gap": "61,65,63",
@@ -20436,6 +20631,26 @@ window.MGA = {
     "aim": "To compare how TGF-β1 and TGF-β3 drive myofibroblast differentiation, matrix deposition and signalling in normal dermal, cancer-associated and scar-derived fibroblasts.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "urban2023isoforms.f2",
+     "label": "Fig. 2",
+     "role": "top",
+     "claims": [
+      "urban2023isoforms.1"
+     ],
+     "licence": "cc-by",
+     "link": "https://doi.org/10.1007/s00418-023-02221-5",
+     "link_level": "paper",
+     "caption": "Immunofluorescence of fibronectin and α-smooth muscle actin in fibroblasts derived from skin and scars.",
+     "caption_source": "own",
+     "img": "data/figures/urban2023isoforms.f2.png",
+     "thumb": "data/figures/urban2023isoforms.f2.thumb.webp",
+     "w": 1499,
+     "h": 2284,
+     "attribution": "Urban et al., Histochemistry and Cell Biology (2023), Fig. 2, doi:10.1007/s00418-023-02221-5, CC BY 4.0"
+    }
+   ],
    "marks": {
     "title": "26,32,52;47,58,82;98,103,49;116,129,50",
     "gap": "28,36,48;49,55,50;85,90,49;153,164,82;170,184,47",
@@ -20481,6 +20696,21 @@ window.MGA = {
     "aim": "To simulate a confined polymer model of chromatin with transient-link-and-pass activity and an inclusion, and to sort and explain the modes of the inclusion's motion with an effective model.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "das2024linkandpass.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "das2024linkandpass.1"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1103/physrevlett.132.058401",
+     "link_level": "paper",
+     "caption": "Bead-and-spring polymer model of chromatin in a spherical cavity, with an inclusion at its centre.",
+     "caption_source": "own"
+    }
+   ],
    "marks": {
     "title": "0,9,21",
     "gap": "15,22,15;49,58,21",
@@ -20555,6 +20785,44 @@ window.MGA = {
     "aim": "To implant aged human dermal fibroblasts, partially reprogrammed by the lab's earlier mechanical method, into in vitro aged skin models and test whether they improve matrix production and wound healing.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "roy2024implanting.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "roy2024implanting.1"
+     ],
+     "licence": "cc-by",
+     "link": "https://doi.org/10.1111/acel.14032",
+     "link_level": "paper",
+     "caption": "Partially reprogrammed fibroblasts implanted in an aged skin model show rejuvenation properties.",
+     "caption_source": "own",
+     "img": "data/figures/roy2024implanting.f1.jpg",
+     "thumb": "data/figures/roy2024implanting.f1.thumb.webp",
+     "w": 709,
+     "h": 1020,
+     "attribution": "Roy et al., Aging Cell (2024), Fig. 1, doi:10.1111/acel.14032, CC BY 4.0"
+    },
+    {
+     "id": "roy2024implanting.f4",
+     "label": "Fig. 4",
+     "role": "claim",
+     "claims": [
+      "roy2024implanting.4"
+     ],
+     "licence": "cc-by",
+     "link": "https://doi.org/10.1111/acel.14032",
+     "link_level": "paper",
+     "caption": "Nuclear and chromatin features of the implanted partially reprogrammed cells, compared with old cells, in skin rejuvenation and wound healing.",
+     "caption_source": "own",
+     "img": "data/figures/roy2024implanting.f4.jpg",
+     "thumb": "data/figures/roy2024implanting.f4.thumb.webp",
+     "w": 709,
+     "h": 777,
+     "attribution": "Roy et al., Aging Cell (2024), Fig. 4, doi:10.1111/acel.14032, CC BY 4.0"
+    }
+   ],
    "marks": {
     "title": "24,36,42;37,48,82;53,64,46;82,87,49",
     "gap": "30,40,46;71,80,45;131,142,43;143,153,44;166,173,50",
@@ -20633,6 +20901,45 @@ window.MGA = {
     "aim": "To combine time-course RNA-seq and Hi-C of skin fibroblasts from donors of different ages with protein interaction data, and to find with a time-course prize-collecting Steiner tree algorithm the regulators that drive the changes between life stages.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "braunger2024aging.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "braunger2024aging.1",
+      "braunger2024aging.2"
+     ],
+     "licence": "cc-by",
+     "link": "https://doi.org/10.1111/acel.14056",
+     "link_level": "paper",
+     "caption": "Age-associated gene signatures from differential expression analysis of fibroblasts across the age groups.",
+     "caption_source": "own",
+     "img": "data/figures/braunger2024aging.f1.jpg",
+     "thumb": "data/figures/braunger2024aging.f1.thumb.webp",
+     "w": 709,
+     "h": 664,
+     "attribution": "Braunger et al., Aging Cell (2024), Fig. 1, doi:10.1111/acel.14056, CC BY 4.0"
+    },
+    {
+     "id": "braunger2024aging.f3",
+     "label": "Fig. 3",
+     "role": "claim",
+     "claims": [
+      "braunger2024aging.5"
+     ],
+     "licence": "cc-by",
+     "link": "https://doi.org/10.1111/acel.14056",
+     "link_level": "paper",
+     "caption": "Hi-C analysis of interchromosomal intermingling in young and old fibroblasts.",
+     "caption_source": "own",
+     "img": "data/figures/braunger2024aging.f3.jpg",
+     "thumb": "data/figures/braunger2024aging.f3.thumb.webp",
+     "w": 709,
+     "h": 887,
+     "attribution": "Braunger et al., Aging Cell (2024), Fig. 3, doi:10.1111/acel.14056, CC BY 4.0"
+    }
+   ],
    "marks": {
     "title": "0,15,34;47,56,21;88,93,46",
     "gap": "34,40,46;110,123,34;141,150,21",
@@ -20706,6 +21013,21 @@ window.MGA = {
     "aim": "To test whether optical coherence tomography measures epidermal thickness reliably and tells volar from nonvolar skin, on the palm, the posterior thigh and the residual limb of people with limb loss.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "baumann2024reliability.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "baumann2024reliability.1"
+     ],
+     "licence": "cc-by-nc-nd",
+     "link": "https://doi.org/10.1016/j.xjidi.2024.100276",
+     "link_level": "paper",
+     "caption": "Volar and non-volar skin compared in histology and in optical coherence tomography.",
+     "caption_source": "own"
+    }
+   ],
    "marks": {
     "title": "27,44,87;67,86,73;122,126,63",
     "gap": "18,22,63",
@@ -20759,6 +21081,44 @@ window.MGA = {
     "aim": "To image chromatin in 560 tissue samples from 122 patients across disease stages and use unsupervised representation learning to find cell states and tissue features that mark DCIS and its stage.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "zhang2024representation.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "zhang2024representation.1"
+     ],
+     "licence": "cc-by",
+     "link": "https://www.nature.com/articles/s41467-024-50285-1#Fig1",
+     "link_level": "figure",
+     "caption": "The tissue-microarray chromatin-imaging dataset: phenotypic categories across non-tumour, in situ and invasive disease stages.",
+     "caption_source": "own",
+     "img": "data/figures/zhang2024representation.f1.png",
+     "thumb": "data/figures/zhang2024representation.f1.thumb.webp",
+     "w": 1974,
+     "h": 1959,
+     "attribution": "Zhang et al., Nature Communications (2024), Fig. 1, doi:10.1038/s41467-024-50285-1, CC BY 4.0"
+    },
+    {
+     "id": "zhang2024representation.f3",
+     "label": "Fig. 3",
+     "role": "claim",
+     "claims": [
+      "zhang2024representation.3"
+     ],
+     "licence": "cc-by",
+     "link": "https://www.nature.com/articles/s41467-024-50285-1#Fig3",
+     "link_level": "figure",
+     "caption": "Disease progression in the learned representation: a classifier on the autoencoder's latent space, and a trajectory and pseudotime of the cells.",
+     "caption_source": "own",
+     "img": "data/figures/zhang2024representation.f3.png",
+     "thumb": "data/figures/zhang2024representation.f3.thumb.webp",
+     "w": 1750,
+     "h": 1498,
+     "attribution": "Zhang et al., Nature Communications (2024), Fig. 3, doi:10.1038/s41467-024-50285-1, CC BY 4.0"
+    }
+   ],
    "marks": {
     "title": "40,49,21",
     "gap": "0,7,15;142,148,50",
@@ -20889,6 +21249,21 @@ window.MGA = {
     "aim": "To measure layer and cell metrics of the temple, cheekbone and mandible in 109 healthy Asian women aged 20 to 70 with LC-OCT and AI, and compare them with an earlier Caucasian cohort.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "assi2024asian.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "assi2024asian.1"
+     ],
+     "licence": "cc-by-nc-nd",
+     "link": "https://doi.org/10.1111/srt.13643",
+     "link_level": "paper",
+     "caption": "Example line-field confocal OCT images of healthy skin: a three-dimensional stack and two-dimensional horizontal and vertical views.",
+     "caption_source": "own"
+    }
+   ],
    "marks": {
     "title": "21,25,63;26,32,46;44,49,85;105,113,88;114,131,87",
     "gap": "49,53,63;88,94,46;114,119,85",
@@ -20954,6 +21329,28 @@ window.MGA = {
     "aim": "To measure by histology and morphometry how skin composition changes with chronological age in periumbilical skin from 25 autopsies in four age groups.",
     "basis": "inferred"
    },
+   "figures": [
+    {
+     "id": "arnalforne2024dermis.f6",
+     "label": "Fig. 6",
+     "role": "top",
+     "claims": [
+      "arnalforne2024dermis.1",
+      "arnalforne2024dermis.4",
+      "arnalforne2024dermis.5"
+     ],
+     "licence": "cc-by",
+     "link": "https://doi.org/10.1007/s00418-024-02305-w",
+     "link_level": "paper",
+     "caption": "Schematic of how the histological structure of photoprotected skin changes with intrinsic ageing.",
+     "caption_source": "own",
+     "img": "data/figures/arnalforne2024dermis.f6.png",
+     "thumb": "data/figures/arnalforne2024dermis.f6.thumb.webp",
+     "w": 2032,
+     "h": 995,
+     "attribution": "Arnal-Forné et al., Histochemistry and Cell Biology (2024), Fig. 6, doi:10.1007/s00418-024-02305-w, CC BY 4.0"
+    }
+   ],
    "marks": {
     "title": "17,21,63;51,56,46;60,70,90",
     "gap": "0,4,63;5,11,46",
@@ -21019,6 +21416,21 @@ window.MGA = {
     "aim": "To train a 3D ResNet-18 network that estimates a person's age from LC-OCT images of the facial skin of 100 healthy Caucasian women.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "assi2024dermis.f2",
+     "label": "Fig. 2",
+     "role": "top",
+     "claims": [
+      "assi2024dermis.1"
+     ],
+     "licence": "cc-by-nc-nd",
+     "link": "https://www.nature.com/articles/s41598-024-74370-z#Fig2",
+     "link_level": "figure",
+     "caption": "Age predicted by deep learning on line-field confocal OCT images, plotted against chronological age.",
+     "caption_source": "own"
+    }
+   ],
    "marks": {
     "title": "18,24,65;25,30,46;42,51,85;68,71,87;76,89,102",
     "gap": "11,19,88;20,23,87;34,43,66;44,50,65;66,74,75;184,200,102",
@@ -21068,6 +21480,44 @@ window.MGA = {
     "aim": "To image heterochromatin in intact hydrated human mammary fibroblasts with correlative light and cryo-soft X-ray tomography, measure its domains, perturb it, and describe it with a polymer model.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "gupta2024xray.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "gupta2024xray.1"
+     ],
+     "licence": "cc-by",
+     "link": "https://www.nature.com/articles/s41598-024-77361-2#Fig1",
+     "link_level": "figure",
+     "caption": "Workflow of correlative light and cryo-soft X-ray tomography for imaging the ultrastructure of heterochromatin.",
+     "caption_source": "own",
+     "img": "data/figures/gupta2024xray.f1.png",
+     "thumb": "data/figures/gupta2024xray.f1.thumb.webp",
+     "w": 2007,
+     "h": 1408,
+     "attribution": "Gupta et al., Scientific Reports (2024), Fig. 1, doi:10.1038/s41598-024-77361-2, CC BY 4.0"
+    },
+    {
+     "id": "gupta2024xray.f4",
+     "label": "Fig. 4",
+     "role": "claim",
+     "claims": [
+      "gupta2024xray.5"
+     ],
+     "licence": "cc-by",
+     "link": "https://www.nature.com/articles/s41598-024-77361-2#Fig4",
+     "link_level": "figure",
+     "caption": "Polymer modelling of confined chromatin: a route to the heterochromatin ultrastructure.",
+     "caption_source": "own",
+     "img": "data/figures/gupta2024xray.f4.png",
+     "thumb": "data/figures/gupta2024xray.f4.thumb.webp",
+     "w": 2007,
+     "h": 1522,
+     "attribution": "Gupta et al., Scientific Reports (2024), Fig. 4, doi:10.1038/s41598-024-77361-2, CC BY 4.0"
+    }
+   ],
    "marks": {
     "title": "65,80,22",
     "gap": "94,109,22",
@@ -21117,6 +21567,21 @@ window.MGA = {
     "aim": "To measure how TGF-β binds to cell-made matrix and is taken up by receptors in bovine chondrocyte constructs, and to model how these reactions shape its distribution in engineered cartilage.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "dogru2024delivery.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "dogru2024delivery.1"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1016/j.actbio.2024.10.032",
+     "link_level": "paper",
+     "caption": "The ways of delivering TGF-β in cartilage tissue engineering: supplemented in the medium, or loaded into the constructs.",
+     "caption_source": "own"
+    }
+   ],
    "marks": {
     "title": "31,36,52",
     "gap": "49,54,52",
@@ -21257,6 +21722,35 @@ window.MGA = {
     "aim": "To compare the cytoskeleton, genome-wide chromatin contacts and transcription of young, aged and mechanically rejuvenated fibroblasts with immunofluorescence, RNA sequencing and Hi-C.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "sornapudi2025rejuvenation.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "sornapudi2025rejuvenation.1",
+      "sornapudi2025rejuvenation.2"
+     ],
+     "licence": "cc-by-nc-sa",
+     "link": "https://doi.org/10.1091/mbc.e24-09-0430",
+     "link_level": "paper",
+     "caption": "Reorganisation of the cytoskeleton and chromatin of dermal fibroblasts with ageing and after mechanical rejuvenation.",
+     "caption_source": "own"
+    },
+    {
+     "id": "sornapudi2025rejuvenation.f3",
+     "label": "Fig. 3",
+     "role": "claim",
+     "claims": [
+      "sornapudi2025rejuvenation.4"
+     ],
+     "licence": "cc-by-nc-sa",
+     "link": "https://doi.org/10.1091/mbc.e24-09-0430",
+     "link_level": "paper",
+     "caption": "Hi-C analysis: principal components and chromatin conformations of young, aged and rejuvenated fibroblasts.",
+     "caption_source": "own"
+    }
+   ],
    "marks": {
     "title": "14,26,9;28,37,21;43,58,36;104,110,65;111,122,82",
     "gap": "0,10,46;88,98,29",
@@ -21290,6 +21784,26 @@ window.MGA = {
     "aim": "To stain and quantify collagen, elastic fibres and glycosaminoglycans in under-eye and forehead skin of 24 cadavers aged 59–87, comparing regions, ages, sexes and vertical and horizontal sections.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "bouchelkia2025quantification.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "bouchelkia2025quantification.1"
+     ],
+     "licence": "cc-by",
+     "link": "https://doi.org/10.7759/cureus.81419",
+     "link_level": "paper",
+     "caption": "Histological sections of forehead skin stained for collagen, elastin and glycosaminoglycans, cut in vertical and horizontal orientation.",
+     "caption_source": "own",
+     "img": "data/figures/bouchelkia2025quantification.f1.jpg",
+     "thumb": "data/figures/bouchelkia2025quantification.f1.thumb.webp",
+     "w": 750,
+     "h": 756,
+     "attribution": "Bouchelkia et al., Cureus (2025), Fig. 1, doi:10.7759/cureus.81419, CC BY"
+    }
+   ],
    "marks": {
     "title": "32,40,75;42,49,77;55,73,81;94,100,65",
     "gap": "4,12,75;14,28,77;33,51,81;66,72,65;152,156,63",
@@ -21376,6 +21890,44 @@ window.MGA = {
     "aim": "To build a 3D model in which TNFα-releasing cancer spheroids and fibroblasts share a collagen gel, add compressive stress, and follow p65 nuclear translocation and the response of the fibroblasts.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "gupta2025p65.f3",
+     "label": "Fig. 3",
+     "role": "top",
+     "claims": [
+      "gupta2025p65.3"
+     ],
+     "licence": "cc-by",
+     "link": "https://doi.org/10.1091/mbc.e23-11-0431",
+     "link_level": "paper",
+     "caption": "Compression with TNFα: the set-up and the nuclear translocation of p65 in fibroblasts of healthy stroma.",
+     "caption_source": "own",
+     "img": "data/figures/gupta2025p65.f3.jpg",
+     "thumb": "data/figures/gupta2025p65.f3.thumb.webp",
+     "w": 700,
+     "h": 550,
+     "attribution": "Gupta et al., Molecular Biology of the Cell (2025), Fig. 3, doi:10.1091/mbc.e23-11-0431, CC BY 4.0"
+    },
+    {
+     "id": "gupta2025p65.f5",
+     "label": "Fig. 5",
+     "role": "claim",
+     "claims": [
+      "gupta2025p65.5"
+     ],
+     "licence": "cc-by",
+     "link": "https://doi.org/10.1091/mbc.e23-11-0431",
+     "link_level": "paper",
+     "caption": "Chromatin states behind the varied activation of stromal cells under TNFα and compression.",
+     "caption_source": "own",
+     "img": "data/figures/gupta2025p65.f5.jpg",
+     "thumb": "data/figures/gupta2025p65.f5.thumb.webp",
+     "w": 700,
+     "h": 738,
+     "attribution": "Gupta et al., Molecular Biology of the Cell (2025), Fig. 5, doi:10.1091/mbc.e23-11-0431, CC BY 4.0"
+    }
+   ],
    "marks": {
     "title": "18,25,15;43,52,21;63,80,1",
     "gap": "31,42,82;46,53,50",
@@ -21413,6 +21965,44 @@ window.MGA = {
     "aim": "To simulate dense active glasses with finite persistence times, in bulk and in confinement, and test how their fluidization compares with yielding under cyclic shear.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "goswami2025yielding.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "goswami2025yielding.1"
+     ],
+     "licence": "cc-by",
+     "link": "https://www.nature.com/articles/s41567-025-02843-7#Fig1",
+     "link_level": "figure",
+     "caption": "Yielding diagram of an amorphous solid under active forcing.",
+     "caption_source": "own",
+     "img": "data/figures/goswami2025yielding.f1.png",
+     "thumb": "data/figures/goswami2025yielding.f1.thumb.webp",
+     "w": 1804,
+     "h": 992,
+     "attribution": "Goswami et al., Nature Physics (2025), Fig. 1, doi:10.1038/s41567-025-02843-7, CC BY 4.0"
+    },
+    {
+     "id": "goswami2025yielding.f3",
+     "label": "Fig. 3",
+     "role": "claim",
+     "claims": [
+      "goswami2025yielding.2"
+     ],
+     "licence": "cc-by",
+     "link": "https://www.nature.com/articles/s41567-025-02843-7#Fig3",
+     "link_level": "figure",
+     "caption": "The yielding transition moves to smaller forces when the persistence time of the particles is longer.",
+     "caption_source": "own",
+     "img": "data/figures/goswami2025yielding.f3.png",
+     "thumb": "data/figures/goswami2025yielding.f3.thumb.webp",
+     "w": 2163,
+     "h": 1212,
+     "attribution": "Goswami et al., Nature Physics (2025), Fig. 3, doi:10.1038/s41567-025-02843-7, CC BY 4.0"
+    }
+   ],
    "marks": {
     "title": "54,65,3",
     "gap": "28,34,1;154,166,9;171,180,21;188,195,15;247,258,3",
@@ -21570,6 +22160,21 @@ window.MGA = {
     "aim": "To vary the concentration and duration of TGF-β1 treatment of primary knee fibroblasts from knee-replacement patients and measure the fibrotic response against a standard reference dose.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "dilger2025concentration.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "dilger2025concentration.1"
+     ],
+     "licence": "cc-by-nc-nd",
+     "link": "https://doi.org/10.1302/2046-3758.146.bjr-2024-0387.r3",
+     "link_level": "paper",
+     "caption": "Matrix deposition induced by TGF-β1 stays consistent across a wide range of concentrations.",
+     "caption_source": "own"
+    }
+   ],
    "marks": {
     "title": "49,75,52;114,125,82",
     "gap": "15,21,52;41,49,48;79,83,103",
@@ -21615,6 +22220,41 @@ window.MGA = {
     "aim": "To apply sustained compressive force to fibroblasts from a 75-year-old donor in 3D collagen gels and follow their activation, chromatin and histone changes, migration and signalling, also in an aged skin model.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "liu2025compressive.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "liu2025compressive.1",
+      "liu2025compressive.2"
+     ],
+     "licence": "cc-by",
+     "link": "https://doi.org/10.1111/acel.70035",
+     "link_level": "paper",
+     "caption": "A three-dimensional collagen hydrogel model of compressive force on aged fibroblasts, with markers of activation, rejuvenation and memory.",
+     "caption_source": "own",
+     "img": "data/figures/liu2025compressive.f1.jpg",
+     "thumb": "data/figures/liu2025compressive.f1.thumb.webp",
+     "w": 709,
+     "h": 951,
+     "attribution": "Liu et al., Aging Cell (2025), Fig. 1, doi:10.1111/acel.70035, CC BY 4.0"
+    },
+    {
+     "id": "liu2025compressive.f6",
+     "label": "Fig. 6",
+     "role": "claim",
+     "claims": [
+      "liu2025compressive.7"
+     ],
+     "licence": "cc-by",
+     "link": "https://doi.org/10.1111/acel.70035",
+     "link_level": "paper",
+     "caption": "Reprogrammed single cells and spheroids implanted in an aged reconstructed skin model and kept under compressive force.",
+     "caption_source": "own",
+     "third_party": true
+    }
+   ],
    "marks": {
     "title": "0,18,1;26,36,29;62,68,65;69,80,82",
     "gap": "0,16,46;30,49,0;115,125,29",
@@ -21660,6 +22300,21 @@ window.MGA = {
     "aim": "To build Image2Reg, a machine-learning method that aligns chromatin images from perturbation screens with gene regulatory programs, so that perturbed genes, and the targets of drugs, can be predicted from chromatin images.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "paysan2025image2reg.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "paysan2025image2reg.1"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1016/j.cels.2025.101293",
+     "link_level": "paper",
+     "caption": "Overview of the Image2Reg pipeline for predicting perturbed gene modules from chromatin images of single cells.",
+     "caption_source": "own"
+    }
+   ],
    "marks": {
     "title": "19,28,21",
     "gap": "16,25,31;87,96,21;128,139,92",
@@ -21762,6 +22417,21 @@ window.MGA = {
     "aim": "To test whether statistics of the raw high-frequency ultrasound signal (envelope amplitude, small-window entropy and Nakagami parameters) can quantify skin ageing at depths of 1 and 1.5 mm.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "li2025quantitative.f2",
+     "label": "Fig. 2",
+     "role": "top",
+     "claims": [
+      "li2025quantitative.1"
+     ],
+     "licence": "cc-by-nc-nd",
+     "link": "https://doi.org/10.21037/qims-24-1753",
+     "link_level": "paper",
+     "caption": "Typical ultrasound parametric images of each age group.",
+     "caption_source": "own"
+    }
+   ],
    "marks": {
     "title": "28,38,86;63,67,63;68,73,46",
     "gap": "0,4,63;5,11,46;132,138,65;144,154,86",
@@ -21815,6 +22485,26 @@ window.MGA = {
     "aim": "To review the TGF-β1/Smad signalling pathway and its mechanisms in fibrotic diseases of different organs, compare its actions across them, and discuss treatments that target it, current challenges and future directions.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "chen2025tgfbsmad.f2",
+     "label": "Fig. 2",
+     "role": "top",
+     "claims": [
+      "chen2025tgfbsmad.1"
+     ],
+     "licence": "cc-by",
+     "link": "https://doi.org/10.3389/fonc.2025.1649179",
+     "link_level": "paper",
+     "caption": "Schematic of the TGF-β/Smad signalling pathway in fibrosis across tissues.",
+     "caption_source": "own",
+     "img": "data/figures/chen2025tgfbsmad.f2.jpg",
+     "thumb": "data/figures/chen2025tgfbsmad.f2.thumb.webp",
+     "w": 768,
+     "h": 533,
+     "attribution": "Chen et al., Frontiers in Oncology (2025), Fig. 2, doi:10.3389/fonc.2025.1649179, CC BY 4.0"
+    }
+   ],
    "marks": {
     "title": "20,25,52;26,30,55;42,50,48",
     "gap": "0,8,48;96,102,52;103,107,55",
@@ -21864,6 +22554,26 @@ window.MGA = {
     "aim": "To measure scalp skin thickness by ultrasound in 102 Korean patients before grafting and by histometry in 61 of them, and relate it to age and sex.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "sung2025scalp.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "sung2025scalp.1"
+     ],
+     "licence": "cc-by",
+     "link": "https://doi.org/10.1055/a-2646-8750",
+     "link_level": "paper",
+     "caption": "Scatter plot relating the histological thickness of normal scalp skin to its ultrasound thickness.",
+     "caption_source": "own",
+     "img": "data/figures/sung2025scalp.f1.jpg",
+     "thumb": "data/figures/sung2025scalp.f1.thumb.webp",
+     "w": 800,
+     "h": 788,
+     "attribution": "Sung et al., Archives of Plastic Surgery (2025), Fig. 1, doi:10.1055/a-2646-8750, CC BY 4.0"
+    }
+   ],
    "marks": {
     "title": "29,43,73;78,93,86",
     "gap": "135,139,63;183,193,86;219,225,48",
@@ -21901,6 +22611,22 @@ window.MGA = {
     "aim": "To review what is known about the effects of menopause, of the hormones involved and of hormone replacement on skin quality, and what this means for aesthetic treatment.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "viscomi2025menopause.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "viscomi2025menopause.1"
+     ],
+     "licence": "cc-by",
+     "link": "https://doi.org/10.1111/jocd.70393",
+     "link_level": "paper",
+     "caption": "Effects of oestrogen deficiency on the structure of the skin.",
+     "caption_source": "own",
+     "third_party": true
+    }
+   ],
    "marks": {
     "title": "9,19,62;20,24,63",
     "gap": "0,9,62;18,22,63",
@@ -21934,6 +22660,21 @@ window.MGA = {
     "aim": "To review optical, non-optical and hybrid skin imaging and artificial intelligence with a focus on skin of colour, to support equitable care across skin types.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "guermazi2025imaging.f4",
+     "label": "Fig. 4",
+     "role": "top",
+     "claims": [
+      "guermazi2025imaging.1"
+     ],
+     "licence": "cc-by-nc",
+     "link": "https://doi.org/10.5826/dpc.1504a5762",
+     "link_level": "paper",
+     "caption": "Conceptual framework linking artificial intelligence, bias, melanin and errors in skin imaging.",
+     "caption_source": "own"
+    }
+   ],
    "marks": {
     "title": "9,13,63",
     "gap": "0,4,63;65,72,84",
@@ -21995,6 +22736,34 @@ window.MGA = {
     "aim": "To develop automated 3D segmentation of dermal fibres in line-field confocal OCT images and use it on the cheekbone of Caucasian and Asian women to measure changes with age, ethnicity and an anti-ageing product.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "kemel2025fibers.f4",
+     "label": "Fig. 4",
+     "role": "top",
+     "claims": [
+      "kemel2025fibers.1"
+     ],
+     "licence": "cc-by-nc-nd",
+     "link": "https://www.nature.com/articles/s41598-025-22349-9#Fig4",
+     "link_level": "figure",
+     "caption": "Line-field confocal OCT images of human skin in vivo, with the main steps of the fibre segmentation.",
+     "caption_source": "own"
+    },
+    {
+     "id": "kemel2025fibers.f3",
+     "label": "Fig. 3",
+     "role": "claim",
+     "claims": [
+      "kemel2025fibers.2"
+     ],
+     "licence": "cc-by-nc-nd",
+     "link": "https://www.nature.com/articles/s41598-025-22349-9#Fig3",
+     "link_level": "figure",
+     "caption": "Change of dermal fibre number and length over three months of anti-ageing products.",
+     "caption_source": "own"
+    }
+   ],
    "marks": {
     "title": "14,20,65;55,64,85;96,99,87",
     "gap": "28,34,65;110,118,88;119,122,87;183,192,85",
@@ -22052,6 +22821,26 @@ window.MGA = {
     "aim": "To measure facial skin thickness at 38 sites in 45 patients with 75 MHz ultrasound, relate it to age, site and body measures, and build a map of facial skin thickness.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "korzekwa2025face.f3",
+     "label": "Fig. 3",
+     "role": "top",
+     "claims": [
+      "korzekwa2025face.1"
+     ],
+     "licence": "cc-by",
+     "link": "https://doi.org/10.3390/jcm14238401",
+     "link_level": "paper",
+     "caption": "Map of facial skin thickness fitted onto an anatomical model of the face.",
+     "caption_source": "own",
+     "img": "data/figures/korzekwa2025face.f3.jpg",
+     "thumb": "data/figures/korzekwa2025face.f3.thumb.webp",
+     "w": 768,
+     "h": 1357,
+     "attribution": "Korzekwa et al., Journal of Clinical Medicine (2025), Fig. 3, doi:10.3390/jcm14238401, CC BY 4.0"
+    }
+   ],
    "marks": {
     "title": "40,54,73;72,82,86",
     "gap": "65,79,73",
@@ -22168,6 +22957,26 @@ window.MGA = {
     "aim": "To review the molecular, cellular and clinical evidence on radiation bystander effects, the signals that spread them, their health consequences and possible countermeasures.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "ramamurthy2025borders.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "ramamurthy2025borders.1"
+     ],
+     "licence": "cc-by",
+     "link": "https://doi.org/10.3390/cells14221761",
+     "link_level": "paper",
+     "caption": "Schematic of how signals pass from irradiated cells to bystander cells, and the mechanisms involved.",
+     "caption_source": "own",
+     "img": "data/figures/ramamurthy2025borders.f1.jpg",
+     "thumb": "data/figures/ramamurthy2025borders.f1.thumb.webp",
+     "w": 734,
+     "h": 560,
+     "attribution": "Ramamurthy et al., Cells (2025), Fig. 1, doi:10.3390/cells14221761, CC BY 4.0"
+    }
+   ],
    "marks": {
     "title": "38,47,61",
     "gap": "47,53,50;70,79,61",
@@ -22277,6 +23086,27 @@ window.MGA = {
     "aim": "To characterize the lymphatic vessels of human skin and subcutaneous fat with single-cell RNA sequencing of lymphatic endothelial cells and 3D light-sheet imaging of cleared skin biopsies.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "bauer2026lymphatic.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "bauer2026lymphatic.1",
+      "bauer2026lymphatic.2"
+     ],
+     "licence": "cc-by",
+     "link": "https://doi.org/10.1084/jem.20242353",
+     "link_level": "paper",
+     "caption": "Three-dimensional confocal imaging of the lymphatic vessels of human dermis and subcutaneous adipose tissue.",
+     "caption_source": "own",
+     "img": "data/figures/bauer2026lymphatic.f1.jpg",
+     "thumb": "data/figures/bauer2026lymphatic.f1.thumb.webp",
+     "w": 761,
+     "h": 594,
+     "attribution": "Bauer et al., Journal of Experimental Medicine (2026), Fig. 1, doi:10.1084/jem.20242353, CC BY 4.0"
+    }
+   ],
    "marks": {
     "title": "0,15,36;93,97,63",
     "gap": "81,85,63",
@@ -22495,6 +23325,45 @@ window.MGA = {
     "aim": "To test whether 3D chromatin organization acts as a filter on these signals, by placing young and old human dermal fibroblasts in 3D collagen gels under matrix tension and/or TGF-β and following their chromatin and gene programs.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "liao2026chromatin.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "liao2026chromatin.1",
+      "liao2026chromatin.2"
+     ],
+     "licence": "cc-by",
+     "link": "https://doi.org/10.1073/pnas.2522217123",
+     "link_level": "paper",
+     "caption": "Set-up of the matrix-tension experiment on human dermal fibroblasts from a young and an old donor, and how age changes their response.",
+     "caption_source": "own",
+     "img": "data/figures/liao2026chromatin.f1.jpg",
+     "thumb": "data/figures/liao2026chromatin.f1.thumb.webp",
+     "w": 794,
+     "h": 727,
+     "attribution": "Liao et al., Proceedings of the National Academy of Sciences (2026), Fig. 1, doi:10.1073/pnas.2522217123, CC BY 4.0"
+    },
+    {
+     "id": "liao2026chromatin.f4",
+     "label": "Fig. 4",
+     "role": "claim",
+     "claims": [
+      "liao2026chromatin.5"
+     ],
+     "licence": "cc-by",
+     "link": "https://doi.org/10.1073/pnas.2522217123",
+     "link_level": "paper",
+     "caption": "How TGF-β and age change the chromatin landscape of fibroblasts in the tensed matrix.",
+     "caption_source": "own",
+     "img": "data/figures/liao2026chromatin.f4.jpg",
+     "thumb": "data/figures/liao2026chromatin.f4.thumb.webp",
+     "w": 810,
+     "h": 1211,
+     "attribution": "Liao et al., Proceedings of the National Academy of Sciences (2026), Fig. 4, doi:10.1073/pnas.2522217123, CC BY 4.0"
+    }
+   ],
    "marks": {
     "title": "0,9,21;48,55,15;56,75,0",
     "gap": "4,10,46",
@@ -22544,6 +23413,44 @@ window.MGA = {
     "aim": "To set baseline confocal-microscopy measures of the face and forearm across three adult age groups of Chinese people, relate them to clinical ageing scores and sun exposure, and confirm them by histology.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "cao2026photoaging.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "cao2026photoaging.1"
+     ],
+     "licence": "cc-by",
+     "link": "https://doi.org/10.3389/fphys.2026.1848754",
+     "link_level": "paper",
+     "caption": "Skin furrow patterns seen by reflectance confocal microscopy, across the age groups and body sites.",
+     "caption_source": "own",
+     "img": "data/figures/cao2026photoaging.f1.jpg",
+     "thumb": "data/figures/cao2026photoaging.f1.thumb.webp",
+     "w": 721,
+     "h": 739,
+     "attribution": "Cao et al., Frontiers in Physiology (2026), Fig. 1, doi:10.3389/fphys.2026.1848754, CC BY 4.0"
+    },
+    {
+     "id": "cao2026photoaging.f3",
+     "label": "Fig. 3",
+     "role": "claim",
+     "claims": [
+      "cao2026photoaging.2"
+     ],
+     "licence": "cc-by",
+     "link": "https://doi.org/10.3389/fphys.2026.1848754",
+     "link_level": "paper",
+     "caption": "Papillary ring patterns at the dermoepidermal junction in the different age groups.",
+     "caption_source": "own",
+     "img": "data/figures/cao2026photoaging.f3.jpg",
+     "thumb": "data/figures/cao2026photoaging.f3.thumb.webp",
+     "w": 676,
+     "h": 609,
+     "attribution": "Cao et al., Frontiers in Physiology (2026), Fig. 3, doi:10.3389/fphys.2026.1848754, CC BY 4.0"
+    }
+   ],
    "marks": {
     "title": "0,4,63;24,34,46;102,110,88",
     "gap": "0,8,90;38,42,63;43,49,46;106,114,88;143,152,85",
@@ -22671,6 +23578,21 @@ window.MGA = {
     "aim": "To review systematically the studies that used high-frequency ultrasound to assess skin ageing, summarising what it shows and the limits of the methods used.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "anayaperez2026ultrasound.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "anayaperez2026ultrasound.1"
+     ],
+     "licence": "cc-by-nc-sa",
+     "link": "https://doi.org/10.25259/ijdvl_2096_2025",
+     "link_level": "paper",
+     "caption": "Flow diagram of how the studies of the systematic review were identified, screened and included.",
+     "caption_source": "own"
+    }
+   ],
    "marks": {
     "title": "15,25,86;47,51,63;52,58,46",
     "gap": "15,25,86;58,64,46;65,69,63",
@@ -22716,6 +23638,44 @@ window.MGA = {
     "aim": "To map where adhesome genes and the genes of their regulators sit in the 3D genome of fibroblasts, using Hi-C and RNA-seq, and to check their clustering with MERFISH and DNA-FISH.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "cammarata2026adhesome.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "cammarata2026adhesome.1"
+     ],
+     "licence": "cc-by",
+     "link": "https://doi.org/10.1371/journal.pone.0361202",
+     "link_level": "paper",
+     "caption": "The adhesome genes that are active in IMR-90 fibroblasts, placed among all genes by their regulatory features, and their clustering in the nucleus.",
+     "caption_source": "own",
+     "img": "data/figures/cammarata2026adhesome.f1.jpg",
+     "thumb": "data/figures/cammarata2026adhesome.f1.thumb.webp",
+     "w": 1600,
+     "h": 1026,
+     "attribution": "Cammarata et al., PLOS One (2026), Fig. 1, doi:10.1371/journal.pone.0361202, CC BY 4.0"
+    },
+    {
+     "id": "cammarata2026adhesome.f6",
+     "label": "Fig. 6",
+     "role": "claim",
+     "claims": [
+      "cammarata2026adhesome.7"
+     ],
+     "licence": "cc-by",
+     "link": "https://doi.org/10.1371/journal.pone.0361202",
+     "link_level": "paper",
+     "caption": "DNA-FISH in human skin fibroblasts: where adhesome gene loci lie relative to the nuclear stain and to phosphorylated RNA polymerase II.",
+     "caption_source": "own",
+     "img": "data/figures/cammarata2026adhesome.f6.jpg",
+     "thumb": "data/figures/cammarata2026adhesome.f6.thumb.webp",
+     "w": 1599,
+     "h": 921,
+     "attribution": "Cammarata et al., PLOS One (2026), Fig. 6, doi:10.1371/journal.pone.0361202, CC BY 4.0"
+    }
+   ],
    "marks": {
     "title": "17,25,7;42,51,21",
     "gap": "137,144,15",
@@ -22924,6 +23884,21 @@ window.MGA = {
     "aim": "To review, for Fitzpatrick types III–VI, the clinical and histological features, the mechanisms of intrinsic ageing and photoageing, and the options for prevention and treatment, including protection from visible light.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "vipulaguna2026aging.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "vipulaguna2026aging.1"
+     ],
+     "licence": "cc-by-nc",
+     "link": "https://doi.org/10.1007/s40257-026-01064-9",
+     "link_level": "paper",
+     "caption": "Examples of skin ageing in people with skin of colour compared with people without.",
+     "caption_source": "own"
+    }
+   ],
    "marks": {
     "title": "10,15,46;19,23,63",
     "gap": "0,4,63;67,75,46;178,188,85",
