@@ -9177,7 +9177,12 @@
    "pmid": "23442906",
    "openalex": "W2063773455",
    "field": "nucleus/structure",
-   "role": "group"
+   "role": "group",
+   "gap_aim": {
+    "gap": "Stem cell chromatin is known to be highly dynamic, but its plasticity had not been characterized quantitatively, and how it connects to differentiation was poorly understood.",
+    "aim": "To image how nuclear architecture and chromatin compaction change in space and time in mouse embryonic stem cells and in differentiated cells such as embryonic fibroblasts.",
+    "basis": "stated"
+   }
   },
   {
    "key": "longo2013confocal",
@@ -9212,7 +9217,12 @@
    "pmid": "22000768",
    "openalex": "W2122006812",
    "field": "skin/thickness",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "Skin ageing is assessed with clinical scores and instruments, and confocal microscopy had emerged as a way to see cell-level changes in living skin at a resolution close to histology.",
+    "aim": "To describe by confocal microscopy the changes in facial skin, at the cheek, in 63 volunteers from distinct age groups, with histopathology for comparison in 4 cases.",
+    "basis": "inferred"
+   }
   },
   {
    "key": "mirams2013chaste",
@@ -9295,7 +9305,12 @@
    "pmid": "23516352",
    "openalex": "W2272546316",
    "field": "computational",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "Research code in computational biology is often written without software training, is hard to reuse and is discarded after a project, and its reliability is often uncertain because rigorous testing is rare.",
+    "aim": "To present Chaste, an open-source C++ library built to industrial software standards for simulating models in physiology and biology, from cardiac electrophysiology to cell-based models.",
+    "basis": "stated"
+   }
   },
   {
    "key": "raphael2013depth",
@@ -9334,7 +9349,12 @@
    "pmid": "23266447",
    "openalex": "W1967642964",
    "field": "transport/skin",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "Quantitative, experiment-based measurements of how molecules diffuse through the skin layers were lacking, so thorough mathematical analyses of this transport had not been done.",
+    "aim": "To characterize, by experiments and computation, how macromolecules delivered with a microprojection patch diffuse within and across the epidermis and dermis.",
+    "basis": "stated"
+   }
   },
   {
    "key": "albro2013superficial",
@@ -9377,7 +9397,12 @@
    "pmid": "23601326",
    "openalex": "W1996213466",
    "field": "transport/engineered-tissue",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "Shearing of synovial fluid activates latent TGF-β, but how its activity is regulated outside cells and how chondrocytes access it remained unclear, as did its secretion rate in the joint.",
+    "aim": "To characterize how fast latent TGF-β is secreted into synovial fluid and how active TGF-β is transported across the articular surface into cartilage.",
+    "basis": "stated"
+   }
   },
   {
    "key": "fantasia2013elastin",
@@ -9420,7 +9445,12 @@
    "pmid": "23587732",
    "openalex": "W2006610331",
    "field": "skin/ethnicity",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "Matrix responses to UV damage were well documented in Caucasians, but few studies had compared the extracellular matrix in skin of different ethnic groups.",
+    "aim": "To compare the elastin fibre network and TGF-β signalling histologically in skin of Caucasian and African American people living on the US East Coast.",
+    "basis": "stated"
+   }
   },
   {
    "key": "jain2013modular",
@@ -9451,7 +9481,12 @@
    "pmid": "23798429",
    "openalex": "W2073511180",
    "field": "mechanotransduction/geometry",
-   "role": "group"
+   "role": "group",
+   "gap_aim": {
+    "gap": "Mechanical cues regulate gene expression, but how cell geometry controls it by moving regulatory molecules between cytoplasm and nucleus was still unclear.",
+    "aim": "To alter cell shape, aspect ratio and size with micropatterns and study how this changes nuclear mechanotransduction, HDAC3 and MRTF-A localization, and gene expression programs.",
+    "basis": "stated"
+   }
   },
   {
    "key": "acosta2013paracrine",
@@ -9566,7 +9601,12 @@
    "pmid": "23770676",
    "openalex": "W2140930678",
    "field": "senescence/markers",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "Senescent cells secrete a pro-inflammatory mix of factors, but it was unclear whether they can also act on neighbouring cells in a paracrine way and pass senescence to normal cells.",
+    "aim": "To test whether cells in oncogene-induced senescence transmit senescence to normal cells, in culture and in mouse and human models, and identify the secreted factors involved.",
+    "basis": "stated"
+   }
   },
   {
    "key": "munavalli2013azficel",
@@ -9597,7 +9637,12 @@
    "pmid": "23566237",
    "openalex": "W2017616353",
    "field": "delivery/cell-therapy",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "An earlier trial found that injections of autologous fibroblasts improved wrinkles and acne scars more than placebo, which left their effect on moderate to severe depressed acne scars to be tested in a dedicated trial.",
+    "aim": "To compare efficacy and safety of autologous fibroblast injections with vehicle in 99 subjects with depressed, distensible acne scars on both cheeks, each serving as their own control.",
+    "basis": "inferred"
+   }
   },
   {
    "key": "tsugita2013japanese",
@@ -9628,7 +9673,12 @@
    "pmid": "23574500",
    "openalex": "W2166135757",
    "field": "skin/ethnicity",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "Earlier biopsy-based measurements of skin thickness had problems, such as samples from affected sites, very few samples, or tissue deformed in preparation.",
+    "aim": "To check how accurately epidermal and stratum corneum thickness can be determined from OCT images and to describe their differences by body site and with age in Japanese women.",
+    "basis": "stated"
+   }
   },
   {
    "key": "yoshida2013sg2",
@@ -9667,7 +9717,12 @@
    "pmid": "23712060",
    "openalex": "W2089440239",
    "field": "transport/skin",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "In mice the tight-junction barrier forms between the second-layer cells of the stratum granulosum, but the complexity of human epidermis made it hard to tell whether it has the same layers.",
+    "aim": "To determine whether the stratum granulosum layers found in mice exist in human epidermis and where in it the functional tight-junction barrier lies.",
+    "basis": "stated"
+   }
   },
   {
    "key": "fabrikant2013tcell",
@@ -9698,7 +9753,12 @@
    "pmid": "24047982",
    "openalex": "W2028461883",
    "field": "mechanotransduction/cytoskeleton",
-   "role": "group"
+   "role": "group",
+   "gap_aim": {
+    "gap": "Actin structures are known to control the shape of the nucleus, but the mechanisms behind this were unknown.",
+    "aim": "To model how a cylindrical actin layer formed after T-cell activation by antigen-coated beads deforms the nucleus by its elastic forces, with partial experimental support.",
+    "basis": "stated"
+   }
   },
   {
    "key": "jain2013insulin",
@@ -9729,7 +9789,12 @@
    "pmid": "24083168",
    "openalex": "W2076149676",
    "field": "skin/hypodermis",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "Data on skin and subcutaneous tissue thickness in Indian people with type 2 diabetes were limited, although they may be useful for insulin injection technique.",
+    "aim": "To measure skin and subcutaneous thickness at insulin injection sites across BMI in 101 Indian adults with type 2 diabetes who had not yet used insulin.",
+    "basis": "stated"
+   }
   },
   {
    "key": "petrof2013erosions",
@@ -9764,7 +9829,12 @@
    "pmid": "24032424",
    "openalex": "W2167235468",
    "field": "delivery/cell-therapy",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "Injecting allogeneic fibroblasts can modify the disease biology of recessive dystrophic epidermolysis bullosa, but whether it improves wound healing was not known.",
+    "aim": "To test in a randomized, vehicle-controlled trial whether fibroblast cell therapy speeds the healing of erosions in this disease.",
+    "basis": "stated"
+   }
   },
   {
    "key": "mcnairn2013sebocytes",
@@ -9819,7 +9889,12 @@
    "pmid": "23343495",
    "openalex": "W2138697954",
    "field": "tgfb/responses",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "Understanding of how sebaceous gland cells grow and differentiate lagged behind that of keratinocytes, partly for lack of an in vitro model.",
+    "aim": "To develop a culture method for primary human sebocytes without transformation and use it to probe how TGFβ signalling affects their differentiation.",
+    "basis": "stated"
+   }
   },
   {
    "key": "garg2014apoptotic",
@@ -9849,7 +9924,12 @@
    "pmid": "24688545",
    "openalex": "W1968283093",
    "field": "dna-damage",
-   "role": "group"
+   "role": "group",
+   "gap_aim": {
+    "gap": "T cells depend on cytokines for survival, but the machinery by which they sense and integrate changes in their surroundings remained uncharacterized.",
+    "aim": "To ask, in a culture model of T-effector deletion after cytokine withdrawal, whether the linker histone H1.2 mediates the apoptotic response.",
+    "basis": "stated"
+   }
   },
   {
    "key": "sim2014insulin",
@@ -9887,7 +9967,12 @@
    "pmid": "24851206",
    "openalex": "W2150760778",
    "field": "skin/hypodermis",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "Insulin needle length should match skin and fat thickness, but no study had measured these in Korean patients with diabetes, so the right needle length could not be determined.",
+    "aim": "To measure skin and subcutaneous fat thickness at the abdomen and upper arm of Korean patients with type 2 diabetes and judge which needle lengths are appropriate.",
+    "basis": "stated"
+   }
   },
   {
    "key": "derraik2014thickness",
@@ -9938,7 +10023,12 @@
    "pmid": "24466182",
    "openalex": "W2091447598",
    "field": "skin/thickness",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "Skin thickness matters for choosing injection techniques and sites, especially in children with diabetes, whose subcutaneous insulin injections can reach muscle and alter absorption.",
+    "aim": "To assess how age, sex, BMI and site affect dermis and subcutis thickness by ultrasound in 103 young people aged 5–19 years with type 1 diabetes and 140 adults with diabetes.",
+    "basis": "stated"
+   }
   },
   {
    "key": "kumar2014rotation",
@@ -9973,7 +10063,12 @@
    "pmid": "24445418",
    "openalex": "W4239165577",
    "field": "mechanotransduction/cytoskeleton",
-   "role": "group"
+   "role": "group",
+   "gap_aim": {
+    "gap": "The nucleus sits among active cytoskeletal filaments, but how it responds to their contractile stresses was largely unexplored.",
+    "aim": "To follow the nuclei of single fibroblasts confined on micropatterns, where they rotate, and explain the rotation with an active hydrodynamic model of contractile filaments.",
+    "basis": "stated"
+   }
   },
   {
    "key": "li2014coupling",
@@ -10004,7 +10099,12 @@
    "pmid": "24183171",
    "openalex": "W1972480801",
    "field": "mechanotransduction/cytoskeleton",
-   "role": "group"
+   "role": "group",
+   "gap_aim": {
+    "gap": "Several studies point to links between the actin cytoskeleton and the nucleus, but how these links are organized in space and time, and how they keep the nucleus in balance and pass stress to chromatin, had not been shown.",
+    "aim": "To test whether perinuclear actin presses on the nucleus, indenting and stabilizing its shape, and how matrix geometry regulates this dynamic coupling.",
+    "basis": "stated"
+   }
   },
   {
    "key": "garg2014ctd",
@@ -10039,7 +10139,12 @@
    "pmid": "24525734",
    "openalex": "W2055117720",
    "field": "dna-damage",
-   "role": "group"
+   "role": "group",
+   "gap_aim": {
+    "gap": "The linker histone H1.2 carries apoptotic signals from nucleus to mitochondrion, but why H1.2 alone among the isoforms is involved in apoptosis and acts at the mitochondrial outer membrane was not known.",
+    "aim": "To characterize the protein complexes through which linker histones act at the mitochondrion and the properties of the isoforms, including their C-terminal domain, that decide apoptotic outcomes.",
+    "basis": "stated"
+   }
   },
   {
    "key": "talwar2014heterogeneity",
@@ -10066,7 +10171,12 @@
    "pmid": "24388387",
    "openalex": "W1991626416",
    "field": "cell-state/differentiation",
-   "role": "group"
+   "role": "group",
+   "gap_aim": {
+    "gap": "Embryonic stem cells vary in nuclear organization and mechanics, but how their mechanical and transcriptional states are coupled, and what role this plays as differentiation begins, had not been studied.",
+    "aim": "To test whether nuclear mechanical properties influence how transcription factors move from cytoplasm to nucleus and so modulate gene expression at the onset of differentiation.",
+    "basis": "stated"
+   }
   },
   {
    "key": "wang2014superresolution",
@@ -10097,7 +10207,12 @@
    "pmid": "24667378",
    "openalex": "W2052747992",
    "field": "nucleus/structure",
-   "role": "group"
+   "role": "group",
+   "gap_aim": {
+    "gap": "Remodelling of local chromatin structure is essential for gene regulation, but how DNA is packed beyond the 10 nm fibre, in euchromatin and heterochromatin, was largely unclear.",
+    "aim": "To image chromatin spreads from interphase cells by TIRF and super-resolution BALM microscopy and relate decondensed gap structures to transcription.",
+    "basis": "stated"
+   }
   },
   {
    "key": "starruss2014morpheus",
@@ -10128,7 +10243,12 @@
    "pmid": "24443380",
    "openalex": "W2100345558",
    "field": "computational",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "Tissue-scale systems biology needs software that couples cell-based models with intra- and extracellular dynamics, and available environments mostly required programming or scripting to do so.",
+    "aim": "To present Morpheus, an environment with a graphical interface for building, simulating and analysing multiscale cell-based models without writing code.",
+    "basis": "stated"
+   }
   },
   {
    "key": "he2014oxidative",
@@ -10163,7 +10283,12 @@
    "pmid": "24550076",
    "openalex": "W2100259806",
    "field": "tgfb/signalling",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "Oxidants cause cell changes linked to ageing, but how reactive oxygen species affect TGF-β/SMAD signalling and collagen genes in human skin fibroblasts had not been addressed.",
+    "aim": "To test whether brief, low oxidative exposure raises cellular reactive oxygen species for a long time and so lowers type I procollagen by impairing TGF-β signalling in skin fibroblasts.",
+    "basis": "stated"
+   }
   },
   {
    "key": "kumar2014atr",
@@ -10226,7 +10351,12 @@
    "pmid": "25083873",
    "openalex": "W2062165702",
    "field": "mechanotransduction/force",
-   "role": "group"
+   "role": "group",
+   "gap_aim": {
+    "gap": "ATR protects replication forks, which requires chromatin to be released from the nuclear envelope, but how ATR senses when this is needed remained unclear.",
+    "aim": "To test whether ATR localizes at the nuclear envelope and responds to mechanical stress there, independent of DNA damage.",
+    "basis": "stated"
+   }
   },
   {
    "key": "marcosgarces2014collagen",
@@ -10269,7 +10399,12 @@
    "pmid": "24754576",
    "openalex": "W1984824517",
    "field": "skin/matrix",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "The organization of dermal collagen matters in development, maturation and ageing of skin, but data on it were scarce and methodologically limited.",
+    "aim": "To measure collagen organization parameters by image analysis in 45 human skin samples of different ages and model how they change with age.",
+    "basis": "stated"
+   }
   },
   {
    "key": "low2014yaptaz",
@@ -10308,7 +10443,12 @@
    "pmid": "24747426",
    "openalex": "W2161491446",
    "field": "mechanotransduction",
-   "role": "group"
+   "role": "group",
+   "gap_aim": {
+    "gap": "YAP and TAZ control organ size and tumour growth and respond to mechanical cues such as cell density and stretching, partly outside the canonical Hippo pathway; whether forces act in contact inhibition was unclear.",
+    "aim": "To review current knowledge of how YAP and TAZ act as mechanosensors and mechanotransducers.",
+    "basis": "inferred"
+   }
   },
   {
    "key": "driskell2014dwat",
@@ -10343,7 +10483,12 @@
    "pmid": "24841073",
    "openalex": "W2168042261",
    "field": "skin/hypodermis",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "The fat layer beneath the reticular dermis has historically been called subcutaneous adipose, hypodermis or subcutis, although it shares a precursor with dermal fibroblasts and develops separately from subcutaneous fat.",
+    "aim": "To discuss the organization and developmental origins of this skin-associated fat across species and propose the names intradermal adipocytes and dermal white adipose tissue.",
+    "basis": "stated"
+   }
   },
   {
    "key": "klingberg2014prestress",
@@ -10398,7 +10543,12 @@
    "pmid": "25332161",
    "openalex": "W2144449878",
    "field": "tgfb/activation",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "Mechanical activation of latent TGF-β1 by integrins was understood only as an acute step driven by cell contraction.",
+    "aim": "To test whether remodelling of the matrix before activation primes latent TGF-β1 mechanically, using cell- derived matrices of controlled organization and prestrain and force applied by cells or magnetic beads.",
+    "basis": "stated"
+   }
   },
   {
    "key": "lee2014multipotency",
@@ -10453,7 +10603,12 @@
    "pmid": "25298531",
    "openalex": "W2134066291",
    "field": "cell-state/differentiation",
-   "role": "group"
+   "role": "group",
+   "gap_aim": {
+    "gap": "Expanded mesenchymal stromal cells are widely studied for therapy, but a set of characteristics that robustly identifies the multipotent cells among them had remained hard to find.",
+    "aim": "To profile several biophysical traits of stromal cell subpopulations from adult and fetal bone marrow and relate them to molecular markers and to function in vitro and in vivo.",
+    "basis": "stated"
+   }
   },
   {
    "key": "makhija2014anisotropy",
@@ -10483,7 +10638,12 @@
    "doi": "10.1201/b17566-35",
    "openalex": "W3165446615",
    "field": "nucleus/structure",
-   "role": "group"
+   "role": "group",
+   "gap_aim": {
+    "gap": "Methods for chromatin compaction miss its dynamics, and techniques for measuring local DNA compaction and its spatial heterogeneity and dynamics in living cells were limited.",
+    "aim": "To describe fluorescence anisotropy imaging as a method for probing chromatin structure and dynamics in living cells.",
+    "basis": "stated"
+   }
   },
   {
    "key": "morenoarotzena2014gels",
@@ -10518,7 +10678,12 @@
    "pmid": "25587374",
    "openalex": "W2080524297",
    "field": "transport/range",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "Studies of growth factors in cell migration were mostly done on 2D substrates, although tissue in vivo is 3D and growth factors behave differently in 3D models.",
+    "aim": "To measure how PDGF-BB and TGF-β1 spread through collagen and fibrin gels in microfluidic devices, combining 3D diffusion experiments with ELISA.",
+    "basis": "stated"
+   }
   },
   {
    "key": "romgens2014tip",
@@ -10553,7 +10718,12 @@
    "pmid": "25305633",
    "openalex": "W2041250960",
    "field": "delivery/microneedles",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "Delivering vaccines with microneedles needs reproducible skin penetration, but how a single microneedle penetrates, and how penetration force relates to depth, were not well understood.",
+    "aim": "To monitor the penetration of single microneedles with different tip diameters into skin and relate force to penetration depth.",
+    "basis": "stated"
+   }
   },
   {
    "key": "shivashankar2015mechanobiology",

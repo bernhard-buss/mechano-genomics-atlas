@@ -2,6 +2,12 @@
 
 Newest version first. Each entry says what you can do or see differently.
 
+## 0.10.7 — 2026-12-03
+
+Data:
+
+- **Gap and aim for 2013 and 2014.** The 34 papers from 2013 and 2014 now show their *Gap and aim*: how cell geometry and actin act on the nucleus, chromatin and gene expression, TGF-β activation and signalling, senescence and apoptosis, simulation software, diffusion and microneedles in skin, skin thickness for injections, and fibroblast cell therapies. 31 state their gap and aim themselves; for 3 the gap is read from the paper and marked *inferred*.
+
 ## 0.10.6 — 2026-12-03
 
 Data:
