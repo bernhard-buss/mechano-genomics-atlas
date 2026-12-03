@@ -15447,7 +15447,12 @@ window.MGA = {
    "venue": "ETH Zurich",
    "doi": "10.3929/ethz-b-000651319",
    "field": "cell-state/reprogramming",
-   "role": "group"
+   "role": "group",
+   "gap_aim": {
+    "gap": "Sustained mechanical signals can reprogram and rejuvenate cells, but the molecular mechanisms behind these mechanically induced transitions were poorly understood.",
+    "aim": "To work out, in a doctoral thesis, the transcriptional regulation (including Lef1), the cytoskeletal pathways and the chromatin reorganization of mechanically induced reprogramming, and to rejuvenate aged fibroblasts in a human skin model.",
+    "basis": "stated"
+   }
   },
   {
    "key": "wang2023density",
@@ -15510,7 +15515,12 @@ window.MGA = {
    "pmid": "36331142",
    "openalex": "W4308184983",
    "field": "skin/ethnicity",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "Confocal microscopy and optical coherence tomography are complex, reach only shallow depths and are not easy to access in clinics, and maps of skin-layer thickness and echo density across body sites in healthy Chinese people were lacking.",
+    "aim": "To map epidermal and dermal thickness and echo density at 13 body sites in 189 healthy Chinese volunteers with 22 or 75 MHz ultrasound, and to assess the effects of sex, age and site.",
+    "basis": "inferred"
+   }
   },
   {
    "key": "nicolescu2023band",
@@ -15557,7 +15567,12 @@ window.MGA = {
    "pmid": "36900113",
    "openalex": "W4323312688",
    "field": "skin/epidermis",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "The subepidermal low-echogenic band seen with high-frequency ultrasound is a recently described sign of skin ageing and of skin inflammation, and its clinical value had not been brought together.",
+    "aim": "To review systematically the role of this band in diagnosing inflammatory and non-inflammatory skin conditions and monitoring their treatment, and its use as a disease marker.",
+    "basis": "inferred"
+   }
   },
   {
    "key": "chen2023multiphoton",
@@ -15588,7 +15603,12 @@ window.MGA = {
    "pmid": "37231920",
    "openalex": "W4378347563",
    "field": "skin/thickness",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "Noninvasive optical methods now reach near-histological detail in living skin, but how multiphoton and reflectance confocal microscopy compare for imaging and measuring the epidermis had yet to be shown.",
+    "aim": "To compare image clarity and epidermal thickness between multiphoton and reflectance confocal microscopy at the cheek, volar forearm and back of 56 volunteers, and to grade skin ageing with these tools.",
+    "basis": "inferred"
+   }
   },
   {
    "key": "costello2023morphometric",
@@ -15663,7 +15683,12 @@ window.MGA = {
    "pmid": "36695185",
    "openalex": "W4317934223",
    "field": "skin/thickness",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "People with Fitzpatrick skin types I–III photoage quickly and are at risk of skin cancer, and how their skin changes with age and sun exposure needed to be understood.",
+    "aim": "To measure 14 histological parameters in sun-protected buttock and sun-exposed forearm skin of young and older women of skin types II–III, including the shape of basal keratinocytes.",
+    "basis": "stated"
+   }
   },
   {
    "key": "huang2023nanohistology",
@@ -15726,7 +15751,12 @@ window.MGA = {
    "pmid": "37323537",
    "openalex": "W4378905602",
    "field": "skin/matrix",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "Collagen is often imaged by atomic force microscopy, but in the dermis it remained largely uncharacterized at the fibril scale, especially with age, and few studies had linked its crosslinks to fibril organization.",
+    "aim": "To use AFM-based quantitative nanohistology on dermal collagen from 30 donors to measure its nanoscale properties and show how they reveal the biological age of skin.",
+    "basis": "stated"
+   }
   },
   {
    "key": "bonnier2023lcoct",
@@ -15785,7 +15815,12 @@ window.MGA = {
    "pmid": "37620374",
    "openalex": "W4386134397",
    "field": "skin/thickness",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "Measuring changes below the skin surface is hard: ultrasound sees only the dermis, conventional OCT lacks the resolution for the epidermis, and live 3D views of the skin remained to be achieved.",
+    "aim": "To identify quantitative markers of facial skin ageing in 100 healthy Caucasian women aged 20–70 with 3D LC- OCT and AI-based quantification at the temple, cheekbone and mandible.",
+    "basis": "stated"
+   }
   },
   {
    "key": "jeong2023facial",
@@ -15828,7 +15863,12 @@ window.MGA = {
    "pmid": "37632182",
    "openalex": "W4385288154",
    "field": "skin/thickness",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "Many invasive cosmetic procedures are done blind in the dermis or the fat under the facial skin, yet objective data on skin thickness at each site were scarce.",
+    "aim": "To measure skin thickness by ultrasound at eight facial points where procedures are done, and to see how age, sex and body mass index can be used to estimate it.",
+    "basis": "stated"
+   }
   },
   {
    "key": "jiang2023mechanoresilient",
@@ -15887,7 +15927,12 @@ window.MGA = {
    "pmid": "37218524",
    "openalex": "W4377564719",
    "field": "disease/cancer",
-   "role": "group"
+   "role": "group",
+   "gap_aim": {
+    "gap": "Cancer cells from secondary tumours metastasize more efficiently, partly because harsh conditions select them, but what role damaging mechanical stress plays in this was unclear.",
+    "aim": "To push cancer cells through capillary-sized constrictions, collect the survivors, and characterize this mechanically resilient subpopulation by transcriptomics and further assays.",
+    "basis": "stated"
+   }
   },
   {
    "key": "delriosancho2023children",
@@ -15918,7 +15963,12 @@ window.MGA = {
    "pmid": "37147895",
    "openalex": "W4372332495",
    "field": "skin/thickness",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "Skin biopsies are very stressful for children and their parents, and line-field confocal OCT, which could reduce them, had not been studied in children.",
+    "aim": "To test whether LC-OCT can be used in children and to follow the maturation of their skin structures over time with it.",
+    "basis": "stated"
+   }
   },
   {
    "key": "czajkowska2023ultrasound",
@@ -15961,7 +16011,12 @@ window.MGA = {
    "pmid": "37853086",
    "openalex": "W4387745035",
    "field": "skin/thickness",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "High-frequency ultrasound is spreading in dermatology and aesthetic medicine, but it had not been used to assess anti-ageing skin therapy.",
+    "aim": "To build a fully automated pipeline that selects good ultrasound images, segments the entry echo layer and estimates dermal parameters, and to use it to assess a TCA peel.",
+    "basis": "stated"
+   }
   },
   {
    "key": "salminen2023race",
@@ -15988,7 +16043,12 @@ window.MGA = {
    "pmid": "37886124",
    "openalex": "W4387534835",
    "field": "skin/ethnicity",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "It is still unclear whether race or skin pigmentation changes how much of a substance is absorbed through the skin, a knowledge gap that matters for safety assessment.",
+    "aim": "To review the data on skin permeation in relation to race and pigmentation, and to point to tools such as reconstructed skin models and in vitro methods that could represent human diversity in absorption studies.",
+    "basis": "stated"
+   }
   },
   {
    "key": "pekec2023biomarkers",
@@ -16035,7 +16095,12 @@ window.MGA = {
    "pmid": "38001169",
    "openalex": "W4388972604",
    "field": "disease/cancer",
-   "role": "group"
+   "role": "group",
+   "gap_aim": {
+    "gap": "Tumour cells respond unevenly to treatment, which limits therapy, and a quantitative marker that finds and describes the treatment-resistant subpopulations was missing.",
+    "aim": "To use chromatin organization, imaged cheaply, to identify subpopulations in 3D cancer co-cultures that respond differently to radiotherapy and chemotherapy.",
+    "basis": "stated"
+   }
   },
   {
    "key": "challa2023liquidbiopsy",
@@ -16074,7 +16139,12 @@ window.MGA = {
    "pmid": "38092866",
    "openalex": "W4389702685",
    "field": "disease/blood",
-   "role": "group"
+   "role": "group",
+   "gap_aim": {
+    "gap": "Blood-based markers for cancer often rely on costly sequencing and proteomics, are laborious and work mainly at late stages, so new patient-specific markers of tumour type and stage were needed.",
+    "aim": "To build an imaging and AI pipeline that characterizes the 3D chromatin of blood mononuclear cells from patients before, during and after proton therapy, for diagnosis and treatment evaluation.",
+    "basis": "stated"
+   }
   },
   {
    "key": "he2023collagen",
@@ -16105,7 +16175,12 @@ window.MGA = {
    "pmid": "38064445",
    "openalex": "W4389475364",
    "field": "skin/matrix",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "Studies of age-related changes in the physical properties of skin disagree, mainly because their methods differ, and the link between age and these properties, and the mechanisms behind it, remained unclear.",
+    "aim": "To measure how rough, stiff and hard the collagen of the dermis is in sun-protected hip skin of young and aged adults, 6 of each, by atomic force microscopy and nanoindentation.",
+    "basis": "stated"
+   }
   },
   {
    "key": "shivashankar2023mechanical",
@@ -16124,7 +16199,12 @@ window.MGA = {
    "pmid": "37948897",
    "openalex": "W4388509741",
    "field": "genome",
-   "role": "group"
+   "role": "group",
+   "gap_aim": {
+    "gap": "Genomics has mostly been studied biochemically, although mechanical signals from the tissue also alter the genome and gene expression, and how genes and gene clusters are arranged in 3D in this process was missing from the picture.",
+    "aim": "To review briefly how mechanical forces couple to the 3D genome to regulate gene programs, with recent developments and new directions.",
+    "basis": "stated"
+   }
   },
   {
    "key": "urban2023isoforms",
@@ -16183,7 +16263,12 @@ window.MGA = {
    "pmid": "37707642",
    "openalex": "W4386726568",
    "field": "tgfb/in-vivo",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "Therapeutic targets against fibrotic disease and cancer remain hard to identify, and wound healing and tumour progression share the mechanisms that turn fibroblasts into myofibroblasts.",
+    "aim": "To compare how TGF-β1 and TGF-β3 drive myofibroblast differentiation, matrix deposition and signalling in normal dermal, cancer-associated and scar-derived fibroblasts.",
+    "basis": "stated"
+   }
   },
   {
    "key": "das2024linkandpass",
@@ -16218,7 +16303,12 @@ window.MGA = {
    "pmid": "38364140",
    "openalex": "W4391404118",
    "field": "physics/active",
-   "role": "group"
+   "role": "group",
+   "gap_aim": {
+    "gap": "Enzymes in the nucleus transiently link and pass chromatin segments, but whether such activity affects how inclusions such as subnuclear compartments move, and what chromatin remodelling is involved, had not been clarified.",
+    "aim": "To simulate a confined polymer model of chromatin with transient-link-and-pass activity and an inclusion, and to sort and explain the modes of the inclusion's motion with an effective model.",
+    "basis": "stated"
+   }
   },
   {
    "key": "pequeno2024ultrasound",
@@ -16241,7 +16331,12 @@ window.MGA = {
    "pmid": "38410749",
    "openalex": "W4391750082",
    "field": "skin/thickness",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "Clinical scales for skin ageing are subjective, histology is invasive, and despite many thickness studies the exact changes of the ageing skin remain hard to define.",
+    "aim": "To review how dermatological ultrasound shows skin ageing and how it can be used to follow anti-ageing treatments.",
+    "basis": "inferred"
+   }
   },
   {
    "key": "roy2024implanting",
@@ -16272,7 +16367,12 @@ window.MGA = {
    "pmid": "38010905",
    "openalex": "W4389070713",
    "field": "cell-state/ageing",
-   "role": "group"
+   "role": "group",
+   "gap_aim": {
+    "gap": "Transplanting a patient's own aged cells works poorly because they are senescent and remodel tissue weakly, and implanting induced pluripotent stem cells can lead to tumours.",
+    "aim": "To implant aged human dermal fibroblasts, partially reprogrammed by the lab's earlier mechanical method, into in vitro aged skin models and test whether they improve matrix production and wound healing.",
+    "basis": "stated"
+   }
   },
   {
    "key": "sadeghi2024legacy",
@@ -16295,7 +16395,12 @@ window.MGA = {
    "pmid": "38091003",
    "openalex": "W4389671920",
    "field": "skin/ethnicity",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "The old false idea that Black people have thicker skin than White people persists in medical teaching and practice, while studies of racial differences in skin thickness have methodological shortcomings and little robust evidence.",
+    "aim": "To trace the history of race-based skin-thickness research and argue that dermatologists should know it, stop using race as a stand-in for biology, and consider race in its social context.",
+    "basis": "inferred"
+   }
   },
   {
    "key": "braunger2024aging",
@@ -16330,7 +16435,12 @@ window.MGA = {
    "pmid": "38062919",
    "openalex": "W4389483151",
    "field": "cell-state/ageing",
-   "role": "group"
+   "role": "group",
+   "gap_aim": {
+    "gap": "The gene regulatory mechanisms of ageing are unclear, and little progress had been made in linking changes in transcription to changes in 3D chromatin packing.",
+    "aim": "To combine time-course RNA-seq and Hi-C of skin fibroblasts from donors of different ages with protein interaction data, and to find with a time-course prize-collecting Steiner tree algorithm the regulators that drive the changes between life stages.",
+    "basis": "stated"
+   }
   },
   {
    "key": "baumann2024reliability",
@@ -16393,7 +16503,12 @@ window.MGA = {
    "pmid": "38827331",
    "openalex": "W4393002282",
    "field": "skin/epidermis",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "The residual-limb skin of prosthesis users is not made to bear weight and breaks down; treatments to make it more like palm or sole skin are being developed, but normative data and reliable outcome measures were needed first.",
+    "aim": "To test whether optical coherence tomography measures epidermal thickness reliably and tells volar from nonvolar skin, on the palm, the posterior thigh and the residual limb of people with limb loss.",
+    "basis": "stated"
+   }
   },
   {
    "key": "zhang2024representation",
@@ -16436,7 +16551,12 @@ window.MGA = {
    "pmid": "39030176",
    "openalex": "W4400859411",
    "field": "learning",
-   "role": "group"
+   "role": "group",
+   "gap_aim": {
+    "gap": "Nuclear grade, the usual image-based marker of DCIS, varies within patients and was not clearly tied to recurrence or progression to invasive cancer, so a better marker of disease state was needed.",
+    "aim": "To image chromatin in 560 tissue samples from 122 patients across disease stages and use unsupervised representation learning to find cell states and tissue features that mark DCIS and its stage.",
+    "basis": "stated"
+   }
   },
   {
    "key": "halai2024retinoids",
@@ -16491,7 +16611,12 @@ window.MGA = {
    "pmid": "38682699",
    "openalex": "W4396238131",
    "field": "skin/ethnicity",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "Retinoic acid is the reference treatment for photoaged white skin, and black skin also photoages, with loss of fibrillin-rich microfibrils at the dermal–epidermal junction, but whether topical retinoids repair black skin was little studied.",
+    "aim": "To test, with a short in vivo patch-test protocol, whether retinoic acid and retinol at 0.3% and 1% remodel and repair photoaged black skin.",
+    "basis": "stated"
+   }
   },
   {
    "key": "assi2024asian",
@@ -16546,7 +16671,12 @@ window.MGA = {
    "pmid": "39221700",
    "openalex": "W4402134656",
    "field": "skin/ethnicity",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "Data from high-resolution imaging on how healthy skin ages remained limited, and facial ageing may differ between Asian and Caucasian skin, for example in pigment disorders.",
+    "aim": "To measure layer and cell metrics of the temple, cheekbone and mandible in 109 healthy Asian women aged 20 to 70 with LC-OCT and AI, and compare them with an earlier Caucasian cohort.",
+    "basis": "stated"
+   }
   },
   {
    "key": "arnalforne2024dermis",
@@ -16601,7 +16731,12 @@ window.MGA = {
    "pmid": "38954026",
    "openalex": "W4400246696",
    "field": "skin/matrix",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "Skin ageing matters both medically and socially, and intrinsic ageing has to be told apart from the effects of external factors, which calls for skin from a body region protected from light.",
+    "aim": "To measure by histology and morphometry how skin composition changes with chronological age in periumbilical skin from 25 autopsies in four age groups.",
+    "basis": "inferred"
+   }
   },
   {
    "key": "assi2024dermis",
@@ -16656,7 +16791,12 @@ window.MGA = {
    "pmid": "39406771",
    "openalex": "W4403436250",
    "field": "skin/thickness",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "Line-field confocal OCT shows the papillary dermis in 3D, but its collagen network was not fully described, and no study had predicted individual age from such noninvasive images with machine learning.",
+    "aim": "To train a 3D ResNet-18 network that estimates a person's age from LC-OCT images of the facial skin of 100 healthy Caucasian women.",
+    "basis": "stated"
+   }
   },
   {
    "key": "gupta2024xray",
@@ -16695,7 +16835,12 @@ window.MGA = {
    "pmid": "39532928",
    "openalex": "W4404262344",
    "field": "nucleus/structure",
-   "role": "group"
+   "role": "group",
+   "gap_aim": {
+    "gap": "Super-resolution imaging, electron microscopy and multiomics had given only indirect views of heterochromatin, and a direct measurement of its mesoscale structure in intact cells was missing.",
+    "aim": "To image heterochromatin in intact hydrated human mammary fibroblasts with correlative light and cryo-soft X-ray tomography, measure its domains, perturb it, and describe it with a polymer model.",
+    "basis": "stated"
+   }
   },
   {
    "key": "dogru2024delivery",
@@ -16734,7 +16879,12 @@ window.MGA = {
    "pmid": "39447669",
    "openalex": "W4403627715",
    "field": "transport/engineered-tissue",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "In native cartilage, cell-mediated binding keeps TGF-β activity local and short-lived, which conflicts with tissue engineering, where supplied TGF-β must travel far into constructs or stay for long; whether these reactions limit its delivery had not been examined.",
+    "aim": "To measure how TGF-β binds to cell-made matrix and is taken up by receptors in bovine chondrocyte constructs, and to model how these reactions shape its distribution in engineered cartilage.",
+    "basis": "stated"
+   }
   },
   {
    "key": "petrova2025epidermis",

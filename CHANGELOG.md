@@ -2,6 +2,12 @@
 
 Newest version first. Each entry says what you can do or see differently.
 
+## 0.10.3 — 2026-12-03
+
+Data:
+
+- **Gap and aim for 2023 and 2024.** The 30 papers from 2023 and 2024 now show their *Gap and aim*: skin imaging by ultrasound, optical coherence tomography and microscopy, collagen at the nanoscale, chromatin imaging as a marker in cancer, mechanical reprogramming of aged fibroblasts, TGF-β in fibroblasts and engineered cartilage, and reviews on race and skin. 24 state their gap and aim themselves; for 6 at least one of the two is read from the paper and marked *inferred*.
+
 ## 0.10.2 — 2026-12-03
 
 Data:
