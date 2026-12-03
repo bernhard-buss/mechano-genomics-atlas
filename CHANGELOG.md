@@ -2,6 +2,12 @@
 
 Newest version first. Each entry says what you can do or see differently.
 
+## 0.11.1 — 2026-12-03
+
+Data:
+
+- **Gap and aim for 2003 to 2006.** The 40 papers from 2003 to 2006 now show their *Gap and aim*: chromatin and histone dynamics, single-molecule and optical-tweezer methods, TGF-β, myofibroblasts and collagen loss in aged and photodamaged skin, senescence, matrix stiffness and stem cells, lymphatics and diffusion in tissue, microfabrication, and skin thickness and ethnic differences. 35 state their gap and aim themselves; for 5 the gap is read from the paper and marked *inferred*.
+
 ## 0.11.0 — 2026-12-03
 
 Glossary:

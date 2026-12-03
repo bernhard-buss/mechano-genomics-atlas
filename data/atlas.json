@@ -5314,8 +5314,15 @@
    "openalex": "W365962133",
    "field": "skin/ethnicity",
    "role": "other",
+   "gap_aim": {
+    "gap": "Racial differences in skin properties could explain differences in skin disorders, but they had been minimally studied by objective methods and the data often contradict each other.",
+    "aim": "To review objective data on racial differences in skin, from water loss, water content and corneocytes to blood vessel reactivity, elasticity, pH, lipids, microflora, mast cells and innervation.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "8,14,82;31,35,63"
+    "title": "8,14,82;31,35,63",
+    "gap": "22,26,63",
+    "aim": "50,54,63"
    }
   },
   {
@@ -5352,8 +5359,15 @@
    "openalex": "W2144084989",
    "field": "tgfb/responses",
    "role": "other",
+   "gap_aim": {
+    "gap": "Reports conflicted on how much TGF-β1 fetal fibroblasts make compared with adult ones, and most comparisons used rabbit or mouse wound models.",
+    "aim": "To compare how much growth factor human fetal, keloid and normal adult dermal fibroblasts produce for themselves when grown without serum.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "64,70,65;71,82,79"
+    "title": "64,70,65;71,82,79",
+    "gap": "31,37,52;44,55,79;129,134,49",
+    "aim": "71,77,65;78,89,79"
    }
   },
   {
@@ -5376,7 +5390,15 @@
    "doi": "10.1063/1.1559632",
    "openalex": "W1977024426",
    "field": "physics/molecules",
-   "role": "group"
+   "role": "group",
+   "gap_aim": {
+    "gap": "Complexes of DNA and cationic lipids had been studied in bulk, but how DNA integrates with membranes had not been monitored in real time.",
+    "aim": "To measure the nanomechanics of pulling membrane tubules from vesicles with an optical tweezer and use the tubules to follow DNA assembly on them.",
+    "basis": "stated"
+   },
+   "marks": {
+    "aim": "87,94,92"
+   }
   },
   {
    "key": "soni2003tracking",
@@ -5407,7 +5429,12 @@
    "pmid": "12668471",
    "openalex": "W1999920252",
    "field": "physics/active",
-   "role": "group"
+   "role": "group",
+   "gap_aim": {
+    "gap": "The onset of long-range ordering among randomly moving self-propelled particles had not been explored, for lack of model systems and local probes.",
+    "aim": "To study how dynamic correlation and collective movement begin in 3D in a bath of motile E. coli, with an optically trapped bead as a detector and tracking of fluorescent bacteria.",
+    "basis": "stated"
+   }
   },
   {
    "key": "thannickal2003fak",
@@ -5459,8 +5486,15 @@
    "openalex": "W2053837765",
    "field": "tgfb/responses",
    "role": "other",
+   "gap_aim": {
+    "gap": "TGF-β1 induces myofibroblast differentiation in vitro and in vivo, but the mechanisms regulating this effect were unclear.",
+    "aim": "To show that stable myofibroblast differentiation needs both TGF-β1 and adhesion-dependent signals through integrins and focal adhesion kinase.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "0,13,47;14,29,40;33,59,52;100,108,8;123,137,7"
+    "title": "0,13,47;14,29,40;33,59,52;100,108,8;123,137,7",
+    "gap": "0,6,52;15,28,47;29,44,40",
+    "aim": "20,33,47;34,49,40;61,67,52;107,116,8;121,135,7"
    }
   },
   {
@@ -5501,8 +5535,15 @@
    "openalex": "W2019568643",
    "field": "skin/matrix",
    "role": "other",
+   "gap_aim": {
+    "gap": "Collagen damaged in vitro lowers procollagen production, but how relevant such damage is to collagen damage in aged and photodamaged skin was not clear.",
+    "aim": "To compare collagen damage in aged and photodamaged skin in vivo with damage to type I collagen in 3D culture exposed to MMP-1.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "0,8,73;42,46,63;84,101,56"
+    "title": "0,8,73;42,46,63;84,101,56",
+    "gap": "0,8,73;33,44,74;133,137,63",
+    "aim": "11,19,73;52,56,63;80,95,74;121,124,56"
    }
   },
   {
@@ -5527,8 +5568,15 @@
    "openalex": "W1990859263",
    "field": "transport/diffusion",
    "role": "other",
+   "gap_aim": {
+    "gap": "Diffusion of solutes is critical to articular cartilage, and the composition and structure that may affect it vary with depth from the surface.",
+    "aim": "To measure by FRAP how diffusion coefficients of uncharged dextrans of 3 to 500 kDa vary with depth and molecular size in porcine articular cartilage.",
+    "basis": "inferred"
+   },
    "marks": {
-    "title": "24,33,95"
+    "title": "24,33,95",
+    "gap": "0,9,95",
+    "aim": "14,18,90;23,32,95"
    }
   },
   {
@@ -5573,8 +5621,15 @@
    "openalex": "W2078371849",
    "field": "skin/matrix",
    "role": "other",
+   "gap_aim": {
+    "gap": "Counting fibroblasts in human dermis needs a reliable method that works on routine tissue sections.",
+    "aim": "To validate an image-analysis count of dermal fibroblasts based on the form factor of their nuclei, first in dermal equivalents and then in normal and pathological skin biopsies.",
+    "basis": "inferred"
+   },
    "marks": {
-    "title": "51,61,79"
+    "title": "51,61,79",
+    "gap": "9,20,79;30,36,65",
+    "aim": "39,45,65;46,57,79;92,98,15;164,168,63;169,177,87"
    }
   },
   {
@@ -5603,8 +5658,15 @@
    "openalex": "W1982974441",
    "field": "skin/epidermis",
    "role": "other",
+   "gap_aim": {
+    "gap": "Most studies of epidermal thickness included only a few subjects, larger ones used biopsies from many body parts or one region only, and preparation distorts skin morphology.",
+    "aim": "To measure stratum corneum and cellular epidermis thickness in cryoprepared biopsies from three body sites of 71 volunteers and relate it to age, sex, skin type, pigmentation, blood content and smoking.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "0,19,71;103,112,82"
+    "title": "0,19,71;103,112,82",
+    "gap": "16,35,71;83,91,87;158,162,63",
+    "aim": "11,26,69;40,49,64;76,84,87;151,160,82"
    }
   },
   {
@@ -5653,8 +5715,14 @@
    "openalex": "W2061940955",
    "field": "transport/range",
    "role": "other",
+   "gap_aim": {
+    "gap": "Long-term expression of VEGF for therapeutic angiogenesis can produce abnormal vessels and haemangiomas, which questions its therapeutic use.",
+    "aim": "To relate the dose of delivered VEGF in adult muscle to normal or aberrant angiogenesis, and test whether the level in the microenvironment rather than the total dose decides the outcome.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "49,53,99"
+    "title": "49,53,99",
+    "aim": "14,18,99"
    }
   },
   {
@@ -5683,8 +5751,15 @@
    "openalex": "W2165568231",
    "field": "tgfb/responses",
    "role": "other",
+   "gap_aim": {
+    "gap": "Myofibroblasts are key targets for anti-fibrotic therapy, but little was known about what controls their proliferation, differentiation and death.",
+    "aim": "To test whether CTGF mediates TGF-β induction of the myofibroblast phenotype and how EGF and IGF decide between proliferation and myofibroblast differentiation.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "43,53,79;54,67,38;72,85,47;86,101,40"
+    "title": "43,53,79;54,67,38;72,85,47;86,101,40",
+    "gap": "0,14,47;40,48,48;105,118,38;120,135,40",
+    "aim": "30,35,52;53,66,47;112,125,38;144,159,40"
    }
   },
   {
@@ -5721,8 +5796,15 @@
    "openalex": "W2046155008",
    "field": "skin/thickness",
    "role": "other",
+   "gap_aim": {
+    "gap": "Age-related changes in skin had been studied extensively in histological sections, but in vivo imaging data were rare.",
+    "aim": "To characterize the layers of epidermis and upper dermis in vivo by confocal laser scanning microscopy and OCT in a younger and an older group of volunteers.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "49,53,63;88,96,85;127,144,84"
+    "title": "49,53,63;88,96,85;127,144,84",
+    "gap": "23,27,63;60,72,87",
+    "aim": "30,39,64;50,56,65;68,76,85;107,110,84"
    }
   },
   {
@@ -5751,8 +5833,15 @@
    "openalex": "W2081260335",
    "field": "skin/matrix",
    "role": "other",
+   "gap_aim": {
+    "gap": "Methods for collagen orientation in tissue need biopsies and are invasive or destructive, a non-invasive method was needed, and few reports had determined collagen orientation in real human tissue by SHG.",
+    "aim": "To build a reflection SHG polarimetry probe and use it to characterize the orientation of collagen fibres in human reticular and papillary dermis.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "20,28,73;50,56,65"
+    "title": "20,28,73;50,56,65",
+    "gap": "12,20,73;48,56,87;200,203,86",
+    "aim": "22,25,86;90,98,73;115,124,67;129,138,66;139,145,65"
    }
   },
   {
@@ -5793,8 +5882,15 @@
    "openalex": "W1970779494",
    "field": "tgfb/signalling",
    "role": "other",
+   "gap_aim": {
+    "gap": "It was unclear whether too much TGF-β or an exaggerated cellular response to it drives the activated fibroblast in scleroderma.",
+    "aim": "To examine whether normal skin fibroblasts express PPARγ and how it alters TGF-β-induced collagen and other pro-fibrotic responses.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "14,40,52;89,93,63;94,105,79;120,132,38"
+    "title": "14,40,52;89,93,63;94,105,79;120,132,38",
+    "gap": "32,37,52;101,111,79",
+    "aim": "26,30,63;31,42,79;75,80,52;89,97,73;112,120,48"
    }
   },
   {
@@ -5846,7 +5942,15 @@
    "pmid": "14722673",
    "openalex": "W1997971479",
    "field": "transport/skin",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "Which lymphoscintigraphy technique to use remained controversial, criteria based on lymph nodes fail once nodes are removed, and lymphatic vessels had received little attention.",
+    "aim": "To determine the injection site, intradermal or subcutaneous, that best shows lymphatic vessels in lymphoscintigraphy.",
+    "basis": "stated"
+   },
+   "marks": {
+    "aim": "48,60,70"
+   }
   },
   {
    "key": "banerjee2004operator",
@@ -5882,8 +5986,15 @@
    "openalex": "W2128615006",
    "field": "physics/molecules",
    "role": "group",
+   "gap_aim": {
+    "gap": "Fluctuations in the state of the operator, where repressors bind DNA, matter for gene expression, but this had not been explored in depth.",
+    "aim": "To study operator state fluctuations over the whole bacterial growth cycle by single-cell analysis of synthetic unregulated and negative-feedback gene circuits, with simple models.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "40,55,36"
+    "title": "40,55,36",
+    "gap": "81,96,36",
+    "aim": "78,89,89"
    }
   },
   {
@@ -5915,7 +6026,15 @@
    "pmid": "15298903",
    "openalex": "W2092485538",
    "field": "physics/molecules",
-   "role": "group"
+   "role": "group",
+   "gap_aim": {
+    "gap": "Earlier experiments on membrane tethers had addressed only the mechanics of tether formation, in artificial and natural membranes.",
+    "aim": "To explore the dynamics of membrane nanotubulation from multilamellar vesicles under a point force from an optical tweezer, using modulation of the trap, and to use the tubules to follow DNA self-assembly on membranes.",
+    "basis": "stated"
+   },
+   "marks": {
+    "aim": "115,122,92"
+   }
   },
   {
    "key": "quan2004uv",
@@ -5951,8 +6070,15 @@
    "openalex": "W1975766417",
    "field": "tgfb/responses",
    "role": "other",
+   "gap_aim": {
+    "gap": "Sunlight lowers type I procollagen, a key feature of photoageing, but the molecular mechanisms of this reduction in photoaged skin remained mostly unknown.",
+    "aim": "To shed light on these mechanisms by testing whether UV irradiation impairs TGF-β/Smad signalling in human skin by lowering the TGF-β type II receptor.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "38,46,73;50,59,46;66,70,63;83,109,52;129,133,55"
+    "title": "38,46,73;50,59,46;66,70,63;83,109,52;129,133,55",
+    "gap": "23,34,74;53,64,46;126,130,63",
+    "aim": "76,81,52;82,86,55;107,111,63"
    }
   },
   {
@@ -5979,7 +6105,16 @@
    "doi": "10.1063/1.1791325",
    "openalex": "W1970351923",
    "field": "physics/active",
-   "role": "group"
+   "role": "group",
+   "gap_aim": {
+    "gap": "Active particles such as swimming bacteria form coherent structures with finite lifetimes, and static optical tweezer experiments could not capture the dynamic correlations these create.",
+    "aim": "To present a method using an intensity-modulated optical tweezer to measure the dynamic viscosity of a bath of active bacteria and the temporal dynamics of their aggregates.",
+    "basis": "stated"
+   },
+   "marks": {
+    "gap": "110,117,92",
+    "aim": "57,64,92"
+   }
   },
   {
    "key": "williams2004postbake",
@@ -6002,8 +6137,15 @@
    "openalex": "W1975156481",
    "field": "delivery/microneedles",
    "role": "other",
+   "gap_aim": {
+    "gap": "SU-8 is widely used for high aspect ratio microstructures, but processing is challenging and reported results are often hard to reproduce.",
+    "aim": "To study how reducing stress during the post-bake affects lithography of ultra-thick, high aspect ratio SU-8 structures.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "74,86,3"
+    "title": "74,86,3",
+    "gap": "29,41,3",
+    "aim": "91,103,3"
    }
   },
   {
@@ -6030,7 +6172,16 @@
    "doi": "10.1063/1.1821647",
    "openalex": "W2089164693",
    "field": "physics/molecules",
-   "role": "group"
+   "role": "group",
+   "gap_aim": {
+    "gap": "The forces ribosomes exert to unzip mRNA are crucial for gene expression, but single-molecule force measurements on ribosomes are difficult and had not been attempted.",
+    "aim": "To determine the stalling force of the ribosome motor from the kinetics of translation, using oligomers hybridized to mRNA.",
+    "basis": "stated"
+   },
+   "marks": {
+    "gap": "4,10,1;36,40,36;78,93,94",
+    "aim": "118,122,36"
+   }
   },
   {
    "key": "debacqchainiaux2005uvb",
@@ -6094,8 +6245,15 @@
    "openalex": "W2171518963",
    "field": "senescence/markers",
    "role": "other",
+   "gap_aim": {
+    "gap": "Very few studies of UV effects on skin cells had looked at long-term effects.",
+    "aim": "To develop a model of premature senescence in human skin fibroblasts by repeated subcytotoxic UVB exposure and test whether it acts through TGF-β1 signalling.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "27,31,63;32,43,79;92,102,45;115,121,52"
+    "title": "27,31,63;32,43,79;92,102,45;115,121,52",
+    "gap": "34,38,63",
+    "aim": "32,42,45;52,56,63;57,68,79;140,146,52"
    }
   },
   {
@@ -6136,8 +6294,14 @@
    "openalex": "W1998277181",
    "field": "transport/skin",
    "role": "other",
+   "gap_aim": {
+    "gap": "Lymphoedema after breast cancer is a common problem whose mechanisms were poorly understood, and the view that it results simply from axillary lymphatic obstruction appeared incomplete.",
+    "aim": "To test in 11 women whether regional failure of epifascial lymphatics underlies regional swelling, by comparing swelling along the forearm with lymph drainage measured by lymphoscintigraphy.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "100,106,50"
+    "title": "100,106,50",
+    "gap": "25,31,50"
    }
   },
   {
@@ -6170,8 +6334,15 @@
    "openalex": "W2017915274",
    "field": "skin/thickness",
    "role": "other",
+   "gap_aim": {
+    "gap": "Absolute epidermal and dermal thicknesses vary between measuring methods and with age, race, sex and sun damage, which makes skin characteristics hard to translate from one patient to another.",
+    "aim": "To propose a relative thickness index that compares facial sites within each subject, based on histometric measurements of cadaver skin.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "19,33,71"
+    "title": "19,33,71",
+    "gap": "9,18,64;23,41,71;125,129,63",
+    "aim": "131,135,63"
    }
   },
   {
@@ -6219,7 +6390,16 @@
    "pmid": "16162670",
    "openalex": "W2104999329",
    "field": "transport/range",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "Bystander responses to radiation were mostly shown in single-cell cultures, whose relevance is doubtful because the effect needs cell-to-cell interaction, so its significance for human health remained unclear.",
+    "aim": "To test for bystander responses, micronuclei and apoptosis, in reconstructed 3D human skin tissue irradiated at defined locations with a charged-particle microbeam.",
+    "basis": "stated"
+   },
+   "marks": {
+    "gap": "0,9,61;54,65,89",
+    "aim": "12,21,61;49,58,39;86,90,63"
+   }
   },
   {
    "key": "waller2005aging",
@@ -6243,8 +6423,15 @@
    "openalex": "W2053566915",
    "field": "skin/thickness",
    "role": "other",
+   "gap_aim": {
+    "gap": "Ageing affects skin appearance, structure, mechanics and barrier function, and much remained to be done to reach consensus on how age affects skin structure and function.",
+    "aim": "To review quantitative bioengineering measurements of how blood flow, pH, thickness and ultrasound echogenicity of skin change with age.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "8,12,63;97,107,83"
+    "title": "8,12,63;97,107,83",
+    "gap": "0,6,46;15,19,63",
+    "aim": "88,98,83;115,119,63"
    }
   },
   {
@@ -6297,8 +6484,15 @@
    "openalex": "W1991092008",
    "field": "skin/ethnicity",
    "role": "other",
+   "gap_aim": {
+    "gap": "Europeans and Asians are commonly thought to age differently in their skin, but data were limited and no study had compared skin ageing in the two populations rigorously.",
+    "aim": "To evaluate in a pilot study how age and sun exposure affect the main clinical signs of facial skin ageing, wrinkles and pigmented spots, in Chinese and French women.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "0,4,63;5,11,46"
+    "title": "0,4,63;5,11,46",
+    "gap": "14,20,82;70,74,63;129,135,46",
+    "aim": "95,99,63;100,106,46"
    }
   },
   {
@@ -6343,8 +6537,15 @@
    "openalex": "W2166140642",
    "field": "delivery/microneedles",
    "role": "other",
+   "gap_aim": {
+    "gap": "Hollow microneedles could deliver drugs into skin, but the infusion rate needed to be increased and controlled.",
+    "aim": "To quantify how insertion depth, retraction, pressure, needle geometry and hyaluronidase affect flow through hollow glass microneedles into human cadaver skin, and find the barriers that limit it.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "27,39,93"
+    "title": "27,39,93",
+    "gap": "7,19,93;45,49,63",
+    "aim": "122,134,93;154,158,63"
    }
   },
   {
@@ -6371,7 +6572,12 @@
    "doi": "10.1088/0960-1317/16/2/012",
    "openalex": "W2163781698",
    "field": "delivery/microneedles",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "Techniques for making multi-level microstructures often need complex and expensive equipment that is slow and not readily accessible.",
+    "aim": "To fabricate multi-level SU-8 microstructures of up to six layers with several coating and exposure steps but only one developing step.",
+    "basis": "stated"
+   }
   },
   {
    "key": "herbig2006primates",
@@ -6407,8 +6613,15 @@
    "openalex": "W2042000503",
    "field": "senescence/markers",
    "role": "other",
+   "gap_aim": {
+    "gap": "Whether cellular senescence contributes to the ageing of organisms had been controversial.",
+    "aim": "To assay skin of ageing baboons for telomere dysfunction and other markers of senescent fibroblasts.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "9,19,45;23,28,46"
+    "title": "9,19,45;23,28,46",
+    "gap": "17,27,45;47,53,46",
+    "aim": "9,13,63;17,23,46;78,87,45;88,99,79"
    }
   },
   {
@@ -6436,8 +6649,15 @@
    "openalex": "W2024978863",
    "field": "physics/molecules",
    "role": "group",
+   "gap_aim": {
+    "gap": "Biomolecules such as mRNA can take many conformations, which averages over whole populations hide.",
+    "aim": "To describe a method that measures fluorescence anisotropy of one molecule at a time in a confocal volume, and use it to probe the range of mRNA conformations and their dynamics.",
+    "basis": "inferred"
+   },
    "marks": {
-    "title": "57,72,94"
+    "title": "57,72,94",
+    "gap": "21,25,36",
+    "aim": "90,98,85;140,144,36"
    }
   },
   {
@@ -6458,8 +6678,15 @@
    "openalex": "W2026209513",
    "field": "skin/ethnicity",
    "role": "other",
+   "gap_aim": {
+    "gap": "People with skin of colour are most of the world's population, yet the literature on their skin is limited, and reported ethnic differences are unclear because studies contradict each other.",
+    "aim": "To review whether skin structure and function differ between ethnic skin types, covering epidermis, dermis and biophysical properties.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "0,6,82;44,48,63"
+    "title": "0,6,82;44,48,63",
+    "gap": "12,16,63;121,127,82",
+    "aim": "18,22,63;61,67,82;89,98,64;100,106,65"
    }
   },
   {
@@ -6504,8 +6731,15 @@
    "openalex": "W1983409792",
    "field": "tgfb/responses",
    "role": "other",
+   "gap_aim": {
+    "gap": "The causes and mechanisms of nasal polyp formation were still poorly understood, and TGF-β may contribute through fibroblast activation.",
+    "aim": "To study how TGF-β1 and TGF-β2 affect proliferation and myofibroblast differentiation of nasal polyp fibroblasts, and how fluticasone propionate inhibits these effects.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "14,40,52;78,88,79"
+    "title": "14,40,52;78,88,79",
+    "gap": "85,90,52;114,124,79",
+    "aim": "13,19,52;38,51,38;56,69,47;70,85,40;101,112,79"
    }
   },
   {
@@ -6550,8 +6784,15 @@
    "openalex": "W1631191622",
    "field": "skin/matrix",
    "role": "other",
+   "gap_aim": {
+    "gap": "Collagen synthesis is reduced in chronologically aged and in photodamaged skin, but the mechanisms behind this loss had not been fully delineated.",
+    "aim": "To test whether both ageing of the fibroblasts themselves and weaker mechanical stimulation in aged dermis contribute to reduced type I and III collagen production.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "10,18,73;49,58,46"
+    "title": "10,18,73;49,58,46",
+    "gap": "0,8,73;74,78,63",
+    "aim": "21,27,46;35,46,79;69,91,1;144,152,73"
    }
   },
   {
@@ -6584,8 +6825,15 @@
    "openalex": "W2134208433",
    "field": "mechanotransduction/force",
    "role": "other",
+   "gap_aim": {
+    "gap": "Microenvironments appear to matter for stem cell lineage, but direct effects of matrix physical properties such as stiffness on naive stem cells had yet to be examined.",
+    "aim": "To show how matrix elasticity directs lineage specification of naive mesenchymal stem cells, and the role of non-muscle myosin II in sensing it.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "26,35,44"
+    "title": "26,35,44",
+    "gap": "39,48,44;115,124,2",
+    "aim": "81,91,44;120,126,4"
    }
   },
   {
@@ -6614,8 +6862,15 @@
    "openalex": "W2005502890",
    "field": "nucleus/structure",
    "role": "group",
+   "gap_aim": {
+    "gap": "Local chromatin compaction changes dynamically to regulate genetic processes, which calls for measuring chromatin fluidity directly in single living cells.",
+    "aim": "To map chromatin compaction in single live cells with anisotropy imaging and polarization modulation microscopy of tagged core and linker histones, and follow it through perturbations and the cell cycle.",
+    "basis": "inferred"
+   },
    "marks": {
-    "title": "0,9,21;75,82,15"
+    "title": "0,9,21;75,82,15",
+    "gap": "6,15,21;16,26,24",
+    "aim": "7,16,21;17,27,24;138,146,26"
    }
   },
   {
@@ -6648,8 +6903,15 @@
    "openalex": "W2102733735",
    "field": "nucleus/structure",
    "role": "group",
+   "gap_aim": {
+    "gap": "Histone mobility in the nucleus had been measured, but the mechanisms of their diffusion and the roles of linker histones remained unclear.",
+    "aim": "To explore by fluorescence correlation and recovery measurements in living HeLa cells how core and linker histones diffuse and how this couples to local chromatin assembly.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "28,36,26"
+    "title": "28,36,26",
+    "gap": "0,16,25;24,31,15;79,88,95;113,121,26",
+    "aim": "106,114,26;153,162,21"
    }
   },
   {
@@ -6694,8 +6956,15 @@
    "openalex": "W2088566849",
    "field": "senescence/markers",
    "role": "other",
+   "gap_aim": {
+    "gap": "p16INK4a expression rises in senescent human fibroblasts in vitro, but no data existed on whether it depends on age in vivo.",
+    "aim": "To test whether p16INK4a expression in human skin correlates with donor age, along with its repressor BMI1, in samples aged 0–20, 21–70 and 71–95 years.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "52,57,46;67,71,63"
+    "title": "52,57,46;67,71,63",
+    "gap": "29,38,45;45,56,79",
+    "aim": "45,49,63"
    }
   },
   {
@@ -6732,8 +7001,15 @@
    "openalex": "W2070832439",
    "field": "skin/epidermis",
    "role": "other",
+   "gap_aim": {
+    "gap": "In vivo studies of epidermal thickness had included only a few subjects, while larger studies were based on histology of many body parts or of one site only.",
+    "aim": "To assess the precision of OCT for epidermal thickness and the effects of age, sex, skin type and body site on it in vivo.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "16,35,71;49,66,84;103,112,82"
+    "title": "16,35,71;49,66,84;103,112,82",
+    "gap": "19,38,71;108,117,87",
+    "aim": "27,30,84;35,54,71;84,93,82"
    }
   },
   {
@@ -6758,8 +7034,15 @@
    "openalex": "W2082359849",
    "field": "nucleus/structure",
    "role": "group",
+   "gap_aim": {
+    "gap": "Chromatin states are kept and changed by enzymes that tune its local fluidity and so DNA access, and unfolding experiments had measured the forces holding chromatin together, but not its local fluidity.",
+    "aim": "To map the local fluidity of chromatin fibres from HeLa cells with optical trap modulation force spectroscopy as they are unfolded mechanically or digested by trypsin.",
+    "basis": "inferred"
+   },
    "marks": {
-    "title": "28,37,21;53,65,92"
+    "title": "28,37,21;53,65,92",
+    "gap": "0,9,21;140,146,1",
+    "aim": "29,38,21;67,79,92"
    }
   },
   {
