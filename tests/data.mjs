@@ -133,6 +133,16 @@ for (const p of D.papers) {
   for (const h of [p, ...D.claims.filter(c => c.paper === p.key)]) for (const e of h.background || []) if (cited.has(paperKey(e.id))) fail(`${h.key || h.id}: background ${e.id} is also cited by ${p.key}`);
 }
 
+// gap and aim (optional per paper while papers are being done, additive): two short texts and the basis, nothing else
+for (const p of D.papers) {
+  if (!("gap_aim" in p)) continue;
+  const g = p.gap_aim;
+  if (!g || typeof g !== "object") { fail(`paper ${p.key}: gap_aim is no object`); continue; }
+  const extra = Object.keys(g).filter(k => !["gap", "aim", "basis"].includes(k));
+  if (extra.length) fail(`paper ${p.key}: gap_aim has ${extra}`);
+  for (const k of ["gap", "aim"]) if (typeof g[k] !== "string" || !g[k].trim() || g[k].split(/\s+/).length > 70) fail(`paper ${p.key}: gap_aim.${k} is empty or too long`);
+  if (!["stated", "inferred"].includes(g.basis)) fail(`paper ${p.key}: gap_aim.basis ${g.basis}`);
+}
 // figures (optional per paper, additive): papers from 2020 on only. An image (img, thumb) only under an allowed licence
 // and not third-party material; any other figure has no image, only a link to the publisher (https, new tab in the
 // viewer). A caption is ours (own) or the published one (verbatim, only with an image), or there is none.

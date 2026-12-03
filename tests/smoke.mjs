@@ -728,6 +728,24 @@ function run(screen, opts = {}) {
       }
       const multi = figs.find(f => f.claims.length > 1);
       if (multi && !/shown above/.test(M.paperPanel(multi.paper))) fail(`${screen}: ${multi.id} serves ${multi.claims.length} claims but no "shown above" chip`);
+      // gap and aim: under the title and links, above the top figure and the claims; "inferred" only where so
+      {
+        const withGap = D.papers.filter(pp => pp.gap_aim);
+        const pk = (figs.find(f => f.role === "top") || {}).paper, pp = D.papers.find(x => x.key === pk);
+        const own = pp.gap_aim;
+        for (const basis of ["stated", "inferred"]) {
+          pp.gap_aim = { gap: "What was open <before>.", aim: "What they set out to do.", basis };
+          const h = M.paperPanel(pk), iG = h.indexOf('class="gapaim"'), iF = h.indexOf('class="fig'), iL = h.indexOf('<div class="links">'), iC = h.indexOf("<h3>Claims");
+          if (!(iL < iG && iG < iF && iF < iC)) fail(`${screen}: Gap and aim of ${pk} is not between the links and the top figure (${iL}, ${iG}, ${iF}, ${iC})`);
+          if (!/<h3>Gap and aim/.test(h) || !h.includes("What was open &lt;before&gt;.") || !h.includes("What they set out to do.")) fail(`${screen}: the Gap and aim section of ${pk} lacks its heading or texts`);
+          if (/class="inf"/.test(h) !== (basis === "inferred")) fail(`${screen}: the "inferred" label of a ${basis} gap`);
+          if (!/data-help="papers\/gap"/.test(h)) fail(`${screen}: Gap and aim has no help link`);
+        }
+        pp.gap_aim = own; if (!own) delete pp.gap_aim;
+        const none = D.papers.find(x => !x.gap_aim);
+        if (none && /class="gapaim"/.test(M.paperPanel(none.key))) fail(`${screen}: a paper without a gap shows the section`);
+        for (const x of withGap) if (!/class="gapaim"/.test(M.paperPanel(x.key))) fail(`${screen}: ${x.key} has a gap_aim but no section`);
+      }
       // the lightbox
       const lb = byId.get("lightbox"), img = figs.find(f => f.img), link = figs.find(f => !f.img);
       M.select(img.paper); await drain();

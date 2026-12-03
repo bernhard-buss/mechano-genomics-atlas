@@ -2,6 +2,12 @@
 
 Newest version first. Each entry says what you can do or see differently.
 
+## 0.10.0 — 2026-12-03
+
+Papers:
+
+- **Gap and aim.** A paper's details can now show a short *Gap and aim* section under the title and links, above its figures and claims: in two sentences, the gap in knowledge or method the authors set out to close, and what they did to close it. It is written in our own words from the paper's full text and goes no further than the paper does. Most papers state their gap and aim themselves; where one does not, it is read from the paper as a whole and marked *inferred*. Help › Papers and sources › Gap and aim explains it. The texts themselves arrive paper by paper, newest first, in the next data updates.
+
 ## 0.9.4 — 2026-12-03
 
 Internal and reliability (nothing changes in the page itself):

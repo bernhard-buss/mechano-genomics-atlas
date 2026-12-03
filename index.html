@@ -257,6 +257,8 @@ a{color:var(--accent)}
 .fcap{font-style:normal}
 .fwhy{color:var(--soft);font-size:11.5px}
 .fseen{font-size:12px;color:var(--soft);margin:6px 0}
+.gapaim p{margin:4px 0 6px;font-size:13.5px;line-height:1.45}
+.gapaim .inf{font-size:10.5px;font-weight:550;text-transform:none;letter-spacing:0;color:var(--soft);border:1px solid var(--rule);border-radius:9px;padding:0 6px;margin-left:6px;vertical-align:1px}
 .fseen button,.fseen a{font:inherit;color:var(--accent);background:none;border:0;padding:0;cursor:pointer;text-decoration:underline}
 #lightbox{position:fixed;inset:var(--lbtop,0px) 0 0 0;width:auto;height:auto;max-width:none;max-height:none;margin:0;z-index:28;padding:0;border:0;background:rgba(8,10,12,.95);color:#eee}
 #lightbox[open]{display:flex;flex-direction:column}
@@ -529,7 +531,7 @@ kbd{font:11.5px ui-monospace,Menlo,monospace;border:1px solid var(--rule);border
 <script src="data/atlas.js"></script>
 <script>
 "use strict";
-const VERSION = "0.9.4";
+const VERSION = "0.10.0";
 
 // >>> layout
 // Pure functions: the same data and view give the same picture (tests/layout.mjs runs this block).
@@ -1886,6 +1888,16 @@ function updateStarBar() {
     : STARS.size ? "Show only the starred papers and claims (and the papers of starred claims)" : "Nothing starred yet: star a paper or claim with ☆ in its details";
 }
 $("staronly").addEventListener("click", () => setStarOnly(!S.starOnly));
+// ---------- gap and aim ----------
+// The main gap the authors set out to close and what they did about it, in our words: as the paper states it
+// (basis stated) or, where it names none, read from the paper as a whole (inferred, marked so). Not every paper has one yet.
+function gapHtml(key) {
+  const g = P.get(key).gap_aim;
+  if (!g) return "";
+  const inf = g.basis === "inferred" ? ` <span class="inf" title="The paper names no gap or aim of its own: read from the paper as a whole">inferred</span>` : "";
+  return `<section class="gapaim" aria-label="Gap and aim"><h3>Gap and aim${inf} <a class="hl" href="#help/papers/gap" data-help="papers/gap">ⓘ</a></h3>` +
+    `<p><b>Gap.</b> ${esc(g.gap)}</p><p><b>Aim.</b> ${esc(g.aim)}</p></section>`;
+}
 // ---------- figures ----------
 // A paper's figures (papers from 2020 on): `img` only where the licence allows it on this site (CC BY, CC BY-SA,
 // CC0, not third-party material: the export decides); every other figure is a link card that opens the publisher in a
@@ -2009,6 +2021,7 @@ function paperPanel(key) {
     <p class="au" data-authors="${esc(au.join(", "))}">${auHtml}</p>
     <p class="meta"><i>${esc(p.venue)}</i> · ${esc(pdate(p))}</p>
     <div class="links">${links}</div>
+    ${gapHtml(key)}
     ${topFigure(key, seen)}
     <h3>Claims (${cs.length}) <a class="hl" href="#help/claims/what" data-help="claims/what">ⓘ</a></h3>
     ${cs.length ? cs.map(c => claimCard(c, { compact: false, seen })).join("") : `<p class="lead">No claims of this paper have been checked yet.</p>`}
@@ -2697,6 +2710,8 @@ const HELP = [
       Doctoral theses and an author correction are not drawn. Papers of other groups will come in only where a checked claim builds on them. Works outside the atlas can be opened from the panel without being drawn (${hl("claims/outside", "outside the atlas")}).</p>`],
     ["biblio", "Where the details come from", () => `<p>Authors, title, journal, year and month come from Crossref, by each paper's DOI; PubMed and OpenAlex numbers and the citations inside the atlas from OpenAlex. Nothing bibliographic is typed by hand, except where Crossref lists no authors and they were read from the paper.</p>
       <p>Abstracts are not shown: most belong to their publishers. The links lead to the paper (DOI), PubMed and OpenAlex.</p>`],
+    ["gap", "Gap and aim", () => `<p>Under a paper's title and links, <b>Gap and aim</b> says in two short sentences which gap in knowledge (or in method) the authors set out to close, and what they did to close it. It is written in our own words from the paper's full text, never from its abstract alone, and nothing in it goes beyond what the paper says.</p>
+      <p>Most papers state their gap and aim themselves, typically at the end of the introduction. Where a paper does not, it is read from the paper as a whole and marked <span class="inf">inferred</span>. Papers are being done newest first: those of ${n("gapfrom")} on have one so far (${n("gaps")} papers); the others will follow.</p>`],
     ["fields", "The tree of fields", () => `<p>The fields and the field of each paper are a <b>first draft</b> of 2026-12-01, proposed from the titles of the papers and still to be reviewed. Names, borders and assignments may change.</p>`],
   ] },
   { topic: "claims", title: "Claims", entries: [
@@ -2756,6 +2771,9 @@ function computeNumbers() {
   N.span = `${Math.min(...ys)}–${Math.max(...ys)}`;
   N.lastYear = Math.max(...ys);
   N.oldest = plabel(D.centre);
+  const gy = D.papers.filter(p => p.gap_aim).map(p => p.year);
+  N.gaps = gy.length;
+  N.gapfrom = gy.length ? Math.min(...gy) : "–";
   const mains = D.fields.filter(f => (f.parent || null) === START);      // the sectors of the start view, and their sub-fields
   N.mainFields = mains.length;
   N.subFields = D.fields.filter(f => f.parent && f.parent !== START && mains.some(m => within(f.id, m.id))).length;
