@@ -13644,7 +13644,12 @@ window.MGA = {
    "pmid": "31877514",
    "openalex": "W2981514249",
    "field": "skin/thickness",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "Much is known about the chemistry and function of skin, but little about its thickness, roughness and undulation at different body sites, and at most sites these measures were still unknown.",
+    "aim": "To map with optical coherence tomography the thickness of the epidermis and stratum corneum, surface roughness and junction undulation at 21 body sites.",
+    "basis": "stated"
+   }
   },
   {
    "key": "idda2020senescence",
@@ -13687,7 +13692,12 @@ window.MGA = {
    "pmid": "32160592",
    "openalex": "W3010870651",
    "field": "senescence/markers",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "The link between cell senescence and ageing is still poorly understood, and only a few studies had measured how senescent cells accumulate with age in human tissues.",
+    "aim": "To build tissue arrays of 10 major organs from young, middle-aged and old people and map the cells positive for senescence markers such as p16 and p21.",
+    "basis": "stated"
+   }
   },
   {
    "key": "lin2019aging",
@@ -13718,7 +13728,12 @@ window.MGA = {
    "pmid": "31747129",
    "openalex": "W2989987324",
    "field": "skin/ethnicity",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "Studies of how Caucasian and Asian skin age differently mostly looked at the stratum corneum, differences between individuals often outweighed those between groups, and none compared them histopathologically.",
+    "aim": "To compare intrinsic ageing of Caucasian and Asian skin from a histopathological view with in vivo harmonic generation microscopy, measuring basal-cell and tissue parameters.",
+    "basis": "stated"
+   }
   },
   {
    "key": "shimojo2020asian",
@@ -13753,7 +13768,12 @@ window.MGA = {
    "pmid": "32356424",
    "openalex": "W3023157917",
    "field": "skin/ethnicity",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "The absorption and scattering of light in the skin layers shape laser treatment and diagnosis, but such values had been measured for Caucasian and African skin and were lacking for Asian skin.",
+    "aim": "To measure the absorption and reduced scattering coefficients of Asian epidermis, dermis and subcutaneous fat from 400 to 1100 nm, and use them to estimate optical penetration depth and energy deposition.",
+    "basis": "stated"
+   }
   },
   {
    "key": "soleboldo2020priming",
@@ -13800,7 +13820,12 @@ window.MGA = {
    "pmid": "32327715",
    "openalex": "W3020212197",
    "field": "senescence/fibroblasts",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "Fibroblast heterogeneity in human skin was well known but had not been analysed systematically, and an earlier single-cell study had used sun-exposed skin, where photoageing may confound the data.",
+    "aim": "To sequence more than 5,000 fibroblasts from sun-protected skin of younger and older donors, define their subpopulations and see how they change with intrinsic ageing.",
+    "basis": "stated"
+   }
   },
   {
    "key": "venkatachalapathy2020primed",
@@ -13827,7 +13852,12 @@ window.MGA = {
    "pmid": "32023167",
    "openalex": "W3005380728",
    "field": "disease/cancer",
-   "role": "group"
+   "role": "group",
+   "gap_aim": {
+    "gap": "Subpopulations of fibroblasts are activated in the stroma around tumours, but the mechanisms of this selective activation were not understood, and the link between cell geometry and nuclear mechanotransduction in 3D tumour settings had not been established.",
+    "aim": "To test whether the varied geometry of fibroblasts tunes their activation, in a 3D coculture of fibroblasts and tumour spheroids, by mapping nuclear and chromatin features to activation levels.",
+    "basis": "stated"
+   }
   },
   {
    "key": "yang2020lineages",
@@ -13866,7 +13896,12 @@ window.MGA = {
    "pmid": "32343706",
    "openalex": "W3017662469",
    "field": "learning",
-   "role": "group"
+   "role": "group",
+   "gap_aim": {
+    "gap": "Many single-cell methods destroy the sample, so they give only snapshots of different cells at different times, which makes it hard to trace cell lineages.",
+    "aim": "To develop ImageAEOT, which embeds single-cell data with an autoencoder and traces pseudo-lineages between time points by optimal transport, and to test it on single-cell imaging data.",
+    "basis": "stated"
+   }
   },
   {
    "key": "pedrazzani2020lcoct",
@@ -13913,7 +13948,12 @@ window.MGA = {
    "pmid": "31799766",
    "openalex": "W2992921969",
    "field": "skin/thickness",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "Line-field confocal OCT gives real-time optical biopsies of the skin, but exactly which dermal area it shows had never been identified.",
+    "aim": "To match LC-OCT images against histology of the very same skin area, validate a non-invasive measure of superficial dermis thickness, and use it to assess age-related changes.",
+    "basis": "stated"
+   }
   },
   {
    "key": "roy2020rejuvenation",
@@ -13952,7 +13992,12 @@ window.MGA = {
    "pmid": "32350144",
    "openalex": "W3022615893",
    "field": "cell-state/ageing",
-   "role": "group"
+   "role": "group",
+   "gap_aim": {
+    "gap": "Replacing aged connective tissue with reprogrammed fibroblasts is a promising therapy, but major hurdles remain, as reprogramming methods can give cells mutations that raise their oncogenic potential.",
+    "aim": "To rejuvenate fibroblasts by partially reprogramming them under lateral confinement and then letting them redifferentiate in 3D collagen-I matrices, and to compare the resulting cells with their parent fibroblasts.",
+    "basis": "stated"
+   }
   },
   {
    "key": "uhler2020coronavirus",
@@ -13975,7 +14020,12 @@ window.MGA = {
    "pmid": "32242128",
    "openalex": "W3014361958",
    "field": "disease",
-   "role": "group"
+   "role": "group",
+   "gap_aim": {
+    "gap": "Coronaviruses are far more dangerous for older people, and why ageing host cells favour the virus was not explained by biochemical views alone.",
+    "aim": "To present a mechano-genomic view in which ageing changes cytoskeletal signalling and 3D genome organization in host cells, and these genomic changes could fuel viral replication.",
+    "basis": "inferred"
+   }
   },
   {
    "key": "tsuboi2020dsc",
@@ -14014,7 +14064,12 @@ window.MGA = {
    "pmid": "32147390",
    "openalex": "W3009464153",
    "field": "delivery/cell-therapy",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "Few effective treatments exist for male and especially female pattern hair loss, while cell-based therapies with patients' own or donor cells had begun to be used clinically.",
+    "aim": "To test the safety and efficacy of injecting cultured autologous dermal sheath cup cells for male and female pattern hair loss in a randomized, placebo-controlled, double-blind dose-finding trial.",
+    "basis": "stated"
+   }
   },
   {
    "key": "cordeiro2020templates",
@@ -14073,7 +14128,12 @@ window.MGA = {
    "pmid": "32856172",
    "openalex": "W3082455013",
    "field": "delivery/microneedles",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "The established ways of making templates for microneedle arrays can be restrictive for complex needle designs and geometries.",
+    "aim": "To print microneedle array templates of varied height, shape, base width and spacing by two-photon polymerization, make moulds and polymer arrays from them, and test their skin insertion and drug delivery.",
+    "basis": "stated"
+   }
   },
   {
    "key": "lee2020modules",
@@ -14096,7 +14156,12 @@ window.MGA = {
    "pmid": "33154459",
    "openalex": "W3094832146",
    "field": "cell-state/ageing",
-   "role": "group"
+   "role": "group",
+   "gap_aim": {
+    "gap": "Earlier transcriptome studies of human cell ageing included only limited age groups, so systematic transcription signatures of ageing were hard to find.",
+    "aim": "To run weighted gene co-expression network analysis on RNA-seq of fibroblasts from donors aged 1 to 96 and progeria patients, find modules tied to natural and premature ageing, and validate candidates by RT-qPCR.",
+    "basis": "stated"
+   }
   },
   {
    "key": "mccabe2020matrix",
@@ -14143,7 +14208,12 @@ window.MGA = {
    "pmid": "33543036",
    "openalex": "W3036810437",
    "field": "skin/matrix",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "Intrinsic ageing and photoageing both alter the dermal matrix, but the changes in aged and sun-exposed skin had not been characterized in detail.",
+    "aim": "To combine quantitative and global proteomics with second-harmonic and autofluorescence imaging on biopsies of young and aged people from hip, underarm and forearm, sites with different sun exposure.",
+    "basis": "stated"
+   }
   },
   {
    "key": "monnier2020lcoct",
@@ -14218,7 +14288,12 @@ window.MGA = {
    "pmid": "32786124",
    "openalex": "W3048662378",
    "field": "skin/thickness",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "Reflectance confocal microscopy gives only horizontal sections and reaches about 250 µm, and conventional OCT sees deeper but too coarsely to tell single cells or the layers of the epidermis apart.",
+    "aim": "To describe, qualitatively and quantitatively, healthy skin of young volunteers at seven body sites with a handheld line-field confocal OCT device.",
+    "basis": "stated"
+   }
   },
   {
    "key": "kumar2021sole",
@@ -14255,7 +14330,12 @@ window.MGA = {
    "doi": "10.31782/ijcrr.2021.132422",
    "openalex": "W4205133164",
    "field": "skin/thickness",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "Values of epidermal thickness and of other skin components, and how they vary with site, age and sex, are needed in medical and biological research.",
+    "aim": "To count and measure the components of sole skin from six formalin-fixed cadavers, three men and three women, by histology.",
+    "basis": "inferred"
+   }
   },
   {
    "key": "yang2021translation",
@@ -14302,7 +14382,12 @@ window.MGA = {
    "pmid": "33397893",
    "openalex": "W3120224790",
    "field": "learning",
-   "role": "group"
+   "role": "group",
+   "gap_aim": {
+    "gap": "Methods existed to integrate different kinds of sequencing data, but combining imaging with sequencing of single cells was harder, and measuring both in the same cells at high throughput was still a major challenge.",
+    "aim": "To map each data modality with autoencoders to a shared latent space so that single-cell images and sequencing data can be integrated and translated into each other, also without paired measurements.",
+    "basis": "stated"
+   }
   },
   {
    "key": "belyaeva2021causal",
@@ -14345,7 +14430,12 @@ window.MGA = {
    "pmid": "33589624",
    "openalex": "W3032892710",
    "field": "learning",
-   "role": "group"
+   "role": "group",
+   "gap_aim": {
+    "gap": "Repurposing approved drugs fast was a major need in the SARS-CoV-2 pandemic, but no platform systematically combined transcriptomic, proteomic and structural data, and the interplay of the host response with ageing had not been used for drug repurposing.",
+    "aim": "To build a computational platform that combines these data with a causal network framework and autoencoders, and use it to propose drugs for SARS-CoV-2 that take ageing into account.",
+    "basis": "stated"
+   }
   },
   {
    "key": "uhler2021lung",
@@ -14368,7 +14458,12 @@ window.MGA = {
    "pmid": "33519291",
    "openalex": "W3094811096",
    "field": "disease",
-   "role": "group"
+   "role": "group",
+   "gap_aim": {
+    "gap": "COVID-19 hit older people hardest, which shows the need to understand how ageing tissue environments, including stiffer tissue, affect viral infection and replication.",
+    "aim": "To argue that lung tissue stiffens with age and may favour SARS-CoV-2 replication through stiffness-dependent epithelial-to-mesenchymal transitions, and that drug discovery should take tissue mechanics into account.",
+    "basis": "inferred"
+   }
   },
   {
    "key": "zou2021atlas",
@@ -14455,7 +14550,12 @@ window.MGA = {
    "pmid": "33238152",
    "openalex": "W3107297708",
    "field": "senescence/fibroblasts",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "Single-cell RNA sequencing makes it possible to follow changes of the transcriptome cell by cell, but it had not yet been applied to the ageing of whole human skin.",
+    "aim": "To sequence single cells of eyelid skin from healthy women of different ages, map the cell-type-specific changes of ageing, and test regulators such as HES1 and KLF6 and the rejuvenating effect of quercetin.",
+    "basis": "stated"
+   }
   },
   {
    "key": "ghanbarzadehnodehi2021membrane",
@@ -14486,7 +14586,12 @@ window.MGA = {
    "pmid": "33715401",
    "openalex": "W3134425539",
    "field": "physics/active",
-   "role": "group"
+   "role": "group",
+   "gap_aim": {
+    "gap": "Embryonic stem cell nuclei are soft and their membranes fluctuate strongly, but a careful description of these nuclear and chromatin dynamics, and a theory for them, were lacking.",
+    "aim": "To analyse live confocal images of stem cell nuclei taken every 10 s, describe how the nuclear membrane fluctuates along its contour over tens of minutes, and model these fluctuations.",
+    "basis": "stated"
+   }
   },
   {
    "key": "mosetzupan2021elastin",
@@ -14513,7 +14618,12 @@ window.MGA = {
    "pmid": "34198681",
    "openalex": "W3169427847",
    "field": "skin/hormones",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "Adult cells make too little elastin to give skin substitutes functional elastic fibres, no method had yet formed a mature fibre network, and studies of female sex hormones on elastin had mostly involved older women.",
+    "aim": "To test how female sex hormones, and cAMP, affect elastin synthesis by female and male dermal fibroblasts in engineered dermal substitutes.",
+    "basis": "stated"
+   }
   },
   {
    "key": "jacobse2021adalimumab",
@@ -14616,7 +14726,12 @@ window.MGA = {
    "pmid": "33403697",
    "openalex": "W3120316780",
    "field": "delivery/microneedles",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "Subcutaneous injections of monoclonal antibodies are felt as unpleasant and painful, especially over long treatment and in children, which may harm adherence, so a less invasive route was sought.",
+    "aim": "To compare intradermal adalimumab given with a hollow microneedle with subcutaneous injection in a randomized controlled trial in healthy volunteers, for pain, acceptability, local tolerability, safety and pharmacokinetics.",
+    "basis": "stated"
+   }
   },
   {
    "key": "alexis2021ethnic",
@@ -14667,7 +14782,12 @@ window.MGA = {
    "pmid": "34491028",
    "openalex": "W3197902393",
    "field": "skin/ethnicity",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "Studies have found differences in skin barrier properties between racial and ethnic groups, but their clinical relevance had not been established.",
+    "aim": "To review the literature and, in a panel of dermatologists, agree on statements about whether the stratum corneum barrier differs between ethnic groups and whether specific cleansers and moisturizers are needed.",
+    "basis": "stated"
+   }
   },
   {
    "key": "vergilio2021ultrasound",
@@ -14694,7 +14814,12 @@ window.MGA = {
    "pmid": "33788312",
    "openalex": "W3144616314",
    "field": "skin/thickness",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "The layers and inner structures of the skin cannot be seen with the naked eye, so many studies of ageing still rely on invasive biopsies.",
+    "aim": "To review how high-frequency ultrasound shows skin ageing and the effects of anti-ageing treatments, including dermatological and cosmetic products for rejuvenation.",
+    "basis": "stated"
+   }
   },
   {
    "key": "hachmo2021papillary",
@@ -14781,7 +14906,12 @@ window.MGA = {
    "pmid": "34784294",
    "openalex": "W3214357970",
    "field": "senescence/fibroblasts",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "Many treatments against skin ageing have had limited success with little evidence, and hyperbaric oxygen, which acts on hallmarks of ageing in cells, had not been studied for its effects on ageing skin.",
+    "aim": "To test in a prospective trial how a course of hyperbaric oxygen therapy changes the skin of healthy, independently living adults aged 64 and older, using skin biopsies.",
+    "basis": "stated"
+   }
   },
   {
    "key": "venkatachalapathy2021biomarkers",
@@ -14812,7 +14942,12 @@ window.MGA = {
    "pmid": "34845273",
    "openalex": "W3215914090",
    "field": "disease/cancer",
-   "role": "group"
+   "role": "group",
+   "gap_aim": {
+    "gap": "Histopathology gives biochemical markers of tumour progression, but a quantitative single-cell score that combines nuclear morphology and chromatin organization with mechanical coupling in the tumour environment was missing.",
+    "aim": "To build an image-analysis pipeline for nuclear and chromatin features of single cells in tissue, use it to describe cell states during tumour progression, and test DNA stains such as Hoechst against H&E.",
+    "basis": "stated"
+   }
   },
   {
    "key": "farrokhi2022rejection",
@@ -14855,7 +14990,12 @@ window.MGA = {
    "pmid": "35912954",
    "openalex": "W4288789427",
    "field": "delivery/cell-therapy",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "Fibroblasts are widely used in tissue engineering and thought to suppress immune responses, but whether allogeneic fibroblasts survive and work after transplantation was controversial.",
+    "aim": "To follow how the innate and the adaptive immune system respond to donor fibroblasts injected into the skin of immunocompetent and several immune-deficient mouse strains.",
+    "basis": "stated"
+   }
   },
   {
    "key": "kilbreath2021breast",
@@ -14882,7 +15022,12 @@ window.MGA = {
    "pmid": "34455642",
    "openalex": "W3197324950",
    "field": "skin/thickness",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "Physical changes of breast lymphoedema after cancer treatment are hard to quantify; ultrasound of dermal thickness is used, but the reliability of the whole measurement process, not only of reading the image, had not been established.",
+    "aim": "To determine how reliably ultrasound measures dermal thickness at four sites around the nipple in 82 women with breast oedema, and whether it relates to the symptoms they report.",
+    "basis": "stated"
+   }
   },
   {
    "key": "lynch2022mechanics",
@@ -14925,7 +15070,12 @@ window.MGA = {
    "pmid": "35039567",
    "openalex": "W4205638523",
    "field": "skin/matrix",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "Topical treatments act on the microscopic scale while skin ageing is seen and felt at the macroscopic scale, so the link between microstructure and mechanics matters, yet ex vivo studies of skin mechanics are rare because samples are hard to get.",
+    "aim": "To measure the mechanics of facial and mammary dermis layer by layer ex vivo across many donors of different ages, and relate them to its microstructure to point to targets.",
+    "basis": "stated"
+   }
   },
   {
    "key": "ezure2022adipose",
@@ -14952,7 +15102,12 @@ window.MGA = {
    "pmid": "35020969",
    "openalex": "W4206173805",
    "field": "skin/hypodermis",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "The dermis loses elasticity with age, but the mechanism is not fully understood because its complex 3D structure is hard to observe, and 2D sections give conflicting results, for example on whether the dermis thins.",
+    "aim": "To image sun-protected human skin with X-ray micro-CT, reconstruct the dermis in 3D and analyse how its structure, including fat reaching into it from below, changes with age.",
+    "basis": "stated"
+   }
   },
   {
    "key": "uhler2022integration",
@@ -14974,7 +15129,12 @@ window.MGA = {
    "doi": "10.1109/jproc.2022.3166132",
    "openalex": "W4226178999",
    "field": "learning",
-   "role": "group"
+   "role": "group",
+   "gap_aim": {
+    "gap": "Single-cell experiments are destructive, so each gives an incomplete picture: some modalities, conditions, time points or perturbations are always missing.",
+    "aim": "To discuss machine-learning methods for integrating, translating between and predicting such single-cell data, with examples from the authors' work, open problems and a perspective on biology and machine learning.",
+    "basis": "stated"
+   }
   },
   {
    "key": "mellody2022menopause",
@@ -15037,7 +15197,12 @@ window.MGA = {
    "pmid": "35279892",
    "openalex": "W4220797694",
    "field": "skin/hormones",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "Skin ages faster at menopause, yet many women and health professionals know little about it, and how falling oestrogen affects the epidermis and the mechanics of skin needed study.",
+    "aim": "To compare the epidermis, dermal matrix and skin mechanics of premenopausal and postmenopausal women and of women taking hormone replacement therapy.",
+    "basis": "inferred"
+   }
   },
   {
    "key": "lintzeri2022epidermis",
@@ -15068,7 +15233,12 @@ window.MGA = {
    "pmid": "35366353",
    "openalex": "W4223451523",
    "field": "skin/epidermis",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "Many skin diseases change epidermal thickness, so reference values for healthy skin, and how they depend on age, sex, phototype and ethnic origin, are needed in research and in the clinic.",
+    "aim": "To review systematically the measurements of epidermal thickness in healthy humans and give reference values, with the effects of measurement method, age, sex, ethnic origin and phototype.",
+    "basis": "inferred"
+   }
   },
   {
    "key": "pena2022multiphoton",
@@ -15123,7 +15293,12 @@ window.MGA = {
    "pmid": "36050338",
    "openalex": "W4294024838",
    "field": "skin/thickness",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "Measuring skin ageing in 3D without biopsies remains difficult, and earlier multiphoton studies of ageing mostly analysed dermal fibres in 2D by signal intensity or density.",
+    "aim": "To design 3D image-analysis measures for in vivo multiphoton images and use them to assess skin ageing on the ventral and dorsal forearm and the temple.",
+    "basis": "stated"
+   }
   },
   {
    "key": "venkatachalapathy2022checkpoint",
@@ -15154,7 +15329,12 @@ window.MGA = {
    "pmid": "36163393",
    "openalex": "W4297092986",
    "field": "cell-state/reprogramming",
-   "role": "group"
+   "role": "group",
+   "gap_aim": {
+    "gap": "Cell-state transitions driven by mechano-chemical cues give mixed populations of cell states, and work on this heterogeneity had looked at gene regulation, while the part played by the cells' own mechanical properties was unknown.",
+    "aim": "To map the cell-state transitions of fibroblasts grown under lateral confinement and test whether actomyosin contractility decides which cells change state.",
+    "basis": "stated"
+   }
   },
   {
    "key": "zeng2022nanopillar",
@@ -15209,7 +15389,12 @@ window.MGA = {
    "pmid": "35969027",
    "openalex": "W4291736477",
    "field": "disease/cancer",
-   "role": "group"
+   "role": "group",
+   "gap_aim": {
+    "gap": "Nuclear analysis of tumour cells looks at the whole nucleus and misses the nanoscale invaginations and folds linked to malignancy, which are hard to probe, and whether nanopillar-induced nuclear deformation reflects them had not been explored.",
+    "aim": "To guide subnuclear features into ordered patterns on nanopillar arrays and quantify them as an indicator of malignancy in breast and liver cancer cells.",
+    "basis": "stated"
+   }
   },
   {
    "key": "yuan2022lef1",
@@ -15244,7 +15429,12 @@ window.MGA = {
    "pmid": "36243826",
    "openalex": "W4306291665",
    "field": "cell-state/reprogramming",
-   "role": "group"
+   "role": "group",
+   "gap_aim": {
+    "gap": "Laterally confined growth makes fibroblasts dedifferentiate, but the molecular mechanisms of such mechanically induced cell-state transitions were poorly understood.",
+    "aim": "To find the transcription factors behind these transitions with time-lapse RNA-seq and network optimization, and to test the role of Lef1 in them.",
+    "basis": "stated"
+   }
   },
   {
    "key": "santiago2022percentiles",
@@ -15287,7 +15477,12 @@ window.MGA = {
    "pmid": "36323485",
    "openalex": "W4307925812",
    "field": "skin/thickness",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "The modified Rodnan skin score, the standard for judging the skin in systemic sclerosis, is poorly reproducible and insensitive to change, and ultrasound measures that could help needed normal reference values.",
+    "aim": "To set preliminary percentile reference curves for ultrasound dermal thickness and shear-wave stiffness at the 17 Rodnan sites in 140 healthy volunteers by sex and age, and to explore the effects of body mass index and menopause.",
+    "basis": "stated"
+   }
   },
   {
    "key": "das2022enzymatic",
@@ -15322,7 +15517,12 @@ window.MGA = {
    "pmid": "36472500",
    "openalex": "W4310773008",
    "field": "physics/active",
-   "role": "group"
+   "role": "group",
+   "gap_aim": {
+    "gap": "Chromatin organization had been explained by affinity mediators and enzymes in thermodynamic terms, but each enzyme acts in its own way, and whether topoisomerase II shapes interphase chromatin had not been studied.",
+    "aim": "To build a polymer model that follows the mechanism of topoisomerase II and simulate how it organizes interphase chromatin, including into eu- and heterochromatin.",
+    "basis": "stated"
+   }
   },
   {
    "key": "meng2022facial",
@@ -15357,7 +15557,12 @@ window.MGA = {
    "pmid": "35710358",
    "openalex": "W4283018826",
    "field": "skin/thickness",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "High-frequency ultrasound is used for normal skin, skin disease and aesthetic medicine, which calls for values of facial skin thickness at the sites that are treated and for how they vary between people.",
+    "aim": "To measure epidermal and dermal thickness by ultrasound at eight facial sites in 118 healthy adults and relate them to age and body mass index.",
+    "basis": "inferred"
+   }
   },
   {
    "key": "roh2022heights",
@@ -15400,7 +15605,12 @@ window.MGA = {
    "pmid": "34888758",
    "openalex": "W4200396325",
    "field": "delivery/microneedles",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "Dense microneedle arrays with small features have long been hard to make, because dicing limits their size and density and other methods need complex etching, and arrays with needles of different heights were not simply made.",
+    "aim": "To present a simple fabrication of dense silicon microneedle arrays with chosen heights and cross-sectional shapes, using one photolithography and two deep reactive ion etching steps.",
+    "basis": "stated"
+   }
   },
   {
    "key": "zhang2022graph",
@@ -15431,7 +15641,12 @@ window.MGA = {
    "pmid": "36463283",
    "openalex": "W4310937776",
    "field": "learning",
-   "role": "group"
+   "role": "group",
+   "gap_aim": {
+    "gap": "Spatial transcriptomics can measure cell organization, nuclear shape and gene expression together, but methods to analyse these modalities jointly in 3D were lacking, and earlier analyses took one modality at a time.",
+    "aim": "To build STACI, a graph-based autoencoder that integrates spatial transcriptomics with chromatin images, and use it on brain tissue from a mouse model of Alzheimer's disease to find joint markers.",
+    "basis": "stated"
+   }
   },
   {
    "key": "yuan2023thesis",

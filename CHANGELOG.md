@@ -2,6 +2,12 @@
 
 Newest version first. Each entry says what you can do or see differently.
 
+## 0.10.4 — 2026-12-03
+
+Data:
+
+- **Gap and aim for 2020 to 2022.** The 43 papers from 2020 to 2022 now show their *Gap and aim*: chromatin imaging and machine learning for single cells, mechanical reprogramming and rejuvenation of fibroblasts, single-cell atlases of ageing skin, skin imaging and reference values, microneedles, and perspectives on ageing and SARS-CoV-2. 37 state their gap and aim themselves; for 6 at least one of the two is read from the paper and marked *inferred*.
+
 ## 0.10.3 — 2026-12-03
 
 Data:
