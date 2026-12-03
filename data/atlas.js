@@ -5367,6 +5367,41 @@ window.MGA = {
    }
   },
   {
+   "key": "shivashankar2000heater",
+   "first": "Shivashankar",
+   "authors": [
+    [
+     "Shivashankar",
+     "G. V."
+    ],
+    [
+     "Liu",
+     "S."
+    ],
+    [
+     "Libchaber",
+     "A."
+    ]
+   ],
+   "year": 2000,
+   "month": 6,
+   "title": "Control of the expression of anchored genes using micron scale heater",
+   "venue": "Applied Physics Letters",
+   "doi": "10.1063/1.126732",
+   "openalex": "W4254220690",
+   "field": "physics/molecules",
+   "role": "group",
+   "gap_aim": {
+    "gap": "Once genomes are known, gene constructs can be built and in vitro protein networks become a goal, but there was no simple way to control gene expression in vitro from microarrays at defined sites.",
+    "aim": "To control transcription and translation of DNA anchored on micron-scale electronic heaters through local temperature, with luciferase luminescence as read-out, for protein networks and gene-product microarrays.",
+    "basis": "stated"
+   },
+   "marks": {
+    "gap": "137,152,36",
+    "aim": "11,24,34"
+   }
+  },
+  {
    "key": "verrecchia2000tnf",
    "first": "Verrecchia",
    "authors": [
@@ -5405,6 +5440,47 @@ window.MGA = {
     "title": "0,5,50;33,59,52;63,67,55;87,93,65;94,105,82",
     "gap": "22,30,52;124,130,65;131,142,82",
     "aim": "34,42,52;43,47,55;78,84,65;85,96,82"
+   }
+  },
+  {
+   "key": "liu2000linking",
+   "first": "Liu",
+   "authors": [
+    [
+     "Liu",
+     "Shumo"
+    ],
+    [
+     "Shivashankar",
+     "Ganaganor V."
+    ],
+    [
+     "Sano",
+     "Tohru"
+    ],
+    [
+     "Libchaber",
+     "Albert"
+    ]
+   ],
+   "year": 2000,
+   "month": 10,
+   "title": "Method for Linking a Synthesized Protein to Its mRNA-DNA Complex",
+   "venue": "BioTechniques",
+   "doi": "10.2144/00294st06",
+   "pmid": "11056810",
+   "openalex": "W127416345",
+   "field": "physics/molecules",
+   "role": "group",
+   "gap_aim": {
+    "gap": "In vitro ways of tying a protein to its coding nucleic acid, needed for display, selection and arrays, relied on ribosome complexes or covalent cross-links, and none kept the protein on its DNA simply through the mRNA.",
+    "aim": "To show that preventing both translation and transcription termination keeps a newly made protein in a complex with its mRNA and DNA, using luciferase made from DNA immobilised on beads.",
+    "basis": "stated"
+   },
+   "marks": {
+    "title": "48,52,36",
+    "gap": "213,217,36",
+    "aim": "45,58,34;120,124,36"
    }
   },
   {
@@ -7383,6 +7459,47 @@ window.MGA = {
     "title": "27,31,63;32,43,82;92,102,45;115,121,52",
     "gap": "34,38,63",
     "aim": "32,42,45;52,56,63;57,68,82;140,146,52"
+   }
+  },
+  {
+   "key": "krishna2005longtailed",
+   "first": "Krishna",
+   "authors": [
+    [
+     "Krishna",
+     "Sandeep"
+    ],
+    [
+     "Banerjee",
+     "Bidisha"
+    ],
+    [
+     "Ramakrishnan",
+     "T. V."
+    ],
+    [
+     "Shivashankar",
+     "G. V."
+    ]
+   ],
+   "year": 2005,
+   "month": 3,
+   "title": "Stochastic simulations of the origins and implications of long-tailed distributions in gene expression",
+   "venue": "Proceedings of the National Academy of Sciences",
+   "doi": "10.1073/pnas.0406415102",
+   "pmid": "15772163",
+   "openalex": "W2010574946",
+   "field": "physics/molecules",
+   "role": "group",
+   "gap_aim": {
+    "gap": "Protein numbers in single cells are often not Gaussian, so the mean and standard deviation, the usual focus of noise studies, do not describe them. Where the long tails come from and what they mean for regulation was not understood.",
+    "aim": "To show with a stochastic chemical model of gene expression, checked by single-cell experiments, how long-tailed protein distributions arise, and to test whether cooperative switches act more sensitively on them than on Gaussians.",
+    "basis": "stated"
+   },
+   "marks": {
+    "title": "11,22,101;87,102,36",
+    "gap": "19,31,92",
+    "aim": "44,59,36;72,83,92"
    }
   },
   {
@@ -9947,6 +10064,34 @@ window.MGA = {
     "aim": "To describe methods for probing nuclear prestress, from isolated nuclei, entropic forces of chromatin and optical traps to cytoskeletal inhibitors and laser perturbation in cells.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "mazumder2010organization.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "mazumder2010organization.1"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1016/s0091-679x(10)98010-2",
+     "link_level": "paper",
+     "caption": "Chemical perturbation of an isolated nucleus, used to study the higher-order compaction of chromatin.",
+     "caption_source": "own"
+    },
+    {
+     "id": "mazumder2010organization.f2",
+     "label": "Fig. 2",
+     "role": "claim",
+     "claims": [
+      "mazumder2010organization.2"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1016/s0091-679x(10)98010-2",
+     "link_level": "paper",
+     "caption": "Measuring the mechanical properties of isolated nuclei.",
+     "caption_source": "own"
+    }
+   ],
    "marks": {
     "title": "0,11,13;12,32,31",
     "gap": "4,11,15;23,34,13;57,66,21;105,117,9",
@@ -9979,6 +10124,34 @@ window.MGA = {
     "aim": "To compare two methods of estimating stratum corneum thickness by reflectance confocal microscopy and to compare epidermal thickness across 10 body sites in 39 subjects.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "rees2010epidermal.f2",
+     "label": "Fig. 2",
+     "role": "top",
+     "claims": [
+      "rees2010epidermal.1"
+     ],
+     "licence": "cc-by-nc",
+     "link": "https://doi.org/10.2340/00015555-0875",
+     "link_level": "paper",
+     "caption": "Share of each confocal image taken up by each epidermal layer, by depth.",
+     "caption_source": "own"
+    },
+    {
+     "id": "rees2010epidermal.f3",
+     "label": "Fig. 3",
+     "role": "claim",
+     "claims": [
+      "rees2010epidermal.2"
+     ],
+     "licence": "cc-by-nc",
+     "link": "https://doi.org/10.2340/00015555-0875",
+     "link_level": "paper",
+     "caption": "Our thickness measurements set against values from the literature.",
+     "caption_source": "own"
+    }
+   ],
    "marks": {
     "title": "13,22,64;43,47,63;99,107,88",
     "gap": "13,17,63;60,66,90",
@@ -10031,6 +10204,34 @@ window.MGA = {
     "aim": "To describe live-cell fluorescence techniques and single particle tracking for probing chromatin dynamics, compaction, nuclear plasticity and transcription factories over space and time.",
     "basis": "inferred"
    },
+   "figures": [
+    {
+     "id": "sinha2010factories.f3",
+     "label": "Fig. 3",
+     "role": "top",
+     "claims": [
+      "sinha2010factories.1"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1016/s0091-679x(10)98003-5",
+     "link_level": "paper",
+     "caption": "Chromatin is packed unevenly in the nucleus, shown by a colour-coded anisotropy map of a HeLa cell.",
+     "caption_source": "own"
+    },
+    {
+     "id": "sinha2010factories.f7",
+     "label": "Fig. 7",
+     "role": "claim",
+     "claims": [
+      "sinha2010factories.2"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1016/s0091-679x(10)98003-5",
+     "link_level": "paper",
+     "caption": "Transcription is organised into factories that couple dynamically to chromatin.",
+     "caption_source": "own"
+    }
+   ],
    "marks": {
     "title": "24,33,21;47,60,34",
     "gap": "21,28,15;40,49,21",
@@ -10076,6 +10277,34 @@ window.MGA = {
     "aim": "To test whether reduced CTGF along the TGF-β/Smad pathway mediates the loss of type I procollagen in fibroblasts of aged human skin.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "quan2010aged.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "quan2010aged.1"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://www.nature.com/articles/jid.2009.224#Fig1",
+     "link_level": "figure",
+     "caption": "Less TGF-beta1 mRNA and protein in the dermis of old people's skin than in young skin, measured in vivo.",
+     "caption_source": "own"
+    },
+    {
+     "id": "quan2010aged.f4",
+     "label": "Fig. 4",
+     "role": "claim",
+     "claims": [
+      "quan2010aged.2"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://www.nature.com/articles/jid.2009.224#Fig4",
+     "link_level": "figure",
+     "caption": "Neutralising endogenous TGF-beta lowers CTGF and type I procollagen in primary dermal fibroblasts.",
+     "caption_source": "own"
+    }
+   ],
    "marks": {
     "title": "75,83,75;119,123,63",
     "gap": "0,8,75;50,59,46",
@@ -10121,6 +10350,34 @@ window.MGA = {
     "aim": "To compare in vivo the skin microstructure of the lower thigh in 20 mothers and their children aged 3–24 months, at the organ and cell level.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "stamatas2010infant.f2",
+     "label": "Fig. 2",
+     "role": "top",
+     "claims": [
+      "stamatas2010infant.1"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1111/j.1525-1470.2009.00973.x",
+     "link_level": "paper",
+     "caption": "In vivo confocal laser scanning microscopy shows how infant skin differs from adult skin.",
+     "caption_source": "own"
+    },
+    {
+     "id": "stamatas2010infant.f4",
+     "label": "Fig. 4",
+     "role": "claim",
+     "claims": [
+      "stamatas2010infant.1"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1111/j.1525-1470.2009.00973.x",
+     "link_level": "paper",
+     "caption": "Granular cells of infants are smaller than those of adults, in confocal images.",
+     "caption_source": "own"
+    }
+   ],
    "marks": {
     "title": "7,11,63",
     "gap": "17,21,63;86,94,88",
@@ -10174,6 +10431,34 @@ window.MGA = {
     "aim": "To describe the permeability of the lens capsule with a new approach based on fluorescence recovery after photobleaching of labelled molecules.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "danysh2010capsule.f2",
+     "label": "Fig. 2",
+     "role": "top",
+     "claims": [
+      "danysh2010capsule.1"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1016/j.matbio.2009.12.004",
+     "link_level": "paper",
+     "caption": "Behaviour of fluorescein-labelled dextrans and proteins in the anterior mouse lens capsule, by FRAP.",
+     "caption_source": "own"
+    },
+    {
+     "id": "danysh2010capsule.f3",
+     "label": "Fig. 3",
+     "role": "claim",
+     "claims": [
+      "danysh2010capsule.1"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1016/j.matbio.2009.12.004",
+     "link_level": "paper",
+     "caption": "Interactions of the labelled dextrans and proteins with the matrix of the lens capsule.",
+     "caption_source": "own"
+    }
+   ],
    "marks": {
     "title": "25,34,99"
    }
@@ -10213,6 +10498,34 @@ window.MGA = {
     "aim": "To measure skin and subcutaneous fat thickness by ultrasound at injection sites in 388 diabetic adults in the US, grouped by BMI, to judge appropriate needle lengths.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "gibney2010insulin.f3",
+     "label": "Fig. 3",
+     "role": "top",
+     "claims": [
+      "gibney2010insulin.1"
+     ],
+     "licence": "unknown",
+     "link": "https://doi.org/10.1185/03007995.2010.481203",
+     "link_level": "paper",
+     "caption": "Skin thickness and subcutaneous thickness, with 95 percent confidence intervals, for all subjects by injection site.",
+     "caption_source": "own"
+    },
+    {
+     "id": "gibney2010insulin.f1",
+     "label": "Fig. 1",
+     "role": "claim",
+     "claims": [
+      "gibney2010insulin.1"
+     ],
+     "licence": "unknown",
+     "link": "https://doi.org/10.1185/03007995.2010.481203",
+     "link_level": "paper",
+     "caption": "How skin and subcutaneous thickness were measured on the ultrasound images.",
+     "caption_source": "own"
+    }
+   ],
    "marks": {
     "title": "0,4,63;9,21,71;61,69,51",
     "gap": "38,52,73;100,110,86;141,149,51",
@@ -10246,6 +10559,34 @@ window.MGA = {
     "aim": "To study how nuclei respond to physical and chemical stresses in living cells, and how a prestressed nucleus emerges as embryonic stem cells differentiate and during development.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "mazumder2010prestressed.f2",
+     "label": "Fig. 2",
+     "role": "top",
+     "claims": [
+      "mazumder2010prestressed.2"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1098/rsif.2010.0039.focus",
+     "link_level": "paper",
+     "caption": "Laser ablation of heterochromatin changes the size of the nucleus.",
+     "caption_source": "own"
+    },
+    {
+     "id": "mazumder2010prestressed.f5",
+     "label": "Fig. 5",
+     "role": "claim",
+     "claims": [
+      "mazumder2010prestressed.3"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1098/rsif.2010.0039.focus",
+     "link_level": "paper",
+     "caption": "Nuclear prestress emerges as embryonic stem cells differentiate.",
+     "caption_source": "own"
+    }
+   ],
    "marks": {
     "title": "15,26,13;38,45,15;62,77,40",
     "gap": "0,13,16;75,84,21;99,106,15;167,176,13",
@@ -10295,6 +10636,34 @@ window.MGA = {
     "aim": "To compare the structure and function of the skin barrier in people of African American, Caucasian and East Asian background, at baseline and after a challenge.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "muizzuddin2010barrier.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "muizzuddin2010barrier.1"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1016/j.jdermsci.2010.06.003",
+     "link_level": "paper",
+     "caption": "Functional differences in skin barrier properties between ethnic groups, such as baseline TEWL.",
+     "caption_source": "own"
+    },
+    {
+     "id": "muizzuddin2010barrier.f2",
+     "label": "Fig. 2",
+     "role": "claim",
+     "claims": [
+      "muizzuddin2010barrier.1"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1016/j.jdermsci.2010.06.003",
+     "link_level": "paper",
+     "caption": "Structural differences in the skin barrier between ethnic groups, such as lipid composition.",
+     "caption_source": "own"
+    }
+   ],
    "marks": {
     "title": "63,70,85;106,110,63",
     "gap": "0,4,63;40,46,85",
@@ -10348,6 +10717,34 @@ window.MGA = {
     "aim": "To use OCT to study how microneedle height, spacing and insertion force affect penetration and in-skin dissolution of polymeric microneedles in neonatal porcine skin.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "donnelly2010geometry.f5",
+     "label": "Fig. 5",
+     "role": "top",
+     "claims": [
+      "donnelly2010geometry.1"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1016/j.jconrel.2010.08.008",
+     "link_level": "paper",
+     "caption": "Effect of the applied force on how deeply type 6 microneedles penetrate.",
+     "caption_source": "own"
+    },
+    {
+     "id": "donnelly2010geometry.f6",
+     "label": "Fig. 6",
+     "role": "claim",
+     "claims": [
+      "donnelly2010geometry.1"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1016/j.jconrel.2010.08.008",
+     "link_level": "paper",
+     "caption": "False-colour 2D OCT images of type 6 microneedles after insertion into porcine skin.",
+     "caption_source": "own"
+    }
+   ],
    "marks": {
     "title": "0,17,87;79,90,96;103,107,63",
     "gap": "16,27,96;205,209,63",
@@ -10421,6 +10818,34 @@ window.MGA = {
     "aim": "To show that a hollow microneedle device can quickly infuse up to 1.5 mL of various formulations into the skin of swine with a design meant for self-application, with PK and skin tolerability.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "burton2011hmts.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "burton2011hmts.1"
+     ],
+     "licence": "cc-by-nc",
+     "link": "https://doi.org/10.1007/s11095-010-0177-8",
+     "link_level": "paper",
+     "caption": "The hollow microneedle array and one of its single microstructures.",
+     "caption_source": "own"
+    },
+    {
+     "id": "burton2011hmts.f2",
+     "label": "Fig. 2",
+     "role": "claim",
+     "claims": [
+      "burton2011hmts.1"
+     ],
+     "licence": "cc-by-nc",
+     "link": "https://doi.org/10.1007/s11095-010-0177-8",
+     "link_level": "paper",
+     "caption": "The integrated device with its actuator, glass cartridge and delivery spring.",
+     "caption_source": "own"
+    }
+   ],
    "marks": {
     "gap": "25,36,96",
     "aim": "22,33,96;106,110,63"
@@ -10485,6 +10910,34 @@ window.MGA = {
     "aim": "To test tight-junction permeability in human abdominal skin and cultured keratinocytes and skin equivalents, and examine how UVB disrupts this barrier.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "yuki2011tight.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "yuki2011tight.1"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://www.nature.com/articles/jid.2010.385#Fig1",
+     "link_level": "figure",
+     "caption": "Immunofluorescence for tight junction components and a tight junction permeability assay in human skin.",
+     "caption_source": "own"
+    },
+    {
+     "id": "yuki2011tight.f3",
+     "label": "Fig. 3",
+     "role": "claim",
+     "claims": [
+      "yuki2011tight.1"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://www.nature.com/articles/jid.2010.385#Fig3",
+     "link_level": "figure",
+     "caption": "Tracer experiments showing disruption and recovery of the intercellular permeability barrier.",
+     "caption_source": "own"
+    }
+   ],
    "marks": {
     "title": "20,35,70;73,82,64;96,109,83",
     "gap": "34,49,70;107,111,63",
@@ -10526,6 +10979,34 @@ window.MGA = {
     "aim": "To examine mast cells and eosinophils in human dermis across different periods of age.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "gunin2011dermis.f2",
+     "label": "Fig. 2",
+     "role": "top",
+     "claims": [
+      "gunin2011dermis.1"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1093/gerona/glq205",
+     "link_level": "paper",
+     "caption": "Number of fibroblast-like cells in the dermis across ages, with standard errors.",
+     "caption_source": "own"
+    },
+    {
+     "id": "gunin2011dermis.f4",
+     "label": "Fig. 4",
+     "role": "claim",
+     "claims": [
+      "gunin2011dermis.2"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1093/gerona/glq205",
+     "link_level": "paper",
+     "caption": "Number of PCNA-positive fibroblast-like cells compared with all such cells, by age.",
+     "caption_source": "own"
+    }
+   ],
    "marks": {
     "title": "23,36,38;111,117,65",
     "gap": "0,4,63",
@@ -10587,6 +11068,21 @@ window.MGA = {
     "aim": "To find the best dose of a single intradermal avotermin injection at the wound margins for improving scar appearance after varicose vein surgery on both legs, against placebo.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "mccollum2011avotermin.f3",
+     "label": "Fig. 3",
+     "role": "top",
+     "claims": [
+      "mccollum2011avotermin.1"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1002/bjs.7438",
+     "link_level": "paper",
+     "caption": "Scar scores from the lay panel and the investigator for groin scars treated with avotermin or placebo.",
+     "caption_source": "own"
+    }
+   ],
    "marks": {
     "title": "67,71,48",
     "gap": "0,8,48;34,38,63;134,140,52",
@@ -10636,6 +11132,34 @@ window.MGA = {
     "aim": "To investigate what drives cells to delaminate from the amnioserosa as the Drosophila embryo undergoes dorsal closure, using local laser perturbations that release cellular prestress, and the role of integrin adhesion.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "meghana2011polarization.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "meghana2011polarization.1"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1073/pnas.1018652108",
+     "link_level": "paper",
+     "caption": "Cell dynamics in the amnioserosa after a subcellular laser cut in the cytoplasm.",
+     "caption_source": "own"
+    },
+    {
+     "id": "meghana2011polarization.f2",
+     "label": "Fig. 2",
+     "role": "claim",
+     "claims": [
+      "meghana2011polarization.2"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1073/pnas.1018652108",
+     "link_level": "paper",
+     "caption": "The cytoskeleton polarises in response to the subcellular laser perturbation.",
+     "caption_source": "own"
+    }
+   ],
    "marks": {
     "title": "0,8,8;61,73,9",
     "aim": "173,182,13;200,208,8"
@@ -10678,6 +11202,34 @@ window.MGA = {
     "aim": "To determine how bFGF affects growth and collagen and fibronectin expression in hypertrophic scar fibroblasts compared with normal skin fibroblasts, and whether mitochondria mediate these effects.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "song2011fgf2.f2",
+     "label": "Fig. 2",
+     "role": "top",
+     "claims": [
+      "song2011fgf2.1"
+     ],
+     "licence": "cc-by-nc",
+     "link": "https://doi.org/10.1590/s0100-879x2011007500041",
+     "link_level": "paper",
+     "caption": "bFGF changes the proliferation and death of normal-skin and hypertrophic-scar fibroblasts.",
+     "caption_source": "own"
+    },
+    {
+     "id": "song2011fgf2.f3",
+     "label": "Fig. 3",
+     "role": "claim",
+     "claims": [
+      "song2011fgf2.2"
+     ],
+     "licence": "cc-by-nc",
+     "link": "https://doi.org/10.1590/s0100-879x2011007500041",
+     "link_level": "paper",
+     "caption": "bFGF changes the type I and III collagen and fibronectin protein of the fibroblasts.",
+     "caption_source": "own"
+    }
+   ],
    "marks": {
     "title": "7,11,63;29,33,48;34,45,82;70,78,75;83,94,80",
     "gap": "20,24,63;25,30,49;117,122,48",
@@ -10735,6 +11287,34 @@ window.MGA = {
     "aim": "To characterize with modelling and experiments how cells turn different TGF-β doses into transient or sustained Smad, transcriptional and anti-proliferative responses.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "zi2011dynamics.f5",
+     "label": "Fig. 5",
+     "role": "top",
+     "claims": [
+      "zi2011dynamics.1"
+     ],
+     "licence": "cc-by-nc-sa",
+     "link": "https://www.nature.com/articles/msb.2011.22#Fig5",
+     "link_level": "figure",
+     "caption": "Short-term and long-term signalling responses to different doses of TGF-beta.",
+     "caption_source": "own"
+    },
+    {
+     "id": "zi2011dynamics.f7",
+     "label": "Fig. 7",
+     "role": "claim",
+     "claims": [
+      "zi2011dynamics.1"
+     ],
+     "licence": "cc-by-nc-sa",
+     "link": "https://www.nature.com/articles/msb.2011.22#Fig7",
+     "link_level": "figure",
+     "caption": "Contour landscape of the time-dependent P-Smad2 response to different TGF-beta doses.",
+     "caption_source": "own"
+    }
+   ],
    "marks": {
     "title": "49,75,52",
     "gap": "16,21,52",
@@ -10788,6 +11368,34 @@ window.MGA = {
     "aim": "To determine the crystal structure of latent TGF-β1 and explain the mechanisms of latency and of integrin- and force-dependent activation.",
     "basis": "inferred"
    },
+   "figures": [
+    {
+     "id": "shi2011latent.f4",
+     "label": "Fig. 4",
+     "role": "top",
+     "claims": [
+      "shi2011latent.1"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://www.nature.com/articles/nature10152#Fig4",
+     "link_level": "figure",
+     "caption": "ProTGF-beta1 complexes with LTBP and with alpha-v beta-6 integrin, leading to activation of TGF-beta.",
+     "caption_source": "own"
+    },
+    {
+     "id": "shi2011latent.f1",
+     "label": "Fig. 1",
+     "role": "claim",
+     "claims": [
+      "shi2011latent.2"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://www.nature.com/articles/nature10152#Fig1",
+     "link_level": "figure",
+     "caption": "Architecture of proTGF-beta1: its arm, straitjacket and TGF-beta1 monomer segments.",
+     "caption_source": "own"
+    }
+   ],
    "marks": {
     "title": "0,10,53",
     "gap": "0,5,52;101,109,8;171,178,53",
@@ -10817,6 +11425,35 @@ window.MGA = {
     "aim": "To review current understanding of how mechanical signals reach the nucleus to regulate genes, through physical and chemical coupling and a prestressed nuclear organization.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "shivashankar2011mechanosignaling.f3",
+     "label": "Fig. 3",
+     "role": "top",
+     "claims": [
+      "shivashankar2011mechanosignaling.1",
+      "shivashankar2011mechanosignaling.2"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1146/annurev-biophys-042910-155319",
+     "link_level": "paper",
+     "caption": "Current understanding of mechanosignalling to the cell nucleus and to gene regulation, as a schematic.",
+     "caption_source": "own"
+    },
+    {
+     "id": "shivashankar2011mechanosignaling.f1",
+     "label": "Fig. 1",
+     "role": "claim",
+     "claims": [
+      "shivashankar2011mechanosignaling.4"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1146/annurev-biophys-042910-155319",
+     "link_level": "paper",
+     "caption": "Schematic of the packaging of chromosomes into a prestressed nucleus.",
+     "caption_source": "own"
+    }
+   ],
    "marks": {
     "title": "0,16,0;29,36,15",
     "gap": "101,108,15;148,163,36",
@@ -10854,6 +11491,44 @@ window.MGA = {
     "aim": "To characterize the CCN2-dependent signalling that TGF-β needs for its fibrogenic response in dermal fibroblasts, including Smad1, Erk1/2, β3 integrin and Src.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "nakerakanti2011ccn2.f6",
+     "label": "Fig. 6",
+     "role": "top",
+     "claims": [
+      "nakerakanti2011ccn2.1"
+     ],
+     "licence": "cc-by",
+     "link": "https://doi.org/10.1371/journal.pone.0021911",
+     "link_level": "paper",
+     "caption": "Collagen gene expression rises with the dose of CCN2 in foreskin fibroblasts.",
+     "caption_source": "own",
+     "img": "data/figures/nakerakanti2011ccn2.f6.png",
+     "thumb": "data/figures/nakerakanti2011ccn2.f6.thumb.webp",
+     "w": 3499,
+     "h": 3152,
+     "attribution": "Nakerakanti et al., PLoS ONE (2011), Fig. 6, doi:10.1371/journal.pone.0021911, CC BY"
+    },
+    {
+     "id": "nakerakanti2011ccn2.f7",
+     "label": "Fig. 7",
+     "role": "claim",
+     "claims": [
+      "nakerakanti2011ccn2.1"
+     ],
+     "licence": "cc-by",
+     "link": "https://doi.org/10.1371/journal.pone.0021911",
+     "link_level": "paper",
+     "caption": "Proposed model of the positive feedback loop between TGF-beta/Smad1 and CCN2.",
+     "caption_source": "own",
+     "img": "data/figures/nakerakanti2011ccn2.f7.png",
+     "thumb": "data/figures/nakerakanti2011ccn2.f7.thumb.webp",
+     "w": 3350,
+     "h": 3815,
+     "attribution": "Nakerakanti et al., PLoS ONE (2011), Fig. 7, doi:10.1371/journal.pone.0021911, CC BY"
+    }
+   ],
    "marks": {
     "title": "25,30,52;53,58,55",
     "gap": "18,26,48;38,43,52;148,156,75",
@@ -10887,6 +11562,44 @@ window.MGA = {
     "aim": "To describe and measure the morphology of these bands by image analysis of ultrasound images in 28 healthy volunteers at upper arm, thigh and lower leg.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "li2011fascial.f3",
+     "label": "Fig. 3",
+     "role": "top",
+     "claims": [
+      "li2011fascial.1"
+     ],
+     "licence": "cc-by",
+     "link": "https://doi.org/10.1371/journal.pone.0023987",
+     "link_level": "paper",
+     "caption": "Ultrasound scans in which the shape and structure of the fascial bands can be seen.",
+     "caption_source": "own",
+     "img": "data/figures/li2011fascial.f3.png",
+     "thumb": "data/figures/li2011fascial.f3.thumb.webp",
+     "w": 1345,
+     "h": 1797,
+     "attribution": "Li et al., PLoS ONE (2011), Fig. 3, doi:10.1371/journal.pone.0023987, CC BY"
+    },
+    {
+     "id": "li2011fascial.f1",
+     "label": "Fig. 1",
+     "role": "claim",
+     "claims": [
+      "li2011fascial.1"
+     ],
+     "licence": "cc-by",
+     "link": "https://doi.org/10.1371/journal.pone.0023987",
+     "link_level": "paper",
+     "caption": "The three test segments, with example ultrasound images and the scanning setup.",
+     "caption_source": "own",
+     "img": "data/figures/li2011fascial.f1.png",
+     "thumb": "data/figures/li2011fascial.f1.thumb.webp",
+     "w": 1345,
+     "h": 931,
+     "attribution": "Li et al., PLoS ONE (2011), Fig. 1, doi:10.1371/journal.pone.0023987, CC BY"
+    }
+   ],
    "marks": {
     "title": "0,12,71",
     "gap": "21,33,71;61,71,86",
@@ -10940,6 +11653,34 @@ window.MGA = {
     "aim": "To measure by ultrasound the thickness of epidermis plus dermis in children under 6 years at the deltoid, suprascapular and two other possible injection sites.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "ploin2011children.f3",
+     "label": "Fig. 3",
+     "role": "top",
+     "claims": [
+      "ploin2011children.1"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1016/j.vaccine.2011.07.111",
+     "link_level": "paper",
+     "caption": "Modelled estimates of mean skin thickness in children, by site and age.",
+     "caption_source": "own"
+    },
+    {
+     "id": "ploin2011children.f2",
+     "label": "Fig. 2",
+     "role": "claim",
+     "claims": [
+      "ploin2011children.1"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1016/j.vaccine.2011.07.111",
+     "link_level": "paper",
+     "caption": "Representative skin echographies of children, showing how the thickness varies.",
+     "caption_source": "own"
+    }
+   ],
    "marks": {
     "title": "27,41,73",
     "gap": "28,42,73",
@@ -10984,6 +11725,34 @@ window.MGA = {
     "aim": "To assess these changes in 160 patients in four age groups at the dorsal forearm, medial arm and zygomatic area.",
     "basis": "inferred"
    },
+   "figures": [
+    {
+     "id": "crisan2012ultrasound.f2",
+     "label": "Fig. 2",
+     "role": "top",
+     "claims": [
+      "crisan2012ultrasound.1"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.4103/0378-6323.98096",
+     "link_level": "paper",
+     "caption": "How the ratio between the low-echogenic bands varies with age at each of the three sites measured.",
+     "caption_source": "own"
+    },
+    {
+     "id": "crisan2012ultrasound.f3",
+     "label": "Fig. 3",
+     "role": "claim",
+     "claims": [
+      "crisan2012ultrasound.1"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.4103/0378-6323.98096",
+     "link_level": "paper",
+     "caption": "Ultrasound views of the skin that show objective age-related changes in its thickness.",
+     "caption_source": "own"
+    }
+   ],
    "marks": {
     "title": "0,16,86;31,35,63",
     "gap": "15,25,86;60,64,63;92,98,46;119,125,65"
@@ -11030,7 +11799,35 @@ window.MGA = {
     "gap": "Understanding how molecular machinery gives rise to tissues and organs is a key challenge, and turning the complexity of cells and tissues into a simple computational formalism is difficult.",
     "aim": "To introduce the lattice-based Glazier–Graner–Hogeweg model and the open-source CompuCell3D environment, with a walkthrough of four biological models.",
     "basis": "inferred"
-   }
+   },
+   "figures": [
+    {
+     "id": "swat2012compucell3d.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "swat2012compucell3d.1"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1016/b978-0-12-388403-9.00013-8",
+     "link_level": "paper",
+     "caption": "A GGH index-copy attempt for two cells on a square cell lattice.",
+     "caption_source": "own"
+    },
+    {
+     "id": "swat2012compucell3d.f2",
+     "label": "Fig. 2",
+     "role": "claim",
+     "claims": [
+      "swat2012compucell3d.3"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1016/b978-0-12-388403-9.00013-8",
+     "link_level": "paper",
+     "caption": "Flow chart of the GGH algorithm as CompuCell3D implements it.",
+     "caption_source": "own"
+    }
+   ]
   },
   {
    "key": "gupta2012anesthesia",
@@ -11067,6 +11864,34 @@ window.MGA = {
     "aim": "To test in 15 subjects whether hollow microneedles inject lidocaine with less pain than hypodermic needles but with the same rapid onset and efficacy of anaesthesia.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "gupta2012anesthesia.f2",
+     "label": "Fig. 2",
+     "role": "top",
+     "claims": [
+      "gupta2012anesthesia.1"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1097/ajp.0b013e318225dbe9",
+     "link_level": "paper",
+     "caption": "Box plot of visual analogue scale pain scores for the injections.",
+     "caption_source": "own"
+    },
+    {
+     "id": "gupta2012anesthesia.f3",
+     "label": "Fig. 3",
+     "role": "claim",
+     "claims": [
+      "gupta2012anesthesia.1"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1097/ajp.0b013e318225dbe9",
+     "link_level": "paper",
+     "caption": "Map of the area of numbness around the injection site.",
+     "caption_source": "own"
+    }
+   ],
    "marks": {
     "title": "58,70,96",
     "gap": "139,146,99;159,174,69",
@@ -11100,6 +11925,44 @@ window.MGA = {
     "aim": "To perturb morphogenetic movements in Drosophila embryos by laser ablation and magnetic tweezers and probe the effect on nuclear morphology and segmental gene expression.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "kumar2012morphogenetic.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "kumar2012morphogenetic.1"
+     ],
+     "licence": "cc-by",
+     "link": "https://doi.org/10.1371/journal.pone.0033089",
+     "link_level": "paper",
+     "caption": "Nuclei in the Drosophila embryo during morphogenetic movement, with a large-scale collective flow.",
+     "caption_source": "own",
+     "img": "data/figures/kumar2012morphogenetic.f1.png",
+     "thumb": "data/figures/kumar2012morphogenetic.f1.thumb.webp",
+     "w": 2263,
+     "h": 1526,
+     "attribution": "Kumar et al., PLoS ONE (2012), Fig. 1, doi:10.1371/journal.pone.0033089, CC BY"
+    },
+    {
+     "id": "kumar2012morphogenetic.f2",
+     "label": "Fig. 2",
+     "role": "claim",
+     "claims": [
+      "kumar2012morphogenetic.2"
+     ],
+     "licence": "cc-by",
+     "link": "https://doi.org/10.1371/journal.pone.0033089",
+     "link_level": "paper",
+     "caption": "How the perturbation techniques change the global movement of nuclei within the embryo.",
+     "caption_source": "own",
+     "img": "data/figures/kumar2012morphogenetic.f2.png",
+     "thumb": "data/figures/kumar2012morphogenetic.f2.thumb.webp",
+     "w": 2244,
+     "h": 1295,
+     "attribution": "Kumar et al., PLoS ONE (2012), Fig. 2, doi:10.1371/journal.pone.0033089, CC BY"
+    }
+   ],
    "marks": {
     "title": "0,16,1;62,77,36",
     "gap": "13,33,31;40,58,16;63,76,34;130,137,15",
@@ -11165,6 +12028,34 @@ window.MGA = {
     "aim": "To identify confocal parameters that quantify papilla density in the dermis and pigmentation in the epidermis, in 111 healthy women of phototypes I–VI, at exposed and protected sites.",
     "basis": "inferred"
    },
+   "figures": [
+    {
+     "id": "lagarrigue2012papilla.f2",
+     "label": "Fig. 2",
+     "role": "top",
+     "claims": [
+      "lagarrigue2012papilla.2"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1111/j.1600-0625.2012.01451.x",
+     "link_level": "paper",
+     "caption": "Number of dermal papillae in a 500 by 500 micrometre image at the papillary level, by age.",
+     "caption_source": "own"
+    },
+    {
+     "id": "lagarrigue2012papilla.f1",
+     "label": "Fig. 1",
+     "role": "claim",
+     "claims": [
+      "lagarrigue2012papilla.1"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1111/j.1600-0625.2012.01451.x",
+     "link_level": "paper",
+     "caption": "Confocal images at the four histological levels studied.",
+     "caption_source": "own"
+    }
+   ],
    "marks": {
     "title": "26,35,64;53,59,65;93,101,88;138,142,63;143,152,85",
     "gap": "12,20,88;58,62,63",
@@ -11218,6 +12109,34 @@ window.MGA = {
     "aim": "To test, with photoactivation, spatial FRAP, fluorescence correlation and pair correlation microscopy, whether free diffusion forms the Dpp gradient in the wing disc of Drosophila.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "zhou2012dpp.f3",
+     "label": "Fig. 3",
+     "role": "top",
+     "claims": [
+      "zhou2012dpp.1"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1016/j.cub.2012.02.065",
+     "link_level": "paper",
+     "caption": "Spatial FRAP supports transport of Dpp by rapid diffusion.",
+     "caption_source": "own"
+    },
+    {
+     "id": "zhou2012dpp.f4",
+     "label": "Fig. 4",
+     "role": "claim",
+     "claims": [
+      "zhou2012dpp.2"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1016/j.cub.2012.02.065",
+     "link_level": "paper",
+     "caption": "Measuring the extracellular diffusion of Dpp in the wing disc.",
+     "caption_source": "own"
+    }
+   ],
    "marks": {
     "title": "19,28,99",
     "gap": "154,163,99",
@@ -11271,6 +12190,34 @@ window.MGA = {
     "aim": "To measure the diffusion and clearance of Nodal and Lefty in zebrafish embryos and test whether differential diffusivity explains their different ranges.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "muller2012nodal.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "muller2012nodal.1"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1126/science.1221920",
+     "link_level": "paper",
+     "caption": "Model of the Nodal and Lefty reaction-diffusion system of activator and inhibitor.",
+     "caption_source": "own"
+    },
+    {
+     "id": "muller2012nodal.f4",
+     "label": "Fig. 4",
+     "role": "claim",
+     "claims": [
+      "muller2012nodal.2"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1126/science.1221920",
+     "link_level": "paper",
+     "caption": "Effective diffusion coefficients of Nodal-GFP and Lefty-GFP measured in embryos.",
+     "caption_source": "own"
+    }
+   ],
    "marks": {
     "title": "56,74,100",
     "gap": "155,164,99",
@@ -11336,6 +12283,34 @@ window.MGA = {
     "aim": "To compare p16INK4a-positive cells in upper inner arm skin of 89 middle-aged offspring from long-lived families with their 89 partners.",
     "basis": "inferred"
    },
+   "figures": [
+    {
+     "id": "waaijer2012p16.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "waaijer2012p16.1"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1111/j.1474-9726.2012.00837.x",
+     "link_level": "paper",
+     "caption": "P16INK4a staining in human skin, with a representative epidermis.",
+     "caption_source": "own"
+    },
+    {
+     "id": "waaijer2012p16.f2",
+     "label": "Fig. 2",
+     "role": "claim",
+     "claims": [
+      "waaijer2012p16.1"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1111/j.1474-9726.2012.00837.x",
+     "link_level": "paper",
+     "caption": "Tertiles of p16INK4a positivity in the epidermis and the dermis.",
+     "caption_source": "own"
+    }
+   ],
    "marks": {
     "title": "47,51,63",
     "gap": "0,9,45",
@@ -11385,6 +12360,34 @@ window.MGA = {
     "aim": "To test whether such images can be obtained on both sides of the forearm to evaluate chronological ageing and photoageing, and how reliable various features are for assessing it.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "wurm2012rcm.f2",
+     "label": "Fig. 2",
+     "role": "top",
+     "claims": [
+      "wurm2012rcm.1"
+     ],
+     "licence": "unknown",
+     "link": "https://doi.org/10.1111/j.1365-2133.2012.10943.x",
+     "link_level": "paper",
+     "caption": "Cellular epidermal features seen by confocal microscopy: honeycomb pattern and mottled pigmentation.",
+     "caption_source": "own"
+    },
+    {
+     "id": "wurm2012rcm.f4",
+     "label": "Fig. 4",
+     "role": "claim",
+     "claims": [
+      "wurm2012rcm.1"
+     ],
+     "licence": "unknown",
+     "link": "https://doi.org/10.1111/j.1365-2133.2012.10943.x",
+     "link_level": "paper",
+     "caption": "Morphology of the dermal collagen fibres, from thin reticulated to thick forms.",
+     "caption_source": "own"
+    }
+   ],
    "marks": {
     "title": "36,42,46;70,74,63;93,101,88",
     "gap": "12,20,88;61,65,63;96,102,46",
@@ -11442,6 +12445,45 @@ window.MGA = {
     "aim": "To map structural changes of chromatin organization during mouse T-cell development and their functional correlates, with confocal imaging of cells from bone marrow, thymus and spleen.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "gupta2012packaging.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "gupta2012packaging.1",
+      "gupta2012packaging.3"
+     ],
+     "licence": "cc-by",
+     "link": "https://doi.org/10.1371/journal.pone.0043718",
+     "link_level": "paper",
+     "caption": "Changes in nuclear plasticity during T-cell development, from time series of confocal images.",
+     "caption_source": "own",
+     "img": "data/figures/gupta2012packaging.f1.png",
+     "thumb": "data/figures/gupta2012packaging.f1.thumb.webp",
+     "w": 4681,
+     "h": 3661,
+     "attribution": "Gupta et al., PLoS ONE (2012), Fig. 1, doi:10.1371/journal.pone.0043718, CC BY"
+    },
+    {
+     "id": "gupta2012packaging.f4",
+     "label": "Fig. 4",
+     "role": "claim",
+     "claims": [
+      "gupta2012packaging.2"
+     ],
+     "licence": "cc-by",
+     "link": "https://doi.org/10.1371/journal.pone.0043718",
+     "link_level": "paper",
+     "caption": "Nuclear deformation and transmigration properties of T cells with different DNA patterns.",
+     "caption_source": "own",
+     "img": "data/figures/gupta2012packaging.f4.png",
+     "thumb": "data/figures/gupta2012packaging.f4.thumb.webp",
+     "w": 1833,
+     "h": 2375,
+     "attribution": "Gupta et al., PLoS ONE (2012), Fig. 4, doi:10.1371/journal.pone.0043718, CC BY"
+    }
+   ],
    "marks": {
     "gap": "0,15,40;24,44,31;49,64,36;102,111,21",
     "aim": "29,38,21;122,130,88"
@@ -11490,6 +12532,22 @@ window.MGA = {
     "aim": "To compare cell concentrations and dosing frequencies of a spray-applied therapy of growth-arrested allogeneic keratinocytes and fibroblasts against placebo for benefit and harm in chronic venous leg ulcers, in a phase 2 trial at 28 centres.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "kirsner2012spray.f2",
+     "label": "Fig. 2",
+     "role": "top",
+     "claims": [
+      "kirsner2012spray.1",
+      "kirsner2012spray.2"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1016/s0140-6736(12)60644-8",
+     "link_level": "paper",
+     "caption": "Wound area reduction and complete wound closure under active treatment and placebo.",
+     "caption_source": "own"
+    }
+   ],
    "marks": {
     "title": "49,60,82;65,78,83",
     "aim": "111,124,83;129,140,82"
@@ -11530,6 +12588,34 @@ window.MGA = {
     "aim": "To establish multicolour labelling of UTP-enriched transcription compartments in living cells and probe their dynamics and coupling to nuclear architecture.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "maharana2012compartments.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "maharana2012compartments.1"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1016/j.bpj.2012.06.036",
+     "link_level": "paper",
+     "caption": "Transcription compartments in the nucleus depend on ongoing transcription, imaged with labelled UTP.",
+     "caption_source": "own"
+    },
+    {
+     "id": "maharana2012compartments.f5",
+     "label": "Fig. 5",
+     "role": "claim",
+     "claims": [
+      "maharana2012compartments.2"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1016/j.bpj.2012.06.036",
+     "link_level": "paper",
+     "caption": "The compartments move dynamically inside the interchromatin territories.",
+     "caption_source": "own"
+    }
+   ],
    "marks": {
     "title": "24,37,34;78,85,15",
     "gap": "16,29,34;135,142,15",
@@ -11567,6 +12653,44 @@ window.MGA = {
     "aim": "To follow passive micron-sized beads in live cell nuclei at 25 and 37 °C, with and without an external force, and test what their movement depends on.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "hameed2012particles.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "hameed2012particles.1"
+     ],
+     "licence": "cc-by",
+     "link": "https://doi.org/10.1371/journal.pone.0045843",
+     "link_level": "paper",
+     "caption": "Tracking single particles in the nucleus, with a schematic of the experiment.",
+     "caption_source": "own",
+     "img": "data/figures/hameed2012particles.f1.png",
+     "thumb": "data/figures/hameed2012particles.f1.thumb.webp",
+     "w": 1997,
+     "h": 2577,
+     "attribution": "Hameed et al., PLoS ONE (2012), Fig. 1, doi:10.1371/journal.pone.0045843, CC BY"
+    },
+    {
+     "id": "hameed2012particles.f4",
+     "label": "Fig. 4",
+     "role": "claim",
+     "claims": [
+      "hameed2012particles.3"
+     ],
+     "licence": "cc-by",
+     "link": "https://doi.org/10.1371/journal.pone.0045843",
+     "link_level": "paper",
+     "caption": "Chromatin remodelling made visible by anisotropy maps while the particles move.",
+     "caption_source": "own",
+     "img": "data/figures/hameed2012particles.f4.png",
+     "thumb": "data/figures/hameed2012particles.f4.thumb.webp",
+     "w": 1419,
+     "h": 2863,
+     "attribution": "Hameed et al., PLoS ONE (2012), Fig. 4, doi:10.1371/journal.pone.0045843, CC BY"
+    }
+   ],
    "marks": {
     "title": "53,60,15",
     "gap": "20,27,15;98,107,21",
@@ -11608,6 +12732,35 @@ window.MGA = {
     "aim": "To apply force through magnetic particles on single cells and map changes in actin, nuclear shape, chromatin remodelling and nuclear transport of MKL with imaging and fluorescence anisotropy.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "iyer2012mkl.f3",
+     "label": "Fig. 3",
+     "role": "top",
+     "claims": [
+      "iyer2012mkl.1",
+      "iyer2012mkl.2"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1016/j.bpj.2012.08.041",
+     "link_level": "paper",
+     "caption": "Force on the cell membrane induces actin polymerisation, shown in EGFP-actin intensity and anisotropy images.",
+     "caption_source": "own"
+    },
+    {
+     "id": "iyer2012mkl.f4",
+     "label": "Fig. 4",
+     "role": "claim",
+     "claims": [
+      "iyer2012mkl.3"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1016/j.bpj.2012.08.041",
+     "link_level": "paper",
+     "caption": "Force pushes the transcription cofactor MKL into the nucleus.",
+     "caption_source": "own"
+    }
+   ],
    "marks": {
     "title": "39,48,21;70,73,12;74,81,15",
     "gap": "98,107,21;128,135,15;140,143,12",
@@ -11657,6 +12810,44 @@ window.MGA = {
     "aim": "To develop methods relating chromosome positions to gene expression in interphase fibroblasts and to test by simulation whether positions are optimized for network activity.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "iyer2012transcription.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "iyer2012transcription.1"
+     ],
+     "licence": "cc-by",
+     "link": "https://doi.org/10.1371/journal.pone.0046628",
+     "link_level": "paper",
+     "caption": "How the inter-chromosome physical distance matrices are generated, step by step.",
+     "caption_source": "own",
+     "img": "data/figures/iyer2012transcription.f1.png",
+     "thumb": "data/figures/iyer2012transcription.f1.thumb.webp",
+     "w": 1795,
+     "h": 1782,
+     "attribution": "Iyer et al., PLoS ONE (2012), Fig. 1, doi:10.1371/journal.pone.0046628, CC BY"
+    },
+    {
+     "id": "iyer2012transcription.f2",
+     "label": "Fig. 2",
+     "role": "claim",
+     "claims": [
+      "iyer2012transcription.2"
+     ],
+     "licence": "cc-by",
+     "link": "https://doi.org/10.1371/journal.pone.0046628",
+     "link_level": "paper",
+     "caption": "Matrices of inter-chromosome adjacency and their correlation with the physical distances.",
+     "caption_source": "own",
+     "img": "data/figures/iyer2012transcription.f2.png",
+     "thumb": "data/figures/iyer2012transcription.f2.thumb.webp",
+     "w": 1721,
+     "h": 2421,
+     "attribution": "Iyer et al., PLoS ONE (2012), Fig. 2, doi:10.1371/journal.pone.0046628, CC BY"
+    }
+   ],
    "marks": {
     "title": "67,80,34",
     "gap": "0,22,30;159,179,35",
@@ -11694,6 +12885,34 @@ window.MGA = {
     "aim": "To investigate the role of the dermis in these differences, in skin biopsies and in skin equivalents built with papillary fibroblasts from both skin types, focusing on the dermal–epidermal junction.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "girardeauhubert2012papillary.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "girardeauhubert2012papillary.1"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1111/j.1365-4632.2012.05553.x",
+     "link_level": "paper",
+     "caption": "Histology and immunostaining of the basement membrane zone in Caucasian and African skin.",
+     "caption_source": "own"
+    },
+    {
+     "id": "girardeauhubert2012papillary.f3",
+     "label": "Fig. 3",
+     "role": "claim",
+     "claims": [
+      "girardeauhubert2012papillary.2"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1111/j.1365-4632.2012.05553.x",
+     "link_level": "paper",
+     "caption": "Histology of reconstructed skins built with papillary fibroblasts from the two skin types.",
+     "caption_source": "own"
+    }
+   ],
    "marks": {
     "title": "73,82,85;135,144,66;145,151,65",
     "gap": "31,40,85;53,57,63;70,79,64;94,100,65",
@@ -11735,6 +12954,44 @@ window.MGA = {
     "aim": "To use T-cell activation with surrogate antigens to test how nuclear elongation is coupled to signalling and expression of CD69.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "gupta2012deformation.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "gupta2012deformation.1"
+     ],
+     "licence": "cc-by",
+     "link": "https://doi.org/10.1371/journal.pone.0053031",
+     "link_level": "paper",
+     "caption": "Time-lapse images of T cells with fluorescent nuclei during activation by antigen-coated surrogates.",
+     "caption_source": "own",
+     "img": "data/figures/gupta2012deformation.f1.png",
+     "thumb": "data/figures/gupta2012deformation.f1.thumb.webp",
+     "w": 3114,
+     "h": 2215,
+     "attribution": "Gupta et al., PLoS ONE (2012), Fig. 1, doi:10.1371/journal.pone.0053031, CC BY"
+    },
+    {
+     "id": "gupta2012deformation.f3",
+     "label": "Fig. 3",
+     "role": "claim",
+     "claims": [
+      "gupta2012deformation.2"
+     ],
+     "licence": "cc-by",
+     "link": "https://doi.org/10.1371/journal.pone.0053031",
+     "link_level": "paper",
+     "caption": "Histograms of chromatin-condensation values of activated T cells, with and without immobilised antigen.",
+     "caption_source": "own",
+     "img": "data/figures/gupta2012deformation.f3.png",
+     "thumb": "data/figures/gupta2012deformation.f3.thumb.webp",
+     "w": 2422,
+     "h": 3353,
+     "attribution": "Gupta et al., PLoS ONE (2012), Fig. 3, doi:10.1371/journal.pone.0053031, CC BY"
+    }
+   ],
    "marks": {
     "title": "8,13,5;24,43,16;64,79,36",
     "gap": "11,24,16;60,75,36;123,130,15",
@@ -11800,6 +13057,21 @@ window.MGA = {
     "aim": "To compare epidermal and elastic fibre morphology in skin biopsies of middle-aged offspring of nonagenarian siblings with their partners, and test whether they depend on chronological and biological age.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "waaijer2012morphometric.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "waaijer2012morphometric.1"
+     ],
+     "licence": "cc-by-nc",
+     "link": "https://doi.org/10.1007/s11357-011-9314-5",
+     "link_level": "paper",
+     "caption": "The epidermal and dermal measurements, with thickness taken relative to the epidermal-dermal junction.",
+     "caption_source": "own"
+    }
+   ],
    "marks": {
     "title": "13,17,63",
     "gap": "4,16,90;49,53,63",
@@ -11845,6 +13117,36 @@ window.MGA = {
     "aim": "To image how nuclear architecture and chromatin compaction change in space and time in mouse embryonic stem cells and in differentiated cells such as embryonic fibroblasts.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "talwar2013fluctuations.f2",
+     "label": "Fig. 2",
+     "role": "top",
+     "claims": [
+      "talwar2013fluctuations.1",
+      "talwar2013fluctuations.3"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1016/j.bpj.2012.12.033",
+     "link_level": "paper",
+     "caption": "Heterogeneity of chromatin compaction in ES cells, shown as colour-coded anisotropy maps.",
+     "caption_source": "own"
+    },
+    {
+     "id": "talwar2013fluctuations.f7",
+     "label": "Fig. 7",
+     "role": "claim",
+     "claims": [
+      "talwar2013fluctuations.4",
+      "talwar2013fluctuations.5"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1016/j.bpj.2012.12.033",
+     "link_level": "paper",
+     "caption": "Schematic summing up how chromatin compaction couples to the dynamics of the nucleus.",
+     "caption_source": "own"
+    }
+   ],
    "marks": {
     "title": "43,52,21;53,63,24;84,94,44",
     "gap": "0,9,44;10,19,21;136,151,40",
@@ -11890,6 +13192,34 @@ window.MGA = {
     "aim": "To describe by confocal microscopy the changes in facial skin, at the cheek, in 63 volunteers from distinct age groups, with histopathology for comparison in 4 cases.",
     "basis": "inferred"
    },
+   "figures": [
+    {
+     "id": "longo2013confocal.f3",
+     "label": "Fig. 3",
+     "role": "top",
+     "claims": [
+      "longo2013confocal.1"
+     ],
+     "licence": "unknown",
+     "link": "https://doi.org/10.1016/j.jaad.2011.08.021",
+     "link_level": "paper",
+     "caption": "Reflectance confocal microscopy aspects of aged skin at several depths.",
+     "caption_source": "own"
+    },
+    {
+     "id": "longo2013confocal.f2",
+     "label": "Fig. 2",
+     "role": "claim",
+     "claims": [
+      "longo2013confocal.1"
+     ],
+     "licence": "unknown",
+     "link": "https://doi.org/10.1016/j.jaad.2011.08.021",
+     "link_level": "paper",
+     "caption": "Dermal matrix architecture by reflectance confocal microscopy next to its schematic.",
+     "caption_source": "own"
+    }
+   ],
    "marks": {
     "title": "0,4,63;5,10,46;46,55,64;60,66,65;87,95,88",
     "gap": "0,4,63;5,11,46;66,74,88;173,182,90",
@@ -12069,6 +13399,34 @@ window.MGA = {
     "aim": "To characterize, by experiments and computation, how macromolecules delivered with a microprojection patch diffuse within and across the epidermis and dermis.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "raphael2013depth.f2",
+     "label": "Fig. 2",
+     "role": "top",
+     "claims": [
+      "raphael2013depth.1"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1016/j.jconrel.2012.12.010",
+     "link_level": "paper",
+     "caption": "Top view of 3D confocal images showing how deposited macromolecules spread in the skin.",
+     "caption_source": "own"
+    },
+    {
+     "id": "raphael2013depth.f5",
+     "label": "Fig. 5",
+     "role": "claim",
+     "claims": [
+      "raphael2013depth.2"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1016/j.jconrel.2012.12.010",
+     "link_level": "paper",
+     "caption": "Diffusivity in the skin layers as a function of depth from the surface.",
+     "caption_source": "own"
+    }
+   ],
    "marks": {
     "title": "35,44,99;94,98,63",
     "gap": "61,68,99;81,85,63",
@@ -12555,6 +13913,34 @@ window.MGA = {
     "aim": "To check how accurately epidermal and stratum corneum thickness can be determined from OCT images and to describe their differences by body site and with age in Japanese women.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "tsugita2013japanese.f5",
+     "label": "Fig. 5",
+     "role": "top",
+     "claims": [
+      "tsugita2013japanese.1"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1111/srt.12021",
+     "link_level": "paper",
+     "caption": "Epidermal thickness from OCT images, compared across body sites.",
+     "caption_source": "own"
+    },
+    {
+     "id": "tsugita2013japanese.f6",
+     "label": "Fig. 6",
+     "role": "claim",
+     "claims": [
+      "tsugita2013japanese.1"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1111/srt.12021",
+     "link_level": "paper",
+     "caption": "Epidermal thickness and its regional difference across the decades of age.",
+     "caption_source": "own"
+    }
+   ],
    "marks": {
     "title": "27,32,46;59,78,73;116,119,87",
     "gap": "8,14,90;37,51,73",
@@ -12604,6 +13990,34 @@ window.MGA = {
     "aim": "To determine whether the stratum granulosum layers found in mice exist in human epidermis and where in it the functional tight-junction barrier lies.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "yoshida2013sg2.f4",
+     "label": "Fig. 4",
+     "role": "top",
+     "claims": [
+      "yoshida2013sg2.1"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1016/j.jdermsci.2013.04.021",
+     "link_level": "paper",
+     "caption": "Treating human skin ex vivo with exfoliative toxin A, imaged by immunofluorescence.",
+     "caption_source": "own"
+    },
+    {
+     "id": "yoshida2013sg2.f3",
+     "label": "Fig. 3",
+     "role": "claim",
+     "claims": [
+      "yoshida2013sg2.1"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1016/j.jdermsci.2013.04.021",
+     "link_level": "paper",
+     "caption": "A single-chain antibody fragment infiltrating the human epidermis, imaged by immunofluorescence.",
+     "caption_source": "own"
+    }
+   ],
    "marks": {
     "title": "11,25,70;99,108,64",
     "gap": "127,136,64",
@@ -12775,6 +14189,21 @@ window.MGA = {
     "aim": "To test in a randomized, vehicle-controlled trial whether fibroblast cell therapy speeds the healing of erosions in this disease.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "petrof2013erosions.f3",
+     "label": "Fig. 3",
+     "role": "top",
+     "claims": [
+      "petrof2013erosions.1"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1111/bjd.12599",
+     "link_level": "paper",
+     "caption": "Erosions shrink more under fibroblast therapy than under vehicle over the course of the trial.",
+     "caption_source": "own"
+    }
+   ],
    "marks": {
     "title": "0,10,82;95,101,49",
     "gap": "21,32,82;135,140,49",
@@ -12918,6 +14347,44 @@ window.MGA = {
     "aim": "To ask, in a culture model of T-effector deletion after cytokine withdrawal, whether the linker histone H1.2 mediates the apoptotic response.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "garg2014apoptotic.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "garg2014apoptotic.1"
+     ],
+     "licence": "cc-by",
+     "link": "https://doi.org/10.1155/2014/674753",
+     "link_level": "paper",
+     "caption": "Leptomycin B prevents the apoptotic damage caused by cytokine withdrawal in effector T cells.",
+     "caption_source": "own",
+     "img": "data/figures/garg2014apoptotic.f1.jpg",
+     "thumb": "data/figures/garg2014apoptotic.f1.thumb.webp",
+     "w": 600,
+     "h": 3336,
+     "attribution": "Garg et al., International Journal of Cell Biology (2014), Fig. 1, doi:10.1155/2014/674753, CC BY 3.0"
+    },
+    {
+     "id": "garg2014apoptotic.f3",
+     "label": "Fig. 3",
+     "role": "claim",
+     "claims": [
+      "garg2014apoptotic.2"
+     ],
+     "licence": "cc-by",
+     "link": "https://doi.org/10.1155/2014/674753",
+     "link_level": "paper",
+     "caption": "H1.2 co-precipitates with the mitochondrial outer-membrane protein Bak in T cells.",
+     "caption_source": "own",
+     "img": "data/figures/garg2014apoptotic.f3.jpg",
+     "thumb": "data/figures/garg2014apoptotic.f3.thumb.webp",
+     "w": 600,
+     "h": 1712,
+     "attribution": "Garg et al., International Journal of Cell Biology (2014), Fig. 3, doi:10.1155/2014/674753, CC BY 3.0"
+    }
+   ],
    "marks": {
     "title": "11,18,26;50,59,39;72,80,57",
     "gap": "18,27,57",
@@ -15101,6 +16568,44 @@ window.MGA = {
     "aim": "To familiarize radiologists with basic skin histology and its correlation with 22 MHz ultrasound images, and to discuss the scanning technique.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "barcaui2015anatomy.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "barcaui2015anatomy.1"
+     ],
+     "licence": "cc-by",
+     "link": "https://doi.org/10.1590/0100-3984.2014.0028",
+     "link_level": "paper",
+     "caption": "Anatomy of non-glabrous skin: normal histology next to its high-frequency ultrasound image.",
+     "caption_source": "own",
+     "img": "data/figures/barcaui2015anatomy.f1.jpg",
+     "thumb": "data/figures/barcaui2015anatomy.f1.thumb.webp",
+     "w": 771,
+     "h": 503,
+     "attribution": "Barcaui et al., Radiologia Brasileira (2015), Fig. 1, doi:10.1590/0100-3984.2014.0028, CC BY 4.0"
+    },
+    {
+     "id": "barcaui2015anatomy.f3",
+     "label": "Fig. 3",
+     "role": "claim",
+     "claims": [
+      "barcaui2015anatomy.2"
+     ],
+     "licence": "cc-by",
+     "link": "https://doi.org/10.1590/0100-3984.2014.0028",
+     "link_level": "paper",
+     "caption": "Histology of the dermis with the low-echogenic subepidermal band that corresponds to it on ultrasound.",
+     "caption_source": "own",
+     "img": "data/figures/barcaui2015anatomy.f3.jpg",
+     "thumb": "data/figures/barcaui2015anatomy.f3.thumb.webp",
+     "w": 771,
+     "h": 326,
+     "attribution": "Barcaui et al., Radiologia Brasileira (2015), Fig. 3, doi:10.1590/0100-3984.2014.0028, CC BY 4.0"
+    }
+   ],
    "marks": {
     "title": "13,17,63;50,53,86;75,87,90",
     "gap": "15,25,86;51,55,63;142,151,90",
@@ -15399,6 +16904,44 @@ window.MGA = {
     "aim": "To show that the formin mDia2 sits on the cytoplasmic face of the nuclear envelope and to find what delivers and retains it there, including its nuclear localization signal and importin β.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "shao2015mdia2.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "shao2015mdia2.1"
+     ],
+     "licence": "cc-by",
+     "link": "https://doi.org/10.1242/bio.013649",
+     "link_level": "paper",
+     "caption": "mDia2 gathers at the rim of the nucleus, seen in fluorescence images of HeLa cells.",
+     "caption_source": "own",
+     "img": "data/figures/shao2015mdia2.f1.jpg",
+     "thumb": "data/figures/shao2015mdia2.f1.thumb.webp",
+     "w": 650,
+     "h": 911,
+     "attribution": "Shao et al., Biology Open (2015), Fig. 1, doi:10.1242/bio.013649, CC BY 3.0"
+    },
+    {
+     "id": "shao2015mdia2.f4",
+     "label": "Fig. 4",
+     "role": "claim",
+     "claims": [
+      "shao2015mdia2.2"
+     ],
+     "licence": "cc-by",
+     "link": "https://doi.org/10.1242/bio.013649",
+     "link_level": "paper",
+     "caption": "Knocking down importin beta alters where mDia2 sits at the nuclear rim.",
+     "caption_source": "own",
+     "img": "data/figures/shao2015mdia2.f4.jpg",
+     "thumb": "data/figures/shao2015mdia2.f4.thumb.webp",
+     "w": 650,
+     "h": 878,
+     "attribution": "Shao et al., Biology Open (2015), Fig. 4, doi:10.1242/bio.013649, CC BY 3.0"
+    }
+   ],
    "marks": {
     "title": "113,129,18",
     "gap": "30,35,5",
@@ -15769,6 +17312,44 @@ window.MGA = {
     "aim": "To test in 3D collagen lattices whether reduced fibroblast size and mechanical force down-regulate the TGF-β type II receptor and so impair TGF-β/Smad signalling and matrix production.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "fisher2016size.f3",
+     "label": "Fig. 3",
+     "role": "top",
+     "claims": [
+      "fisher2016size.1"
+     ],
+     "licence": "cc-by",
+     "link": "https://doi.org/10.1111/acel.12410",
+     "link_level": "paper",
+     "caption": "Smaller fibroblasts under less mechanical force have specifically lower levels of the TGF-beta type II receptor.",
+     "caption_source": "own",
+     "img": "data/figures/fisher2016size.f3.jpg",
+     "thumb": "data/figures/fisher2016size.f3.thumb.webp",
+     "w": 709,
+     "h": 728,
+     "attribution": "Fisher et al., Aging Cell (2016), Fig. 3, doi:10.1111/acel.12410, CC BY 4.0"
+    },
+    {
+     "id": "fisher2016size.f6",
+     "label": "Fig. 6",
+     "role": "claim",
+     "claims": [
+      "fisher2016size.1"
+     ],
+     "licence": "cc-by",
+     "link": "https://doi.org/10.1111/acel.12410",
+     "link_level": "paper",
+     "caption": "Gene expression of the type II receptor and of matrix components is lower in aged human skin.",
+     "caption_source": "own",
+     "img": "data/figures/fisher2016size.f6.jpg",
+     "thumb": "data/figures/fisher2016size.f6.thumb.webp",
+     "w": 709,
+     "h": 644,
+     "attribution": "Fisher et al., Aging Cell (2016), Fig. 6, doi:10.1111/acel.12410, CC BY 4.0"
+    }
+   ],
    "marks": {
     "title": "13,23,82;29,45,1;109,113,63;114,119,46",
     "gap": "0,11,82;15,24,46;220,224,63",
@@ -16025,6 +17606,45 @@ window.MGA = {
     "aim": "To test how focal adhesion turnover, set by cell shape on fibronectin islands, and the FAT domains of paxillin regulate its transport into the nucleus.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "sathe2016paxillin.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "sathe2016paxillin.1",
+      "sathe2016paxillin.2"
+     ],
+     "licence": "cc-by",
+     "link": "https://doi.org/10.1242/jcs.172643",
+     "link_level": "paper",
+     "caption": "Paxillin builds up in the nucleus depending on cell geometry, not on the composition of the matrix.",
+     "caption_source": "own",
+     "img": "data/figures/sathe2016paxillin.f1.jpg",
+     "thumb": "data/figures/sathe2016paxillin.f1.thumb.webp",
+     "w": 692,
+     "h": 924,
+     "attribution": "Sathe et al., Journal of Cell Science (2016), Fig. 1, doi:10.1242/jcs.172643, CC BY 3.0"
+    },
+    {
+     "id": "sathe2016paxillin.f4",
+     "label": "Fig. 4",
+     "role": "claim",
+     "claims": [
+      "sathe2016paxillin.4"
+     ],
+     "licence": "cc-by",
+     "link": "https://doi.org/10.1242/jcs.172643",
+     "link_level": "paper",
+     "caption": "Recovery dynamics of paxillin are controlled by its FAT domain.",
+     "caption_source": "own",
+     "img": "data/figures/sathe2016paxillin.f4.jpg",
+     "thumb": "data/figures/sathe2016paxillin.f4.thumb.webp",
+     "w": 713,
+     "h": 733,
+     "attribution": "Sathe et al., Journal of Cell Science (2016), Fig. 4, doi:10.1242/jcs.172643, CC BY 3.0"
+    }
+   ],
    "marks": {
     "title": "0,7,15;21,29,7",
     "gap": "0,8,7;20,27,15",
@@ -16448,6 +18068,34 @@ window.MGA = {
     "title": "24,35,96",
     "gap": "24,35,97;47,59,96",
     "aim": "55,59,103"
+   }
+  },
+  {
+   "key": "gunning2016editors",
+   "first": "Gunning",
+   "authors": [
+    [
+     "Gunning",
+     "Peter"
+    ],
+    [
+     "Shivashankar",
+     "G.V."
+    ]
+   ],
+   "year": 2016,
+   "month": 11,
+   "title": "Letter from the editors",
+   "venue": "BioArchitecture",
+   "doi": "10.1080/19490992.2016.1291050",
+   "pmid": "28257235",
+   "openalex": "W4212896151",
+   "field": "mechanotransduction",
+   "role": "group",
+   "gap_aim": {
+    "gap": "A journal for the architecture of biological systems could no longer attract enough primary papers to justify keeping it in production.",
+    "aim": "To tell readers that the journal has come to an end and why, and to thank its editors, board and contributors.",
+    "basis": "inferred"
    }
   },
   {
@@ -16944,6 +18592,44 @@ window.MGA = {
     "aim": "To test whether tensile strains of physiological size, 10–15%, change the proliferation, differentiation and gene expression of oligodendrocyte progenitor cells.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "jagielska2017oligodendrocyte.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "jagielska2017oligodendrocyte.1"
+     ],
+     "licence": "cc-by",
+     "link": "https://doi.org/10.3389/fncel.2017.00093",
+     "link_level": "paper",
+     "caption": "Static strain changes how OPCs proliferate and differentiate on fibronectin.",
+     "caption_source": "own",
+     "img": "data/figures/jagielska2017oligodendrocyte.f1.jpg",
+     "thumb": "data/figures/jagielska2017oligodendrocyte.f1.thumb.webp",
+     "w": 758,
+     "h": 506,
+     "attribution": "Jagielska et al., Frontiers in Cellular Neuroscience (2017), Fig. 1, doi:10.3389/fncel.2017.00093, CC BY 4.0"
+    },
+    {
+     "id": "jagielska2017oligodendrocyte.f5",
+     "label": "Fig. 5",
+     "role": "claim",
+     "claims": [
+      "jagielska2017oligodendrocyte.2"
+     ],
+     "licence": "cc-by",
+     "link": "https://doi.org/10.3389/fncel.2017.00093",
+     "link_level": "paper",
+     "caption": "Genes that differ in expression between strained and unstrained OPC populations.",
+     "caption_source": "own",
+     "img": "data/figures/jagielska2017oligodendrocyte.f5.jpg",
+     "thumb": "data/figures/jagielska2017oligodendrocyte.f5.thumb.webp",
+     "w": 748,
+     "h": 1005,
+     "attribution": "Jagielska et al., Frontiers in Cellular Neuroscience (2017), Fig. 5, doi:10.3389/fncel.2017.00093, CC BY 4.0"
+    }
+   ],
    "marks": {
     "title": "0,17,1;43,58,40;80,95,36",
     "gap": "163,180,1",
@@ -17536,6 +19222,44 @@ window.MGA = {
     "aim": "To measure in zebrafish embryos how fluorescent fusions of BMP2b and Chordin diffuse and how stable they are, and to use the measurements, with modelling, to test five major patterning models.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "pomreinke2017bmp.f3",
+     "label": "Fig. 3",
+     "role": "top",
+     "claims": [
+      "pomreinke2017bmp.1"
+     ],
+     "licence": "cc-by",
+     "link": "https://doi.org/10.7554/elife.25861",
+     "link_level": "paper",
+     "caption": "How fluorescently tagged BMP and Chordin form their gradient over time in zebrafish embryos.",
+     "caption_source": "own",
+     "img": "data/figures/pomreinke2017bmp.f3.jpg",
+     "thumb": "data/figures/pomreinke2017bmp.f3.thumb.webp",
+     "w": 687,
+     "h": 668,
+     "attribution": "Pomreinke et al., eLife (2017), Fig. 3, doi:10.7554/elife.25861, CC BY 4.0"
+    },
+    {
+     "id": "pomreinke2017bmp.f4",
+     "label": "Fig. 4",
+     "role": "claim",
+     "claims": [
+      "pomreinke2017bmp.2"
+     ],
+     "licence": "cc-by",
+     "link": "https://doi.org/10.7554/elife.25861",
+     "link_level": "paper",
+     "caption": "Biophysical measurements of the stability and diffusion of BMP and Chordin.",
+     "caption_source": "own",
+     "img": "data/figures/pomreinke2017bmp.f4.jpg",
+     "thumb": "data/figures/pomreinke2017bmp.f4.thumb.webp",
+     "w": 679,
+     "h": 974,
+     "attribution": "Pomreinke et al., eLife (2017), Fig. 4, doi:10.7554/elife.25861, CC BY 4.0"
+    }
+   ],
    "marks": {
     "gap": "138,147,99",
     "aim": "77,84,99"
@@ -17584,6 +19308,34 @@ window.MGA = {
     "aim": "To compare the biomechanics and dermal matrix organization of buttock and dorsal forearm skin between black African or African-Caribbean and white Northern European people.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "langton2017dermal.f2",
+     "label": "Fig. 2",
+     "role": "top",
+     "claims": [
+      "langton2017dermal.1"
+     ],
+     "licence": "cc-by-nc-nd",
+     "link": "https://doi.org/10.1111/bjd.15353",
+     "link_level": "paper",
+     "caption": "Biomechanical properties of young buttock skin, shown graphically.",
+     "caption_source": "own"
+    },
+    {
+     "id": "langton2017dermal.f4",
+     "label": "Fig. 4",
+     "role": "claim",
+     "claims": [
+      "langton2017dermal.1"
+     ],
+     "licence": "cc-by-nc-nd",
+     "link": "https://doi.org/10.1111/bjd.15353",
+     "link_level": "paper",
+     "caption": "Fibrillar collagens in buttock and forearm skin, by immunohistochemistry.",
+     "caption_source": "own"
+    }
+   ],
    "marks": {
     "title": "20,26,65;74,78,63",
     "gap": "14,20,46;84,88,63;128,135,85",
@@ -18165,6 +19917,26 @@ window.MGA = {
     "aim": "To measure the histomorphometry of skin from 30 women aged 30 to 45, during their reproductive period, according to their Fitzpatrick phototype.",
     "basis": "inferred"
    },
+   "figures": [
+    {
+     "id": "inforzato2018histomorphometry.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "inforzato2018histomorphometry.1"
+     ],
+     "licence": "cc-by",
+     "link": "https://doi.org/10.6061/clinics/2018/e387",
+     "link_level": "paper",
+     "caption": "Photomicrographs of the skin of women of Fitzpatrick skin types I to IV.",
+     "caption_source": "own",
+     "img": "data/figures/inforzato2018histomorphometry.f1.jpg",
+     "thumb": "data/figures/inforzato2018histomorphometry.f1.thumb.webp",
+     "w": 782,
+     "h": 525,
+     "attribution": "Inforzato et al., Clinics (2018), Fig. 1, doi:10.6061/clinics/2018/e387, CC BY 4.0"
+    }
+   ],
    "marks": {
     "title": "34,38,63",
     "gap": "47,51,63;123,134,85",
@@ -18514,6 +20286,44 @@ window.MGA = {
     "aim": "To measure TGFβ pathway activation in thousands of single cells over time, compare their dynamics by dynamic time warping, and explain the differences between cells with mathematical models.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "strasen2018variability.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "strasen2018variability.1"
+     ],
+     "licence": "cc-by",
+     "link": "https://doi.org/10.15252/msb.20177733",
+     "link_level": "paper",
+     "caption": "Dynamics and cell-to-cell variability of SMAD2 signalling, followed in single cells with a fluorescent reporter.",
+     "caption_source": "own",
+     "img": "data/figures/strasen2018variability.f1.jpg",
+     "thumb": "data/figures/strasen2018variability.f1.thumb.webp",
+     "w": 709,
+     "h": 494,
+     "attribution": "Strasen et al., Molecular Systems Biology (2018), Fig. 1, doi:10.15252/msb.20177733, CC BY 4.0"
+    },
+    {
+     "id": "strasen2018variability.f5",
+     "label": "Fig. 5",
+     "role": "claim",
+     "claims": [
+      "strasen2018variability.1"
+     ],
+     "licence": "cc-by",
+     "link": "https://doi.org/10.15252/msb.20177733",
+     "link_level": "paper",
+     "caption": "The model of TGF-beta signalling used to explain the heterogeneous dynamics of single cells.",
+     "caption_source": "own",
+     "img": "data/figures/strasen2018variability.f5.jpg",
+     "thumb": "data/figures/strasen2018variability.f5.thumb.webp",
+     "w": 709,
+     "h": 663,
+     "attribution": "Strasen et al., Molecular Systems Biology (2018), Fig. 5, doi:10.15252/msb.20177733, CC BY 4.0"
+    }
+   ],
    "marks": {
     "title": "31,39,57;40,44,52",
     "gap": "59,63,52;120,131,92",
@@ -18655,6 +20465,44 @@ window.MGA = {
     "aim": "To compare, over the first 48 h of differentiation, the nuclear fluctuations, cytoskeleton and migration of oligodendrocyte progenitor cells given chemical cues alone or together with a static 10% tensile strain.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "makhija2018strain.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "makhija2018strain.1"
+     ],
+     "licence": "cc-by",
+     "link": "https://doi.org/10.3389/fncel.2018.00059",
+     "link_level": "paper",
+     "caption": "Experimental setup: a plastic mold holds the PDMS plate on which the OPCs are strained.",
+     "caption_source": "own",
+     "img": "data/figures/makhija2018strain.f1.jpg",
+     "thumb": "data/figures/makhija2018strain.f1.thumb.webp",
+     "w": 708,
+     "h": 287,
+     "attribution": "Makhija et al., Frontiers in Cellular Neuroscience (2018), Fig. 1, doi:10.3389/fncel.2018.00059, CC BY 4.0"
+    },
+    {
+     "id": "makhija2018strain.f3",
+     "label": "Fig. 3",
+     "role": "claim",
+     "claims": [
+      "makhija2018strain.2"
+     ],
+     "licence": "cc-by",
+     "link": "https://doi.org/10.3389/fncel.2018.00059",
+     "link_level": "paper",
+     "caption": "Mechanical strain slows the migration of OPCs as they begin to differentiate.",
+     "caption_source": "own",
+     "img": "data/figures/makhija2018strain.f3.jpg",
+     "thumb": "data/figures/makhija2018strain.f3.thumb.webp",
+     "w": 773,
+     "h": 666,
+     "attribution": "Makhija et al., Frontiers in Cellular Neuroscience (2018), Fig. 3, doi:10.3389/fncel.2018.00059, CC BY 4.0"
+    }
+   ],
    "marks": {
     "title": "0,17,1;38,45,15;90,105,40",
     "gap": "0,15,1;36,46,44;53,66,40",
@@ -19658,6 +21506,44 @@ window.MGA = {
     "aim": "To measure the biomechanics and histology of intrinsically aged and photoaged skin of black African-American women, with a focus on elastic fibres.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "langton2019color.f2",
+     "label": "Fig. 2",
+     "role": "top",
+     "claims": [
+      "langton2019color.1"
+     ],
+     "licence": "cc-by",
+     "link": "https://doi.org/10.1016/j.jid.2018.10.026",
+     "link_level": "paper",
+     "caption": "Epidermal thickness and the convolution of the dermal-epidermal junction are lower in intrinsically aged and photoaged skin.",
+     "caption_source": "own",
+     "img": "data/figures/langton2019color.f2.jpg",
+     "thumb": "data/figures/langton2019color.f2.thumb.webp",
+     "w": 2605,
+     "h": 3233,
+     "attribution": "Langton et al., Journal of Investigative Dermatology (2019), Fig. 2, doi:10.1016/j.jid.2018.10.026, CC BY 4.0"
+    },
+    {
+     "id": "langton2019color.f1",
+     "label": "Fig. 1",
+     "role": "claim",
+     "claims": [
+      "langton2019color.1"
+     ],
+     "licence": "cc-by",
+     "link": "https://doi.org/10.1016/j.jid.2018.10.026",
+     "link_level": "paper",
+     "caption": "Mechanical tests of the skin show that its function is reduced with age and photoageing in people of colour.",
+     "caption_source": "own",
+     "img": "data/figures/langton2019color.f1.jpg",
+     "thumb": "data/figures/langton2019color.f1.thumb.webp",
+     "w": 3264,
+     "h": 3658,
+     "attribution": "Langton et al., Journal of Investigative Dermatology (2019), Fig. 1, doi:10.1016/j.jid.2018.10.026, CC BY 4.0"
+    }
+   ],
    "marks": {
     "title": "0,5,46;9,13,63;38,51,77",
     "gap": "5,9,63;10,16,46",
@@ -19869,6 +21755,26 @@ window.MGA = {
     "aim": "To review systematically the histological measurements of the thickness of the whole skin and its layers in the late fetal and neonatal period.",
     "basis": "inferred"
    },
+   "figures": [
+    {
+     "id": "souza2019fetal.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "souza2019fetal.1"
+     ],
+     "licence": "cc-by",
+     "link": "https://doi.org/10.1111/srt.12719",
+     "link_level": "paper",
+     "caption": "Flow diagram of how studies were found and selected for the systematic review.",
+     "caption_source": "own",
+     "img": "data/figures/souza2019fetal.f1.jpg",
+     "thumb": "data/figures/souza2019fetal.f1.thumb.webp",
+     "w": 709,
+     "h": 740,
+     "attribution": "de‐Souza et al., Skin Research and Technology (2019), Fig. 1, doi:10.1111/srt.12719, CC BY 4.0"
+    }
+   ],
    "marks": {
     "title": "0,14,73;29,41,90",
     "gap": "9,13,63",
@@ -19918,6 +21824,44 @@ window.MGA = {
     "aim": "To map with optical coherence tomography the thickness of the epidermis and stratum corneum, surface roughness and junction undulation at 21 body sites.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "maiti2020mapping.f2",
+     "label": "Fig. 2",
+     "role": "top",
+     "claims": [
+      "maiti2020mapping.1"
+     ],
+     "licence": "cc-by",
+     "link": "https://doi.org/10.1016/j.jmbbm.2019.103501",
+     "link_level": "paper",
+     "caption": "OCT scans of the 21 body sites, each with its measured stratum corneum and epidermis thickness.",
+     "caption_source": "own",
+     "img": "data/figures/maiti2020mapping.f2.jpg",
+     "thumb": "data/figures/maiti2020mapping.f2.thumb.webp",
+     "w": 3551,
+     "h": 1734,
+     "attribution": "Maiti et al., Journal of the Mechanical Behavior of Biomedical Materials (2020), Fig. 2, doi:10.1016/j.jmbbm.2019.103501, CC BY 4.0"
+    },
+    {
+     "id": "maiti2020mapping.f4",
+     "label": "Fig. 4",
+     "role": "claim",
+     "claims": [
+      "maiti2020mapping.2"
+     ],
+     "licence": "cc-by",
+     "link": "https://doi.org/10.1016/j.jmbbm.2019.103501",
+     "link_level": "paper",
+     "caption": "Morphological parameters of the skin change between the relaxed and the overextended state.",
+     "caption_source": "own",
+     "img": "data/figures/maiti2020mapping.f4.jpg",
+     "thumb": "data/figures/maiti2020mapping.f4.thumb.webp",
+     "w": 1721,
+     "h": 3788,
+     "attribution": "Maiti et al., Journal of the Mechanical Behavior of Biomedical Materials (2020), Fig. 4, doi:10.1016/j.jmbbm.2019.103501, CC BY 4.0"
+    }
+   ],
    "marks": {
     "title": "39,43,63;76,93,87",
     "gap": "50,54,63",
@@ -19971,6 +21915,26 @@ window.MGA = {
     "aim": "To build tissue arrays of 10 major organs from young, middle-aged and old people and map the cells positive for senescence markers such as p16 and p21.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "idda2020senescence.f2",
+     "label": "Fig. 2",
+     "role": "top",
+     "claims": [
+      "idda2020senescence.1"
+     ],
+     "licence": "cc-by",
+     "link": "https://doi.org/10.18632/aging.102903",
+     "link_level": "paper",
+     "caption": "Cells positive for p16 or p21 identified by immunohistochemistry in skin tissue arrays of different ages.",
+     "caption_source": "own",
+     "img": "data/figures/idda2020senescence.f2.jpg",
+     "thumb": "data/figures/idda2020senescence.f2.thumb.webp",
+     "w": 796,
+     "h": 880,
+     "attribution": "Idda et al., Aging (2020), Fig. 2, doi:10.18632/aging.102903, CC BY 3.0"
+    }
+   ],
    "marks": {
     "title": "10,19,45",
     "gap": "22,32,45;37,43,46",
@@ -20012,6 +21976,44 @@ window.MGA = {
     "aim": "To compare intrinsic ageing of Caucasian and Asian skin from a histopathological view with in vivo harmonic generation microscopy, measuring basal-cell and tissue parameters.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "lin2019aging.f3",
+     "label": "Fig. 3",
+     "role": "top",
+     "claims": [
+      "lin2019aging.1"
+     ],
+     "licence": "cc-by",
+     "link": "https://doi.org/10.1002/jbio.201960063",
+     "link_level": "paper",
+     "caption": "Part of a representative XYZ image stack that combines second and third harmonic generation signals of forearm skin.",
+     "caption_source": "own",
+     "img": "data/figures/lin2019aging.f3.jpg",
+     "thumb": "data/figures/lin2019aging.f3.thumb.webp",
+     "w": 709,
+     "h": 880,
+     "attribution": "Lin et al., Journal of Biophotonics (2020), Fig. 3, doi:10.1002/jbio.201960063, CC BY 4.0"
+    },
+    {
+     "id": "lin2019aging.f5",
+     "label": "Fig. 5",
+     "role": "claim",
+     "claims": [
+      "lin2019aging.2"
+     ],
+     "licence": "cc-by",
+     "link": "https://doi.org/10.1002/jbio.201960063",
+     "link_level": "paper",
+     "caption": "Maximum thickness of the viable epidermis against age on the ventral forearm of Caucasian subjects.",
+     "caption_source": "own",
+     "img": "data/figures/lin2019aging.f5.jpg",
+     "thumb": "data/figures/lin2019aging.f5.thumb.webp",
+     "w": 664,
+     "h": 950,
+     "attribution": "Lin et al., Journal of Biophotonics (2020), Fig. 5, doi:10.1002/jbio.201960063, CC BY 4.0"
+    }
+   ],
    "marks": {
     "title": "34,38,63;39,44,46;53,62,85",
     "gap": "15,24,85;35,39,63;77,92,69",
@@ -20057,6 +22059,44 @@ window.MGA = {
     "aim": "To measure the absorption and reduced scattering coefficients of Asian epidermis, dermis and subcutaneous fat from 400 to 1100 nm, and use them to estimate optical penetration depth and energy deposition.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "shimojo2020asian.f3",
+     "label": "Fig. 3",
+     "role": "top",
+     "claims": [
+      "shimojo2020asian.1"
+     ],
+     "licence": "cc-by",
+     "link": "https://doi.org/10.1117/1.jbo.25.4.045002",
+     "link_level": "paper",
+     "caption": "Wavelength dependence of absorption and reduced scattering coefficients of Asian skin layers.",
+     "caption_source": "own",
+     "img": "data/figures/shimojo2020asian.f3.jpg",
+     "thumb": "data/figures/shimojo2020asian.f3.thumb.webp",
+     "w": 760,
+     "h": 409,
+     "attribution": "Shimojo et al., Journal of Biomedical Optics (2020), Fig. 3, doi:10.1117/1.jbo.25.4.045002, CC BY 4.0"
+    },
+    {
+     "id": "shimojo2020asian.f6",
+     "label": "Fig. 6",
+     "role": "claim",
+     "claims": [
+      "shimojo2020asian.2"
+     ],
+     "licence": "cc-by",
+     "link": "https://doi.org/10.1117/1.jbo.25.4.045002",
+     "link_level": "paper",
+     "caption": "Ethnic differences in the profile of energy deposited along the depth axis.",
+     "caption_source": "own",
+     "img": "data/figures/shimojo2020asian.f6.jpg",
+     "thumb": "data/figures/shimojo2020asian.f6.thumb.webp",
+     "w": 800,
+     "h": 1824,
+     "attribution": "Shimojo et al., Journal of Biomedical Optics (2020), Fig. 6, doi:10.1117/1.jbo.25.4.045002, CC BY 4.0"
+    }
+   ],
    "marks": {
     "title": "65,70,85;77,86,64;88,94,65;100,112,71",
     "gap": "46,50,63;133,142,85",
@@ -20426,6 +22466,45 @@ window.MGA = {
     "aim": "To rejuvenate fibroblasts by partially reprogramming them under lateral confinement and then letting them redifferentiate in 3D collagen-I matrices, and to compare the resulting cells with their parent fibroblasts.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "roy2020rejuvenation.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "roy2020rejuvenation.1",
+      "roy2020rejuvenation.8"
+     ],
+     "licence": "cc-by",
+     "link": "https://doi.org/10.1073/pnas.1911497117",
+     "link_level": "paper",
+     "caption": "Fibroblasts redifferentiate from partially reprogrammed spheroids once the lateral confinement is released.",
+     "caption_source": "own",
+     "img": "data/figures/roy2020rejuvenation.f1.jpg",
+     "thumb": "data/figures/roy2020rejuvenation.f1.thumb.webp",
+     "w": 762,
+     "h": 1261,
+     "attribution": "Roy et al., Proceedings of the National Academy of Sciences (2020), Fig. 1, doi:10.1073/pnas.1911497117, CC BY 4.0"
+    },
+    {
+     "id": "roy2020rejuvenation.f6",
+     "label": "Fig. 6",
+     "role": "claim",
+     "claims": [
+      "roy2020rejuvenation.6"
+     ],
+     "licence": "cc-by",
+     "link": "https://doi.org/10.1073/pnas.1911497117",
+     "link_level": "paper",
+     "caption": "Rejuvenation of aged human fibroblasts from a 75-year-old donor, in phase-contrast and marker readouts.",
+     "caption_source": "own",
+     "img": "data/figures/roy2020rejuvenation.f6.jpg",
+     "thumb": "data/figures/roy2020rejuvenation.f6.thumb.webp",
+     "w": 740,
+     "h": 1066,
+     "attribution": "Roy et al., Proceedings of the National Academy of Sciences (2020), Fig. 6, doi:10.1073/pnas.1911497117, CC BY 4.0"
+    }
+   ],
    "marks": {
     "title": "0,10,82;38,51,42",
     "gap": "38,50,42;51,62,82",
@@ -21349,6 +23428,44 @@ window.MGA = {
     "aim": "To test how female sex hormones, and cAMP, affect elastin synthesis by female and male dermal fibroblasts in engineered dermal substitutes.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "mosetzupan2021elastin.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "mosetzupan2021elastin.1"
+     ],
+     "licence": "cc-by",
+     "link": "https://doi.org/10.3390/ijms22126358",
+     "link_level": "paper",
+     "caption": "Elastin content of engineered dermal substitutes after culture with oestradiol.",
+     "caption_source": "own",
+     "img": "data/figures/mosetzupan2021elastin.f1.jpg",
+     "thumb": "data/figures/mosetzupan2021elastin.f1.thumb.webp",
+     "w": 740,
+     "h": 236,
+     "attribution": "Moset Zupan et al., International Journal of Molecular Sciences (2021), Fig. 1, doi:10.3390/ijms22126358, CC BY 4.0"
+    },
+    {
+     "id": "mosetzupan2021elastin.f3",
+     "label": "Fig. 3",
+     "role": "claim",
+     "claims": [
+      "mosetzupan2021elastin.1"
+     ],
+     "licence": "cc-by",
+     "link": "https://doi.org/10.3390/ijms22126358",
+     "link_level": "paper",
+     "caption": "TGF-beta1 and cAMP levels after culture with oestradiol.",
+     "caption_source": "own",
+     "img": "data/figures/mosetzupan2021elastin.f3.jpg",
+     "thumb": "data/figures/mosetzupan2021elastin.f3.thumb.webp",
+     "w": 754,
+     "h": 263,
+     "attribution": "Moset Zupan et al., International Journal of Molecular Sciences (2021), Fig. 3, doi:10.3390/ijms22126358, CC BY 4.0"
+    }
+   ],
    "marks": {
     "title": "79,86,77;114,120,65",
     "gap": "28,35,77;44,48,63",
@@ -21672,6 +23789,44 @@ window.MGA = {
     "aim": "To test in a prospective trial how a course of hyperbaric oxygen therapy changes the skin of healthy, independently living adults aged 64 and older, using skin biopsies.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "hachmo2021papillary.f2",
+     "label": "Fig. 2",
+     "role": "top",
+     "claims": [
+      "hachmo2021papillary.2"
+     ],
+     "licence": "cc-by",
+     "link": "https://doi.org/10.18632/aging.203701",
+     "link_level": "paper",
+     "caption": "The papillary layer gets thinner after hyperbaric oxygen therapy.",
+     "caption_source": "own",
+     "img": "data/figures/hachmo2021papillary.f2.jpg",
+     "thumb": "data/figures/hachmo2021papillary.f2.thumb.webp",
+     "w": 786,
+     "h": 426,
+     "attribution": "Hachmo et al., Aging (2021), Fig. 2, doi:10.18632/aging.203701, CC BY 3.0"
+    },
+    {
+     "id": "hachmo2021papillary.f1",
+     "label": "Fig. 1",
+     "role": "claim",
+     "claims": [
+      "hachmo2021papillary.1"
+     ],
+     "licence": "cc-by",
+     "link": "https://doi.org/10.18632/aging.203701",
+     "link_level": "paper",
+     "caption": "Elastic fibres change after hyperbaric oxygen therapy, in histological sections.",
+     "caption_source": "own",
+     "img": "data/figures/hachmo2021papillary.f1.jpg",
+     "thumb": "data/figures/hachmo2021papillary.f1.thumb.webp",
+     "w": 785,
+     "h": 227,
+     "attribution": "Hachmo et al., Aging (2021), Fig. 1, doi:10.18632/aging.203701, CC BY 3.0"
+    }
+   ],
    "marks": {
     "title": "66,70,63;71,76,46",
     "gap": "24,28,63;29,35,46",
@@ -21804,6 +23959,44 @@ window.MGA = {
     "aim": "To follow how the innate and the adaptive immune system respond to donor fibroblasts injected into the skin of immunocompetent and several immune-deficient mouse strains.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "farrokhi2022rejection.f2",
+     "label": "Fig. 2",
+     "role": "top",
+     "claims": [
+      "farrokhi2022rejection.1"
+     ],
+     "licence": "cc-by",
+     "link": "https://doi.org/10.1177/09636897221113803",
+     "link_level": "paper",
+     "caption": "Bioluminescence imaging of fibroblasts transplanted into allogeneic wild-type recipient mice.",
+     "caption_source": "own",
+     "img": "data/figures/farrokhi2022rejection.f2.jpg",
+     "thumb": "data/figures/farrokhi2022rejection.f2.thumb.webp",
+     "w": 637,
+     "h": 339,
+     "attribution": "Farrokhi et al., Cell Transplantation (2022), Fig. 2, doi:10.1177/09636897221113803, CC BY 4.0"
+    },
+    {
+     "id": "farrokhi2022rejection.f3",
+     "label": "Fig. 3",
+     "role": "claim",
+     "claims": [
+      "farrokhi2022rejection.1"
+     ],
+     "licence": "cc-by",
+     "link": "https://doi.org/10.1177/09636897221113803",
+     "link_level": "paper",
+     "caption": "T cells and NK cells infiltrating the site of the transplanted fibroblasts.",
+     "caption_source": "own",
+     "img": "data/figures/farrokhi2022rejection.f3.jpg",
+     "thumb": "data/figures/farrokhi2022rejection.f3.thumb.webp",
+     "w": 768,
+     "h": 1213,
+     "attribution": "Farrokhi et al., Cell Transplantation (2022), Fig. 3, doi:10.1177/09636897221113803, CC BY 4.0"
+    }
+   ],
    "marks": {
     "title": "62,73,82;98,102,63",
     "gap": "0,11,82",
@@ -24732,6 +26925,44 @@ window.MGA = {
     "aim": "To test, with a short in vivo patch-test protocol, whether retinoic acid and retinol at 0.3% and 1% remodel and repair photoaged black skin.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "halai2024retinoids.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "halai2024retinoids.1"
+     ],
+     "licence": "cc-by",
+     "link": "https://doi.org/10.1111/jdv.20043",
+     "link_level": "paper",
+     "caption": "Retinoid-treated skin has a thicker epidermis than occluded control skin, with representative histology.",
+     "caption_source": "own",
+     "img": "data/figures/halai2024retinoids.f1.png",
+     "thumb": "data/figures/halai2024retinoids.f1.thumb.webp",
+     "w": 945,
+     "h": 1192,
+     "attribution": "Halai et al., Journal of the European Academy of Dermatology and Venereology (2024), Fig. 1, doi:10.1111/jdv.20043, CC BY 4.0"
+    },
+    {
+     "id": "halai2024retinoids.f2",
+     "label": "Fig. 2",
+     "role": "claim",
+     "claims": [
+      "halai2024retinoids.1"
+     ],
+     "licence": "cc-by",
+     "link": "https://doi.org/10.1111/jdv.20043",
+     "link_level": "paper",
+     "caption": "Retinoids raise keratinocyte proliferation, shown by staining and counts of the proliferating cells.",
+     "caption_source": "own",
+     "img": "data/figures/halai2024retinoids.f2.png",
+     "thumb": "data/figures/halai2024retinoids.f2.thumb.webp",
+     "w": 1996,
+     "h": 1665,
+     "attribution": "Halai et al., Journal of the European Academy of Dermatology and Venereology (2024), Fig. 2, doi:10.1111/jdv.20043, CC BY 4.0"
+    }
+   ],
    "marks": {
     "title": "30,41,46;45,57,90;102,106,63",
     "gap": "45,54,46;61,65,63;146,152,65;153,162,64",
@@ -25225,6 +27456,44 @@ window.MGA = {
     "aim": "To measure the thickness of the epidermis and the stratum corneum at different body sites in 46 healthy volunteers with optical coherence tomography, after calibrating the image pixels against sutures of known diameter.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "petrova2025epidermis.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "petrova2025epidermis.2"
+     ],
+     "licence": "cc-by",
+     "link": "https://doi.org/10.32364/2587-6821-2025-9-6-1",
+     "link_level": "paper",
+     "caption": "Optical coherence tomography scan of healthy forearm skin, with numbered arrows pointing to the layers.",
+     "caption_source": "own",
+     "img": "data/figures/petrova2025epidermis.f1.png",
+     "thumb": "data/figures/petrova2025epidermis.f1.thumb.webp",
+     "w": 538,
+     "h": 552,
+     "attribution": "N.I. Lobachevsky State University of Nizhny Novgorod et al., Russian Medical Inquiry (2025), Fig. 1, doi:10.32364/2587-6821-2025-9-6-1, CC BY"
+    },
+    {
+     "id": "petrova2025epidermis.f2",
+     "label": "Fig. 2",
+     "role": "claim",
+     "claims": [
+      "petrova2025epidermis.1"
+     ],
+     "licence": "cc-by",
+     "link": "https://doi.org/10.32364/2587-6821-2025-9-6-1",
+     "link_level": "paper",
+     "caption": "OCT scans of surgical sutures in gel and in air, used to calibrate the pixel size in tissue.",
+     "caption_source": "own",
+     "img": "data/figures/petrova2025epidermis.f2.png",
+     "thumb": "data/figures/petrova2025epidermis.f2.thumb.webp",
+     "w": 1099,
+     "h": 334,
+     "attribution": "N.I. Lobachevsky State University of Nizhny Novgorod et al., Russian Medical Inquiry (2025), Fig. 2, doi:10.32364/2587-6821-2025-9-6-1, CC BY"
+    }
+   ],
    "marks": {
     "title": "17,36,73;93,110,87",
     "gap": "9,13,63",
@@ -25389,6 +27658,21 @@ window.MGA = {
     "aim": "To measure skin thickness by ultrasound in adults with and without sarcopenia and test whether thinner skin goes with sarcopenia rather than with age itself, also considering sex and body mass index.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "tuna2025sarcopenia.f2",
+     "label": "Fig. 2",
+     "role": "top",
+     "claims": [
+      "tuna2025sarcopenia.1"
+     ],
+     "licence": "unknown",
+     "link": "https://doi.org/10.1007/s00403-025-03923-7",
+     "link_level": "paper",
+     "caption": "ROC curves of skin thickness for telling people with sarcopenia from those without.",
+     "caption_source": "own"
+    }
+   ],
    "marks": {
     "title": "3,7,63;42,47,46",
     "gap": "28,32,63;70,84,73",
@@ -29528,6 +31812,10 @@ window.MGA = {
    "braverman1997microcirculation"
   ],
   [
+   "krishna2005longtailed",
+   "banerjee2004operator"
+  ],
+  [
    "kruglikov2016dermal",
    "driskell2014dwat"
   ],
@@ -31716,6 +34004,14 @@ window.MGA = {
    "shivashankar1998backscattering"
   ],
   [
+   "shivashankar2000heater",
+   "shivashankar1998lithography"
+  ],
+  [
+   "shivashankar2002mesoscopic",
+   "shivashankar2000heater"
+  ],
+  [
    "shivashankar2011mechanosignaling",
    "banerjee2006heterogeneity"
   ],
@@ -31730,6 +34026,10 @@ window.MGA = {
   [
    "shivashankar2011mechanosignaling",
    "engler2006elasticity"
+  ],
+  [
+   "shivashankar2011mechanosignaling",
+   "krishna2005longtailed"
   ],
   [
    "shivashankar2011mechanosignaling",
@@ -31854,6 +34154,10 @@ window.MGA = {
   [
    "sim2014insulin",
    "shuster1975collagen"
+  ],
+  [
+   "sinha2004ribosome",
+   "shivashankar2000heater"
   ],
   [
    "sinha2006anisotropy",
@@ -36175,6 +38479,126 @@ window.MGA = {
    "pre": []
   },
   {
+   "id": "shivashankar2000heater.1",
+   "paper": "shivashankar2000heater",
+   "n": 1,
+   "text": "Transparent indium–tin–oxide pads of 100 µm × 100 µm (50 Ω, six on a glass coverslip) serve as electronically addressable heaters that set a local temperature between 5 and 40 °C by a direct current of up to 40 mA, while the bulk of the wheat-germ extract is held at 5 °C, which switches the reactions off away from the pad. Biotinylated gene constructs on avidin-coated beads are patterned onto the pads, and luciferase luminescence is read with a photomultiplier.",
+   "where": "Text, Fig. 1 (p. 3638) and Fig. 2 (p. 3639)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "method",
+   "model": {
+    "measures": {
+     "level": "transcription",
+     "what": "expression of an anchored luciferase gene on a micron-scale heater, read as luminescence"
+    },
+    "system": "in vitro, wheat-germ extract, DNA on beads patterned on ITO heating pads",
+    "readout": "photomultiplier luminescence of luciferase, pad temperature from a calibrated thermocouple"
+   },
+   "terms": [
+    "gene-expression",
+    "microfabrication"
+   ],
+   "pre": []
+  },
+  {
+   "id": "shivashankar2000heater.2",
+   "paper": "shivashankar2000heater",
+   "n": 2,
+   "text": "Luciferase expression from a construct that keeps its mRNA attached depends on the pad temperature: none is seen at 5 °C, activity appears after about 30 min at 18 °C, and at 28 °C it is stronger and detectable after about 15 min.",
+   "where": "Text, Fig. 3 (p. 3639)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "finding",
+   "model": {
+    "from": {
+     "level": "environment",
+     "what": "local temperature of the heated pad (5, 18 and 28 °C)"
+    },
+    "to": {
+     "level": "transcription",
+     "term": "gene-expression",
+     "what": "luciferase expression of the anchored gene (onset and amount)"
+    },
+    "effect": "increases",
+    "system": "in vitro, wheat-germ extract, anchored luciferase construct on an ITO pad",
+    "readout": "luminescence against time at the three temperatures"
+   },
+   "terms": [
+    "gene-expression"
+   ],
+   "marks": "54,58,36",
+   "pre": [],
+   "background": [
+    {
+     "id": "liu2000linking.1",
+     "why": "the construct whose mRNA stays attached is described here in a footnote; the full method followed in Liu et al. 2000 (not cited)"
+    }
+   ]
+  },
+  {
+   "id": "shivashankar2000heater.3",
+   "paper": "shivashankar2000heater",
+   "n": 3,
+   "text": "Heating one of two neighbouring pads at 28 °C for 50 min, with the bath at 5 °C, leaves the luciferase bound to that pad, whereas the unheated pad shows no activity, so expression can be controlled and the product localised at the pad's surface.",
+   "where": "Text, Fig. 4 (p. 3640)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "finding",
+   "model": {
+    "from": {
+     "level": "environment",
+     "what": "heating of a single pad (28 °C for 50 min)"
+    },
+    "to": {
+     "level": "transcription",
+     "term": "gene-expression",
+     "what": "protein produced and bound at that pad only"
+    },
+    "effect": "induces",
+    "system": "in vitro, wheat-germ extract, construct keeping mRNA and protein bound, two neighbouring ITO pads",
+    "readout": "luminescence line scan across heated and unheated pads"
+   },
+   "terms": [
+    "gene-expression"
+   ],
+   "pre": []
+  },
+  {
+   "id": "shivashankar2000heater.4",
+   "paper": "shivashankar2000heater",
+   "n": 4,
+   "text": "The pad heats and cools between 5 and 28 °C in about 10 s, estimated from luciferase activity that rises within about 10 s of switching the current on and falls within about 10 s of switching it off; new protein is made in each cycle, so luminescence also grows overall.",
+   "where": "Text, Fig. 5 (p. 3640)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "finding",
+   "model": {
+    "measures": {
+     "level": "environment",
+     "what": "how fast the heater pad changes temperature, between 5 and 28 °C (about 10 s)"
+    },
+    "system": "in vitro, anchored luciferase construct on an ITO pad, bath at 5 °C",
+    "readout": "luciferase luminescence while the current is switched on and off"
+   },
+   "terms": [
+    "gene-expression",
+    "microfabrication"
+   ],
+   "pre": []
+  },
+  {
+   "id": "shivashankar2000heater.5",
+   "paper": "shivashankar2000heater",
+   "n": 5,
+   "text": "The authors present electronically controlled expression at a chosen place and rate as a way to program protein networks with different time scales in vitro, and, with constructs that keep the protein bound to its DNA, to build gene-product microarrays. They note that smaller pads would be needed to go further.",
+   "where": "Introduction; conclusion (p. 3640)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "interpretation",
+   "pre": []
+  },
+  {
    "id": "verrecchia2000tnf.1",
    "paper": "verrecchia2000tnf",
    "n": 1,
@@ -36184,6 +38608,140 @@ window.MGA = {
    "checked": "2026-12-02",
    "kind": "finding",
    "marks": "6,12,65;13,24,82;41,46,52;55,59,55;184,197,34",
+   "pre": []
+  },
+  {
+   "id": "liu2000linking.1",
+   "paper": "liu2000linking",
+   "n": 1,
+   "text": "A protein can be kept attached to its own gene by blocking the end of both steps of expression. Deleting the stop codon keeps the finished protein on the ribosome and mRNA, and avidin bound to a biotin at the downstream end of the DNA is thought to stop the polymerase from running off, so that mRNA stays on the DNA. The test construct has a T7 promoter, the luciferase gene (1.65 kb) and a spacer of 717 bp (at least 120 bp are needed), immobilised on avidin-coated beads.",
+   "where": "Introduction; Results, DNA Construction (Fig. 1)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "method",
+   "model": {
+    "from": {
+     "level": "molecule",
+     "what": "deleted stop codon and an avidin–biotin block at the downstream end of the DNA"
+    },
+    "to": {
+     "level": "molecule",
+     "what": "protein held to its mRNA through the ribosome, and the mRNA to its DNA"
+    },
+    "effect": "induces",
+    "system": "in vitro, wheat-germ extract, DNA on 1 µm NeutrAvidin beads",
+    "readout": "luciferase luminescence and fluorescent RNA on the beads"
+   },
+   "terms": [
+    "gene-expression"
+   ],
+   "marks": "167,171,36",
+   "pre": []
+  },
+  {
+   "id": "liu2000linking.2",
+   "paper": "liu2000linking",
+   "n": 2,
+   "text": "The luciferase made from this construct, which lacks a stop codon and carries a C-terminal extension, is still functional: coupled transcription and translation in vitro gives a light output of 2 RLU.",
+   "where": "Results, Luciferase Fusion Protein is Functional",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "finding",
+   "marks": "131,144,34",
+   "pre": []
+  },
+  {
+   "id": "liu2000linking.3",
+   "paper": "liu2000linking",
+   "n": 3,
+   "text": "After transcription and translation on bead-bound DNA, the luciferase activity is on the beads and not in the supernatant: the beads give 0.3 RLU at the start, whereas the bead-free supernatant stays near the instrument noise, with 26 of 30 readings below the detection threshold.",
+   "where": "Results, Expressing Immobilized DNA and Binding mRNA Protein Complex to the Beads (Fig. 2)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "finding",
+   "model": {
+    "from": {
+     "level": "molecule",
+     "what": "expression from bead-immobilised DNA of a luciferase gene without stop codon"
+    },
+    "to": {
+     "level": "molecule",
+     "what": "luciferase activity that stays bound to the beads, not free in the supernatant"
+    },
+    "effect": "induces",
+    "system": "in vitro, wheat-germ extract, DNA on NeutrAvidin beads",
+    "readout": "luminescence of beads and of bead-free supernatant (RLU)"
+   },
+   "terms": [
+    "gene-expression"
+   ],
+   "marks": "6,19,34",
+   "pre": []
+  },
+  {
+   "id": "liu2000linking.4",
+   "paper": "liu2000linking",
+   "n": 4,
+   "text": "Puromycin, which releases nascent protein from ribosomes, frees most of the bead-bound luciferase: the bead activity falls to about 1.6% of that in the supernatant (SD 0.2%, n = 4), against about 13% (SD 2%, n = 4) without puromycin, a ratio of 0.13 (SD 0.04, n = 4). The authors conclude that the protein is held to the beads through its ribosome, and attribute the small remainder to reaction solution left in the bead pellet.",
+   "where": "Results, Releasing Protein from Beads by Puromycin",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "finding",
+   "model": {
+    "from": {
+     "level": "molecule",
+     "what": "puromycin, which releases the nascent protein from the ribosome"
+    },
+    "to": {
+     "level": "molecule",
+     "what": "luciferase activity bound to the beads"
+    },
+    "effect": "decreases",
+    "system": "in vitro, wheat-germ extract, DNA on NeutrAvidin beads",
+    "readout": "luciferase activity of beads relative to supernatant, treated against untreated"
+   },
+   "terms": [
+    "gene-expression"
+   ],
+   "pre": []
+  },
+  {
+   "id": "liu2000linking.5",
+   "paper": "liu2000linking",
+   "n": 5,
+   "text": "The mRNA made from the immobilised DNA stays with it: with fluorescein-labelled UTP, beads carrying biotinylated DNA are far brighter (100.6, arbitrary units) than beads with free, non-biotinylated DNA (11.13) or beads without DNA (12.37), the last two being adsorbed label only.",
+   "where": "Results, RNA Transcribed from Immobilized DNA Stays Bound to Beads",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "finding",
+   "model": {
+    "from": {
+     "level": "molecule",
+     "what": "avidin–biotin block at the end of the immobilised DNA"
+    },
+    "to": {
+     "level": "molecule",
+     "what": "RNA transcript that remains on the DNA and beads"
+    },
+    "effect": "induces",
+    "system": "in vitro T7 transcription of a 0.7 kb template with fluorescein-12-UTP",
+    "readout": "fluorescence of washed beads"
+   },
+   "terms": [
+    "gene-expression"
+   ],
+   "marks": "4,8,36",
+   "pre": []
+  },
+  {
+   "id": "liu2000linking.6",
+   "paper": "liu2000linking",
+   "n": 6,
+   "text": "The authors present the method as a quick, simple alternative for making proteins linked to their DNA, and as a route to protein microarrays from DNA microarrays. Because the link is non-covalent, some release of protein is expected and a covalent cross-link would be needed where more stability is required; the method was tested only qualitatively, in reaction solution at about 25 °C.",
+   "where": "Discussion",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "interpretation",
    "pre": []
   },
   {
@@ -37100,7 +39658,12 @@ window.MGA = {
     "gene-expression"
    ],
    "marks": "18,24,1;41,45,36;319,329,101;409,417,104",
-   "pre": []
+   "pre": [
+    {
+     "id": "shivashankar2000heater.1",
+     "where": "Experimental section: the wheat-germ extract and luciferase read-out for real-time expression (cites Shivashankar, Liu and Libchaber, ref. 14)"
+    }
+   ]
   },
   {
    "id": "sinha2004ribosome.2",
@@ -37136,6 +39699,238 @@ window.MGA = {
    "checked": "2026-12-02",
    "kind": "finding",
    "marks": "6,10,63;11,22,82;91,101,45;126,132,52",
+   "pre": []
+  },
+  {
+   "id": "krishna2005longtailed.1",
+   "paper": "krishna2005longtailed",
+   "n": 1,
+   "text": "A stochastic (Gillespie) chemical model of a repressed gene, with cell volume growing over each cycle and the molecules split binomially at division, gives protein-number distributions that are skewed and long-tailed when the mean number is small and close to Gaussian when it is largest. They compare well with flow-cytometry distributions of E. coli expressing EGFP, sampled from 2 to 15 h after inoculation.",
+   "where": "Origins of Long-Tailed Protein Distributions, Figs 2–3 (pp. 4771–4772)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "finding",
+   "model": {
+    "from": {
+     "level": "transcription",
+     "term": "gene-expression",
+     "what": "stochastic reactions of one repressed gene, growing cell volume and binomial partitioning at division"
+    },
+    "to": {
+     "level": "transcription",
+     "term": "gene-expression",
+     "what": "protein-number distribution, long-tailed at small mean numbers and near Gaussian at the largest"
+    },
+    "effect": "alters",
+    "system": "stochastic simulation compared with E. coli flow cytometry (EGFP reporter)",
+    "readout": "simulated and measured protein-number histograms"
+   },
+   "terms": [
+    "gene-expression",
+    "simulation",
+    "single-cell"
+   ],
+   "pre": [
+    {
+     "id": "banerjee2004operator.1",
+     "where": "Origins section, the experimental distributions \"of ref. 3\" (cites Banerjee et al. 2004)"
+    }
+   ]
+  },
+  {
+   "id": "krishna2005longtailed.2",
+   "paper": "krishna2005longtailed",
+   "n": 2,
+   "text": "When protein numbers are large, thermal noise is negligible and the noise from partitioning at division sets the start-of-cycle number, which is roughly Gaussian. With exponential growth over an unsynchronised cell cycle, the observed distribution is then a continuous superposition of Gaussians (an analytic expression that fits simulation and the earlier E. coli data), and its standard deviation is proportional to the mean. At small numbers, fluctuations in the growth rate act as multiplicative noise, which gives a lognormal distribution fitting the tail.",
+   "where": "Large N Regime; Small N Regime (pp. 4772–4773)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "model",
+   "model": {
+    "from": {
+     "level": "transcription",
+     "term": "gene-expression",
+     "what": "partitioning noise at division with exponential growth (large numbers) or growth-rate fluctuations (small numbers)"
+    },
+    "to": {
+     "level": "transcription",
+     "term": "gene-expression",
+     "what": "shape of the protein distribution (superposition of Gaussians, or lognormal) and standard deviation proportional to the mean"
+    },
+    "effect": "alters",
+    "system": "analytic theory checked against simulation and flow-cytometry data",
+    "readout": "fits of the analytic expression to simulated and measured distributions"
+   },
+   "terms": [
+    "gene-expression",
+    "simulation"
+   ],
+   "marks": "330,340,101",
+   "pre": [
+    {
+     "id": "banerjee2004operator.1",
+     "where": "Large N Regime, the standard deviation proportional to the mean \"observation in the experimental data (3)\""
+    }
+   ]
+  },
+  {
+   "id": "krishna2005longtailed.3",
+   "paper": "krishna2005longtailed",
+   "n": 3,
+   "text": "Tracking single bacterial cells through division shows that the noise in the rate of gene expression dominates at low expression, while at high expression it is comparable to the noise in how the fluorescence is divided between mother and daughter. This supports the model's prediction that partitioning noise dominates at large protein numbers and fluctuations in the expression rate at small numbers.",
+   "where": "Single-Cell-Tracking Experiments, Fig. 4 (p. 4773)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "finding",
+   "model": {
+    "from": {
+     "level": "transcription",
+     "term": "gene-expression",
+     "what": "mean expression level of single bacterial cells"
+    },
+    "to": {
+     "level": "transcription",
+     "term": "gene-expression",
+     "what": "noise in the expression rate and in the division of fluorescence between daughter and mother"
+    },
+    "effect": "correlates",
+    "system": "single E. coli cells followed by time-lapse fluorescence through divisions",
+    "readout": "fluorescence time traces, standard deviation of the rate and of the daughter-to-mother ratio"
+   },
+   "terms": [
+    "gene-expression",
+    "single-cell"
+   ],
+   "marks": "85,100,36",
+   "pre": []
+  },
+  {
+   "id": "krishna2005longtailed.4",
+   "paper": "krishna2005longtailed",
+   "n": 4,
+   "text": "A single phenomenological function with one reference protein number, N0, that is lognormal for small means and Gaussian for large ones fits the measured distributions at 5 and 15 h of growth, with only the mean and spread adjusted. A mean far above N0 gives a Gaussian and one below it a long-tailed distribution. Normalising fluorescence by cell size only partly removes the cell-cycle growth and leaves a diminished tail.",
+   "where": "Phenomenological Analysis of Lognormal-to-Gaussian Crossover, Fig. 5 (pp. 4773–4774)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "method",
+   "model": {
+    "measures": {
+     "level": "transcription",
+     "what": "the crossover of the protein distribution from lognormal to Gaussian, summarised by one reference number N0"
+    },
+    "system": "E. coli EGFP flow-cytometry samples at 5 and 15 h",
+    "readout": "fits of the crossover function (Levenberg–Marquardt least squares)"
+   },
+   "terms": [
+    "gene-expression",
+    "single-cell"
+   ],
+   "pre": []
+  },
+  {
+   "id": "krishna2005longtailed.5",
+   "paper": "krishna2005longtailed",
+   "n": 5,
+   "text": "Multiplying a distribution by the response of a cooperative switch shifts its peak, and a lognormal (mean 164.87, standard deviation 216.12) shifts further than a Gaussian with the same mean and spread at every Hill coefficient tested. For a Hill coefficient of 4 and a threshold of 1,500 the lognormal is more than 10 times more sensitive, independent of the switch amplitude when that is large enough. The authors suggest a long tail makes a cell population more responsive to a switch, which the cell could tune through the mean protein number.",
+   "where": "Sensitivity of Long-Tailed Distribution to Switches, Fig. 6 (pp. 4773–4775)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "model",
+   "model": {
+    "from": {
+     "level": "transcription",
+     "term": "gene-expression",
+     "what": "a long-tailed rather than Gaussian protein distribution, with the same mean and spread"
+    },
+    "to": {
+     "level": "cell-state",
+     "what": "selection of the subpopulation of cells with high protein number by a cooperative switch"
+    },
+    "effect": "increases",
+    "system": "analytic comparison of a lognormal and a Gaussian distribution under a Hill-type switch",
+    "readout": "relative shift of the distribution's peak"
+   },
+   "terms": [
+    "gene-expression",
+    "simulation",
+    "dose-response"
+   ],
+   "pre": []
+  },
+  {
+   "id": "krishna2005longtailed.6",
+   "paper": "krishna2005longtailed",
+   "n": 6,
+   "text": "Adding a cooperative switch to the model through positive feedback on transcription makes the system bistable and, for a switch amplitude of 10, the protein distribution bimodal; with an amplitude of 100 the original peak vanishes and a single peak at much higher protein number remains. The authors take this to explain the bimodal fluorescence of an autoregulated E. coli circuit at 3.5 h, and suggest a long-tailed hunchback distribution acted on by the bicoid switch could explain the bimodal hunchback histogram of 1,606 nuclei in one early Drosophila embryo.",
+   "where": "Long-Tailed Distributions and Autoregulation; Bicoid and Hunchback; Fig. 7–8 (pp. 4774–4775)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "finding",
+   "model": {
+    "from": {
+     "level": "transcription",
+     "term": "transcription-factor",
+     "what": "a cooperative switch in positive feedback on the expression rate of a gene"
+    },
+    "to": {
+     "level": "cell-state",
+     "what": "bistable system and bimodal protein distribution of the cell population"
+    },
+    "effect": "induces",
+    "system": "stochastic simulation, autoregulated E. coli circuit, FlyEx data of a Drosophila embryo",
+    "readout": "protein histograms, flow-cytometry scatter plots, embryo fluorescence histogram"
+   },
+   "terms": [
+    "gene-expression",
+    "simulation",
+    "single-cell"
+   ],
+   "marks": "70,83,34;526,532,15",
+   "pre": [
+    {
+     "id": "banerjee2004operator.1",
+     "where": "Long-Tailed Distributions and Autoregulation, the bimodal distribution \"in ref. 3 for an autoregulatory gene circuit\""
+    }
+   ]
+  },
+  {
+   "id": "krishna2005longtailed.7",
+   "paper": "krishna2005longtailed",
+   "n": 7,
+   "text": "Adding DNA looping, an upstream operator site that raises the local repressor concentration, enhances repression and, at the same mean protein number, gives a longer-tailed distribution than a single operator. With a switch it also selects high-expressing cells sensitively, with a much smaller region of bimodality, so the authors suggest that enhancer looping may have been selected for the sensitivity to switches it confers.",
+   "where": "The Effect of DNA Looping (p. 4775)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "finding",
+   "model": {
+    "from": {
+     "level": "genome",
+     "what": "looping of DNA that brings a far upstream operator site to the promoter"
+    },
+    "to": {
+     "level": "transcription",
+     "term": "gene-expression",
+     "what": "repression level and tail length of the protein distribution"
+    },
+    "effect": "increases",
+    "system": "stochastic simulation with an effective local repressor concentration at the far operator",
+    "readout": "mean protein number and shape of the simulated distribution"
+   },
+   "terms": [
+    "gene-expression",
+    "simulation"
+   ],
+   "pre": []
+  },
+  {
+   "id": "krishna2005longtailed.8",
+   "paper": "krishna2005longtailed",
+   "n": 8,
+   "text": "The authors read their results as showing that cells could tune protein distributions to be sensitive or robust to switches according to need, that morphogen gradients could act as such switches to generate phenotypic diversity in early embryos, and that the same filtering might operate on the long-tailed distribution of genome-wide expression. These are conjectures, not tested here.",
+   "where": "Discussion (pp. 4775–4776)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "interpretation",
    "pre": []
   },
   {
@@ -43223,6 +46018,17 @@ window.MGA = {
    "checked": "2026-11-06",
    "kind": "finding",
    "marks": "93,97,103",
+   "pre": []
+  },
+  {
+   "id": "gunning2016editors.1",
+   "paper": "gunning2016editors",
+   "n": 1,
+   "text": "The editors announce that BioArchitecture, a journal for the biological-architecture community, is ending. They say it had become hard to keep up a steady flow of high-quality primary papers, and that a journal needs a certain number of published papers to justify its production, so they concluded during 2016 that it was best to stop.",
+   "where": "The letter, p. 105",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "finding",
    "pre": []
   },
   {
