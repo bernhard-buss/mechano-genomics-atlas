@@ -559,6 +559,65 @@ function run(screen, opts = {}) {
       if (pb.scrollTop !== 345) fail(`${screen}: back, the panel is not scrolled to where it was left (${pb.scrollTop})`);
       M.select(null); await drain();
     }
+    // the details in groups: closed by default (the claims open for one or two), a row of links, header buttons
+    // that open and close, jumps that open, Expand/Collapse all, a long list capped, the choice of a header kept
+    {
+      const pb = byId.get("pbody");
+      const gClick = (act, g) => { const t = new El("button"); t.setAttribute("data-act", act); if (g) t.setAttribute("data-g", g); pb.fire("click", { target: t }); };
+      const per = new Map(); for (const c of D.claims) per.set(c.paper, (per.get(c.paper) || 0) + 1);
+      const MANY = [...per].find(([k, n]) => n >= 3 && !D.papers.find(x => x.key === k).figures)[0], ONE = [...per].find(([, n]) => n === 1)[0], LONG = "thomson1955pigment";
+      store.delete("mga_groups");
+      M.fullAtlas(); await drain();
+      M.select(MANY); await drain();
+      let g = M.groups(), h = pb.innerHTML;
+      if (!g || g.kind !== "paper" || g.id !== MANY || g.open.claims !== false) fail(`${screen}: the claims of ${MANY} (${per.get(MANY)}) do not start closed (${JSON.stringify(g)})`);
+      const iNav = h.indexOf('<nav class="gnav"'), iGrp = h.indexOf('<section class="grp"');
+      if (iNav < 0 || (h.match(/<nav class="gnav"/g) || []).length !== 1) fail(`${screen}: ${MANY} has not exactly one row of links`);
+      else if (!(h.indexOf("<h2>") < h.indexOf('<div class="links">') && h.indexOf('<div class="links">') < iNav && iNav < iGrp)) fail(`${screen}: the row of links is not between the always-visible block and the groups`);
+      if (!new RegExp(`class="gtoggle" data-act="gtoggle" data-g="claims" id="gh-claims" aria-expanded="false" aria-controls="gb-claims"><span class="gcaret" aria-hidden="true">▸</span><span>Claims \\(${per.get(MANY)}\\)`).test(h)) fail(`${screen}: the Claims header of ${MANY} lacks its button, state or count`);
+      if (!/id="gb-claims"[^>]*hidden/.test(h)) fail(`${screen}: the closed claims of ${MANY} are not hidden`);
+      if (!new RegExp(`class="gjump" data-act="gjump" data-g="claims"[^>]*><span class="gc" aria-hidden="true">▸</span>Claims <span class="gn">${per.get(MANY)}</span>`).test(h)) fail(`${screen}: the row of links lacks Claims with its count`);
+      if (/<h3>(Claims|Building on it|What it builds on)/.test(h)) fail(`${screen}: an old, non-collapsible heading is still in the panel`);
+      gClick("gtoggle", "claims");
+      g = M.groups();
+      if (g.open.claims !== true || JSON.parse(store.get("mga_groups"))["paper.claims"] !== true) fail(`${screen}: a click on the Claims header does not open it and keep the choice (${JSON.stringify(g)}, ${store.get("mga_groups")})`);
+      M.select(null); await drain(); M.select(MANY); await drain();
+      if (M.groups().open.claims !== true) fail(`${screen}: the opened Claims is not kept for the next time`);
+      M.select(ONE); await drain();
+      if (M.groups().open.claims !== true || JSON.parse(store.get("mga_groups"))["paper.claims"] !== true) fail(`${screen}: the kept choice does not apply to another paper`);
+      store.delete("mga_groups"); M.select(null); await drain(); M.select(ONE); await drain();
+      if (M.groups().open.claims !== true) fail(`${screen}: the claim of ${ONE} (one claim) does not start open`);
+      if (pb.innerHTML.includes('class="gnav"') && Object.keys(M.groups().open).length < 2) fail(`${screen}: a row of links over a single group`);
+      // jumps and Expand all are for this panel only
+      store.delete("mga_groups"); M.select(null); await drain();
+      M.select(LONG); await drain();
+      g = M.groups();
+      if (g.open.later !== false) fail(`${screen}: Building on it of ${LONG} does not start closed`);
+      gClick("gjump", "later");
+      if (M.groups().open.later !== true || store.has("mga_groups")) fail(`${screen}: a jump does not open its group, or it was kept (${store.get("mga_groups")})`);
+      if (!pb.innerHTML.includes('class="gjump" data-act="gjump" data-g="later"')) fail(`${screen}: no jump to Building on it`);
+      const lis = () => (pb.innerHTML.match(/<ul class="plist later">[\s\S]*?<\/ul>/g) || []).join("").split("<li>").length - 1;
+      if (lis() !== 20 || !/data-act="gmore" data-g="later"[^>]*>Show all \d+</.test(pb.innerHTML)) fail(`${screen}: a long list of later papers is not capped at 20 with Show all (${lis()})`);
+      gClick("gmore", "later");
+      if (lis() <= 20 || /data-act="gmore"/.test(pb.innerHTML) || M.groups().open.later !== true) fail(`${screen}: Show all does not show all (${lis()})`);
+      gClick("gall");                          // every group is open now (the claim of this paper opens by itself): this closes all
+      if (Object.values(M.groups().open).some(Boolean)) fail(`${screen}: Collapse all leaves a group open (${JSON.stringify(M.groups().open)})`);
+      gClick("gall");
+      if (!Object.values(M.groups().open).every(Boolean)) fail(`${screen}: Expand all leaves a group closed (${JSON.stringify(M.groups().open)})`);
+      if (store.has("mga_groups")) fail(`${screen}: Expand/Collapse all was kept (${store.get("mga_groups")})`);
+      // a claim panel; the panel of a node with no groups has no row
+      const CL = D.claims.find(c => c.pre.length && D.claims.some(d => d.pre.some(q => q.id === c.id)));
+      M.select(CL.id); await drain();
+      g = M.groups();
+      if (!g || g.kind !== "claim" || g.id !== CL.id || g.open.depends !== false || g.open.later !== false) fail(`${screen}: the claim panel of ${CL.id} does not start closed (${JSON.stringify(g)})`);
+      if (!/<section class="grp" data-g="depends">/.test(pb.innerHTML) || !/<article class="claim/.test(pb.innerHTML)) fail(`${screen}: the claim panel of ${CL.id} lacks its card or its groups`);
+      gClick("gtoggle", "depends");
+      if (M.groups().open.depends !== true || JSON.parse(store.get("mga_groups"))["claim.depends"] !== true) fail(`${screen}: a toggle in a claim panel is not kept as a claim preference (${store.get("mga_groups")})`);
+      store.delete("mga_groups"); M.select(null); await drain();
+      store.set("mga_groups", "not json"); M.select([...per].filter(([k, n]) => n >= 3 && k !== MANY)[0][0]); await drain();     // a paper this panel has not been given a state for
+      if (M.groups().open.claims !== false) fail(`${screen}: a broken stored choice breaks the groups`);
+      store.delete("mga_groups"); M.select(null); await drain();
+    }
     // works outside the atlas: opened in the panel only (builds on, background), never on the map, with a way back
     {
       const pb = byId.get("pbody");
