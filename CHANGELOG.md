@@ -8,6 +8,8 @@ Data:
 
 - **129 more papers show a figure; 176 papers in all now have one.** The papers from 2023 back to 2013 are in, together with part of the earlier ones, in the fields of skin ageing and imaging, nuclear and chromatin mechanics, cell geometry, TGF-β and drug delivery, and modelling tools. The open CC BY papers show the figure itself, the others a link card to the publisher's article with a short caption; 101 papers show an image. A paper with no suitable figure (a review without one, a table-only study, chapter-numbered figures) or whose figure is borrowed from another source shows none. The papers up to 2010 follow in the next release.
 
+- **Physics before the move to biology, now in the atlas.** A new field, *Condensed matter*, under physics holds five papers of 1990 to 1992 from the group's earlier work, on a possible Coulomb blockade at room temperature, power transistors in the cold, a cryostat for tunnelling in a magnetic field and the conductance of perovskite oxides: 20 claims in all, each with its page. They sit apart on the map, with no link yet to the biology papers.
+
 ## 0.13.0 — 2026-12-03
 
 Details panel:
