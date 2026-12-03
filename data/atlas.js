@@ -37638,17 +37638,6 @@ window.MGA = {
    "pre": []
   },
   {
-   "id": "arnalforne2024dermis.2",
-   "paper": "arnalforne2024dermis",
-   "n": 2,
-   "text": "On photoprotected periumbilical skin the papillary dermis is 101.2 ± 21.43 µm thick in donors aged 55 and over, and 70.95 ± 4.65 to 77.18 ± 14.82 µm in the three younger groups; the reticular dermis is 2627.00 ± 758.70 µm (≥ 55 y) and 1521.00–3806.00 µm across the younger groups.",
-   "where": "Table 5",
-   "status": "full text",
-   "checked": "2026-11-06",
-   "kind": "finding",
-   "pre": []
-  },
-  {
    "id": "arnalforne2024dermis.4",
    "paper": "arnalforne2024dermis",
    "n": 4,
@@ -37663,7 +37652,7 @@ window.MGA = {
    "id": "arnalforne2024dermis.5",
    "paper": "arnalforne2024dermis",
    "n": 5,
-   "text": "Per age group (photoprotected periumbilical skin, mean ± SD): 0–12 years (n = 5) papillary dermis 77.18 ± 14.82 µm, total cellularity 4556.00 ± 700.70 cells/mm² papillary and 1462.00 ± 788.80 reticular; 13–25 years (n = 5) papillary dermis 70.95 ± 4.65 µm, total cellularity 3446.00 ± 647.10 cells/mm² papillary and 358.10 ± 48.85 reticular; 26–54 years (n = 10) 74.85 ± 13.50 µm, 3017.00 ± 591.20 and 343.00 ± 158.10; 55 years and over (n = 5) 101.2 ± 21.43 µm, 2714.00 ± 450.50 and 246.50 ± 85.72. Total cellularity thus falls with age in both layers. Mast cells in the papillary dermis: 81.44 ± 27.46 to 134.10 ± 31.25 cells/mm².",
+   "text": "Per age group (photoprotected periumbilical skin, mean ± SD): 0–12 years (n = 5) papillary dermis 77.18 ± 14.82 µm, reticular dermis 1521.00 ± 765.70 µm, total cellularity 4556.00 ± 700.70 cells/mm² papillary and 1462.00 ± 788.80 reticular; 13–25 years (n = 5) papillary dermis 70.95 ± 4.65 µm, reticular dermis 3806.00 ± 556.50 µm, total cellularity 3446.00 ± 647.10 cells/mm² papillary and 358.10 ± 48.85 reticular; 26–54 years (n = 10) papillary dermis 74.85 ± 13.50 µm, reticular dermis 3521 ± 1087 µm, cellularity 3017.00 ± 591.20 papillary and 343.00 ± 158.10 reticular; 55 years and over (n = 5) papillary dermis 101.2 ± 21.43 µm, reticular dermis 2627.00 ± 758.70 µm, cellularity 2714.00 ± 450.50 papillary and 246.50 ± 85.72 reticular. Total cellularity thus falls with age in both layers. Mast cells in the papillary dermis: 81.44 ± 27.46 to 134.10 ± 31.25 cells/mm².",
    "where": "Table 5",
    "status": "full text",
    "checked": "2026-12-03",
@@ -39289,6 +39278,7 @@ window.MGA = {
     "system": "PBMCs from 3 healthy and 3 diabetic donors, in vitro",
     "readout": "Lamin A/C, CD25 and H3K9me3 immunofluorescence"
    },
+   "caveat": "The text reports a heterogeneous increase of the CD25-positive fraction, but the increase is not significant (Mann–Whitney p = 0.7, Fig. 5C–F); the Lamin A/C and H3K9me3 comparisons were tested across single cells of the same three individuals per group, so they carry the usual limits of pooled single-cell tests.",
    "pre": [
     {
      "id": "gupta2012packaging.3",
@@ -39318,17 +39308,6 @@ window.MGA = {
     "system": "human PBMCs from a single 57-donor T2DM cohort",
     "readout": "microfluidic chromatin imaging and representation learning"
    },
-   "pre": []
-  },
-  {
-   "id": "afarani2026pbmc.8",
-   "paper": "afarani2026pbmc",
-   "n": 8,
-   "text": "In the immunofluorescence subset (three healthy and three diabetic individuals), the CD25-positive fraction showed a heterogeneous increase in diabetes that was not significant (Mann–Whitney p = 0.7), and the Lamin A/C and H3K9me3 comparisons were tested across single cells from the same three individuals per group, so they carry the usual limits of pooled single-cell tests.",
-   "where": "Results, Fig. 5C–F (PDF pp. 9–10)",
-   "status": "full text",
-   "checked": "2026-12-03",
-   "kind": "finding",
    "pre": []
   },
   {
@@ -40319,6 +40298,8 @@ window.MGA = {
  ],
  "external": [],
  "same_as": {
+  "afarani2026pbmc.8": "afarani2026pbmc.6",
+  "arnalforne2024dermis.2": "arnalforne2024dermis.5",
   "arnalforne2024dermis.3": "arnalforne2024dermis.5",
   "dilger2025concentration.2": "dilger2025concentration.1",
   "fisher2016size.2": "fisher2016size.1",

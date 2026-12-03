@@ -2,6 +2,11 @@
 
 Newest version first. Each entry says what you can do or see differently.
 
+## 0.9.1 — 2026-12-03
+
+- **Two more claims merged.** Arnal-Forné 2024: the claim on the thickness of the papillary and reticular dermis is now part of the claim on Table 5 (per age group), which also gives the reticular dermis thickness of each group; an address naming the old claim opens it. Afarani 2026: the remark that the CD25 increase is not significant, and that the single-cell tests are pooled, is now the *Caveat* under the claim on the immunofluorescence of Lamin A/C, CD25 and H3K9me3.
+- **Pairs that look alike but say different things are marked.** Claims of one paper that share words or numbers but state different findings (Roy 2024 on the implant and on the skin models, Lagarrigue 2012 on the printed numbers and on the chart, Raghunath 1998 on the abstract and on the experiment) no longer count as possible duplicates.
+
 ## 0.9.0 — 2026-12-03
 
 - **Much more data: 478 papers and 970 claims** (0.8.0 had 101 and 359), each claim read in the full text. New, by field:
