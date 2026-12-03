@@ -6,7 +6,16 @@ name: CI and Pages
 #   - the generated data keep the rules the viewer relies on (tests/data.mjs)
 #   - the radial layout is deterministic and keeps its rules (tests/layout.mjs)
 #   - the page script runs end to end under a stub DOM (tests/smoke.mjs)
-# On main, only if all pass: deploy the site to GitHub Pages.
+# On main, only if all pass: build the site artifact (job site), then deploy it
+# to GitHub Pages (job deploy).
+#
+# Upload and deploy are separate jobs on purpose. deploy-pages looks the
+# artifact up once (ListArtifacts, no retry); in the same job, half a second
+# after the upload, that list was sometimes still empty ("No artifacts named
+# github-pages"), and re-running that job uploaded a second github-pages
+# artifact into the same run ("Multiple artifacts"). Now the deploy job only
+# deploys: it waits until the run lists exactly one github-pages artifact, and
+# a re-run of a failed deploy re-uses the one artifact instead of adding one.
 
 on:
   push:
@@ -16,19 +25,19 @@ on:
 
 permissions:
   contents: read
-  pages: write
-  id-token: write
 
+# checks of a superseded pull-request push are cancelled; on main every run
+# finishes (deployments are never cancelled half-way, see the deploy job)
 concurrency:
-  group: pages-${{ github.ref }}
-  cancel-in-progress: true
+  group: ci-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 jobs:
   check:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7.0.1
-      - uses: actions/setup-node@v7.1.0
+      - uses: actions/setup-node@v7.2.0
         with:
           node-version: 22
       - name: Page checks
@@ -40,20 +49,47 @@ jobs:
       - name: Smoke test
         run: node tests/smoke.mjs
 
-  deploy:
+  site:
     if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
     needs: check
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+    permissions:
+      contents: read
+      pages: read
     steps:
       - uses: actions/checkout@v7.0.1
       - uses: actions/configure-pages@v6.0.0
       - name: Site files only
         run: mkdir _site && cp -r index.html CHANGELOG.md README.md LICENSE .nojekyll data icons _site/
-      - uses: actions/upload-pages-artifact@v5.0.0
+      - uses: actions/upload-pages-artifact@v5.0.0     # the only upload of github-pages in the run
         with:
           path: _site
+
+  deploy:
+    needs: site
+    runs-on: ubuntu-latest
+    permissions:
+      actions: read      # to list the run's artifacts
+      pages: write
+      id-token: write
+    concurrency:
+      group: pages
+      cancel-in-progress: false
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Wait for the site artifact to be listed
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for i in $(seq 1 24); do
+            n=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/artifacts?name=github-pages" -q '.total_count' || echo 0)
+            echo "attempt $i: $n github-pages artifact(s)"
+            [ "$n" = "1" ] && exit 0
+            if [ "$n" -gt 1 ] 2>/dev/null; then echo "::error::$n github-pages artifacts in this run"; exit 1; fi
+            sleep 5
+          done
+          echo "::error::the github-pages artifact was not listed after 2 minutes"; exit 1
       - id: deployment
         uses: actions/deploy-pages@v5.0.1
