@@ -565,7 +565,7 @@ function run(screen, opts = {}) {
       const pb = byId.get("pbody");
       const gClick = (act, g) => { const t = new El("button"); t.setAttribute("data-act", act); if (g) t.setAttribute("data-g", g); pb.fire("click", { target: t }); };
       const per = new Map(); for (const c of D.claims) per.set(c.paper, (per.get(c.paper) || 0) + 1);
-      const MANY = [...per].find(([k, n]) => n >= 3 && !D.papers.find(x => x.key === k).figures)[0], ONE = [...per].find(([, n]) => n === 1)[0], LONG = "thomson1955pigment";
+      const MANY = [...per].find(([k, n]) => n >= 3 && !D.papers.find(x => x.key === k).figures && D.cites.some(([a, b]) => a === k || b === k))[0], ONE = [...per].find(([, n]) => n === 1)[0], LONG = "thomson1955pigment";
       store.delete("mga_groups");
       M.fullAtlas(); await drain();
       M.select(MANY); await drain();

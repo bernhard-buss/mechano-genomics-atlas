@@ -2,6 +2,14 @@
 
 Newest version first. Each entry says what you can do or see differently.
 
+## 0.13.7 — 2026-12-04
+
+Data:
+
+- **Figures for papers of every year.** Every paper in the atlas has now been checked for a figure, back to the 1950s: 459 of 489 papers show one or two figures (753 in all, up from 436 in 252 papers). Most are cards that open the publisher, with a short caption in our own words. The 30 papers without a figure are reviews, letters, labels or papers with tables only.
+- **17 more figures shown as images**, from older papers now under CC BY: *Growth factors, TGF-β:* receptor, isoform and processing studies of the 1980s and 1990s from the Journal of Biological Chemistry (Frolik 1984, Ignotz 1986, Cheifetz 1990, Koli 1997, Lyon 1997). *Ageing, senescence:* Coppé 2008 (the secretory phenotype), Rolfe 2007 and Thannickal 2003, Liu 2000, Mine 2008 and Overall 1989.
+- **Figure cards of papers without a DOI** open the paper's PubMed page.
+
 ## 0.13.6 — 2026-12-03
 
 Data:

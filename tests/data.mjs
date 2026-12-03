@@ -159,7 +159,8 @@ for (const p of D.papers) {
     if (!f.id.startsWith(p.key + ".f") || !/^Fig\. (\d+([.-]\d+)?|[IVXL]+)$/.test(f.label) || !["top", "claim"].includes(f.role)) fail(`figure ${f.id}: id, label or role`);
     for (const c of f.claims || []) if (!claims.has(c) || claims.get(c).paper !== p.key) fail(`figure ${f.id}: claim ${c} is no claim of ${p.key}`);
     if (!/^https:\/\//.test(f.link || "") || !["figure", "paper"].includes(f.link_level)) fail(`figure ${f.id}: link ${f.link}`);
-    if (p.doi && p.doi.toLowerCase().startsWith("10.1038/") && /^Fig\. \d+$/.test(f.label) ? f.link !== `https://www.nature.com/articles/${p.doi.split("/").slice(1).join("/")}#Fig${f.label.slice(5)}` : f.link !== `https://doi.org/${p.doi}`) fail(`figure ${f.id}: link ${f.link} is not the figure (nature.com) or DOI address`);
+    if (!p.doi) { if (!/^https:\/\/(doi\.org\/10\.|pubmed\.ncbi\.nlm\.nih\.gov\/\d+\/$)/.test(f.link || "")) fail(`figure ${f.id}: a paper without DOI links to a DOI or its PubMed page, not ${f.link}`); }
+    else if (p.doi.toLowerCase().startsWith("10.1038/") && /^Fig\. \d+$/.test(f.label) ? f.link !== `https://www.nature.com/articles/${p.doi.split("/").slice(1).join("/")}#Fig${f.label.slice(5)}` : f.link !== `https://doi.org/${p.doi}`) fail(`figure ${f.id}: link ${f.link} is not the figure (nature.com) or DOI address`);
     if ("caption" in f ? !(typeof f.caption === "string" && f.caption.trim() && ["own", "verbatim"].includes(f.caption_source)) : "caption_source" in f) fail(`figure ${f.id}: caption and caption_source`);
     if (f.caption_source === "verbatim" && !f.img) fail(`figure ${f.id}: a verbatim caption without an image`);
     if ("img" in f) {
