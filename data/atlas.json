@@ -35,12 +35,20 @@
    "order": 3
   },
   {
+   "id": "physics/condensed",
+   "label": "Condensed-matter physics before the move to biology (1990 to 1992)",
+   "short": "Condensed matter",
+   "parent": "physics",
+   "colour": "#56B4E9",
+   "order": 4
+  },
+  {
    "id": "nucleus",
    "label": "The prestressed nucleus and chromatin structure",
    "short": "Prestressed nucleus",
    "parent": "mechano-genomics",
    "colour": "#0072B2",
-   "order": 4
+   "order": 5
   },
   {
    "id": "nucleus/prestress",
@@ -48,7 +56,7 @@
    "short": "Prestress",
    "parent": "nucleus",
    "colour": "#0072B2",
-   "order": 5
+   "order": 6
   },
   {
    "id": "nucleus/structure",
@@ -56,7 +64,7 @@
    "short": "Chromatin dynamics",
    "parent": "nucleus",
    "colour": "#0072B2",
-   "order": 6
+   "order": 7
   },
   {
    "id": "mechanotransduction",
@@ -64,7 +72,7 @@
    "short": "Mechanotransduction",
    "parent": "mechano-genomics",
    "colour": "#009E73",
-   "order": 7
+   "order": 8
   },
   {
    "id": "mechanotransduction/cytoskeleton",
@@ -72,7 +80,7 @@
    "short": "Cytoskeleton",
    "parent": "mechanotransduction",
    "colour": "#009E73",
-   "order": 8
+   "order": 9
   },
   {
    "id": "mechanotransduction/geometry",
@@ -80,7 +88,7 @@
    "short": "Cell geometry",
    "parent": "mechanotransduction",
    "colour": "#009E73",
-   "order": 9
+   "order": 10
   },
   {
    "id": "mechanotransduction/force",
@@ -88,7 +96,7 @@
    "short": "Force and strain",
    "parent": "mechanotransduction",
    "colour": "#009E73",
-   "order": 10
+   "order": 11
   },
   {
    "id": "genome",
@@ -96,7 +104,7 @@
    "short": "3D genome",
    "parent": "mechano-genomics",
    "colour": "#CC79A7",
-   "order": 11
+   "order": 12
   },
   {
    "id": "genome/intermingling",
@@ -104,7 +112,7 @@
    "short": "Intermingling",
    "parent": "genome",
    "colour": "#CC79A7",
-   "order": 12
+   "order": 13
   },
   {
    "id": "cell-state",
@@ -112,7 +120,7 @@
    "short": "Cell states",
    "parent": "mechano-genomics",
    "colour": "#E69F00",
-   "order": 13
+   "order": 14
   },
   {
    "id": "cell-state/differentiation",
@@ -120,7 +128,7 @@
    "short": "Cell fate",
    "parent": "cell-state",
    "colour": "#E69F00",
-   "order": 14
+   "order": 15
   },
   {
    "id": "cell-state/reprogramming",
@@ -128,7 +136,7 @@
    "short": "Reprogramming",
    "parent": "cell-state",
    "colour": "#E69F00",
-   "order": 15
+   "order": 16
   },
   {
    "id": "cell-state/ageing",
@@ -136,7 +144,7 @@
    "short": "Ageing",
    "parent": "cell-state",
    "colour": "#E69F00",
-   "order": 16
+   "order": 17
   },
   {
    "id": "disease",
@@ -144,7 +152,7 @@
    "short": "Mechanopathology",
    "parent": "mechano-genomics",
    "colour": "#D55E00",
-   "order": 17
+   "order": 18
   },
   {
    "id": "disease/cancer",
@@ -152,7 +160,7 @@
    "short": "Cancer",
    "parent": "disease",
    "colour": "#D55E00",
-   "order": 18
+   "order": 19
   },
   {
    "id": "disease/blood",
@@ -160,7 +168,7 @@
    "short": "Blood cells",
    "parent": "disease",
    "colour": "#D55E00",
-   "order": 19
+   "order": 20
   },
   {
    "id": "learning",
@@ -168,7 +176,7 @@
    "short": "Machine learning",
    "parent": "mechano-genomics",
    "colour": "#8C6BB1",
-   "order": 20
+   "order": 21
   },
   {
    "id": "skin",
@@ -176,7 +184,7 @@
    "short": "Skin",
    "parent": null,
    "colour": "#916130",
-   "order": 21
+   "order": 22
   },
   {
    "id": "skin/thickness",
@@ -184,7 +192,7 @@
    "short": "Thickness",
    "parent": "skin",
    "colour": "#916130",
-   "order": 22
+   "order": 23
   },
   {
    "id": "skin/epidermis",
@@ -192,7 +200,7 @@
    "short": "Epidermis",
    "parent": "skin",
    "colour": "#916130",
-   "order": 23
+   "order": 24
   },
   {
    "id": "skin/hypodermis",
@@ -200,7 +208,7 @@
    "short": "Hypodermis",
    "parent": "skin",
    "colour": "#916130",
-   "order": 24
+   "order": 25
   },
   {
    "id": "skin/matrix",
@@ -208,7 +216,7 @@
    "short": "Matrix",
    "parent": "skin",
    "colour": "#916130",
-   "order": 25
+   "order": 26
   },
   {
    "id": "skin/hormones",
@@ -216,7 +224,7 @@
    "short": "Hormones",
    "parent": "skin",
    "colour": "#916130",
-   "order": 26
+   "order": 27
   },
   {
    "id": "skin/ethnicity",
@@ -224,7 +232,7 @@
    "short": "Skin of colour",
    "parent": "skin",
    "colour": "#916130",
-   "order": 27
+   "order": 28
   },
   {
    "id": "senescence",
@@ -232,7 +240,7 @@
    "short": "Senescence",
    "parent": null,
    "colour": "#A2B361",
-   "order": 28
+   "order": 29
   },
   {
    "id": "senescence/markers",
@@ -240,7 +248,7 @@
    "short": "Markers",
    "parent": "senescence",
    "colour": "#A2B361",
-   "order": 29
+   "order": 30
   },
   {
    "id": "senescence/fibroblasts",
@@ -248,7 +256,7 @@
    "short": "Fibroblasts",
    "parent": "senescence",
    "colour": "#A2B361",
-   "order": 30
+   "order": 31
   },
   {
    "id": "tgfb",
@@ -256,7 +264,7 @@
    "short": "TGF-β",
    "parent": null,
    "colour": "#E82C64",
-   "order": 31
+   "order": 32
   },
   {
    "id": "tgfb/activation",
@@ -264,7 +272,7 @@
    "short": "Activation",
    "parent": "tgfb",
    "colour": "#E82C64",
-   "order": 32
+   "order": 33
   },
   {
    "id": "tgfb/signalling",
@@ -272,7 +280,7 @@
    "short": "Signalling",
    "parent": "tgfb",
    "colour": "#E82C64",
-   "order": 33
+   "order": 34
   },
   {
    "id": "tgfb/responses",
@@ -280,7 +288,7 @@
    "short": "Cell responses",
    "parent": "tgfb",
    "colour": "#E82C64",
-   "order": 34
+   "order": 35
   },
   {
    "id": "tgfb/in-vivo",
@@ -288,7 +296,7 @@
    "short": "In vivo",
    "parent": "tgfb",
    "colour": "#E82C64",
-   "order": 35
+   "order": 36
   },
   {
    "id": "transport",
@@ -296,7 +304,7 @@
    "short": "Transport",
    "parent": null,
    "colour": "#7CC09E",
-   "order": 36
+   "order": 37
   },
   {
    "id": "transport/diffusion",
@@ -304,7 +312,7 @@
    "short": "Diffusion",
    "parent": "transport",
    "colour": "#7CC09E",
-   "order": 37
+   "order": 38
   },
   {
    "id": "transport/skin",
@@ -312,7 +320,7 @@
    "short": "Skin transport",
    "parent": "transport",
    "colour": "#7CC09E",
-   "order": 38
+   "order": 39
   },
   {
    "id": "transport/morphogen",
@@ -320,7 +328,7 @@
    "short": "Morphogens",
    "parent": "transport",
    "colour": "#7CC09E",
-   "order": 39
+   "order": 40
   },
   {
    "id": "transport/range",
@@ -328,7 +336,7 @@
    "short": "Signal range",
    "parent": "transport",
    "colour": "#7CC09E",
-   "order": 40
+   "order": 41
   },
   {
    "id": "transport/engineered-tissue",
@@ -336,7 +344,7 @@
    "short": "Engineered tissue",
    "parent": "transport",
    "colour": "#7CC09E",
-   "order": 41
+   "order": 42
   },
   {
    "id": "delivery",
@@ -344,7 +352,7 @@
    "short": "Delivery",
    "parent": null,
    "colour": "#AF2CE8",
-   "order": 42
+   "order": 43
   },
   {
    "id": "delivery/microneedles",
@@ -352,7 +360,7 @@
    "short": "Microneedles",
    "parent": "delivery",
    "colour": "#AF2CE8",
-   "order": 43
+   "order": 44
   },
   {
    "id": "delivery/cell-therapy",
@@ -360,7 +368,7 @@
    "short": "Cell therapy",
    "parent": "delivery",
    "colour": "#AF2CE8",
-   "order": 44
+   "order": 45
   },
   {
    "id": "computational",
@@ -368,7 +376,7 @@
    "short": "Modelling",
    "parent": null,
    "colour": "#8A8A8A",
-   "order": 45
+   "order": 46
   },
   {
    "id": "dna-damage",
@@ -376,7 +384,7 @@
    "short": "DNA damage",
    "parent": null,
    "colour": "#DFAD49",
-   "order": 46
+   "order": 47
   }
  ],
  "papers": [
@@ -2449,6 +2457,33 @@
    }
   },
   {
+   "key": "shivashankar1990coulomb",
+   "first": "Shivashankar",
+   "authors": [
+    [
+     "Shivashankar",
+     "G V"
+    ],
+    [
+     "Raychaudhuri",
+     "A K"
+    ]
+   ],
+   "year": 1990,
+   "month": 11,
+   "title": "Possible observation of coulomb blockade at room temperature",
+   "venue": "Pramana",
+   "doi": "10.1007/bf02846907",
+   "openalex": "W2001614578",
+   "field": "physics/condensed",
+   "role": "group",
+   "gap_aim": {
+    "gap": "Single-electron charging in a tunnel junction had been seen at a few kelvin; at higher temperature thermal smearing hides it unless the junction capacitance is far smaller still.",
+    "aim": "To make a junction of ultrasmall capacitance from the tip and substrate of a scanning tunnelling microscope and test whether Coulomb blockade of tunnelling electrons can already be seen at room temperature.",
+    "basis": "stated"
+   }
+  },
+  {
    "key": "wakefield1990halflife",
    "first": "Wakefield",
    "authors": [
@@ -2653,6 +2688,37 @@
    }
   },
   {
+   "key": "rajeev1991lani",
+   "first": "Rajeev",
+   "authors": [
+    [
+     "Rajeev",
+     "K.P."
+    ],
+    [
+     "Shivashankar",
+     "G.V."
+    ],
+    [
+     "Raychaudhuri",
+     "A.K."
+    ]
+   ],
+   "year": 1991,
+   "month": 8,
+   "title": "Low-temperature electronic properties of a normal conducting perovskite oxide (LaNiO3)",
+   "venue": "Solid State Communications",
+   "doi": "10.1016/0038-1098(91)90915-i",
+   "openalex": "W2081998030",
+   "field": "physics/condensed",
+   "role": "group",
+   "gap_aim": {
+    "gap": "Metallic perovskite oxides were thought to behave as good metals, yet their low electron diffusivity suggests that electron interactions matter, and no data on such oxides existed at the lowest temperatures nor from tunnelling.",
+    "aim": "To measure specific heat, thermopower, conductivity and tunnelling of LaNiO3 down to very low temperature and test whether electron–electron interaction corrects its conductivity and its density of states.",
+    "basis": "stated"
+   }
+  },
+  {
    "key": "duncan1991il6",
    "first": "Duncan",
    "authors": [
@@ -2683,6 +2749,103 @@
     "title": "15,23,75;28,45,81;81,87,65;88,99,82;121,132,57",
     "gap": "0,4,57;16,26,82;184,190,65",
     "aim": "34,38,57;66,74,75;79,96,81;126,132,65;133,144,82"
+   }
+  },
+  {
+   "key": "shivashankar1991cryostat",
+   "first": "Shivashankar",
+   "authors": [
+    [
+     "Shivashankar",
+     "G V"
+    ],
+    [
+     "Rajeev",
+     "K P"
+    ]
+   ],
+   "year": 1991,
+   "month": 11,
+   "title": "A cryostat for point contact and tunnelling measurements in a magnetic field",
+   "venue": "Measurement Science and Technology",
+   "doi": "10.1088/0957-0233/2/11/005",
+   "openalex": "W2048223745",
+   "field": "physics/condensed",
+   "role": "group",
+   "gap_aim": {
+    "gap": "Tunnelling and point-contact spectroscopy at helium temperature in a strong magnetic field call for a purpose-built apparatus that keeps a tunnelling-microscope junction mechanically stable inside the narrow bore of a magnet.",
+    "aim": "To design and build a vibration-isolated cryostat that holds a stable junction in that bore and to show its performance on niobium point contacts and a perovskite oxide.",
+    "basis": "inferred"
+   }
+  },
+  {
+   "key": "karunanithi1991mosfets",
+   "first": "Karunanithi",
+   "authors": [
+    [
+     "Karunanithi",
+     "R."
+    ],
+    [
+     "Raychaudhuri",
+     "A.K."
+    ],
+    [
+     "Szücs",
+     "Z."
+    ],
+    [
+     "Shivashankar",
+     "G.V."
+    ]
+   ],
+   "year": 1991,
+   "month": 12,
+   "title": "Behaviour of power MOSFETs at cryogenic temperatures",
+   "venue": "Cryogenics",
+   "doi": "10.1016/0011-2275(91)90129-k",
+   "openalex": "W1998596584",
+   "field": "physics/condensed",
+   "role": "group",
+   "gap_aim": {
+    "gap": "Cold electronics needs components tested at cryogenic temperature, and the behaviour of widely used commercial power MOSFETs in that range had not been established.",
+    "aim": "To measure the drain characteristics, on-resistance and switching of two commercial power MOSFET types from room temperature down to liquid-helium temperature and find the range in which they can be used.",
+    "basis": "stated"
+   }
+  },
+  {
+   "key": "srikanth1992tunneling",
+   "first": "Srikanth",
+   "authors": [
+    [
+     "Srikanth",
+     "H."
+    ],
+    [
+     "Rajeev",
+     "K.P."
+    ],
+    [
+     "Shivashankar",
+     "G.V."
+    ],
+    [
+     "Raychaudhuri",
+     "A.K."
+    ]
+   ],
+   "year": 1992,
+   "month": 5,
+   "title": "Normal state tunneling conductance of perovskite oxides",
+   "venue": "Physica C: Superconductivity",
+   "doi": "10.1016/0921-4534(92)90078-q",
+   "openalex": "W1546474037",
+   "field": "physics/condensed",
+   "role": "group",
+   "gap_aim": {
+    "gap": "The linear normal-state tunnelling conductance of high-temperature superconducting oxides has no accepted explanation, and it was not known whether it occurs in other, disordered perovskite oxides.",
+    "aim": "To measure tunnelling conductance in normally conducting and superconducting perovskite oxides near the metal–insulator transition and see whether one general form describes it.",
+    "basis": "stated"
    }
   },
   {
@@ -11819,6 +11982,45 @@
     "aim": "To present Chaste, an open-source C++ library built to industrial software standards for simulating models in physiology and biology, from cardiac electrophysiology to cell-based models.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "mirams2013chaste.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "mirams2013chaste.1",
+      "mirams2013chaste.2"
+     ],
+     "licence": "cc-by",
+     "link": "https://doi.org/10.1371/journal.pcbi.1002970",
+     "link_level": "paper",
+     "caption": "Cross-section of a simulated tumour spheroid in the cell-based part of Chaste.",
+     "caption_source": "own",
+     "img": "data/figures/mirams2013chaste.f1.png",
+     "thumb": "data/figures/mirams2013chaste.f1.thumb.webp",
+     "w": 880,
+     "h": 793,
+     "attribution": "Mirams et al., PLoS Computational Biology (2013), Fig. 1, doi:10.1371/journal.pcbi.1002970, CC BY"
+    },
+    {
+     "id": "mirams2013chaste.f4",
+     "label": "Fig. 4",
+     "role": "claim",
+     "claims": [
+      "mirams2013chaste.4"
+     ],
+     "licence": "cc-by",
+     "link": "https://doi.org/10.1371/journal.pcbi.1002970",
+     "link_level": "paper",
+     "caption": "Cardiac electromechanics in a ventricular wedge, with the fibre orientation shown.",
+     "caption_source": "own",
+     "img": "data/figures/mirams2013chaste.f4.png",
+     "thumb": "data/figures/mirams2013chaste.f4.thumb.webp",
+     "w": 1458,
+     "h": 375,
+     "attribution": "Mirams et al., PLoS Computational Biology (2013), Fig. 4, doi:10.1371/journal.pcbi.1002970, CC BY"
+    }
+   ],
    "marks": {
     "aim": "89,99,101"
    }
@@ -11919,6 +12121,34 @@
     "aim": "To characterize how fast latent TGF-β is secreted into synovial fluid and how active TGF-β is transported across the articular surface into cartilage.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "albro2013superficial.f2",
+     "label": "Fig. 2",
+     "role": "top",
+     "claims": [
+      "albro2013superficial.1"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1016/j.bpj.2013.02.052",
+     "link_level": "paper",
+     "caption": "One-dimensional uptake of active TGF-beta1 into articular cartilage, with depth-dependent variation.",
+     "caption_source": "own"
+    },
+    {
+     "id": "albro2013superficial.f7",
+     "label": "Fig. 7",
+     "role": "claim",
+     "claims": [
+      "albro2013superficial.1"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1016/j.bpj.2013.02.052",
+     "link_level": "paper",
+     "caption": "Step-by-step illustration of how active TGF-beta builds up in the superficial zone under physiological conditions.",
+     "caption_source": "own"
+    }
+   ],
    "marks": {
     "title": "36,41,52",
     "gap": "37,47,53",
@@ -11972,6 +12202,34 @@
     "aim": "To compare the elastin fibre network and TGF-β signalling histologically in skin of Caucasian and African American people living on the US East Coast.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "fantasia2013elastin.f2",
+     "label": "Fig. 2",
+     "role": "top",
+     "claims": [
+      "fantasia2013elastin.1"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1016/j.jdermsci.2013.03.004",
+     "link_level": "paper",
+     "caption": "TGF-beta signalling is higher in the skin and dermal fibroblasts of African American donors.",
+     "caption_source": "own"
+    },
+    {
+     "id": "fantasia2013elastin.f3",
+     "label": "Fig. 3",
+     "role": "claim",
+     "claims": [
+      "fantasia2013elastin.1"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1016/j.jdermsci.2013.03.004",
+     "link_level": "paper",
+     "caption": "TGF-beta raises elastin mRNA more in fibroblasts of African American donors.",
+     "caption_source": "own"
+    }
+   ],
    "marks": {
     "title": "23,30,77;42,47,52;65,69,63;73,83,85",
     "gap": "54,64,85;99,119,78;123,127,63",
@@ -12013,6 +12271,34 @@
     "aim": "To alter cell shape, aspect ratio and size with micropatterns and study how this changes nuclear mechanotransduction, HDAC3 and MRTF-A localization, and gene expression programs.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "jain2013modular.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "jain2013modular.1"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1073/pnas.1300801110",
+     "link_level": "paper",
+     "caption": "Cell geometry produces modular changes in gene expression in NIH 3T3 fibroblasts.",
+     "caption_source": "own"
+    },
+    {
+     "id": "jain2013modular.f4",
+     "label": "Fig. 4",
+     "role": "claim",
+     "claims": [
+      "jain2013modular.3"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1073/pnas.1300801110",
+     "link_level": "paper",
+     "caption": "Actomyosin contractility sets histone acetylation by moving HDAC3 within the cell.",
+     "caption_source": "own"
+    }
+   ],
    "marks": {
     "title": "42,57,36;89,94,27;108,118,4",
     "gap": "0,15,1;25,40,36;50,63,3;129,136,15",
@@ -12138,6 +12424,34 @@
     "aim": "To test whether cells in oncogene-induced senescence transmit senescence to normal cells, in culture and in mouse and human models, and identify the secreted factors involved.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "acosta2013paracrine.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "acosta2013paracrine.1"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://www.nature.com/articles/ncb2784#Fig1",
+     "link_level": "figure",
+     "caption": "Cells in oncogene-induced senescence can make normal neighbouring cells stop dividing through paracrine arrest.",
+     "caption_source": "own"
+    },
+    {
+     "id": "acosta2013paracrine.f5",
+     "label": "Fig. 5",
+     "role": "claim",
+     "claims": [
+      "acosta2013paracrine.1"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://www.nature.com/articles/ncb2784#Fig5",
+     "link_level": "figure",
+     "caption": "TGF-beta signalling has a role in paracrine senescence.",
+     "caption_source": "own"
+    }
+   ],
    "marks": {
     "title": "70,79,61;80,90,45",
     "gap": "0,9,45;131,140,61",
@@ -12179,6 +12493,26 @@
     "aim": "To compare efficacy and safety of autologous fibroblast injections with vehicle in 99 subjects with depressed, distensible acne scars on both cheeks, each serving as their own control.",
     "basis": "inferred"
    },
+   "figures": [
+    {
+     "id": "munavalli2013azficel.f2",
+     "label": "Fig. 2",
+     "role": "top",
+     "claims": [
+      "munavalli2013azficel.1"
+     ],
+     "licence": "cc-by",
+     "link": "https://doi.org/10.1111/dsu.12204",
+     "link_level": "paper",
+     "caption": "Efficacy ratings over time by subjects and physician evaluators for acne scars.",
+     "caption_source": "own",
+     "img": "data/figures/munavalli2013azficel.f2.jpg",
+     "thumb": "data/figures/munavalli2013azficel.f2.thumb.webp",
+     "w": 475,
+     "h": 859,
+     "attribution": "Munavalli et al., Dermatologic Surgery (2013), Fig. 2, doi:10.1111/dsu.12204, CC BY"
+    }
+   ],
    "marks": {
     "title": "52,57,48;75,86,82",
     "gap": "53,64,82;74,82,46;92,97,48",
@@ -12310,6 +12644,35 @@
     "aim": "To model how a cylindrical actin layer formed after T-cell activation by antigen-coated beads deforms the nucleus by its elastic forces, with partial experimental support.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "fabrikant2013tcell.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "fabrikant2013tcell.1",
+      "fabrikant2013tcell.2"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1016/j.bpj.2013.07.024",
+     "link_level": "paper",
+     "caption": "Illustration of nuclear deformation in a T cell touching an antigen-presenting surface.",
+     "caption_source": "own"
+    },
+    {
+     "id": "fabrikant2013tcell.f4",
+     "label": "Fig. 4",
+     "role": "claim",
+     "claims": [
+      "fabrikant2013tcell.2"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1016/j.bpj.2013.07.024",
+     "link_level": "paper",
+     "caption": "Computed cross-sections of the nucleus and of the surrounding actin tube at rest, for increasing tube size.",
+     "caption_source": "own"
+    }
+   ],
    "marks": {
     "title": "16,35,16;52,57,5",
     "gap": "0,5,5;55,62,15",
@@ -12351,6 +12714,21 @@
     "aim": "To measure skin and subcutaneous thickness at insulin injection sites across BMI in 101 Indian adults with type 2 diabetes who had not yet used insulin.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "jain2013insulin.f2",
+     "label": "Fig. 2",
+     "role": "top",
+     "claims": [
+      "jain2013insulin.1"
+     ],
+     "licence": "cc-by-nc-sa",
+     "link": "https://doi.org/10.4103/2230-8210.117249",
+     "link_level": "paper",
+     "caption": "Ultrasound image of the arm with markings to measure skin plus subcutaneous tissue thickness.",
+     "caption_source": "own"
+    }
+   ],
    "marks": {
     "title": "14,18,63;23,35,71;113,121,51",
     "gap": "8,12,63;17,29,71;76,84,51",
@@ -12461,6 +12839,44 @@
     "aim": "To develop a culture method for primary human sebocytes without transformation and use it to probe how TGFβ signalling affects their differentiation.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "mcnairn2013sebocytes.f4",
+     "label": "Fig. 4",
+     "role": "top",
+     "claims": [
+      "mcnairn2013sebocytes.1"
+     ],
+     "licence": "cc-by",
+     "link": "https://doi.org/10.1186/1471-5945-13-2",
+     "link_level": "paper",
+     "caption": "TGF-beta signalling through the type II receptor and SMADs lowers expression of lipogenic genes.",
+     "caption_source": "own",
+     "img": "data/figures/mcnairn2013sebocytes.f4.jpg",
+     "thumb": "data/figures/mcnairn2013sebocytes.f4.thumb.webp",
+     "w": 1200,
+     "h": 780,
+     "attribution": "McNairn et al., BMC Dermatology (2013), Fig. 4, doi:10.1186/1471-5945-13-2, CC BY 2.0"
+    },
+    {
+     "id": "mcnairn2013sebocytes.f3",
+     "label": "Fig. 3",
+     "role": "claim",
+     "claims": [
+      "mcnairn2013sebocytes.1"
+     ],
+     "licence": "cc-by",
+     "link": "https://doi.org/10.1186/1471-5945-13-2",
+     "link_level": "paper",
+     "caption": "TGF-beta signalling is active in the sebaceous gland in vivo and in cultured sebocytes.",
+     "caption_source": "own",
+     "img": "data/figures/mcnairn2013sebocytes.f3.jpg",
+     "thumb": "data/figures/mcnairn2013sebocytes.f3.thumb.webp",
+     "w": 1184,
+     "h": 1129,
+     "attribution": "McNairn et al., BMC Dermatology (2013), Fig. 3, doi:10.1186/1471-5945-13-2, CC BY 2.0"
+    }
+   ],
    "marks": {
     "title": "0,4,52",
     "gap": "52,65,40;88,101,83",
@@ -12549,6 +12965,21 @@
     "aim": "To measure skin and subcutaneous fat thickness at the abdomen and upper arm of Korean patients with type 2 diabetes and judge which needle lengths are appropriate.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "sim2014insulin.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "sim2014insulin.1"
+     ],
+     "licence": "cc-by-nc",
+     "link": "https://doi.org/10.4093/dmj.2014.38.2.120",
+     "link_level": "paper",
+     "caption": "Axial ultrasound image with skin thickness and subcutaneous thickness measured at the site.",
+     "caption_source": "own"
+    }
+   ],
    "marks": {
     "title": "79,83,63;88,100,71;168,176,51",
     "gap": "35,39,63;115,123,51",
@@ -12610,6 +13041,44 @@
     "aim": "To assess how age, sex, BMI and site affect dermis and subcutis thickness by ultrasound in 103 young people aged 5–19 years with type 1 diabetes and 140 adults with diabetes.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "derraik2014thickness.f2",
+     "label": "Fig. 2",
+     "role": "top",
+     "claims": [
+      "derraik2014thickness.1"
+     ],
+     "licence": "cc-by",
+     "link": "https://doi.org/10.1371/journal.pone.0086637",
+     "link_level": "paper",
+     "caption": "Skin thickness of boys and girls by pubertal status.",
+     "caption_source": "own",
+     "img": "data/figures/derraik2014thickness.f2.png",
+     "thumb": "data/figures/derraik2014thickness.f2.thumb.webp",
+     "w": 2939,
+     "h": 2070,
+     "attribution": "Derraik et al., PLoS ONE (2014), Fig. 2, doi:10.1371/journal.pone.0086637, CC BY 4.0"
+    },
+    {
+     "id": "derraik2014thickness.f3",
+     "label": "Fig. 3",
+     "role": "claim",
+     "claims": [
+      "derraik2014thickness.2"
+     ],
+     "licence": "cc-by",
+     "link": "https://doi.org/10.1371/journal.pone.0086637",
+     "link_level": "paper",
+     "caption": "Skin thickness of men and women, compared between the sexes.",
+     "caption_source": "own",
+     "img": "data/figures/derraik2014thickness.f3.png",
+     "thumb": "data/figures/derraik2014thickness.f3.thumb.webp",
+     "w": 1527,
+     "h": 2101,
+     "attribution": "Derraik et al., PLoS ONE (2014), Fig. 3, doi:10.1371/journal.pone.0086637, CC BY 4.0"
+    }
+   ],
    "marks": {
     "title": "52,66,73;95,103,51",
     "gap": "0,14,73;96,104,51;112,124,71",
@@ -12655,6 +13124,34 @@
     "aim": "To follow the nuclei of single fibroblasts confined on micropatterns, where they rotate, and explain the rotation with an active hydrodynamic model of contractile filaments.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "kumar2014rotation.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "kumar2014rotation.1"
+     ],
+     "licence": "cc-by-nc-sa",
+     "link": "https://www.nature.com/articles/srep03781#Fig1",
+     "link_level": "figure",
+     "caption": "Dynamics of the nucleus of a cell on a circular micropattern, from phase-contrast imaging.",
+     "caption_source": "own"
+    },
+    {
+     "id": "kumar2014rotation.f2",
+     "label": "Fig. 2",
+     "role": "claim",
+     "claims": [
+      "kumar2014rotation.2"
+     ],
+     "licence": "cc-by-nc-sa",
+     "link": "https://www.nature.com/articles/srep03781#Fig2",
+     "link_level": "figure",
+     "caption": "Actin flow patterns during nuclear rotation, in control and in cells given blebbistatin.",
+     "caption_source": "own"
+    }
+   ],
    "marks": {
     "title": "0,10,4;42,49,15",
     "gap": "4,11,15;30,42,9;83,103,1",
@@ -12696,6 +13193,34 @@
     "aim": "To test whether perinuclear actin presses on the nucleus, indenting and stabilizing its shape, and how matrix geometry regulates this dynamic coupling.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "li2014coupling.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "li2014coupling.1"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1016/j.biomaterials.2013.10.037",
+     "link_level": "paper",
+     "caption": "Cell geometry controls the organisation of perinuclear actin and the shape of the nucleus.",
+     "caption_source": "own"
+    },
+    {
+     "id": "li2014coupling.f2",
+     "label": "Fig. 2",
+     "role": "claim",
+     "claims": [
+      "li2014coupling.2"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1016/j.biomaterials.2013.10.037",
+     "link_level": "paper",
+     "caption": "Actin stress fibres press on the nucleus with an active compressive load.",
+     "caption_source": "own"
+    }
+   ],
    "marks": {
     "title": "54,59,5;60,72,9;77,84,15",
     "gap": "43,48,5;49,61,9;70,77,15;192,201,21",
@@ -12741,6 +13266,34 @@
     "aim": "To characterize the protein complexes through which linker histones act at the mitochondrion and the properties of the isoforms, including their C-terminal domain, that decide apoptotic outcomes.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "garg2014ctd.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "garg2014ctd.1"
+     ],
+     "licence": "cc-by-nc-sa",
+     "link": "https://www.nature.com/articles/cddis.2014.20#Fig1",
+     "link_level": "figure",
+     "caption": "Histone H1.2 modulates apoptosis driven by Bak, scored as apoptotic damage of nuclei.",
+     "caption_source": "own"
+    },
+    {
+     "id": "garg2014ctd.f3",
+     "label": "Fig. 3",
+     "role": "claim",
+     "claims": [
+      "garg2014ctd.2"
+     ],
+     "licence": "cc-by-nc-sa",
+     "link": "https://www.nature.com/articles/cddis.2014.20#Fig3",
+     "link_level": "figure",
+     "caption": "Domains of H1.2 that modulate Bak-mediated apoptosis, tested with deletion mutants.",
+     "caption_source": "own"
+    }
+   ],
    "marks": {
     "title": "38,46,26;64,73,39",
     "gap": "11,18,26;32,41,39;55,62,15",
@@ -12778,6 +13331,35 @@
     "aim": "To test whether nuclear mechanical properties influence how transcription factors move from cytoplasm to nucleus and so modulate gene expression at the onset of differentiation.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "talwar2014heterogeneity.f3",
+     "label": "Fig. 3",
+     "role": "top",
+     "claims": [
+      "talwar2014heterogeneity.1",
+      "talwar2014heterogeneity.2"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1016/j.biomaterials.2013.12.010",
+     "link_level": "paper",
+     "caption": "Stem cell differentiation goes together with mechanical heterogeneity in how the nucleus is shaped.",
+     "caption_source": "own"
+    },
+    {
+     "id": "talwar2014heterogeneity.f4",
+     "label": "Fig. 4",
+     "role": "claim",
+     "claims": [
+      "talwar2014heterogeneity.3"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1016/j.biomaterials.2013.12.010",
+     "link_level": "paper",
+     "caption": "How actomyosin contractility and the amount of lamin A/C control the movement of the nucleus and chromatin.",
+     "caption_source": "own"
+    }
+   ],
    "marks": {
     "title": "18,33,36;50,65,40;69,87,17",
     "gap": "10,20,44;29,49,31;94,109,34;158,173,40",
@@ -12819,6 +13401,44 @@
     "aim": "To image chromatin spreads from interphase cells by TIRF and super-resolution BALM microscopy and relate decondensed gap structures to transcription.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "wang2014superresolution.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "wang2014superresolution.1"
+     ],
+     "licence": "cc-by",
+     "link": "https://www.nature.com/articles/srep04477#Fig1",
+     "link_level": "figure",
+     "caption": "How chromatin fibres are prepared and show their function, with a schematic of the procedure.",
+     "caption_source": "own",
+     "img": "data/figures/wang2014superresolution.f1.jpg",
+     "thumb": "data/figures/wang2014superresolution.f1.thumb.webp",
+     "w": 2657,
+     "h": 3445,
+     "attribution": "Wang et al., Scientific Reports (2014), Fig. 1, doi:10.1038/srep04477, CC BY 3.0"
+    },
+    {
+     "id": "wang2014superresolution.f2",
+     "label": "Fig. 2",
+     "role": "claim",
+     "claims": [
+      "wang2014superresolution.2"
+     ],
+     "licence": "cc-by",
+     "link": "https://www.nature.com/articles/srep04477#Fig2",
+     "link_level": "figure",
+     "caption": "BALM super-resolution images of chromatin fibres spread out and stained.",
+     "caption_source": "own",
+     "img": "data/figures/wang2014superresolution.f2.jpg",
+     "thumb": "data/figures/wang2014superresolution.f2.thumb.webp",
+     "w": 1445,
+     "h": 2388,
+     "attribution": "Wang et al., Scientific Reports (2014), Fig. 2, doi:10.1038/srep04477, CC BY 3.0"
+    }
+   ],
    "marks": {
     "title": "36,47,24;48,57,21;71,84,34",
     "gap": "21,30,21;124,135,23;140,155,22",
@@ -12860,6 +13480,27 @@
     "aim": "To present Morpheus, an environment with a graphical interface for building, simulating and analysing multiscale cell-based models without writing code.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "starruss2014morpheus.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "starruss2014morpheus.1",
+      "starruss2014morpheus.2"
+     ],
+     "licence": "cc-by",
+     "link": "https://doi.org/10.1093/bioinformatics/btt772",
+     "link_level": "paper",
+     "caption": "Morpheus supports simulating and integrating several modelling approaches in one environment.",
+     "caption_source": "own",
+     "img": "data/figures/starruss2014morpheus.f1.jpg",
+     "thumb": "data/figures/starruss2014morpheus.f1.thumb.webp",
+     "w": 729,
+     "h": 760,
+     "attribution": "Starruß et al., Bioinformatics (2014), Fig. 1, doi:10.1093/bioinformatics/btt772, CC BY 3.0"
+    }
+   ],
    "marks": {
     "aim": "77,87,101"
    }
@@ -12903,6 +13544,34 @@
     "aim": "To test whether brief, low oxidative exposure raises cellular reactive oxygen species for a long time and so lowers type I procollagen by impairing TGF-β signalling in skin fibroblasts.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "he2014oxidative.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "he2014oxidative.1"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1007/s11357-014-9623-6",
+     "link_level": "paper",
+     "caption": "Brief oxidative exposure raises reactive oxygen species and oxidation in skin fibroblasts.",
+     "caption_source": "own"
+    },
+    {
+     "id": "he2014oxidative.f4",
+     "label": "Fig. 4",
+     "role": "claim",
+     "claims": [
+      "he2014oxidative.1"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1007/s11357-014-9623-6",
+     "link_level": "paper",
+     "caption": "Oxidative exposure impairs TGF-beta signalling by repressing the type II receptor and SMAD3.",
+     "caption_source": "own"
+    }
+   ],
    "marks": {
     "title": "27,32,52;79,84,55;94,98,63;99,110,82",
     "gap": "38,44,46;85,90,52;91,95,55;111,119,75;135,139,63;140,151,82",
@@ -12976,6 +13645,34 @@
     "aim": "To test whether ATR localizes at the nuclear envelope and responds to mechanical stress there, independent of DNA damage.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "kumar2014atr.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "kumar2014atr.1"
+     ],
+     "licence": "cc-by-nc-nd",
+     "link": "https://doi.org/10.1016/j.cell.2014.05.046",
+     "link_level": "paper",
+     "caption": "A fraction of ATR sits at the nuclear envelope during the cell cycle, shown in confocal images.",
+     "caption_source": "own"
+    },
+    {
+     "id": "kumar2014atr.f5",
+     "label": "Fig. 5",
+     "role": "claim",
+     "claims": [
+      "kumar2014atr.3"
+     ],
+     "licence": "cc-by-nc-nd",
+     "link": "https://doi.org/10.1016/j.cell.2014.05.046",
+     "link_level": "paper",
+     "caption": "ATR responds to mechanical forces on membranes in a two-pipette stretching assay.",
+     "caption_source": "own"
+    }
+   ],
    "marks": {
     "title": "33,49,18;65,82,1",
     "gap": "47,56,21;81,97,18",
@@ -13029,6 +13726,36 @@
     "aim": "To measure collagen organization parameters by image analysis in 45 human skin samples of different ages and model how they change with age.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "marcosgarces2014collagen.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "marcosgarces2014collagen.1",
+      "marcosgarces2014collagen.3"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1111/joa.12186",
+     "link_level": "paper",
+     "caption": "Morphometric parameters of the papillary dermis plotted against age, from scatter plots.",
+     "caption_source": "own"
+    },
+    {
+     "id": "marcosgarces2014collagen.f2",
+     "label": "Fig. 2",
+     "role": "claim",
+     "claims": [
+      "marcosgarces2014collagen.2",
+      "marcosgarces2014collagen.4"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1111/joa.12186",
+     "link_level": "paper",
+     "caption": "Morphometric parameters of the reticular dermis plotted against age, from scatter plots.",
+     "caption_source": "own"
+    }
+   ],
    "marks": {
     "title": "12,18,65;19,27,75;71,77,46",
     "gap": "20,26,65;27,35,75;75,81,46;85,89,63;111,117,48",
@@ -13078,6 +13805,22 @@
     "aim": "To review current knowledge of how YAP and TAZ act as mechanosensors and mechanotransducers.",
     "basis": "inferred"
    },
+   "figures": [
+    {
+     "id": "low2014yaptaz.f2",
+     "label": "Fig. 2",
+     "role": "top",
+     "claims": [
+      "low2014yaptaz.1",
+      "low2014yaptaz.2"
+     ],
+     "licence": "cc-by-nc-nd",
+     "link": "https://doi.org/10.1016/j.febslet.2014.04.012",
+     "link_level": "paper",
+     "caption": "YAP and TAZ act as mechanosensors and mechanotransducers; a hypothesised scheme of their effectors.",
+     "caption_source": "own"
+    }
+   ],
    "marks": {
     "title": "0,3,11;11,25,0;78,83,50",
     "gap": "0,3,11;35,41,50;64,79,1",
@@ -13123,6 +13866,22 @@
     "aim": "To discuss the organization and developmental origins of this skin-associated fat across species and propose the names intradermal adipocytes and dermal white adipose tissue.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "driskell2014dwat.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "driskell2014dwat.1",
+      "driskell2014dwat.2"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1111/exd.12450",
+     "link_level": "paper",
+     "caption": "Where dermal white adipose tissue sits beneath the reticular dermis and how it develops.",
+     "caption_source": "own"
+    }
+   ],
    "marks": {
     "title": "9,15,65",
     "gap": "26,35,67;36,42,65;72,84,71;161,172,82",
@@ -13188,6 +13947,34 @@
     "aim": "To test whether remodelling of the matrix before activation primes latent TGF-β1 mechanically, using cell- derived matrices of controlled organization and prestrain and force applied by cells or magnetic beads.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "klingberg2014prestress.f2",
+     "label": "Fig. 2",
+     "role": "top",
+     "claims": [
+      "klingberg2014prestress.1"
+     ],
+     "licence": "cc-by-nc-sa",
+     "link": "https://doi.org/10.1083/jcb.201402006",
+     "link_level": "paper",
+     "caption": "Maturation and preremodelling of the matrix changes how much TGF-beta1 myofibroblasts activate.",
+     "caption_source": "own"
+    },
+    {
+     "id": "klingberg2014prestress.f8",
+     "label": "Fig. 8",
+     "role": "claim",
+     "claims": [
+      "klingberg2014prestress.1"
+     ],
+     "licence": "cc-by-nc-sa",
+     "link": "https://doi.org/10.1083/jcb.201402006",
+     "link_level": "paper",
+     "caption": "Prestrain created by myofibroblast contraction in the matrix affects TGF-beta1 activation.",
+     "caption_source": "own"
+    }
+   ],
    "marks": {
     "title": "0,9,13;17,37,78;49,59,53",
     "gap": "25,35,53;42,51,8",
@@ -13252,7 +14039,35 @@
     "gap": "Expanded mesenchymal stromal cells are widely studied for therapy, but a set of characteristics that robustly identifies the multipotent cells among them had remained hard to find.",
     "aim": "To profile several biophysical traits of stromal cell subpopulations from adult and fetal bone marrow and relate them to molecular markers and to function in vitro and in vivo.",
     "basis": "stated"
-   }
+   },
+   "figures": [
+    {
+     "id": "lee2014multipotency.f2",
+     "label": "Fig. 2",
+     "role": "top",
+     "claims": [
+      "lee2014multipotency.1"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1073/pnas.1402306111",
+     "link_level": "paper",
+     "caption": "Stiffness of cells and relative fluctuation of their nuclei line up with the potency of putative MSCs.",
+     "caption_source": "own"
+    },
+    {
+     "id": "lee2014multipotency.f3",
+     "label": "Fig. 3",
+     "role": "claim",
+     "claims": [
+      "lee2014multipotency.2"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1073/pnas.1402306111",
+     "link_level": "paper",
+     "caption": "Multilineage differentiation of MSC subpopulations into fat, bone and cartilage.",
+     "caption_source": "own"
+    }
+   ]
   },
   {
    "key": "makhija2014anisotropy",
@@ -13333,6 +14148,34 @@
     "aim": "To measure how PDGF-BB and TGF-β1 spread through collagen and fibrin gels in microfluidic devices, combining 3D diffusion experiments with ELISA.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "morenoarotzena2014gels.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "morenoarotzena2014gels.1"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1063/1.4903948",
+     "link_level": "paper",
+     "caption": "Layout of the microfluidic device, with a general view and its hydrogel channel.",
+     "caption_source": "own"
+    },
+    {
+     "id": "morenoarotzena2014gels.f5",
+     "label": "Fig. 5",
+     "role": "claim",
+     "claims": [
+      "morenoarotzena2014gels.1"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1063/1.4903948",
+     "link_level": "paper",
+     "caption": "TGF-beta1 concentration pattern in collagen and fibrin hydrogels, experiment against simulation.",
+     "caption_source": "own"
+    }
+   ],
    "marks": {
     "gap": "34,43,14",
     "aim": "27,33,52;49,57,75;112,121,99"
@@ -13377,6 +14220,34 @@
     "aim": "To monitor the penetration of single microneedles with different tip diameters into skin and relate force to penetration depth.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "romgens2014tip.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "romgens2014tip.1"
+     ],
+     "licence": "cc-by-nc-sa",
+     "link": "https://doi.org/10.1016/j.jmbbm.2014.09.015",
+     "link_level": "paper",
+     "caption": "The four solid microneedles used for the penetration tests, with tips from 5 to 37 micrometres wide.",
+     "caption_source": "own"
+    },
+    {
+     "id": "romgens2014tip.f4",
+     "label": "Fig. 4",
+     "role": "claim",
+     "claims": [
+      "romgens2014tip.1"
+     ],
+     "licence": "cc-by-nc-sa",
+     "link": "https://doi.org/10.1016/j.jmbbm.2014.09.015",
+     "link_level": "paper",
+     "caption": "Effect of microneedle tip diameter on penetration depth in relation to the applied force.",
+     "caption_source": "own"
+    }
+   ],
    "marks": {
     "title": "45,57,96",
     "gap": "25,37,96;57,61,63",
@@ -13448,6 +14319,34 @@
     "aim": "To use micropatterns of different geometry and fluorescence correlation spectroscopy in NIH3T3 fibroblasts to measure how actin organization alters these proteins' dynamics and chromatin condensation.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "toh2015lamin.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "toh2015lamin.1"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1039/c5ib00027k",
+     "link_level": "paper",
+     "caption": "Cell geometric constraints change how lamin A/C is organised in the nucleus.",
+     "caption_source": "own"
+    },
+    {
+     "id": "toh2015lamin.f3",
+     "label": "Fig. 3",
+     "role": "claim",
+     "claims": [
+      "toh2015lamin.2"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1039/c5ib00027k",
+     "link_level": "paper",
+     "caption": "Drug perturbation of actin organisation changes interactions of nuclear proteins.",
+     "caption_source": "own"
+    }
+   ],
    "marks": {
     "title": "0,5,5;6,18,9;57,62,19;66,70,22;75,78,26;112,121,21;122,134,24",
     "gap": "4,9,5;10,22,9;34,41,15;56,65,21;147,152,19;156,160,22;165,168,26",
@@ -13489,6 +14388,34 @@
     "aim": "To gain quantitative insight into how macromolecules are absorbed from dermis and subcutis in humans and minipigs, first for FSH and then for seven further peptides and proteins.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "milewski2015dermis.f4",
+     "label": "Fig. 4",
+     "role": "top",
+     "claims": [
+      "milewski2015dermis.1"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1016/j.ejpb.2014.11.013",
+     "link_level": "paper",
+     "caption": "Apparent Tmax values for intradermal and subcutaneous dosing across the compounds studied.",
+     "caption_source": "own"
+    },
+    {
+     "id": "milewski2015dermis.f2",
+     "label": "Fig. 2",
+     "role": "claim",
+     "claims": [
+      "milewski2015dermis.2"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1016/j.ejpb.2014.11.013",
+     "link_level": "paper",
+     "caption": "Compartmental pharmacokinetic model fitted at once to mean intravenous, intradermal and subcutaneous FSH data.",
+     "caption_source": "own"
+    }
+   ],
    "marks": {
     "title": "80,92,71",
     "gap": "26,38,96;80,92,71;116,131,103",
@@ -13542,6 +14469,34 @@
     "aim": "To test tight-junction barrier function in vivo with tracers of different sizes in filaggrin knockout mice and in mice with hapten-induced dermatitis.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "yokouchi2015tracers.f4",
+     "label": "Fig. 4",
+     "role": "top",
+     "claims": [
+      "yokouchi2015tracers.1"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1016/j.jdermsci.2014.11.007",
+     "link_level": "paper",
+     "caption": "Tracers of different sizes leak through the tight junctions of dermatitis model mice depending on their size.",
+     "caption_source": "own"
+    },
+    {
+     "id": "yokouchi2015tracers.f2",
+     "label": "Fig. 2",
+     "role": "claim",
+     "claims": [
+      "yokouchi2015tracers.1"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1016/j.jdermsci.2014.11.007",
+     "link_level": "paper",
+     "caption": "Functional test of epidermal tight junctions in adult Flg-deficient mice using intradermally injected tracers.",
+     "caption_source": "own"
+    }
+   ],
    "marks": {
     "title": "0,9,64;10,24,70;56,60,63;106,121,69",
     "gap": "0,9,64;10,25,70;168,172,63"
@@ -13574,6 +14529,34 @@
     "aim": "To compare the influence of perinuclear actin and microtubule assemblies on nuclear architecture and chromatin in Drosophila cells, using inhibitors and RNA interference.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "ramdas2015cytoskeletal.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "ramdas2015cytoskeletal.1"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1016/j.jmb.2014.09.008",
+     "link_level": "paper",
+     "caption": "The cytoskeleton controls nuclear morphology and chromatin organisation in Drosophila cells.",
+     "caption_source": "own"
+    },
+    {
+     "id": "ramdas2015cytoskeletal.f3",
+     "label": "Fig. 3",
+     "role": "claim",
+     "claims": [
+      "ramdas2015cytoskeletal.3"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1016/j.jmb.2014.09.008",
+     "link_level": "paper",
+     "caption": "Cytoskeletal reorganisation deforms the nuclear lamina and alters nuclear height.",
+     "caption_source": "own"
+    }
+   ],
    "marks": {
     "title": "0,12,9;24,42,16;47,56,21",
     "gap": "0,12,9;42,55,16;66,75,21",
@@ -13611,6 +14594,34 @@
     "aim": "To examine with reflectance confocal microscopy the inner skin structures of the arm and face in 52 healthy Japanese aged 6 months to 81 years.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "kawasaki2015rcm.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "kawasaki2015rcm.1"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1111/ijd.12220",
+     "link_level": "paper",
+     "caption": "Horizontal reflectance confocal images of the flexor forearm skin of a 21-year-old man at successive depths.",
+     "caption_source": "own"
+    },
+    {
+     "id": "kawasaki2015rcm.f4",
+     "label": "Fig. 4",
+     "role": "claim",
+     "claims": [
+      "kawasaki2015rcm.1"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1111/ijd.12220",
+     "link_level": "paper",
+     "caption": "Number and size of dermal papillae in the upper dermis, by age, on arm and face.",
+     "caption_source": "own"
+    }
+   ],
    "marks": {
     "title": "60,64,63;97,105,88",
     "gap": "0,12,90;22,26,63;27,33,46;85,94,64;105,120,74",
@@ -13672,6 +14683,34 @@
     "aim": "To study the loss of intradermal adipose tissue in cutaneous fibrosis and test whether dermal myofibroblasts derive from adipocytic progenitors.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "marangoni2015adipocytes.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "marangoni2015adipocytes.1"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1002/art.38990",
+     "link_level": "paper",
+     "caption": "In bleomycin-treated mice, intradermal fat is lost before the dermis becomes fibrotic.",
+     "caption_source": "own"
+    },
+    {
+     "id": "marangoni2015adipocytes.f5",
+     "label": "Fig. 5",
+     "role": "claim",
+     "claims": [
+      "marangoni2015adipocytes.1"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1002/art.38990",
+     "link_level": "paper",
+     "caption": "Myofibroblasts in the fibrotic dermis come from adipocytes, shown by lineage tracing.",
+     "caption_source": "own"
+    }
+   ],
    "marks": {
     "title": "0,14,47;35,43,48;92,103,44",
     "gap": "0,14,47;29,37,48;38,42,63",
@@ -13713,6 +14752,34 @@
     "aim": "To probe how micropillar deflections by traction forces at focal adhesions couple to displacements of the nucleus and of heterochromatin foci.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "li2015micropillar.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "li2015micropillar.1"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1016/j.bbrc.2015.04.041",
+     "link_level": "paper",
+     "caption": "Experimental setup for imaging micropillars together with the nucleus of the cell.",
+     "caption_source": "own"
+    },
+    {
+     "id": "li2015micropillar.f3",
+     "label": "Fig. 3",
+     "role": "claim",
+     "claims": [
+      "li2015micropillar.2"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1016/j.bbrc.2015.04.041",
+     "link_level": "paper",
+     "caption": "Autocorrelation functions of pillar fluctuations in control and treated cells.",
+     "caption_source": "own"
+    }
+   ],
    "marks": {
     "title": "34,49,10;83,90,15",
     "gap": "20,35,7;43,50,15",
@@ -13758,6 +14825,34 @@
     "aim": "To apply local force to cells and follow the fast reorganization of actin, including a perinuclear actin rim, and its dependence on formins and calcium.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "shao2015formin.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "shao2015formin.1"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1073/pnas.1504837112",
+     "link_level": "paper",
+     "caption": "Applying force to cells triggers a reversible perinuclear actin assembly.",
+     "caption_source": "own"
+    },
+    {
+     "id": "shao2015formin.f5",
+     "label": "Fig. 5",
+     "role": "claim",
+     "claims": [
+      "shao2015formin.4"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1073/pnas.1504837112",
+     "link_level": "paper",
+     "caption": "INF2 is needed for the assembly of perinuclear actin.",
+     "caption_source": "own"
+    }
+   ],
    "marks": {
     "title": "0,22,1;74,79,5",
     "gap": "20,25,5;83,98,7;103,116,6",
@@ -13803,6 +14898,21 @@
     "aim": "To find out how dermal thickness affects scar formation, in a retrospective study of 50 patients treated for breast hypertrophy.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "ince2015dermal.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "ince2015dermal.1"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1007/s00266-015-0466-z",
+     "link_level": "paper",
+     "caption": "How scar width was measured at three regions along the scar.",
+     "caption_source": "own"
+    }
+   ],
    "marks": {
     "title": "10,26,73;30,35,48;62,73,85;74,78,63",
     "gap": "4,9,48;134,150,73",
@@ -13852,6 +14962,34 @@
     "aim": "To measure skin thickness by ultrasound in infants aged 2 months and adolescents aged 13–15 years, to inform intradermal vaccines and devices for children.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "saitoh2015infants.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "saitoh2015infants.1"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1016/j.vaccine.2015.04.081",
+     "link_level": "paper",
+     "caption": "Representative skin cross-section images from 18-MHz ultrasound echography at the sites measured.",
+     "caption_source": "own"
+    },
+    {
+     "id": "saitoh2015infants.f3",
+     "label": "Fig. 3",
+     "role": "claim",
+     "claims": [
+      "saitoh2015infants.1"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1016/j.vaccine.2015.04.081",
+     "link_level": "paper",
+     "caption": "Change of deltoid and suprascapular skin thickness between age 2 months and 6 months.",
+     "caption_source": "own"
+    }
+   ],
    "marks": {
     "title": "0,14,73",
     "aim": "11,25,73;29,39,86"
@@ -13888,6 +15026,35 @@
     "aim": "To show quantitatively how cell geometry, set by micropatterning of fibroblasts, and specific actomyosin components control nuclear morphology.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "ramdas2015morphology.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "ramdas2015morphology.1",
+      "ramdas2015morphology.2"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1109/embc.2015.7318369",
+     "link_level": "paper",
+     "caption": "Cell geometry sets perinuclear actin organisation and nuclear morphology.",
+     "caption_source": "own"
+    },
+    {
+     "id": "ramdas2015morphology.f2",
+     "label": "Fig. 2",
+     "role": "claim",
+     "claims": [
+      "ramdas2015morphology.1"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1109/embc.2015.7318369",
+     "link_level": "paper",
+     "caption": "Myosin-coordinated actin contractility shapes the nucleus.",
+     "caption_source": "own"
+    }
+   ],
    "marks": {
     "title": "14,32,16;36,46,4;62,75,3",
     "gap": "40,52,9;57,64,15;77,92,36;102,112,4",
@@ -13982,6 +15149,44 @@
     "aim": "To describe qualitatively and quantitatively, by high-definition OCT in 3D at the inner upper arm, the intrinsic age-related changes from the skin surface to the upper reticular dermis.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "boone2015hdoct.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "boone2015hdoct.1"
+     ],
+     "licence": "cc-by",
+     "link": "https://doi.org/10.1007/s00403-015-1575-x",
+     "link_level": "paper",
+     "caption": "Intrinsic age-related morphology imaged by HD-OCT, en face and in cross-section, in women of different age groups.",
+     "caption_source": "own",
+     "img": "data/figures/boone2015hdoct.f1.jpg",
+     "thumb": "data/figures/boone2015hdoct.f1.thumb.webp",
+     "w": 709,
+     "h": 1020,
+     "attribution": "Boone et al., Archives of Dermatological Research (2015), Fig. 1, doi:10.1007/s00403-015-1575-x, CC BY"
+    },
+    {
+     "id": "boone2015hdoct.f2",
+     "label": "Fig. 2",
+     "role": "claim",
+     "claims": [
+      "boone2015hdoct.1"
+     ],
+     "licence": "cc-by",
+     "link": "https://doi.org/10.1007/s00403-015-1575-x",
+     "link_level": "paper",
+     "caption": "Dermal ultrastructure and microvasculature seen by HD-OCT in women of three age groups.",
+     "caption_source": "own",
+     "img": "data/figures/boone2015hdoct.f2.jpg",
+     "thumb": "data/figures/boone2015hdoct.f2.thumb.webp",
+     "w": 709,
+     "h": 901,
+     "attribution": "Boone et al., Archives of Dermatological Research (2015), Fig. 2, doi:10.1007/s00403-015-1575-x, CC BY"
+    }
+   ],
    "marks": {
     "title": "16,33,87;55,59,63;60,66,46",
     "gap": "0,4,63;5,11,90;46,52,46",
@@ -14027,6 +15232,34 @@
     "aim": "To determine the diffusion coefficient of two model compounds throughout the different layers of human skin, to improve targeted drug delivery.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "romgens2015diffusion.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "romgens2015diffusion.1"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1016/j.jmbbm.2015.06.019",
+     "link_level": "paper",
+     "caption": "One of the FRAP experiments in skin, with the location of the bleached spot.",
+     "caption_source": "own"
+    },
+    {
+     "id": "romgens2015diffusion.f5",
+     "label": "Fig. 5",
+     "role": "claim",
+     "claims": [
+      "romgens2015diffusion.1"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1016/j.jmbbm.2015.06.019",
+     "link_level": "paper",
+     "caption": "Diffusion coefficient by location in the skin and by molecular weight.",
+     "caption_source": "own"
+    }
+   ],
    "marks": {
     "title": "0,9,99;61,65,63;84,90,65",
     "gap": "30,34,63;106,115,99",
@@ -14096,6 +15329,34 @@
     "aim": "To report the relative thickness of epidermis and dermis across 39 subunits of the face from biopsies of 10 cadaver heads.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "chopra2015face.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "chopra2015face.1"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1093/asj/sjv079",
+     "link_level": "paper",
+     "caption": "Map of relative epidermal thickness over the face seen from the front.",
+     "caption_source": "own"
+    },
+    {
+     "id": "chopra2015face.f3",
+     "label": "Fig. 3",
+     "role": "claim",
+     "claims": [
+      "chopra2015face.1"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1093/asj/sjv079",
+     "link_level": "paper",
+     "caption": "Map of relative dermal thickness over the face seen from the front.",
+     "caption_source": "own"
+    }
+   ],
    "marks": {
     "title": "56,60,63",
     "gap": "72,86,73;135,141,90",
@@ -14233,6 +15494,34 @@
     "aim": "To measure the gradients of active TGF-β supplied in the medium within engineered cartilage, test whether higher doses overcome them, and compare supplementation with latent TGF-β.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "albro2016heterogeneous.f3",
+     "label": "Fig. 3",
+     "role": "top",
+     "claims": [
+      "albro2016heterogeneous.1"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1016/j.biomaterials.2015.10.018",
+     "link_level": "paper",
+     "caption": "Distribution of TGF-beta1 added in the medium, as a function of distance from the construct surface.",
+     "caption_source": "own"
+    },
+    {
+     "id": "albro2016heterogeneous.f2",
+     "label": "Fig. 2",
+     "role": "claim",
+     "claims": [
+      "albro2016heterogeneous.2"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1016/j.biomaterials.2015.10.018",
+     "link_level": "paper",
+     "caption": "Binding, transport and internalisation parameters of active TGF-beta measured in tissue.",
+     "caption_source": "own"
+    }
+   ],
    "marks": {
     "title": "94,99,52;157,167,53",
     "gap": "129,134,52",
@@ -14303,6 +15592,34 @@
     "aim": "To compare nuclear deformability and the dynamics of chromatin and telomeres in cells of different shapes on micropatterns, and to test the role of actomyosin contractility.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "makhija2016telomere.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "makhija2016telomere.1"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1073/pnas.1513189113",
+     "link_level": "paper",
+     "caption": "Fewer matrix constraints make the nucleus more deformable, shown by projections of the nuclei.",
+     "caption_source": "own"
+    },
+    {
+     "id": "makhija2016telomere.f5",
+     "label": "Fig. 5",
+     "role": "claim",
+     "claims": [
+      "makhija2016telomere.3"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1073/pnas.1513189113",
+     "link_level": "paper",
+     "caption": "Actomyosin contractility controls the dynamics of heterochromatin tied to the matrix.",
+     "caption_source": "own"
+    }
+   ],
    "marks": {
     "title": "0,21,16",
     "gap": "0,12,9;13,19,1;30,37,15;42,51,21;70,83,3;93,114,16",
@@ -14372,6 +15689,34 @@
     "aim": "To review what bio-functionalized and micro-fabricated substrates have shown about how cells respond to the cues of their environment.",
     "basis": "inferred"
    },
+   "figures": [
+    {
+     "id": "ruprecht2016substrates.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "ruprecht2016substrates.1"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1242/jcs.196162",
+     "link_level": "paper",
+     "caption": "Schematic of the biophysical parameters that make up the local cell microenvironment.",
+     "caption_source": "own"
+    },
+    {
+     "id": "ruprecht2016substrates.f2",
+     "label": "Fig. 2",
+     "role": "claim",
+     "claims": [
+      "ruprecht2016substrates.2"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1242/jcs.196162",
+     "link_level": "paper",
+     "caption": "Technological solutions that control the environment around cells.",
+     "caption_source": "own"
+    }
+   ],
    "marks": {
     "gap": "96,107,3"
    }
@@ -14505,6 +15850,34 @@
     "aim": "To compare the morphology, structure and biophysics of photoaged skin in French and Brazilian women with biophysical and skin imaging techniques.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "mercurio2016brazilian.f3",
+     "label": "Fig. 3",
+     "role": "top",
+     "claims": [
+      "mercurio2016brazilian.1"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1111/bjd.14280",
+     "link_level": "paper",
+     "caption": "Dermal thickness and share of low-echogenic pixels in the upper dermis of the French and Brazilian women.",
+     "caption_source": "own"
+    },
+    {
+     "id": "mercurio2016brazilian.f4",
+     "label": "Fig. 4",
+     "role": "claim",
+     "claims": [
+      "mercurio2016brazilian.1"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1111/bjd.14280",
+     "link_level": "paper",
+     "caption": "Typical 20-MHz ultrasound scans of volar forearm and face for the two groups.",
+     "caption_source": "own"
+    }
+   ],
    "marks": {
     "title": "77,86,46;87,91,63",
     "gap": "0,9,85;49,53,63;191,199,88",
@@ -14546,6 +15919,21 @@
     "aim": "To build a compartment model of antigen distribution in the skin, including binding and uptake by skin cells, and to find which parameters must be measured accurately in vivo.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "romgens2016compartment.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "romgens2016compartment.1"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1016/j.ejps.2016.01.007",
+     "link_level": "paper",
+     "caption": "Compartment model describing how antigens given into the skin move between compartments and bind to receptors.",
+     "caption_source": "own"
+    }
+   ],
    "marks": {
     "title": "60,64,63",
     "gap": "14,25,96;60,64,63",
@@ -14583,6 +15971,22 @@
     "aim": "To present BioFVM, a parallel finite-volume solver for the release, uptake, decay and diffusion of many substrates in 3D, and test its accuracy and performance.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "ghaffarizadeh2016biofvm.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "ghaffarizadeh2016biofvm.1",
+      "ghaffarizadeh2016biofvm.2"
+     ],
+     "licence": "cc-by-nc",
+     "link": "https://doi.org/10.1093/bioinformatics/btv730",
+     "link_level": "paper",
+     "caption": "Example BioFVM run: how oxygen and VEGF spread through densely vascularised tissue that holds several tumour foci.",
+     "caption_source": "own"
+    }
+   ],
    "marks": {
     "title": "35,44,99;81,92,101",
     "gap": "43,52,99;132,142,101",
@@ -14669,6 +16073,34 @@
     "aim": "To map chromosome territory positions and transcription in mouse embryonic stem cells, early in their differentiation and in NIH3T3 cells, and relate chromosome intermingling to transcriptional activity.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "maharana2016intermingling.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "maharana2016intermingling.1"
+     ],
+     "licence": "cc-by-nc",
+     "link": "https://doi.org/10.1093/nar/gkw131",
+     "link_level": "paper",
+     "caption": "Chromosome intermingling in undifferentiated embryonic stem cells and in differentiated NIH3T3 cells.",
+     "caption_source": "own"
+    },
+    {
+     "id": "maharana2016intermingling.f2",
+     "label": "Fig. 2",
+     "role": "claim",
+     "claims": [
+      "maharana2016intermingling.2"
+     ],
+     "licence": "cc-by-nc",
+     "link": "https://doi.org/10.1093/nar/gkw131",
+     "link_level": "paper",
+     "caption": "Transcription activity of chromosomes compared with how much they intermingle.",
+     "caption_source": "own"
+    }
+   ],
    "marks": {
     "title": "0,24,30;74,88,40",
     "gap": "0,22,30;61,68,15",
@@ -14702,6 +16134,34 @@
     "aim": "To bring together evidence that the 3D organization of chromosomes links cell geometry to genomic programs, and to outline experiments and packing models to decipher this mechano-genomic code.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "uhler2016reprogramming.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "uhler2016reprogramming.1"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1080/19490992.2016.1201620",
+     "link_level": "paper",
+     "caption": "Proposed integrated approach to analyse how cell geometry couples to genome organisation and reprogramming.",
+     "caption_source": "own"
+    },
+    {
+     "id": "uhler2016reprogramming.f2",
+     "label": "Fig. 2",
+     "role": "claim",
+     "claims": [
+      "uhler2016reprogramming.2"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1080/19490992.2016.1201620",
+     "link_level": "paper",
+     "caption": "Schematic of cell types positioned within islands, as in cultures of differing cell identities.",
+     "caption_source": "own"
+    }
+   ],
    "marks": {
     "title": "41,54,42",
     "gap": "134,141,15",
@@ -14763,6 +16223,34 @@
     "aim": "To count p16INK4a-positive cells in sun-protected upper-inner-arm skin of 178 Leiden Longevity Study participants and relate them to elastic fibre morphology, facial wrinkles and perceived age.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "waaijer2016p16.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "waaijer2016p16.1"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1093/gerona/glv114",
+     "link_level": "paper",
+     "caption": "Example skin biopsy section marked up with the layers into which the tissue was classified.",
+     "caption_source": "own"
+    },
+    {
+     "id": "waaijer2016p16.f3",
+     "label": "Fig. 3",
+     "role": "claim",
+     "claims": [
+      "waaijer2016p16.1"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1093/gerona/glv114",
+     "link_level": "paper",
+     "caption": "P16INK4a and MelA staining in adjacent skin sections from three participants.",
+     "caption_source": "own"
+    }
+   ],
    "marks": {
     "title": "33,37,63;62,75,77;95,104,46",
     "gap": "0,9,45;48,52,63;100,106,46;111,117,48",
@@ -14836,6 +16324,34 @@
     "aim": "To compare pigment spots and coarse wrinkles in German, Japanese and Chinese women by age and facial site.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "vierkotter2016extrinsic.f2",
+     "label": "Fig. 2",
+     "role": "top",
+     "claims": [
+      "vierkotter2016extrinsic.1"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1016/j.jdermsci.2016.05.011",
+     "link_level": "paper",
+     "caption": "Mean wrinkle scores at different anatomical sites for the three ethnic populations.",
+     "caption_source": "own"
+    },
+    {
+     "id": "vierkotter2016extrinsic.f1",
+     "label": "Fig. 1",
+     "role": "claim",
+     "claims": [
+      "vierkotter2016extrinsic.1"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1016/j.jdermsci.2016.05.011",
+     "link_level": "paper",
+     "caption": "Mean pigment-spot score or count at different anatomical sites for the three populations.",
+     "caption_source": "own"
+    }
+   ],
    "marks": {
     "title": "10,14,63;15,21,46;115,121,85",
     "gap": "0,10,85;23,30,46;85,89,63",
@@ -14889,6 +16405,44 @@
     "aim": "To analyse theoretically the 3D distribution of the UV dose in thick negative resist under inclined and rotated exposure, and to test the predicted needle shapes and heights in experiments.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "takahashi2016exposure.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "takahashi2016exposure.1"
+     ],
+     "licence": "cc-by",
+     "link": "https://www.nature.com/articles/micronano.2016.49#Fig1",
+     "link_level": "figure",
+     "caption": "Schematic of fabricating microneedle arrays by UV lithography at an inclined and rotating angle.",
+     "caption_source": "own",
+     "img": "data/figures/takahashi2016exposure.f1.jpg",
+     "thumb": "data/figures/takahashi2016exposure.f1.thumb.webp",
+     "w": 675,
+     "h": 396,
+     "attribution": "Takahashi et al., Microsystems \\& Nanoengineering (2016), Fig. 1, doi:10.1038/micronano.2016.49, CC BY 4.0"
+    },
+    {
+     "id": "takahashi2016exposure.f5",
+     "label": "Fig. 5",
+     "role": "claim",
+     "claims": [
+      "takahashi2016exposure.1"
+     ],
+     "licence": "cc-by",
+     "link": "https://www.nature.com/articles/micronano.2016.49#Fig5",
+     "link_level": "figure",
+     "caption": "Microneedles made with a 16 degree inclination and a UV dose of 1600 mJ cm-2.",
+     "caption_source": "own",
+     "img": "data/figures/takahashi2016exposure.f5.jpg",
+     "thumb": "data/figures/takahashi2016exposure.f5.thumb.webp",
+     "w": 1050,
+     "h": 1703,
+     "attribution": "Takahashi et al., Microsystems \\& Nanoengineering (2016), Fig. 5, doi:10.1038/micronano.2016.49, CC BY 4.0"
+    }
+   ],
    "marks": {
     "title": "24,35,96",
     "gap": "24,35,97;47,59,96",
@@ -14930,6 +16484,34 @@
     "aim": "To show how the mechanics of the substrate control the movement of FHL2 from adhesions to the nucleus, where it activates p21 expression.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "nakazawa2016fhl2.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "nakazawa2016fhl2.1"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1073/pnas.1608210113",
+     "link_level": "paper",
+     "caption": "Localisation of FHL2 in confocal immunofluorescence images depends on how stiff the substrate is.",
+     "caption_source": "own"
+    },
+    {
+     "id": "nakazawa2016fhl2.f6",
+     "label": "Fig. 6",
+     "role": "claim",
+     "claims": [
+      "nakazawa2016fhl2.3"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1073/pnas.1608210113",
+     "link_level": "paper",
+     "caption": "Nuclear FHL2 sits together with RNA polymerase II and raises p21 gene expression.",
+     "caption_source": "own"
+    }
+   ],
    "marks": {
     "title": "47,54,15",
     "gap": "19,27,2;103,110,15;121,136,36",
@@ -14987,6 +16569,34 @@
     "aim": "To measure skin and subcutaneous tissue thickness at the usual insulin injection sites in Chinese adults with diabetes, and to draw conclusions for needle length and injection technique.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "wang2016insulin.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "wang2016insulin.1"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1016/j.diabet.2016.04.010",
+     "link_level": "paper",
+     "caption": "Thickness of the subcutaneous tissue at injection sites, by body mass index.",
+     "caption_source": "own"
+    },
+    {
+     "id": "wang2016insulin.f2",
+     "label": "Fig. 2",
+     "role": "claim",
+     "claims": [
+      "wang2016insulin.1"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1016/j.diabet.2016.04.010",
+     "link_level": "paper",
+     "caption": "Thickness of the subcutaneous tissue at injection sites, by sex.",
+     "caption_source": "own"
+    }
+   ],
    "marks": {
     "title": "0,4,63;9,21,71;77,85,51",
     "gap": "20,28,51;75,87,71",
@@ -15020,6 +16630,34 @@
     "aim": "To characterize the link between nesprin2G and actin stress fibres with quantitative fluorescence methods in cells of different shapes, and see how removing the link changes the nucleus.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "kumar2016nesprin.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "kumar2016nesprin.1"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1088/2050-6120/4/4/044008",
+     "link_level": "paper",
+     "caption": "Apical actin is organised by cell shape and meets nesprin-2G at the nucleus.",
+     "caption_source": "own"
+    },
+    {
+     "id": "kumar2016nesprin.f4",
+     "label": "Fig. 4",
+     "role": "claim",
+     "claims": [
+      "kumar2016nesprin.2"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1088/2050-6120/4/4/044008",
+     "link_level": "paper",
+     "caption": "The actin-nucleus link made by nesprins sets the height of the nucleus.",
+     "caption_source": "own"
+    }
+   ],
    "marks": {
     "title": "28,33,5;38,46,20;65,72,15;78,89,13",
     "gap": "32,39,15;44,56,9;80,86,1;106,115,21",
@@ -15069,6 +16707,21 @@
     "aim": "To measure epidermal entrance echo thickness and dermal thickness and density at five body sites of 30 healthy volunteers in two age groups with 22 and 50 MHz ultrasound.",
     "basis": "inferred"
    },
+   "figures": [
+    {
+     "id": "firooz2017echodensity.f3",
+     "label": "Fig. 3",
+     "role": "top",
+     "claims": [
+      "firooz2017echodensity.1"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1111/srt.12294",
+     "link_level": "paper",
+     "caption": "Measuring epidermal and dermal thickness and dermal density on an ultrasound image of the right cheek.",
+     "caption_source": "own"
+    }
+   ],
    "marks": {
     "title": "69,73,63",
     "gap": "15,25,86;35,44,64;49,65,73;89,93,63",
@@ -15106,6 +16759,44 @@
     "aim": "To visualize transcription-dependent chromosomal contacts directly with super-resolution microscopy of open chromatin spreads from nuclei of cells in two mechanical states.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "wang2017contacts.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "wang2017contacts.1"
+     ],
+     "licence": "cc-by",
+     "link": "https://www.nature.com/articles/srep42422#Fig1",
+     "link_level": "figure",
+     "caption": "Overview of the imaging of chromosomal contacts and the EpiTect ChIP analysis.",
+     "caption_source": "own",
+     "img": "data/figures/wang2017contacts.f1.jpg",
+     "thumb": "data/figures/wang2017contacts.f1.thumb.webp",
+     "w": 1575,
+     "h": 2289,
+     "attribution": "Wang et al., Scientific Reports (2017), Fig. 1, doi:10.1038/srep42422, CC BY 4.0"
+    },
+    {
+     "id": "wang2017contacts.f2",
+     "label": "Fig. 2",
+     "role": "claim",
+     "claims": [
+      "wang2017contacts.2"
+     ],
+     "licence": "cc-by",
+     "link": "https://www.nature.com/articles/srep42422#Fig2",
+     "link_level": "figure",
+     "caption": "Super-resolution images of digested chromatin fragments show chromosomal contacts targeted by YAP.",
+     "caption_source": "own",
+     "img": "data/figures/wang2017contacts.f2.jpg",
+     "thumb": "data/figures/wang2017contacts.f2.thumb.webp",
+     "w": 1575,
+     "h": 1876,
+     "attribution": "Wang et al., Scientific Reports (2017), Fig. 2, doi:10.1038/srep42422, CC BY 4.0"
+    }
+   ],
    "marks": {
     "title": "37,56,31",
     "gap": "48,68,31;188,195,15",
@@ -15167,6 +16858,34 @@
     "aim": "To measure epidermal and dermal thickness by high-frequency ultrasound at the ventral and dorsal forearm and the deltoid in adults aged 18 to 65.",
     "basis": "inferred"
    },
+   "figures": [
+    {
+     "id": "vanmulder2017ultrasound.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "vanmulder2017ultrasound.1"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1016/j.vaccine.2016.07.039",
+     "link_level": "paper",
+     "caption": "Ultrasound scans that give the average skin thickness at each of three body sites.",
+     "caption_source": "own"
+    },
+    {
+     "id": "vanmulder2017ultrasound.f2",
+     "label": "Fig. 2",
+     "role": "claim",
+     "claims": [
+      "vanmulder2017ultrasound.2"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1016/j.vaccine.2016.07.039",
+     "link_level": "paper",
+     "caption": "Skin thickness of men compared with women at the three sites.",
+     "caption_source": "own"
+    }
+   ],
    "marks": {
     "title": "15,25,86;36,50,73",
     "gap": "178,182,63",
@@ -15281,6 +17000,34 @@
     "aim": "To quantify, with theory and experiments in vitro and in vivo, how far cytokines such as IL-2 spread in tissue and how consuming cells shape their niches.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "oyleryaniv2017niches.f2",
+     "label": "Fig. 2",
+     "role": "top",
+     "claims": [
+      "oyleryaniv2017niches.1"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1016/j.immuni.2017.03.011",
+     "link_level": "paper",
+     "caption": "Diagram of simple diffusion-consumption kinetics for cytokines secreted by producing cells.",
+     "caption_source": "own"
+    },
+    {
+     "id": "oyleryaniv2017niches.f4",
+     "label": "Fig. 4",
+     "role": "claim",
+     "claims": [
+      "oyleryaniv2017niches.1"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1016/j.immuni.2017.03.011",
+     "link_level": "paper",
+     "caption": "Micro domains of signalling cells form around cytokine sources, depending on the share of consumers.",
+     "caption_source": "own"
+    }
+   ],
    "marks": {
     "title": "10,19,99;45,53,57",
     "gap": "33,42,57",
@@ -15330,6 +17077,34 @@
     "aim": "To study in single cells on micropatterns how cell geometry alters TNFα-induced nuclear shuttling of transcription regulators and gene expression.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "mitra2017tnfa.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "mitra2017tnfa.1"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1073/pnas.1618007114",
+     "link_level": "paper",
+     "caption": "Cell-geometric constraints change how much p65 enters the nucleus after TNF-alpha.",
+     "caption_source": "own"
+    },
+    {
+     "id": "mitra2017tnfa.f2",
+     "label": "Fig. 2",
+     "role": "claim",
+     "claims": [
+      "mitra2017tnfa.2"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1073/pnas.1618007114",
+     "link_level": "paper",
+     "caption": "TNF-alpha causes actin depolymerisation in rectangular cells that changes compartmentalisation.",
+     "caption_source": "own"
+    }
+   ],
    "marks": {
     "title": "0,13,3",
     "gap": "34,52,1",
@@ -15371,6 +17146,35 @@
     "aim": "To use the nucleus as a probe of the active cytoplasm in cells confined to two micropatterned geometries, and see how the cytoskeleton and cytokines change its position and dynamics.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "radhakrishnan2017positioning.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "radhakrishnan2017positioning.3"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1016/j.bpj.2017.03.025",
+     "link_level": "paper",
+     "caption": "Nuclear positioning in rectangular and circular cells is sensitive to cell geometry.",
+     "caption_source": "own"
+    },
+    {
+     "id": "radhakrishnan2017positioning.f4",
+     "label": "Fig. 4",
+     "role": "claim",
+     "claims": [
+      "radhakrishnan2017positioning.1",
+      "radhakrishnan2017positioning.2"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1016/j.bpj.2017.03.025",
+     "link_level": "paper",
+     "caption": "A Monte Carlo diffusion model of the nucleus, with mean shifted centroid trajectories.",
+     "caption_source": "own"
+    }
+   ],
    "marks": {
     "title": "0,7,15;68,81,3",
     "gap": "95,102,15;135,147,92",
@@ -15412,6 +17216,34 @@
     "aim": "To deform the Drosophila wing disc by changing its basement membrane and test whether the changed compression affects Hippo signalling and growth, and how the membrane otherwise acts on growth.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "ma2017basement.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "ma2017basement.1"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1016/j.devcel.2017.06.004",
+     "link_level": "paper",
+     "caption": "Changes in cell shape caused by manipulating the basement membrane of the Drosophila wing disc.",
+     "caption_source": "own"
+    },
+    {
+     "id": "ma2017basement.f3",
+     "label": "Fig. 3",
+     "role": "claim",
+     "claims": [
+      "ma2017basement.1"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1016/j.devcel.2017.06.004",
+     "link_level": "paper",
+     "caption": "Removing the basement membrane gives smaller adult wings.",
+     "caption_source": "own"
+    }
+   ],
    "marks": {
     "title": "0,17,68",
     "gap": "82,87,11",
@@ -15465,6 +17297,22 @@
     "aim": "To summarize these biophysical changes and the imaging, molecular and computational methods to study chromosome intermingling and gene regulation during differentiation, with future directions.",
     "basis": "inferred"
    },
+   "figures": [
+    {
+     "id": "wang2017differentiation.f6",
+     "label": "Fig. 6",
+     "role": "top",
+     "claims": [
+      "wang2017differentiation.1",
+      "wang2017differentiation.2"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1016/j.ymeth.2017.05.022",
+     "link_level": "paper",
+     "caption": "Summary cartoon of 3D chromosome positions in undifferentiated and differentiating embryonic stem cells.",
+     "caption_source": "own"
+    }
+   ],
    "marks": {
     "title": "17,41,30;78,93,40",
     "gap": "7,16,44;17,32,40;37,44,15;55,64,21",
@@ -15506,6 +17354,34 @@
     "aim": "To combine FISH on micropatterned fibroblasts of different shapes with ellipsoid packing models and relate cell geometry to where chromosome territories sit in 3D and to gene expression.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "wang2017orientation.f3",
+     "label": "Fig. 3",
+     "role": "top",
+     "claims": [
+      "wang2017orientation.1"
+     ],
+     "licence": "cc-by-nc-sa",
+     "link": "https://doi.org/10.1091/mbc.e16-12-0825",
+     "link_level": "paper",
+     "caption": "Cell geometry induces different degrees of intermingling between specific chromosomes.",
+     "caption_source": "own"
+    },
+    {
+     "id": "wang2017orientation.f7",
+     "label": "Fig. 7",
+     "role": "claim",
+     "claims": [
+      "wang2017orientation.3"
+     ],
+     "licence": "cc-by-nc-sa",
+     "link": "https://doi.org/10.1091/mbc.e16-12-0825",
+     "link_level": "paper",
+     "caption": "Model for how 3D chromosomes reorganise to give a geometry-dependent response.",
+     "caption_source": "own"
+    }
+   ],
    "marks": {
     "title": "60,73,3;84,99,36",
     "gap": "24,37,34;101,108,15;178,193,36",
@@ -15582,6 +17458,34 @@
     "aim": "To extract features of dermal fibre-like structures from in vivo confocal images of the cheek of 90 healthy Japanese women by image analysis and measure how they change with age.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "mizukoshi2016fibers.f2",
+     "label": "Fig. 2",
+     "role": "top",
+     "claims": [
+      "mizukoshi2016fibers.1"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1111/srt.12337",
+     "link_level": "paper",
+     "caption": "Dermal fibrous structure in confocal laser microscopy images changes with age.",
+     "caption_source": "own"
+    },
+    {
+     "id": "mizukoshi2016fibers.f6",
+     "label": "Fig. 6",
+     "role": "claim",
+     "claims": [
+      "mizukoshi2016fibers.1"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1111/srt.12337",
+     "link_level": "paper",
+     "caption": "Scores for the characteristics of the fibrous structures plotted against age.",
+     "caption_source": "own"
+    }
+   ],
    "marks": {
     "title": "23,29,65",
     "gap": "7,15,90;73,79,65;116,124,88",
@@ -15712,6 +17616,22 @@
     "aim": "To review modes of mechanotransduction to the nucleus and the role of chromosome intermingling regions, and to put forward that these regions are mechanical hotspots for genome regulation.",
     "basis": "inferred"
    },
+   "figures": [
+    {
+     "id": "uhler2017intermingling.f4",
+     "label": "Fig. 4",
+     "role": "top",
+     "claims": [
+      "uhler2017intermingling.1",
+      "uhler2017intermingling.2"
+     ],
+     "licence": "cc-by-nc-nd",
+     "link": "https://doi.org/10.1016/j.tcb.2017.06.005",
+     "link_level": "paper",
+     "caption": "Mechanoregulation of chromosome intermingling in cells exposed to external microenvironmental forces.",
+     "caption_source": "own"
+    }
+   ],
    "marks": {
     "title": "0,24,30",
     "gap": "37,44,15",
@@ -15757,6 +17677,34 @@
     "aim": "To develop a network analysis that combines Hi-C with functional genomic data to find clusters of interchromosomal interactions, and validate them experimentally.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "belyaeva2017hotspots.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "belyaeva2017hotspots.1"
+     ],
+     "licence": "cc-by-nc-nd",
+     "link": "https://doi.org/10.1073/pnas.1708028115",
+     "link_level": "paper",
+     "caption": "The quantitative framework used to detect chromosome intermingling regions, with an example.",
+     "caption_source": "own"
+    },
+    {
+     "id": "belyaeva2017hotspots.f3",
+     "label": "Fig. 3",
+     "role": "claim",
+     "claims": [
+      "belyaeva2017hotspots.2"
+     ],
+     "licence": "cc-by-nc-nd",
+     "link": "https://doi.org/10.1073/pnas.1708028115",
+     "link_level": "paper",
+     "caption": "Sorting of the intermingling regions into clusters that are transcriptionally active or inactive.",
+     "caption_source": "own"
+    }
+   ],
    "marks": {
     "title": "28,52,30;88,101,34",
     "gap": "0,4,32;78,88,29;149,162,34",
@@ -15794,6 +17742,34 @@
     "aim": "To test which MAPK pathways mediate the effects of FGF2 on proliferation and myofibroblast activation of human dermal fibroblasts, using specific inhibitors.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "dolivo2017fgf2.f2",
+     "label": "Fig. 2",
+     "role": "top",
+     "claims": [
+      "dolivo2017fgf2.1"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1016/j.jdermsci.2017.08.013",
+     "link_level": "paper",
+     "caption": "FGF2 reduces the TGF-beta-driven expression of alpha-SMA in CRL-2097 fibroblasts.",
+     "caption_source": "own"
+    },
+    {
+     "id": "dolivo2017fgf2.f4",
+     "label": "Fig. 4",
+     "role": "claim",
+     "claims": [
+      "dolivo2017fgf2.1"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1016/j.jdermsci.2017.08.013",
+     "link_level": "paper",
+     "caption": "FGF2 reduces the TGF-beta-driven deposition of fibrotic extracellular matrix.",
+     "caption_source": "own"
+    }
+   ],
    "marks": {
     "title": "29,42,47;112,118,65;119,130,82",
     "gap": "6,16,82;44,52,48;60,64,63;142,146,52",
@@ -15879,6 +17855,34 @@
     "aim": "To show how these RNAs localize to their damaged sites and whether RNA polymerase II makes damage-induced long non-coding RNAs at the break that act as their precursors and recruit them.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "michelini2017lncrna.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "michelini2017lncrna.1"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://www.nature.com/articles/ncb3643#Fig1",
+     "link_level": "figure",
+     "caption": "DDRNAs reach DNA damage sites in a sequence-specific way that depends on ongoing transcription.",
+     "caption_source": "own"
+    },
+    {
+     "id": "michelini2017lncrna.f6",
+     "label": "Fig. 6",
+     "role": "claim",
+     "claims": [
+      "michelini2017lncrna.2"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://www.nature.com/articles/ncb3643#Fig6",
+     "link_level": "figure",
+     "caption": "Transcription by RNA polymerase II is needed for DDR focus formation and repair, and 53BP1 interacts with the RNAs.",
+     "caption_source": "own"
+    }
+   ],
    "marks": {
     "title": "35,45,37",
     "gap": "34,47,37",
@@ -15924,6 +17928,46 @@
     "aim": "To combine single-cell fluorescence imaging of nuclei with deep learning to tell normal from cancer cells and detect subtle early changes in nuclear morphometry.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "radhakrishnan2017machinelearning.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "radhakrishnan2017machinelearning.1",
+      "radhakrishnan2017machinelearning.2"
+     ],
+     "licence": "cc-by",
+     "link": "https://www.nature.com/articles/s41598-017-17858-1#Fig1",
+     "link_level": "figure",
+     "caption": "The SCENMED platform for nuclear mechanical diagnostics of single cells in cancer prognosis.",
+     "caption_source": "own",
+     "img": "data/figures/radhakrishnan2017machinelearning.f1.jpg",
+     "thumb": "data/figures/radhakrishnan2017machinelearning.f1.thumb.webp",
+     "w": 1650,
+     "h": 1400,
+     "attribution": "Radhakrishnan et al., Scientific Reports (2017), Fig. 1, doi:10.1038/s41598-017-17858-1, CC BY 4.0"
+    },
+    {
+     "id": "radhakrishnan2017machinelearning.f6",
+     "label": "Fig. 6",
+     "role": "claim",
+     "claims": [
+      "radhakrishnan2017machinelearning.7",
+      "radhakrishnan2017machinelearning.8"
+     ],
+     "licence": "cc-by",
+     "link": "https://www.nature.com/articles/s41598-017-17858-1#Fig6",
+     "link_level": "figure",
+     "caption": "SCENMED analysis of cells put under nuclear mechanical perturbations such as compression and TNF-alpha.",
+     "caption_source": "own",
+     "img": "data/figures/radhakrishnan2017machinelearning.f6.jpg",
+     "thumb": "data/figures/radhakrishnan2017machinelearning.f6.thumb.webp",
+     "w": 1650,
+     "h": 1572,
+     "attribution": "Radhakrishnan et al., Scientific Reports (2017), Fig. 6, doi:10.1038/s41598-017-17858-1, CC BY 4.0"
+    }
+   ],
    "marks": {
     "title": "0,16,102;21,28,15;64,70,50",
     "gap": "0,7,15;47,53,50",
@@ -15957,6 +18001,22 @@
     "aim": "To review how mechanical cues are passed to the nucleus and how they affect nuclear mechanics, 3D genome organization and transcription, using imaging, sequencing and modelling.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "uhler2017mechanotransduction.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "uhler2017mechanotransduction.1",
+      "uhler2017mechanotransduction.2"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://www.nature.com/articles/nrm.2017.101#Fig1",
+     "link_level": "figure",
+     "caption": "Overview of nuclear mechanotransduction, from the cellular microenvironment to the nucleus.",
+     "caption_source": "own"
+    }
+   ],
    "marks": {
     "title": "14,33,31;38,53,36;57,64,15;65,84,0",
     "gap": "0,15,1;27,42,36;134,155,35",
@@ -16010,6 +18070,44 @@
     "aim": "To block specific nuclear phosphoinositides with nuclear-targeted PH domains and test their role in recruiting ATR and activating Chk1 after DNA damage.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "wang2017phosphoinositides.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "wang2017phosphoinositides.1"
+     ],
+     "licence": "cc-by",
+     "link": "https://www.nature.com/articles/s41467-017-01805-9#Fig1",
+     "link_level": "figure",
+     "caption": "Nuclear PIP2 and PIP3 levels rise after DNA damage, seen in confocal slices of cells.",
+     "caption_source": "own",
+     "img": "data/figures/wang2017phosphoinositides.f1.jpg",
+     "thumb": "data/figures/wang2017phosphoinositides.f1.thumb.webp",
+     "w": 1509,
+     "h": 1732,
+     "attribution": "Wang et al., Nature Communications (2017), Fig. 1, doi:10.1038/s41467-017-01805-9, CC BY 4.0"
+    },
+    {
+     "id": "wang2017phosphoinositides.f7",
+     "label": "Fig. 7",
+     "role": "claim",
+     "claims": [
+      "wang2017phosphoinositides.2"
+     ],
+     "licence": "cc-by",
+     "link": "https://www.nature.com/articles/s41467-017-01805-9#Fig7",
+     "link_level": "figure",
+     "caption": "Schematic of the proposed model linking phosphoinositides and nuclear actin to ATR-ATRIP recruitment.",
+     "caption_source": "own",
+     "img": "data/figures/wang2017phosphoinositides.f7.jpg",
+     "thumb": "data/figures/wang2017phosphoinositides.f7.thumb.webp",
+     "w": 1460,
+     "h": 1375,
+     "attribution": "Wang et al., Nature Communications (2017), Fig. 7, doi:10.1038/s41467-017-01805-9, CC BY 4.0"
+    }
+   ],
    "marks": {
     "title": "0,10,37",
     "gap": "44,51,15;66,76,37",
@@ -16109,6 +18207,22 @@
     "aim": "To discuss how cell geometry controls the translation, rotation, shape fluctuations and deformation of the nucleus, and what this means for the forces it receives.",
     "basis": "inferred"
    },
+   "figures": [
+    {
+     "id": "kumar2018nuclear.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "kumar2018nuclear.1",
+      "kumar2018nuclear.2"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1016/b978-0-12-812952-4.00002-7",
+     "link_level": "paper",
+     "caption": "How cell shape governs the sideways movement of the nucleus, tracked in fibroblasts of the NIH 3T3 line.",
+     "caption_source": "own"
+    }
+   ],
    "marks": {
     "title": "26,33,15",
     "gap": "4,11,15;51,57,1;67,79,9",
@@ -16153,6 +18267,35 @@
     "aim": "To build an active culture substrate of magnetic micropillars that, driven by external magnetic fields, gives synchronous nanoscale stimuli at several points of the membrane, and use it to study force transmission to the nucleus.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "monticelli2018stimulation.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "monticelli2018stimulation.1",
+      "monticelli2018stimulation.2"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1039/c8lc00393a",
+     "link_level": "paper",
+     "caption": "Magnetic pillars: working principle and characterisation of the Fe-coated device.",
+     "caption_source": "own"
+    },
+    {
+     "id": "monticelli2018stimulation.f2",
+     "label": "Fig. 2",
+     "role": "claim",
+     "claims": [
+      "monticelli2018stimulation.3"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1039/c8lc00393a",
+     "link_level": "paper",
+     "caption": "Magnetic pillars pinch NIH3T3 cells, shown in video frames of the pillar group configurations.",
+     "caption_source": "own"
+    }
+   ],
    "marks": {
     "title": "10,32,1;36,48,92",
     "gap": "41,59,1",
@@ -16185,6 +18328,21 @@
     "aim": "To review the role of the extracellular matrix in tumour environments and collagen-based matrices that mimic them in vitro.",
     "basis": "inferred"
    },
+   "figures": [
+    {
+     "id": "sapudom2018collagen.f3",
+     "label": "Fig. 3",
+     "role": "top",
+     "claims": [
+      "sapudom2018collagen.1"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1039/c8bm00303c",
+     "link_level": "paper",
+     "caption": "Ways to change the microstructure of 3D collagen matrices, such as pore size and fibril diameter.",
+     "caption_source": "own"
+    }
+   ],
    "marks": {
     "title": "11,16,50;44,52,75",
     "gap": "0,7,50",
@@ -16266,6 +18424,34 @@
     "aim": "To test whether TGFβ causes oxidative DNA damage in cancer cells lacking the tumour suppressor RUNX3, and through which redox regulators.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "krishnan2018runx3.f2",
+     "label": "Fig. 2",
+     "role": "top",
+     "claims": [
+      "krishnan2018runx3.1"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1158/0008-5472.can-17-1178",
+     "link_level": "paper",
+     "caption": "RUNX3 depletion causes endogenous DNA damage to accumulate in A549 cells in the presence of TGF-beta.",
+     "caption_source": "own"
+    },
+    {
+     "id": "krishnan2018runx3.f7",
+     "label": "Fig. 7",
+     "role": "claim",
+     "claims": [
+      "krishnan2018runx3.2"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1158/0008-5472.can-17-1178",
+     "link_level": "paper",
+     "caption": "RUNX3 or HMOX1 depletion with TGF-beta worsens genomic instability and sensitises cells to radiation.",
+     "caption_source": "own"
+    }
+   ],
    "marks": {
     "title": "0,4,52",
     "gap": "0,4,52;14,20,50",
@@ -16372,6 +18558,45 @@
     "aim": "To build PhysiCell, an open-source, physics-based agent-based simulator that links cell phenotypes to many diffusing substrates and lets users extend or replace its functions.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "ghaffarizadeh2018physicell.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "ghaffarizadeh2018physicell.1",
+      "ghaffarizadeh2018physicell.3"
+     ],
+     "licence": "cc-by",
+     "link": "https://doi.org/10.1371/journal.pcbi.1005991",
+     "link_level": "paper",
+     "caption": "PhysiCell and its multiple time scales: separate steps for diffusion, cell mechanics and cell processes.",
+     "caption_source": "own",
+     "img": "data/figures/ghaffarizadeh2018physicell.f1.png",
+     "thumb": "data/figures/ghaffarizadeh2018physicell.f1.thumb.webp",
+     "w": 3940,
+     "h": 581,
+     "attribution": "Ghaffarizadeh et al., PLOS Computational Biology (2018), Fig. 1, doi:10.1371/journal.pcbi.1005991, CC BY 4.0"
+    },
+    {
+     "id": "ghaffarizadeh2018physicell.f4",
+     "label": "Fig. 4",
+     "role": "claim",
+     "claims": [
+      "ghaffarizadeh2018physicell.2"
+     ],
+     "licence": "cc-by",
+     "link": "https://doi.org/10.1371/journal.pcbi.1005991",
+     "link_level": "paper",
+     "caption": "Computational cost of the hanging-drop spheroid simulations as the cell count grows.",
+     "caption_source": "own",
+     "img": "data/figures/ghaffarizadeh2018physicell.f4.png",
+     "thumb": "data/figures/ghaffarizadeh2018physicell.f4.thumb.webp",
+     "w": 4400,
+     "h": 1345,
+     "attribution": "Ghaffarizadeh et al., PLOS Computational Biology (2018), Fig. 4, doi:10.1371/journal.pcbi.1005991, CC BY 4.0"
+    }
+   ],
    "marks": {
     "title": "45,54,101",
     "gap": "28,38,101",
@@ -16474,6 +18699,34 @@
     "aim": "To model the active stress fluctuations felt by a rigid or elastic inclusion such as the nucleus in a confined viscous gel, including the effective attraction they cause towards the boundaries.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "rupprecht2018fluctuations.f3",
+     "label": "Fig. 3",
+     "role": "top",
+     "claims": [
+      "rupprecht2018fluctuations.1"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1103/physrevlett.120.098001",
+     "link_level": "paper",
+     "caption": "Probability distributions of fluctuations for active noise compared with thermal noise.",
+     "caption_source": "own"
+    },
+    {
+     "id": "rupprecht2018fluctuations.f2",
+     "label": "Fig. 2",
+     "role": "claim",
+     "claims": [
+      "rupprecht2018fluctuations.2"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1103/physrevlett.120.098001",
+     "link_level": "paper",
+     "caption": "Fluctuations of the projected nuclear area plotted against the actin concentration of the cell.",
+     "caption_source": "own"
+    }
+   ],
    "marks": {
     "title": "24,32,3;33,43,4;71,78,15",
     "gap": "9,16,15;35,45,4;186,194,3",
@@ -16519,6 +18772,34 @@
     "aim": "To model the stochastic positioning and shape of a point-like and of an extended, deformable inclusion in a confined, fluctuating one-dimensional active viscoelastic gel.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "vishen2018inclusion.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "vishen2018inclusion.1"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1103/physreve.97.032602",
+     "link_level": "paper",
+     "caption": "Model sketch: a cell nucleus inside an active cytoplasm, confined by actin stress fibres.",
+     "caption_source": "own"
+    },
+    {
+     "id": "vishen2018inclusion.f2",
+     "label": "Fig. 2",
+     "role": "claim",
+     "claims": [
+      "vishen2018inclusion.2"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1103/physreve.97.032602",
+     "link_level": "paper",
+     "caption": "Steady-state probability distribution of the inclusion's centre of mass under active noise.",
+     "caption_source": "own"
+    }
+   ],
    "marks": {
     "title": "20,28,3",
     "gap": "24,34,4;46,54,3;101,107,1",
@@ -16552,6 +18833,34 @@
     "aim": "To review how the microenvironment regulates nuclear shape and the spatial organization of chromosomes and genes, how failing nuclear mechanotransduction leads to disease, and how nuclear morphometry with single-cell genomics could aid early cancer diagnosis.",
     "basis": "inferred"
    },
+   "figures": [
+    {
+     "id": "uhler2018mechanopathology.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "uhler2018mechanopathology.1"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1016/j.trecan.2018.02.009",
+     "link_level": "paper",
+     "caption": "Schematic of how nuclear morphology and downstream gene expression differ between normal and cancerous cells.",
+     "caption_source": "own"
+    },
+    {
+     "id": "uhler2018mechanopathology.f3",
+     "label": "Fig. 3",
+     "role": "claim",
+     "claims": [
+      "uhler2018mechanopathology.2"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1016/j.trecan.2018.02.009",
+     "link_level": "paper",
+     "caption": "Schematic of machine-learning algorithms applied to the analysis of nuclear morphometrics.",
+     "caption_source": "own"
+    }
+   ],
    "marks": {
     "title": "0,7,15;29,35,50",
     "gap": "9,16,15;21,30,21;75,81,50",
@@ -16601,6 +18910,44 @@
     "aim": "To relate neonatal skin thickness, measured noninvasively, to the length of pregnancy, and to see how fetal growth profiles affect the thickness of the skin layers.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "vitral2018neonatal.f2",
+     "label": "Fig. 2",
+     "role": "top",
+     "claims": [
+      "vitral2018neonatal.1"
+     ],
+     "licence": "cc-by",
+     "link": "https://doi.org/10.1371/journal.pone.0196542",
+     "link_level": "paper",
+     "caption": "Skin layer thicknesses of 222 newborns on their first day of life.",
+     "caption_source": "own",
+     "img": "data/figures/vitral2018neonatal.f2.png",
+     "thumb": "data/figures/vitral2018neonatal.f2.thumb.webp",
+     "w": 2150,
+     "h": 1376,
+     "attribution": "Vitral et al., PLOS ONE (2018), Fig. 2, doi:10.1371/journal.pone.0196542, CC BY 4.0"
+    },
+    {
+     "id": "vitral2018neonatal.f3",
+     "label": "Fig. 3",
+     "role": "claim",
+     "claims": [
+      "vitral2018neonatal.2"
+     ],
+     "licence": "cc-by",
+     "link": "https://doi.org/10.1371/journal.pone.0196542",
+     "link_level": "paper",
+     "caption": "Gestational age estimated from epidermal skin thickness of the forearm, compared with the reference age.",
+     "caption_source": "own",
+     "img": "data/figures/vitral2018neonatal.f3.png",
+     "thumb": "data/figures/vitral2018neonatal.f3.thumb.webp",
+     "w": 2150,
+     "h": 1725,
+     "attribution": "Vitral et al., PLOS ONE (2018), Fig. 3, doi:10.1371/journal.pone.0196542, CC BY 4.0"
+    }
+   ],
    "marks": {
     "title": "0,14,73",
     "gap": "62,72,86;181,195,73",
@@ -16654,6 +19001,35 @@
     "aim": "To grow fibroblasts under lateral confinement for 10 days without added factors and follow their nuclear reprogramming towards stem-cell-like spheroids and the pathways activated.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "roy2018confined.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "roy2018confined.1",
+      "roy2018confined.6"
+     ],
+     "licence": "cc-by-nc-nd",
+     "link": "https://doi.org/10.1073/pnas.1714770115",
+     "link_level": "paper",
+     "caption": "Fibroblasts grown under lateral confinement form spheroids with embryonic-stem-cell-like morphology and markers.",
+     "caption_source": "own"
+    },
+    {
+     "id": "roy2018confined.f3",
+     "label": "Fig. 3",
+     "role": "claim",
+     "claims": [
+      "roy2018confined.3"
+     ],
+     "licence": "cc-by-nc-nd",
+     "link": "https://doi.org/10.1073/pnas.1714770115",
+     "link_level": "paper",
+     "caption": "Heat maps of the transcriptome over the time course of nuclear reprogramming under confinement.",
+     "caption_source": "own"
+    }
+   ],
    "marks": {
     "title": "10,18,3;43,50,15;51,64,42",
     "gap": "54,65,43;66,76,44;94,112,1;116,129,42",
@@ -16691,6 +19067,21 @@
     "aim": "To study how actomyosin force fluctuations, tuned by extracellular physical and chemical signals, drive telomere and chromatin dynamics, and which nuclear proteins couple them.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "jokhun2018telomeres.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "jokhun2018telomeres.1"
+     ],
+     "licence": "cc-by-nc-nd",
+     "link": "https://doi.org/10.1016/j.bpj.2018.08.029",
+     "link_level": "paper",
+     "caption": "Actomyosin remodelling relays extracellular physicochemical signals mechanically to the nucleus and telomeres.",
+     "caption_source": "own"
+    }
+   ],
    "marks": {
     "title": "0,5,5",
     "gap": "4,16,9;40,47,15;97,103,1;224,234,4",
@@ -16744,6 +19135,35 @@
     "aim": "To apply static compression to geometrically defined mouse fibroblasts and follow, with experiments and a mechanochemical model, actomyosin contractility, HDAC3 shuttling, heterochromatin and transcription.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "damodaran2018condensation.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "damodaran2018condensation.1",
+      "damodaran2018condensation.3"
+     ],
+     "licence": "cc-by-nc-sa",
+     "link": "https://doi.org/10.1091/mbc.e18-04-0256",
+     "link_level": "paper",
+     "caption": "Compressive force causes chromatin condensation: experimental setup and imaging of the nucleus.",
+     "caption_source": "own"
+    },
+    {
+     "id": "damodaran2018condensation.f4",
+     "label": "Fig. 4",
+     "role": "claim",
+     "claims": [
+      "damodaran2018condensation.2"
+     ],
+     "licence": "cc-by-nc-sa",
+     "link": "https://doi.org/10.1091/mbc.e18-04-0256",
+     "link_level": "paper",
+     "caption": "HDAC3 moves into the nucleus when actomyosin contractility falls, which raises chromatin condensation.",
+     "caption_source": "own"
+    }
+   ],
    "marks": {
     "title": "0,17,1;37,46,21;47,59,24;64,77,3;88,103,34",
     "gap": "0,11,82;71,89,1;105,118,3;128,137,21;138,150,24;155,170,36;213,226,4",
@@ -16805,6 +19225,26 @@
     "aim": "To sequence RNA of skin fibroblasts from 133 donors between 1 and 94 years old, build an ensemble machine- learning method that predicts age from them, and test it on progeria patients.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "fleischer2018transcriptome.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "fleischer2018transcriptome.1"
+     ],
+     "licence": "cc-by",
+     "link": "https://doi.org/10.1186/s13059-018-1599-6",
+     "link_level": "paper",
+     "caption": "Age prediction from gene expression with the ensemble linear discriminant analysis classifier.",
+     "caption_source": "own",
+     "img": "data/figures/fleischer2018transcriptome.f1.png",
+     "thumb": "data/figures/fleischer2018transcriptome.f1.thumb.webp",
+     "w": 1418,
+     "h": 1815,
+     "attribution": "Fleischer et al., Genome Biology (2018), Fig. 1, doi:10.1186/s13059-018-1599-6, CC BY 4.0"
+    }
+   ],
    "marks": {
     "title": "24,37,36;47,53,65;54,65,82",
     "gap": "14,20,46;97,107,82;108,121,36",
@@ -16870,6 +19310,44 @@
     "aim": "To measure, in space and time, how macromolecules of different sizes diffuse through each layer of human skin after delivery with a high-density microneedle patch, the Nanopatch.",
     "basis": "inferred"
    },
+   "figures": [
+    {
+     "id": "wei2018microneedle.f4",
+     "label": "Fig. 4",
+     "role": "top",
+     "claims": [
+      "wei2018microneedle.1"
+     ],
+     "licence": "cc-by",
+     "link": "https://www.nature.com/articles/s41598-018-36009-8#Fig4",
+     "link_level": "figure",
+     "caption": "Multiphoton microscopy of ex vivo human skin at several depths, showing how far rhodamine dextran spread from the Nanopatch.",
+     "caption_source": "own",
+     "img": "data/figures/wei2018microneedle.f4.png",
+     "thumb": "data/figures/wei2018microneedle.f4.thumb.webp",
+     "w": 1265,
+     "h": 2300,
+     "attribution": "Wei et al., Scientific Reports (2018), Fig. 4, doi:10.1038/s41598-018-36009-8, CC BY 4.0"
+    },
+    {
+     "id": "wei2018microneedle.f6",
+     "label": "Fig. 6",
+     "role": "claim",
+     "claims": [
+      "wei2018microneedle.2"
+     ],
+     "licence": "cc-by",
+     "link": "https://www.nature.com/articles/s41598-018-36009-8#Fig6",
+     "link_level": "figure",
+     "caption": "Diffusivity of rhodamine dextran in ex vivo human skin for the 70 kDa, 500 kDa and 2 MDa sizes.",
+     "caption_source": "own",
+     "img": "data/figures/wei2018microneedle.f6.png",
+     "thumb": "data/figures/wei2018microneedle.f6.thumb.webp",
+     "w": 1300,
+     "h": 555,
+     "attribution": "Wei et al., Scientific Reports (2018), Fig. 6, doi:10.1038/s41598-018-36009-8, CC BY 4.0"
+    }
+   ],
    "marks": {
     "title": "42,51,99;70,74,63;111,122,96",
     "gap": "0,11,96;85,92,99;105,109,63",
@@ -16910,6 +19388,34 @@
     "aim": "To measure in vivo the thickness of the epidermis and the stratum corneum at five body sites of 20 healthy people with two-photon microscopy and optical coherence tomography, considering site, age and sex.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "czekalla2019epidermis.f2",
+     "label": "Fig. 2",
+     "role": "top",
+     "claims": [
+      "czekalla2019epidermis.1"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1159/000497475",
+     "link_level": "paper",
+     "caption": "Two-photon microscopy grey-scale image of abdominal skin of a 23-year-old man, with the epidermal thickness measured on it.",
+     "caption_source": "own"
+    },
+    {
+     "id": "czekalla2019epidermis.f4",
+     "label": "Fig. 4",
+     "role": "claim",
+     "claims": [
+      "czekalla2019epidermis.2"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1159/000497475",
+     "link_level": "paper",
+     "caption": "Boxplot of epidermal thickness across body areas, split by sex and age group.",
+     "caption_source": "own"
+    }
+   ],
    "marks": {
     "title": "29,38,64;43,58,69;109,126,87",
     "gap": "30,39,64;65,69,63;91,106,69",
@@ -16945,6 +19451,21 @@
     "aim": "To build a head model whose skin thickness is tuned to measured values, a method that also works with conventional models, and compute its effect on the induced electric field for uniform magnetic exposure and transcranial magnetic stimulation.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "rashed2019head.f3",
+     "label": "Fig. 3",
+     "role": "top",
+     "claims": [
+      "rashed2019head.1"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1109/access.2019.2904743",
+     "link_level": "paper",
+     "caption": "Voxel-based skin modelling: how region-wise thickness is imposed on a rescaled head model.",
+     "caption_source": "own"
+    }
+   ],
    "marks": {
     "title": "11,25,73",
     "gap": "109,113,63;204,218,73",
@@ -16982,6 +19503,21 @@
     "aim": "To give an overview of what is known about how the dermis, its papillary and reticular fibroblasts and its matrix change from development through ageing.",
     "basis": "inferred"
    },
+   "figures": [
+    {
+     "id": "haydont2019dermis.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "haydont2019dermis.1"
+     ],
+     "licence": "cc-by-nc-nd",
+     "link": "https://doi.org/10.1016/j.mad.2018.03.006",
+     "link_level": "paper",
+     "caption": "Schematic of how the dermis evolves during human development and ageing.",
+     "caption_source": "own"
+    }
+   ],
    "marks": {
     "title": "30,36,65;54,64,82;69,89,78",
     "gap": "17,21,63;22,28,46;146,152,65",
@@ -17052,6 +19588,22 @@
     "aim": "To review the evidence that cell architecture and mechanical cues regulate genome architecture, nuclear programs and cell-fate decisions, including reprogramming without exogenous factors.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "shivashankar2019fatedecisions.f3",
+     "label": "Fig. 3",
+     "role": "top",
+     "claims": [
+      "shivashankar2019fatedecisions.1",
+      "shivashankar2019fatedecisions.2"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1016/j.ceb.2018.12.001",
+     "link_level": "paper",
+     "caption": "Schematic of genome plasticity and reprogramming, from the fibroblast state to a stem-cell-like state over days.",
+     "caption_source": "own"
+    }
+   ],
    "marks": {
     "title": "25,44,31",
     "gap": "21,33,42;58,79,35",
@@ -17146,6 +19698,22 @@
     "aim": "To build a 3D chemomechanical model of this coupling and use it, with experiments, to show how substrate shape, area and stiffness set nuclear architecture, mechanics and the shuttling of epigenetic factors.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "alisafaei2019shuttling.f6",
+     "label": "Fig. 6",
+     "role": "top",
+     "claims": [
+      "alisafaei2019shuttling.1",
+      "alisafaei2019shuttling.2"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1073/pnas.1902035116",
+     "link_level": "paper",
+     "caption": "Summary model of how cell geometry controls focal adhesions, contractility, actin organisation and nuclear shape.",
+     "caption_source": "own"
+    }
+   ],
    "marks": {
     "title": "14,21,15;82,92,29",
     "gap": "0,6,1;42,54,9;66,73,15",
@@ -17187,6 +19755,45 @@
     "aim": "To develop a portable fluorescence microscope attached to a mobile phone that images nuclei and chromatin well enough to tell cancer cells from normal cells.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "damodaran2019morphometrics.f2",
+     "label": "Fig. 2",
+     "role": "top",
+     "claims": [
+      "damodaran2019morphometrics.1",
+      "damodaran2019morphometrics.3"
+     ],
+     "licence": "cc-by",
+     "link": "https://doi.org/10.1371/journal.pone.0218757",
+     "link_level": "paper",
+     "caption": "The portable mobile fluorescence microscope: views of the box, its schematic and the optical layout.",
+     "caption_source": "own",
+     "img": "data/figures/damodaran2019morphometrics.f2.png",
+     "thumb": "data/figures/damodaran2019morphometrics.f2.thumb.webp",
+     "w": 1900,
+     "h": 1769,
+     "attribution": "Damodaran et al., PLOS ONE (2019), Fig. 2, doi:10.1371/journal.pone.0218757, CC BY 4.0"
+    },
+    {
+     "id": "damodaran2019morphometrics.f4",
+     "label": "Fig. 4",
+     "role": "claim",
+     "claims": [
+      "damodaran2019morphometrics.6"
+     ],
+     "licence": "cc-by",
+     "link": "https://doi.org/10.1371/journal.pone.0218757",
+     "link_level": "paper",
+     "caption": "Principal-component plots showing that nuclear and chromatin features of normal BJ cells shift after perturbation.",
+     "caption_source": "own",
+     "img": "data/figures/damodaran2019morphometrics.f4.png",
+     "thumb": "data/figures/damodaran2019morphometrics.f4.thumb.webp",
+     "w": 2081,
+     "h": 2466,
+     "attribution": "Damodaran et al., PLOS ONE (2019), Fig. 4, doi:10.1371/journal.pone.0218757, CC BY 4.0"
+    }
+   ],
    "marks": {
     "title": "0,7,15;26,35,21;36,48,24",
     "gap": "0,6,50;20,27,15;32,41,21",
@@ -17506,6 +20113,44 @@
     "aim": "To sequence more than 5,000 fibroblasts from sun-protected skin of younger and older donors, define their subpopulations and see how they change with intrinsic ageing.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "soleboldo2020priming.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "soleboldo2020priming.1"
+     ],
+     "licence": "cc-by",
+     "link": "https://www.nature.com/articles/s42003-020-0922-4#Fig1",
+     "link_level": "figure",
+     "caption": "Single-cell RNA sequencing of sun-protected whole human skin identifies its distinct cell populations.",
+     "caption_source": "own",
+     "img": "data/figures/soleboldo2020priming.f1.png",
+     "thumb": "data/figures/soleboldo2020priming.f1.thumb.webp",
+     "w": 1950,
+     "h": 1702,
+     "attribution": "Solé-Boldo et al., Communications Biology (2020), Fig. 1, doi:10.1038/s42003-020-0922-4, CC BY 4.0"
+    },
+    {
+     "id": "soleboldo2020priming.f4",
+     "label": "Fig. 4",
+     "role": "claim",
+     "claims": [
+      "soleboldo2020priming.1"
+     ],
+     "licence": "cc-by",
+     "link": "https://www.nature.com/articles/s42003-020-0922-4#Fig4",
+     "link_level": "figure",
+     "caption": "Ageing leads to loss of the priming of dermal fibroblasts.",
+     "caption_source": "own",
+     "img": "data/figures/soleboldo2020priming.f4.png",
+     "thumb": "data/figures/soleboldo2020priming.f4.thumb.webp",
+     "w": 1800,
+     "h": 1733,
+     "attribution": "Solé-Boldo et al., Communications Biology (2020), Fig. 4, doi:10.1038/s42003-020-0922-4, CC BY 4.0"
+    }
+   ],
    "marks": {
     "title": "0,11,92;12,26,36;40,44,63;72,82,82",
     "gap": "0,10,82;34,38,63;111,122,92;162,173,46",
@@ -17543,6 +20188,35 @@
     "aim": "To test whether the varied geometry of fibroblasts tunes their activation, in a 3D coculture of fibroblasts and tumour spheroids, by mapping nuclear and chromatin features to activation levels.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "venkatachalapathy2020primed.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "venkatachalapathy2020primed.1",
+      "venkatachalapathy2020primed.3"
+     ],
+     "licence": "cc-by-nc-sa",
+     "link": "https://doi.org/10.1091/mbc.e19-08-0420",
+     "link_level": "paper",
+     "caption": "Fibroblast activation in an engineered three-dimensional co-culture with tumour spheroids.",
+     "caption_source": "own"
+    },
+    {
+     "id": "venkatachalapathy2020primed.f3",
+     "label": "Fig. 3",
+     "role": "claim",
+     "claims": [
+      "venkatachalapathy2020primed.6"
+     ],
+     "licence": "cc-by-nc-sa",
+     "link": "https://doi.org/10.1091/mbc.e19-08-0420",
+     "link_level": "paper",
+     "caption": "The activation level of fibroblasts is coupled to the geometric states of their cells.",
+     "caption_source": "own"
+    }
+   ],
    "marks": {
     "title": "48,58,82;93,98,50",
     "gap": "18,29,82;65,72,50;164,177,3;182,189,15;190,209,0",
@@ -17592,6 +20266,44 @@
     "aim": "To develop ImageAEOT, which embeds single-cell data with an autoencoder and traces pseudo-lineages between time points by optimal transport, and to test it on single-cell imaging data.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "yang2020lineages.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "yang2020lineages.1"
+     ],
+     "licence": "cc-by",
+     "link": "https://doi.org/10.1371/journal.pcbi.1007828",
+     "link_level": "paper",
+     "caption": "Schematic of ImageAEOT, which traces cell trajectories by combining autoencoders with optimal transport.",
+     "caption_source": "own",
+     "img": "data/figures/yang2020lineages.f1.png",
+     "thumb": "data/figures/yang2020lineages.f1.thumb.webp",
+     "w": 1705,
+     "h": 2803,
+     "attribution": "Yang et al., PLOS Computational Biology (2020), Fig. 1, doi:10.1371/journal.pcbi.1007828, CC BY 4.0"
+    },
+    {
+     "id": "yang2020lineages.f2",
+     "label": "Fig. 2",
+     "role": "claim",
+     "claims": [
+      "yang2020lineages.2"
+     ],
+     "licence": "cc-by",
+     "link": "https://doi.org/10.1371/journal.pcbi.1007828",
+     "link_level": "paper",
+     "caption": "ImageAEOT applied to single-cell images from a fibroblast-tumour co-culture.",
+     "caption_source": "own",
+     "img": "data/figures/yang2020lineages.f2.png",
+     "thumb": "data/figures/yang2020lineages.f2.thumb.webp",
+     "w": 2044,
+     "h": 2586,
+     "attribution": "Yang et al., PLOS Computational Biology (2020), Fig. 2, doi:10.1371/journal.pcbi.1007828, CC BY 4.0"
+    }
+   ],
    "marks": {
     "gap": "5,16,92",
     "aim": "35,46,92"
@@ -17648,6 +20360,22 @@
     "aim": "To match LC-OCT images against histology of the very same skin area, validate a non-invasive measure of superficial dermis thickness, and use it to assess age-related changes.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "pedrazzani2020lcoct.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "pedrazzani2020lcoct.1",
+      "pedrazzani2020lcoct.2"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1111/srt.12815",
+     "link_level": "paper",
+     "caption": "Example of a line-field confocal OCT image obtained in vivo and on a skin sample.",
+     "caption_source": "own"
+    }
+   ],
    "marks": {
     "title": "25,33,88;34,51,87;75,87,90;184,200,73",
     "gap": "11,19,88;20,23,87;48,56,90;64,68,63;88,94,65",
@@ -17779,6 +20507,34 @@
     "aim": "To test the safety and efficacy of injecting cultured autologous dermal sheath cup cells for male and female pattern hair loss in a randomized, placebo-controlled, double-blind dose-finding trial.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "tsuboi2020dsc.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "tsuboi2020dsc.1"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1016/j.jaad.2020.02.033",
+     "link_level": "paper",
+     "caption": "Overview of the clinical study: skin biopsies, cell injections and phototrichogram measurements in sequence.",
+     "caption_source": "own"
+    },
+    {
+     "id": "tsuboi2020dsc.f2",
+     "label": "Fig. 2",
+     "role": "claim",
+     "claims": [
+      "tsuboi2020dsc.2"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1016/j.jaad.2020.02.033",
+     "link_level": "paper",
+     "caption": "Analysis of covariance of total hair density and of cumulative and mean hair diameter.",
+     "caption_source": "own"
+    }
+   ],
    "marks": {
     "title": "74,80,65;146,150,103",
     "aim": "65,71,65;177,181,103"
@@ -17847,6 +20603,26 @@
     "aim": "To print microneedle array templates of varied height, shape, base width and spacing by two-photon polymerization, make moulds and polymer arrays from them, and test their skin insertion and drug delivery.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "cordeiro2020templates.f4",
+     "label": "Fig. 4",
+     "role": "top",
+     "claims": [
+      "cordeiro2020templates.1"
+     ],
+     "licence": "cc-by",
+     "link": "https://doi.org/10.1007/s11095-020-02887-9",
+     "link_level": "paper",
+     "caption": "Light microscope and scanning electron microscope images of the seven designs of microneedle arrays.",
+     "caption_source": "own",
+     "img": "data/figures/cordeiro2020templates.f4.png",
+     "thumb": "data/figures/cordeiro2020templates.f4.thumb.webp",
+     "w": 2053,
+     "h": 1160,
+     "attribution": "Cordeiro et al., Pharmaceutical Research (2020), Fig. 4, doi:10.1007/s11095-020-02887-9, CC BY 4.0"
+    }
+   ],
    "marks": {
     "title": "41,52,96",
     "gap": "45,56,96",
@@ -17880,6 +20656,26 @@
     "aim": "To run weighted gene co-expression network analysis on RNA-seq of fibroblasts from donors aged 1 to 96 and progeria patients, find modules tied to natural and premature ageing, and validate candidates by RT-qPCR.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "lee2020modules.f2",
+     "label": "Fig. 2",
+     "role": "top",
+     "claims": [
+      "lee2020modules.1"
+     ],
+     "licence": "cc-by",
+     "link": "https://www.nature.com/articles/s41598-020-76117-y#Fig2",
+     "link_level": "figure",
+     "caption": "Gene modules related to age and to progeria traits, found by network analysis of fibroblast RNA-seq.",
+     "caption_source": "own",
+     "img": "data/figures/lee2020modules.f2.png",
+     "thumb": "data/figures/lee2020modules.f2.thumb.webp",
+     "w": 2001,
+     "h": 1371,
+     "attribution": "Lee et al., Scientific Reports (2020), Fig. 2, doi:10.1038/s41598-020-76117-y, CC BY 4.0"
+    }
+   ],
    "marks": {
     "title": "12,27,34;49,59,82;60,66,46",
     "gap": "8,21,36;44,50,46;99,112,34",
@@ -17937,6 +20733,21 @@
     "aim": "To combine quantitative and global proteomics with second-harmonic and autofluorescence imaging on biopsies of young and aged people from hip, underarm and forearm, sites with different sun exposure.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "mccabe2020matrix.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "mccabe2020matrix.1"
+     ],
+     "licence": "cc-by-nc-nd",
+     "link": "https://doi.org/10.1016/j.mbplus.2020.100041",
+     "link_level": "paper",
+     "caption": "Experimental overview: punch biopsies of hip, underarm and forearm skin taken from young and aged people.",
+     "caption_source": "own"
+    }
+   ],
    "marks": {
     "title": "15,35,78;55,60,46;83,87,63",
     "gap": "10,16,46;48,54,65;103,107,63",
@@ -18022,6 +20833,21 @@
     "aim": "To describe, qualitatively and quantitatively, healthy skin of young volunteers at seven body sites with a handheld line-field confocal OCT device.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "monnier2020lcoct.f3",
+     "label": "Fig. 3",
+     "role": "top",
+     "claims": [
+      "monnier2020lcoct.1"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1111/jdv.16857",
+     "link_level": "paper",
+     "caption": "Qualitative and quantitative variability of line-field confocal OCT findings across body sites.",
+     "caption_source": "own"
+    }
+   ],
    "marks": {
     "title": "40,44,63;102,110,88;111,128,87",
     "gap": "12,20,88;106,109,87;147,159,92;181,190,64",
@@ -18126,6 +20952,44 @@
     "aim": "To map each data modality with autoencoders to a shared latent space so that single-cell images and sequencing data can be integrated and translated into each other, also without paired measurements.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "yang2021translation.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "yang2021translation.1"
+     ],
+     "licence": "cc-by",
+     "link": "https://www.nature.com/articles/s41467-020-20249-2#Fig1",
+     "link_level": "figure",
+     "caption": "Schematic of the cross-modal autoencoder strategy for integrating and translating multimodal single-cell data.",
+     "caption_source": "own",
+     "img": "data/figures/yang2021translation.f1.png",
+     "thumb": "data/figures/yang2021translation.f1.thumb.webp",
+     "w": 2049,
+     "h": 1495,
+     "attribution": "Yang et al., Nature Communications (2021), Fig. 1, doi:10.1038/s41467-020-20249-2, CC BY 4.0"
+    },
+    {
+     "id": "yang2021translation.f4",
+     "label": "Fig. 4",
+     "role": "claim",
+     "claims": [
+      "yang2021translation.2"
+     ],
+     "licence": "cc-by",
+     "link": "https://www.nature.com/articles/s41467-020-20249-2#Fig4",
+     "link_level": "figure",
+     "caption": "Integration of single-cell RNA-seq and nuclear images of naive T cells allows translation between the two.",
+     "caption_source": "own",
+     "img": "data/figures/yang2021translation.f4.png",
+     "thumb": "data/figures/yang2021translation.f4.thumb.webp",
+     "w": 2024,
+     "h": 1446,
+     "attribution": "Yang et al., Nature Communications (2021), Fig. 4, doi:10.1038/s41467-020-20249-2, CC BY 4.0"
+    }
+   ],
    "marks": {
     "title": "33,44,92",
     "gap": "106,118,92",
@@ -18179,6 +21043,44 @@
     "aim": "To build a computational platform that combines these data with a causal network framework and autoencoders, and use it to propose drugs for SARS-CoV-2 that take ageing into account.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "belyaeva2021causal.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "belyaeva2021causal.2"
+     ],
+     "licence": "cc-by",
+     "link": "https://www.nature.com/articles/s41467-021-21056-z#Fig1",
+     "link_level": "figure",
+     "caption": "Overview of the computational platform for repurposing drugs against COVID-19.",
+     "caption_source": "own",
+     "img": "data/figures/belyaeva2021causal.f1.png",
+     "thumb": "data/figures/belyaeva2021causal.f1.thumb.webp",
+     "w": 1501,
+     "h": 1148,
+     "attribution": "Belyaeva et al., Nature Communications (2021), Fig. 1, doi:10.1038/s41467-021-21056-z, CC BY 4.0"
+    },
+    {
+     "id": "belyaeva2021causal.f2",
+     "label": "Fig. 2",
+     "role": "claim",
+     "claims": [
+      "belyaeva2021causal.1"
+     ],
+     "licence": "cc-by",
+     "link": "https://www.nature.com/articles/s41467-021-21056-z#Fig2",
+     "link_level": "figure",
+     "caption": "Genes that change in SARS-CoV-2 infection and in ageing.",
+     "caption_source": "own",
+     "img": "data/figures/belyaeva2021causal.f2.png",
+     "thumb": "data/figures/belyaeva2021causal.f2.thumb.webp",
+     "w": 2047,
+     "h": 1344,
+     "attribution": "Belyaeva et al., Nature Communications (2021), Fig. 2, doi:10.1038/s41467-021-21056-z, CC BY 4.0"
+    }
+   ],
    "marks": {
     "title": "51,56,46",
     "gap": "117,131,36;208,214,46",
@@ -18212,6 +21114,22 @@
     "aim": "To argue that lung tissue stiffens with age and may favour SARS-CoV-2 replication through stiffness-dependent epithelial-to-mesenchymal transitions, and that drug discovery should take tissue mechanics into account.",
     "basis": "inferred"
    },
+   "figures": [
+    {
+     "id": "uhler2021lung.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "uhler2021lung.1",
+      "uhler2021lung.2"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1016/j.cossms.2020.100874",
+     "link_level": "paper",
+     "caption": "Schematic of lung epithelial cells and the matrix beneath them: ageing tissue deposits more matrix.",
+     "caption_source": "own"
+    }
+   ],
    "marks": {
     "title": "39,48,2",
     "gap": "74,80,46",
@@ -18309,6 +21227,21 @@
     "aim": "To sequence single cells of eyelid skin from healthy women of different ages, map the cell-type-specific changes of ageing, and test regulators such as HES1 and KLF6 and the rejuvenating effect of quercetin.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "zou2021atlas.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "zou2021atlas.1"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1016/j.devcel.2020.11.002",
+     "link_level": "paper",
+     "caption": "Cell types of human eyelid skin identified by single-cell RNA sequencing across the age groups.",
+     "caption_source": "own"
+    }
+   ],
    "marks": {
     "title": "2,13,92;14,28,36;44,48,63;49,54,46",
     "gap": "0,11,92;12,26,91;70,83,36;137,143,46;159,163,63",
@@ -18350,6 +21283,34 @@
     "aim": "To analyse live confocal images of stem cell nuclei taken every 10 s, describe how the nuclear membrane fluctuates along its contour over tens of minutes, and model these fluctuations.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "ghanbarzadehnodehi2021membrane.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "ghanbarzadehnodehi2021membrane.1"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1098/rsif.2020.1010",
+     "link_level": "paper",
+     "caption": "Image sequence of the cross-section of the nuclear membrane of an embryonic stem cell nucleus.",
+     "caption_source": "own"
+    },
+    {
+     "id": "ghanbarzadehnodehi2021membrane.f9",
+     "label": "Fig. 9",
+     "role": "claim",
+     "claims": [
+      "ghanbarzadehnodehi2021membrane.2"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1098/rsif.2020.1010",
+     "link_level": "paper",
+     "caption": "Correlations of the nuclear shape fluctuations from the experiments, compared with those derived from the model.",
+     "caption_source": "own"
+    }
+   ],
    "marks": {
     "title": "23,39,18;56,66,44",
     "gap": "10,19,44;20,26,15;123,141,25",
@@ -18500,6 +21461,21 @@
     "aim": "To compare intradermal adalimumab given with a hollow microneedle with subcutaneous injection in a randomized controlled trial in healthy volunteers, for pain, acceptability, local tolerability, safety and pharmacokinetics.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "jacobse2021adalimumab.f3",
+     "label": "Fig. 3",
+     "role": "top",
+     "claims": [
+      "jacobse2021adalimumab.1"
+     ],
+     "licence": "cc-by-nc",
+     "link": "https://doi.org/10.1111/bcp.14729",
+     "link_level": "paper",
+     "caption": "Adalimumab after intradermal and subcutaneous injection: its concentration over time and the effect of anti-adalimumab antibodies.",
+     "caption_source": "own"
+    }
+   ],
    "marks": {
     "title": "28,39,96;82,94,71",
     "gap": "0,12,71",
@@ -18736,6 +21712,44 @@
     "aim": "To build an image-analysis pipeline for nuclear and chromatin features of single cells in tissue, use it to describe cell states during tumour progression, and test DNA stains such as Hoechst against H&E.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "venkatachalapathy2021biomarkers.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "venkatachalapathy2021biomarkers.1"
+     ],
+     "licence": "cc-by",
+     "link": "https://www.nature.com/articles/s41598-021-02441-6#Fig1",
+     "link_level": "figure",
+     "caption": "Imaging-based nuclear and chromatin features as single-cell biomarkers in breast tissue biopsies.",
+     "caption_source": "own",
+     "img": "data/figures/venkatachalapathy2021biomarkers.f1.png",
+     "thumb": "data/figures/venkatachalapathy2021biomarkers.f1.thumb.webp",
+     "w": 1861,
+     "h": 2337,
+     "attribution": "Venkatachalapathy et al., Scientific Reports (2021), Fig. 1, doi:10.1038/s41598-021-02441-6, CC BY 4.0"
+    },
+    {
+     "id": "venkatachalapathy2021biomarkers.f5",
+     "label": "Fig. 5",
+     "role": "claim",
+     "claims": [
+      "venkatachalapathy2021biomarkers.2"
+     ],
+     "licence": "cc-by",
+     "link": "https://www.nature.com/articles/s41598-021-02441-6#Fig5",
+     "link_level": "figure",
+     "caption": "Orientationally coupled regions of nuclei in the tissue, characteristic of early breast cancer states.",
+     "caption_source": "own",
+     "img": "data/figures/venkatachalapathy2021biomarkers.f5.png",
+     "thumb": "data/figures/venkatachalapathy2021biomarkers.f5.thumb.webp",
+     "w": 1881,
+     "h": 2136,
+     "attribution": "Venkatachalapathy et al., Scientific Reports (2021), Fig. 5, doi:10.1038/s41598-021-02441-6, CC BY 4.0"
+    }
+   ],
    "marks": {
     "title": "26,35,21;51,56,50",
     "gap": "44,50,50;83,94,92;115,133,16;138,147,21",
@@ -18826,6 +21840,21 @@
     "aim": "To determine how reliably ultrasound measures dermal thickness at four sites around the nipple in 82 women with breast oedema, and whether it relates to the symptoms they report.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "kilbreath2021breast.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "kilbreath2021breast.1"
+     ],
+     "licence": "cc-by-nc",
+     "link": "https://doi.org/10.1111/srt.13100",
+     "link_level": "paper",
+     "caption": "Bland-Altman plots of the repeated ultrasound measurements of dermal thickness at four breast locations, unaffected and affected side.",
+     "caption_source": "own"
+    }
+   ],
    "marks": {
     "title": "0,10,86;33,49,73",
     "gap": "45,51,50;84,94,86;98,114,73",
@@ -18879,6 +21908,44 @@
     "aim": "To measure the mechanics of facial and mammary dermis layer by layer ex vivo across many donors of different ages, and relate them to its microstructure to point to targets.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "lynch2022mechanics.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "lynch2022mechanics.1"
+     ],
+     "licence": "cc-by",
+     "link": "https://www.nature.com/articles/s41598-022-04767-1#Fig1",
+     "link_level": "figure",
+     "caption": "Storage modulus and phase angle of skin by age group, measured by shear deformation.",
+     "caption_source": "own",
+     "img": "data/figures/lynch2022mechanics.f1.png",
+     "thumb": "data/figures/lynch2022mechanics.f1.thumb.webp",
+     "w": 950,
+     "h": 833,
+     "attribution": "Lynch et al., Scientific Reports (2022), Fig. 1, doi:10.1038/s41598-022-04767-1, CC BY 4.0"
+    },
+    {
+     "id": "lynch2022mechanics.f3",
+     "label": "Fig. 3",
+     "role": "claim",
+     "claims": [
+      "lynch2022mechanics.2"
+     ],
+     "licence": "cc-by",
+     "link": "https://www.nature.com/articles/s41598-022-04767-1#Fig3",
+     "link_level": "figure",
+     "caption": "Storage modulus of the papillary and of the reticular dermis by age group.",
+     "caption_source": "own",
+     "img": "data/figures/lynch2022mechanics.f3.png",
+     "thumb": "data/figures/lynch2022mechanics.f3.thumb.webp",
+     "w": 968,
+     "h": 1049,
+     "attribution": "Lynch et al., Scientific Reports (2022), Fig. 3, doi:10.1038/s41598-022-04767-1, CC BY 4.0"
+    }
+   ],
    "marks": {
     "title": "26,31,46;38,42,63;137,143,65",
     "gap": "54,58,63;59,65,46",
@@ -18916,6 +21983,21 @@
     "aim": "To image sun-protected human skin with X-ray micro-CT, reconstruct the dermis in 3D and analyse how its structure, including fat reaching into it from below, changes with age.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "ezure2022adipose.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "ezure2022adipose.1"
+     ],
+     "licence": "cc-by-nc-nd",
+     "link": "https://doi.org/10.1111/srt.13133",
+     "link_level": "paper",
+     "caption": "Histology of young and aged abdominal skin: ectopic fat deposits in the lower and middle dermis of the aged skin.",
+     "caption_source": "own"
+    }
+   ],
    "marks": {
     "title": "16,28,71;52,58,65;70,75,46",
     "gap": "4,10,65",
@@ -18948,6 +22030,34 @@
     "aim": "To discuss machine-learning methods for integrating, translating between and predicting such single-cell data, with examples from the authors' work, open problems and a perspective on biology and machine learning.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "uhler2022integration.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "uhler2022integration.3"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1109/jproc.2022.3166132",
+     "link_level": "paper",
+     "caption": "How cellular architecture couples to function: fibroblasts in a collagen gel, and geometric control on micropatterns.",
+     "caption_source": "own"
+    },
+    {
+     "id": "uhler2022integration.f4",
+     "label": "Fig. 4",
+     "role": "claim",
+     "claims": [
+      "uhler2022integration.5"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1109/jproc.2022.3166132",
+     "link_level": "paper",
+     "caption": "Autoencoders for integrating and translating between the data modalities of single cells.",
+     "caption_source": "own"
+    }
+   ],
    "marks": {
     "title": "0,16,102;31,42,92",
     "gap": "0,11,92",
@@ -19021,6 +22131,34 @@
     "aim": "To compare the epidermis, dermal matrix and skin mechanics of premenopausal and postmenopausal women and of women taking hormone replacement therapy.",
     "basis": "inferred"
    },
+   "figures": [
+    {
+     "id": "mellody2022menopause.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "mellody2022menopause.1"
+     ],
+     "licence": "cc-by-nc",
+     "link": "https://doi.org/10.1111/jdv.18071",
+     "link_level": "paper",
+     "caption": "After the menopause the dermal elastic fibre network is largely unchanged, while epidermal morphology and CD44 expression differ.",
+     "caption_source": "own"
+    },
+    {
+     "id": "mellody2022menopause.f2",
+     "label": "Fig. 2",
+     "role": "claim",
+     "claims": [
+      "mellody2022menopause.2"
+     ],
+     "licence": "cc-by-nc",
+     "link": "https://doi.org/10.1111/jdv.18071",
+     "link_level": "paper",
+     "caption": "Skin viscoelasticity measured with a Cutometer, in relation to age and oestrogen level after the menopause.",
+     "caption_source": "own"
+    }
+   ],
    "marks": {
     "title": "13,22,62;58,67,64;68,74,46;79,83,63",
     "gap": "0,4,63;20,29,62;131,140,64",
@@ -19062,6 +22200,21 @@
     "aim": "To review systematically the measurements of epidermal thickness in healthy humans and give reference values, with the effects of measurement method, age, sex, ethnic origin and phototype.",
     "basis": "inferred"
    },
+   "figures": [
+    {
+     "id": "lintzeri2022epidermis.f2",
+     "label": "Fig. 2",
+     "role": "top",
+     "claims": [
+      "lintzeri2022epidermis.1"
+     ],
+     "licence": "cc-by-nc-nd",
+     "link": "https://doi.org/10.1111/jdv.18123",
+     "link_level": "paper",
+     "caption": "Summary of all estimates of epidermal thickness by measurement method in twelve skin areas.",
+     "caption_source": "own"
+    }
+   ],
    "marks": {
     "title": "0,19,73",
     "gap": "5,9,63;26,45,73;118,127,85",
@@ -19127,6 +22280,26 @@
     "aim": "To design 3D image-analysis measures for in vivo multiphoton images and use them to assess skin ageing on the ventral and dorsal forearm and the temple.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "pena2022multiphoton.f4",
+     "label": "Fig. 4",
+     "role": "top",
+     "claims": [
+      "pena2022multiphoton.1"
+     ],
+     "licence": "cc-by",
+     "link": "https://www.nature.com/articles/s41598-022-18657-z#Fig4",
+     "link_level": "figure",
+     "caption": "Differences with age in the three-dimensional skin morphology of forearms and face temple, from multiphoton imaging.",
+     "caption_source": "own",
+     "img": "data/figures/pena2022multiphoton.f4.png",
+     "thumb": "data/figures/pena2022multiphoton.f4.thumb.webp",
+     "w": 1743,
+     "h": 2244,
+     "attribution": "Pena et al., Scientific Reports (2022), Fig. 4, doi:10.1038/s41598-022-18657-z, CC BY 4.0"
+    }
+   ],
    "marks": {
     "title": "8,19,89;63,67,63;68,73,46",
     "gap": "10,14,63;15,21,46;36,44,90;76,87,89;122,128,65",
@@ -19168,6 +22341,45 @@
     "aim": "To map the cell-state transitions of fibroblasts grown under lateral confinement and test whether actomyosin contractility decides which cells change state.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "venkatachalapathy2022checkpoint.f5",
+     "label": "Fig. 5",
+     "role": "top",
+     "claims": [
+      "venkatachalapathy2022checkpoint.1",
+      "venkatachalapathy2022checkpoint.3"
+     ],
+     "licence": "cc-by",
+     "link": "https://www.nature.com/articles/s41598-022-20089-8#Fig5",
+     "link_level": "figure",
+     "caption": "Graphical summary of how laterally confined growth induces cell-state transitions in fibroblasts.",
+     "caption_source": "own",
+     "img": "data/figures/venkatachalapathy2022checkpoint.f5.png",
+     "thumb": "data/figures/venkatachalapathy2022checkpoint.f5.thumb.webp",
+     "w": 1890,
+     "h": 1481,
+     "attribution": "Venkatachalapathy et al., Scientific Reports (2022), Fig. 5, doi:10.1038/s41598-022-20089-8, CC BY 4.0"
+    },
+    {
+     "id": "venkatachalapathy2022checkpoint.f1",
+     "label": "Fig. 1",
+     "role": "claim",
+     "claims": [
+      "venkatachalapathy2022checkpoint.1"
+     ],
+     "licence": "cc-by",
+     "link": "https://www.nature.com/articles/s41598-022-20089-8#Fig1",
+     "link_level": "figure",
+     "caption": "Laterally confined growth induces cell-state transitions in fibroblasts: images of the colonies over time.",
+     "caption_source": "own",
+     "img": "data/figures/venkatachalapathy2022checkpoint.f1.png",
+     "thumb": "data/figures/venkatachalapathy2022checkpoint.f1.thumb.webp",
+     "w": 1890,
+     "h": 2020,
+     "attribution": "Venkatachalapathy et al., Scientific Reports (2022), Fig. 1, doi:10.1038/s41598-022-20089-8, CC BY 4.0"
+    }
+   ],
    "marks": {
     "title": "0,10,4",
     "aim": "37,48,82;69,80,3;98,108,4"
@@ -19232,6 +22444,21 @@
     "aim": "To guide subnuclear features into ordered patterns on nanopillar arrays and quantify them as an indicator of malignancy in breast and liver cancer cells.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "zeng2022nanopillar.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "zeng2022nanopillar.1"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1021/acs.nanolett.2c01849",
+     "link_level": "paper",
+     "caption": "Subnuclear deformation patterns guided by nanopillar arrays in cancer cells, and how they relate to malignancy.",
+     "caption_source": "own"
+    }
+   ],
    "marks": {
     "title": "18,36,16;73,88,40;92,97,50",
     "gap": "0,7,15;20,26,50;187,206,16",
@@ -19277,6 +22504,45 @@
     "aim": "To find the transcription factors behind these transitions with time-lapse RNA-seq and network optimization, and to test the role of Lef1 in them.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "yuan2022lef1.f6",
+     "label": "Fig. 6",
+     "role": "top",
+     "claims": [
+      "yuan2022lef1.2",
+      "yuan2022lef1.3"
+     ],
+     "licence": "cc-by",
+     "link": "https://www.nature.com/articles/s41598-022-21596-4#Fig6",
+     "link_level": "figure",
+     "caption": "Schematic of the molecular mechanism by which laterally confined growth drives the de-differentiation of fibroblasts, with Lef1 at its centre.",
+     "caption_source": "own",
+     "img": "data/figures/yuan2022lef1.f6.png",
+     "thumb": "data/figures/yuan2022lef1.f6.thumb.webp",
+     "w": 1499,
+     "h": 1012,
+     "attribution": "Yuan et al., Scientific Reports (2022), Fig. 6, doi:10.1038/s41598-022-21596-4, CC BY 4.0"
+    },
+    {
+     "id": "yuan2022lef1.f1",
+     "label": "Fig. 1",
+     "role": "claim",
+     "claims": [
+      "yuan2022lef1.1"
+     ],
+     "licence": "cc-by",
+     "link": "https://www.nature.com/articles/s41598-022-21596-4#Fig1",
+     "link_level": "figure",
+     "caption": "Global gene expression of fibroblasts under lateral confinement shows their de-differentiation.",
+     "caption_source": "own",
+     "img": "data/figures/yuan2022lef1.f1.png",
+     "thumb": "data/figures/yuan2022lef1.f1.thumb.webp",
+     "w": 1890,
+     "h": 1524,
+     "attribution": "Yuan et al., Scientific Reports (2022), Fig. 1, doi:10.1038/s41598-022-21596-4, CC BY 4.0"
+    }
+   ],
    "marks": {
     "title": "8,16,3;43,47,58",
     "gap": "10,18,3;32,43,82;44,59,41",
@@ -19330,6 +22596,21 @@
     "aim": "To set preliminary percentile reference curves for ultrasound dermal thickness and shear-wave stiffness at the 17 Rodnan sites in 140 healthy volunteers by sex and age, and to explore the effects of body mass index and menopause.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "santiago2022percentiles.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "santiago2022percentiles.1"
+     ],
+     "licence": "cc-by-nc",
+     "link": "https://doi.org/10.1136/rmdopen-2022-002577",
+     "link_level": "paper",
+     "caption": "Percentile curves of ultrasound dermal thickness by age in healthy women at the body sites.",
+     "caption_source": "own"
+    }
+   ],
    "marks": {
     "title": "39,43,63;44,54,86;69,78,2",
     "gap": "20,24,63;143,153,86",
@@ -19375,6 +22656,27 @@
     "aim": "To build a polymer model that follows the mechanism of topoisomerase II and simulate how it organizes interphase chromatin, including into eu- and heterochromatin.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "das2022enzymatic.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "das2022enzymatic.1",
+      "das2022enzymatic.2"
+     ],
+     "licence": "cc-by",
+     "link": "https://doi.org/10.7554/elife.79901",
+     "link_level": "paper",
+     "caption": "Polymer model of chromatin as a random multiblock copolymer of two bead types in a spherical cavity.",
+     "caption_source": "own",
+     "img": "data/figures/das2022enzymatic.f1.jpg",
+     "thumb": "data/figures/das2022enzymatic.f1.thumb.webp",
+     "w": 750,
+     "h": 571,
+     "attribution": "Das et al., eLife (2022), Fig. 1, doi:10.7554/elife.79901, CC BY 4.0"
+    }
+   ],
    "marks": {
     "title": "38,47,21",
     "gap": "0,9,21",
@@ -19420,6 +22722,26 @@
     "aim": "To measure epidermal and dermal thickness by ultrasound at eight facial sites in 118 healthy adults and relate them to age and body mass index.",
     "basis": "inferred"
    },
+   "figures": [
+    {
+     "id": "meng2022facial.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "meng2022facial.1"
+     ],
+     "licence": "cc-by",
+     "link": "https://doi.org/10.1186/s12880-022-00839-w",
+     "link_level": "paper",
+     "caption": "Map of the facial skin thickness at the sites measured by high-frequency ultrasound.",
+     "caption_source": "own",
+     "img": "data/figures/meng2022facial.f1.png",
+     "thumb": "data/figures/meng2022facial.f1.thumb.webp",
+     "w": 896,
+     "h": 835,
+     "attribution": "Meng et al., BMC Medical Imaging (2022), Fig. 1, doi:10.1186/s12880-022-00839-w, CC BY 4.0"
+    }
+   ],
    "marks": {
     "title": "30,40,86;58,72,73",
     "gap": "15,25,86;45,49,63;121,135,73",
@@ -19473,6 +22795,26 @@
     "aim": "To present a simple fabrication of dense silicon microneedle arrays with chosen heights and cross-sectional shapes, using one photolithography and two deep reactive ion etching steps.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "roh2022heights.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "roh2022heights.1"
+     ],
+     "licence": "cc-by",
+     "link": "https://doi.org/10.1007/s40820-021-00778-1",
+     "link_level": "paper",
+     "caption": "Process flow for fabricating microneedle arrays with one photolithography step and two deep-reactive-ion-etch steps.",
+     "caption_source": "own",
+     "img": "data/figures/roh2022heights.f1.png",
+     "thumb": "data/figures/roh2022heights.f1.thumb.webp",
+     "w": 1486,
+     "h": 582,
+     "attribution": "Roh et al., Nano-Micro Letters (2022), Fig. 1, doi:10.1007/s40820-021-00778-1, CC BY 4.0"
+    }
+   ],
    "marks": {
     "title": "41,52,96",
     "gap": "6,17,96",
@@ -19514,6 +22856,44 @@
     "aim": "To build STACI, a graph-based autoencoder that integrates spatial transcriptomics with chromatin images, and use it on brain tissue from a mouse model of Alzheimer's disease to find joint markers.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "zhang2022graph.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "zhang2022graph.1"
+     ],
+     "licence": "cc-by",
+     "link": "https://www.nature.com/articles/s41467-022-35233-1#Fig1",
+     "link_level": "figure",
+     "caption": "Overview of STACI, which learns one shared representation of the genes, the neighbours and the chromatin images of cells in spatial transcriptomics.",
+     "caption_source": "own",
+     "img": "data/figures/zhang2022graph.f1.png",
+     "thumb": "data/figures/zhang2022graph.f1.thumb.webp",
+     "w": 1932,
+     "h": 2492,
+     "attribution": "Zhang et al., Nature Communications (2022), Fig. 1, doi:10.1038/s41467-022-35233-1, CC BY 4.0"
+    },
+    {
+     "id": "zhang2022graph.f5",
+     "label": "Fig. 5",
+     "role": "claim",
+     "claims": [
+      "zhang2022graph.2"
+     ],
+     "licence": "cc-by",
+     "link": "https://www.nature.com/articles/s41467-022-35233-1#Fig5",
+     "link_level": "figure",
+     "caption": "Chromatin condensation of cells near amyloid plaques.",
+     "caption_source": "own",
+     "img": "data/figures/zhang2022graph.f5.png",
+     "thumb": "data/figures/zhang2022graph.f5.thumb.webp",
+     "w": 1946,
+     "h": 2543,
+     "attribution": "Zhang et al., Nature Communications (2022), Fig. 5, doi:10.1038/s41467-022-35233-1, CC BY 4.0"
+    }
+   ],
    "marks": {
     "title": "43,58,36;64,73,21",
     "gap": "8,23,36;55,68,16",
@@ -19685,6 +23065,26 @@
     "aim": "To review systematically the role of this band in diagnosing inflammatory and non-inflammatory skin conditions and monitoring their treatment, and its use as a disease marker.",
     "basis": "inferred"
    },
+   "figures": [
+    {
+     "id": "nicolescu2023band.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "nicolescu2023band.1"
+     ],
+     "licence": "cc-by",
+     "link": "https://doi.org/10.3390/diagnostics13050970",
+     "link_level": "paper",
+     "caption": "Flow diagram of how the articles of the systematic review were selected.",
+     "caption_source": "own",
+     "img": "data/figures/nicolescu2023band.f1.jpg",
+     "thumb": "data/figures/nicolescu2023band.f1.thumb.webp",
+     "w": 751,
+     "h": 829,
+     "attribution": "Nicolescu et al., Diagnostics (2023), Fig. 1, doi:10.3390/diagnostics13050970, CC BY 4.0"
+    }
+   ],
    "marks": {
     "gap": "61,71,86;104,108,63;109,115,46",
     "aim": "95,99,63"
@@ -19825,6 +23225,26 @@
     "aim": "To measure 14 histological parameters in sun-protected buttock and sun-exposed forearm skin of young and older women of skin types II–III, including the shape of basal keratinocytes.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "costello2023morphometric.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "costello2023morphometric.1"
+     ],
+     "licence": "cc-by",
+     "link": "https://doi.org/10.1111/exd.14754",
+     "link_level": "paper",
+     "caption": "Epidermal thickness at its thinnest and thickest points depends on age and photoexposure, with representative histology of skin.",
+     "caption_source": "own",
+     "img": "data/figures/costello2023morphometric.f1.jpg",
+     "thumb": "data/figures/costello2023morphometric.f1.thumb.webp",
+     "w": 709,
+     "h": 390,
+     "attribution": "Costello et al., Experimental Dermatology (2023), Fig. 1, doi:10.1111/exd.14754, CC BY 4.0"
+    }
+   ],
    "marks": {
     "title": "62,66,63;67,73,46;94,105,85",
     "gap": "12,23,85;41,49,46;77,81,63;82,88,50",
@@ -19898,6 +23318,44 @@
     "aim": "To use AFM-based quantitative nanohistology on dermal collagen from 30 donors to measure its nanoscale properties and show how they reveal the biological age of skin.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "huang2023nanohistology.f2",
+     "label": "Fig. 2",
+     "role": "top",
+     "claims": [
+      "huang2023nanohistology.1"
+     ],
+     "licence": "cc-by",
+     "link": "https://doi.org/10.3389/fragi.2023.1178566",
+     "link_level": "paper",
+     "caption": "AFM nanohistology of dermal collagen on histological sections: local topography and its quantification.",
+     "caption_source": "own",
+     "img": "data/figures/huang2023nanohistology.f2.jpg",
+     "thumb": "data/figures/huang2023nanohistology.f2.thumb.webp",
+     "w": 659,
+     "h": 666,
+     "attribution": "Huang et al., Frontiers in Aging (2023), Fig. 2, doi:10.3389/fragi.2023.1178566, CC BY 4.0"
+    },
+    {
+     "id": "huang2023nanohistology.f5",
+     "label": "Fig. 5",
+     "role": "claim",
+     "claims": [
+      "huang2023nanohistology.2"
+     ],
+     "licence": "cc-by",
+     "link": "https://doi.org/10.3389/fragi.2023.1178566",
+     "link_level": "paper",
+     "caption": "Multivariate analyses that separate chronological from biological ageing.",
+     "caption_source": "own",
+     "img": "data/figures/huang2023nanohistology.f5.jpg",
+     "thumb": "data/figures/huang2023nanohistology.f5.thumb.webp",
+     "w": 708,
+     "h": 393,
+     "attribution": "Huang et al., Frontiers in Aging (2023), Fig. 5, doi:10.3389/fragi.2023.1178566, CC BY 4.0"
+    }
+   ],
    "marks": {
     "title": "30,35,46;36,42,65;43,51,75",
     "gap": "0,8,75;28,40,94;64,70,65",
@@ -20124,6 +23582,45 @@
     "aim": "To push cancer cells through capillary-sized constrictions, collect the survivors, and characterize this mechanically resilient subpopulation by transcriptomics and further assays.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "jiang2023mechanoresilient.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "jiang2023mechanoresilient.1",
+      "jiang2023mechanoresilient.2"
+     ],
+     "licence": "cc-by",
+     "link": "https://doi.org/10.1002/advs.202201663",
+     "link_level": "paper",
+     "caption": "Mechanical deformation in a microfluidic assay selects mechanoresilient cancer cells.",
+     "caption_source": "own",
+     "img": "data/figures/jiang2023mechanoresilient.f1.jpg",
+     "thumb": "data/figures/jiang2023mechanoresilient.f1.thumb.webp",
+     "w": 546,
+     "h": 471,
+     "attribution": "Jiang et al., Advanced Science (2023), Fig. 1, doi:10.1002/advs.202201663, CC BY 4.0"
+    },
+    {
+     "id": "jiang2023mechanoresilient.f3",
+     "label": "Fig. 3",
+     "role": "claim",
+     "claims": [
+      "jiang2023mechanoresilient.4"
+     ],
+     "licence": "cc-by",
+     "link": "https://doi.org/10.1002/advs.202201663",
+     "link_level": "paper",
+     "caption": "Levels of lamin proteins in the cells and how they affect survival after the deformation assay.",
+     "caption_source": "own",
+     "img": "data/figures/jiang2023mechanoresilient.f3.jpg",
+     "thumb": "data/figures/jiang2023mechanoresilient.f3.thumb.webp",
+     "w": 600,
+     "h": 507,
+     "attribution": "Jiang et al., Advanced Science (2023), Fig. 3, doi:10.1002/advs.202201663, CC BY 4.0"
+    }
+   ],
    "marks": {
     "title": "60,66,50;87,100,38",
     "gap": "0,6,50;134,151,1",
@@ -20165,6 +23662,21 @@
     "aim": "To test whether LC-OCT can be used in children and to follow the maturation of their skin structures over time with it.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "delriosancho2023children.f8",
+     "label": "Fig. 8",
+     "role": "top",
+     "claims": [
+      "delriosancho2023children.1"
+     ],
+     "licence": "cc-by-nc-nd",
+     "link": "https://doi.org/10.1111/jdv.19163",
+     "link_level": "paper",
+     "caption": "Epidermal thickness of children's skin by body area and age group, measured by line-field confocal OCT.",
+     "caption_source": "own"
+    }
+   ],
    "marks": {
     "title": "22,26,63;47,50,87",
     "gap": "0,4,63;5,13,90;80,88,88;89,92,87",
@@ -20275,6 +23787,26 @@
     "aim": "To review the data on skin permeation in relation to race and pigmentation, and to point to tools such as reconstructed skin models and in vitro methods that could represent human diversity in absorption studies.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "salminen2023race.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "salminen2023race.1"
+     ],
+     "licence": "cc-by",
+     "link": "https://doi.org/10.3389/ftox.2023.1271833",
+     "link_level": "paper",
+     "caption": "Overview of how race and pigmentation relate to the skin barrier and to the absorption of topical substances through the skin.",
+     "caption_source": "own",
+     "img": "data/figures/salminen2023race.f1.jpg",
+     "thumb": "data/figures/salminen2023race.f1.thumb.webp",
+     "w": 642,
+     "h": 635,
+     "attribution": "Salminen et al., Frontiers in Toxicology (2023), Fig. 1, doi:10.3389/ftox.2023.1271833, CC BY 4.0"
+    }
+   ],
    "marks": {
     "title": "34,38,63;66,72,65",
     "gap": "36,40,63",
@@ -20561,6 +24093,22 @@
     "aim": "To review briefly how mechanical forces couple to the 3D genome to regulate gene programs, with recent developments and new directions.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "shivashankar2023mechanical.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "shivashankar2023mechanical.1",
+      "shivashankar2023mechanical.4"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1016/j.sbi.2023.102728",
+     "link_level": "paper",
+     "caption": "Schematic of how mechanical forces couple to the three-dimensional organisation of the genome to regulate gene expression.",
+     "caption_source": "own"
+    }
+   ],
    "marks": {
     "title": "0,17,1;26,35,31",
     "gap": "57,75,1;118,133,36",
@@ -28419,6 +31967,10 @@
    "squier1976peroxidase"
   ],
   [
+   "srikanth1992tunneling",
+   "rajeev1991lani"
+  ],
+  [
    "stamatas2010infant",
    "gambichler2006epidermis"
   ],
@@ -30861,6 +34413,50 @@
    "pre": []
   },
   {
+   "id": "shivashankar1990coulomb.1",
+   "paper": "shivashankar1990coulomb",
+   "n": 1,
+   "text": "In a home-made scanning tunnelling microscope run in air at room temperature, with an etched tungsten tip over a stainless-steel substrate, the current–voltage curve of the tip–substrate tunnel junction is strongly nonlinear at low bias whenever the junction conductance is below about 1 µS; the nonlinearity persists up to about 1 mS.",
+   "where": "Abstract; p. L504, Fig. 1 and the text below it",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "shivashankar1990coulomb.2",
+   "paper": "shivashankar1990coulomb",
+   "n": 2,
+   "text": "Tip–substrate distance sets the junction conductance (from 10 µS to 10 nS), while the capacitance varies little, about 1 to 3 × 10⁻¹⁹ F, so that the charging energy e²/2C corresponds to roughly 10⁴ K, far above room temperature. The authors suspect the surface oxide layer determines the capacitance and note that the true capacitance is not simply that of a parallel-plate estimate.",
+   "where": "p. L503, last paragraph; p. L505, text below Fig. 2; p. L506",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "shivashankar1990coulomb.3",
+   "paper": "shivashankar1990coulomb",
+   "n": 3,
+   "text": "Fitting the low-bias region with the Coulomb-blockade relation, using conductance and capacitance taken from the linear region at high bias and no free parameter, gives good to reasonable agreement. The authors therefore read the nonlinearity as a possible Coulomb blockade of tunnelling electrons at room temperature, and stress that this is only suggested: oscillations of single-electron tunnelling would confirm it.",
+   "where": "p. L504–L505, Fig. 2; Summary, p. L506",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "interpretation",
+   "pre": []
+  },
+  {
+   "id": "shivashankar1990coulomb.4",
+   "paper": "shivashankar1990coulomb",
+   "n": 4,
+   "text": "From the current–displacement curve (Fig. 3), a tip movement of 3 to 4 nm changes the conductance from 1 µS to 1 mS, which the authors read as the tip passing through a surface oxide layer about 4 nm thick; a platinum substrate lacks the bending-over of that curve, which rules out the tip simply tilting.",
+   "where": "p. L505, last paragraph, to p. L506, Fig. 3",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "finding",
+   "pre": []
+  },
+  {
    "id": "wakefield1990halflife.1",
    "paper": "wakefield1990halflife",
    "n": 1,
@@ -30933,6 +34529,50 @@
    "pre": []
   },
   {
+   "id": "rajeev1991lani.1",
+   "paper": "rajeev1991lani",
+   "n": 1,
+   "text": "Specific heat and thermopower of the oxide metal LaNiO3 agree on a Fermi energy of about 0.21 eV and an effective electron mass of about ten free-electron masses; compared with copper, this oxide and the high-temperature superconductor YBa2Cu3O7 form a class of metals with a low Fermi energy and a large mass.",
+   "where": "Results and discussion, Figs 1–2, Table 1 (pp. 592–593)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "rajeev1991lani.2",
+   "paper": "rajeev1991lani",
+   "n": 2,
+   "text": "The resistivity rises linearly with temperature above 150 K and shows no saturation even beyond 1 mΩ cm, unlike common metallic alloys. The product of Fermi wave number and elastic mean free path is about 2.5 at 4.2 K, close to the Ioffe–Regel limit, so the authors argue that intrinsic disorder keeps the electrons near localisation despite their high density.",
+   "where": "Results and discussion, Fig. 3 and the text after it (p. 593)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "rajeev1991lani.3",
+   "paper": "rajeev1991lani",
+   "n": 3,
+   "text": "Between 0.4 and 4 K the conductivity follows a constant plus a term proportional to the square root of temperature; its size is of the order predicted for electron–electron interaction in a disordered metal, with no adjustable parameter. Adding a power-law term fits the data up to 10 K and gives an exponent of 1.8, taken to mean that electron–electron scattering dominates the inelastic processes.",
+   "where": "Results and discussion, Fig. 4, Eqs 1–2 (p. 594)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "rajeev1991lani.4",
+   "paper": "rajeev1991lani",
+   "n": 4,
+   "text": "The tunnelling conductance of a Pb–LaNiO3 junction at 4.2 K follows the square root of the bias above about 5 mV (below it the lead gap masks it), a square-root dip in the density of states at the Fermi level. With the square-root term of the conductivity this confirms strong electron–electron interaction, which the authors trace to the low electron diffusivity and suggest is the first clear demonstration in oxides of this type.",
+   "where": "Results and discussion, Fig. 5, Eq. 3 (p. 594)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "finding",
+   "pre": []
+  },
+  {
    "id": "duncan1991il6.1",
    "paper": "duncan1991il6",
    "n": 1,
@@ -30954,6 +34594,148 @@
    "checked": "2026-12-02",
    "kind": "interpretation",
    "marks": "14,18,57;90,100,82;178,186,75;191,208,81;526,535,61;569,575,65;576,584,48",
+   "pre": []
+  },
+  {
+   "id": "shivashankar1991cryostat.1",
+   "paper": "shivashankar1991cryostat",
+   "n": 1,
+   "text": "A home-built cryostat for point-contact and tunnelling spectroscopy in the spectroscopic mode of a tunnelling microscope fits into the 38.1 mm bore of an 8 T superconducting magnet and runs from 1.7 to 30 K in fields of 0 to 8 T. Pumping a small helium pot, fed through a capillary from the bath, reaches the temperatures below 4.2 K, and the system is computer-controlled.",
+   "where": "Abstract; 2 The experimental system; 2.1 (pp. 1031–1032)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "method",
+   "pre": []
+  },
+  {
+   "id": "shivashankar1991cryostat.2",
+   "paper": "shivashankar1991cryostat",
+   "n": 2,
+   "text": "Tip-to-sample spacing must stay constant to a small fraction of an ångström, so the magnet Dewar stands on a stone platform on sand boxes separated from the floor, soft rubber tubes replace bellows, and the cryostat is rigid, with tip and sample on common rods. Coarse approach uses a differential screw operated from the top of the cryostat, with a piezotube for fine adjustment.",
+   "where": "2.2 Vibration isolation; 2.3 Differential screw arrangement; 3 Operation (pp. 1032–1033)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "method",
+   "pre": []
+  },
+  {
+   "id": "shivashankar1991cryostat.3",
+   "paper": "shivashankar1991cryostat",
+   "n": 3,
+   "text": "Three problems had to be solved: a soap–glycerine sealant leaks in liquid helium, so low-melting solder replaced it; a differential spring for fine approach was abandoned because of the thermal contraction of brass, copper and Teflon parts, and a differential screw replaced it; and the helium flow impedance was brought right by using a capillary of 17 cm.",
+   "where": "3 Operation of the cryostat, points (i)–(iii) (pp. 1033–1034)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "shivashankar1991cryostat.4",
+   "paper": "shivashankar1991cryostat",
+   "n": 4,
+   "text": "The temperature is stable to 50 to 70 mK over 1.7 to 30 K, and settles within 5 to 10 min after a heat pulse. In a niobium–niobium point contact the energy gap disappears above the transition temperature and the zero-bias conductance changes with field. On the perovskite oxide LaCo0.65Ni0.35O3 the tunnelling conductance rises slightly with field, perhaps as metallicity grows, and its bias dependence is attributed to electron–electron interaction.",
+   "where": "4 Performance; 5 Results and discussion, Figs 2–3 (p. 1034)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "finding",
+   "pre": [
+    {
+     "id": "rajeev1991lani.4",
+     "where": "5 Results and discussion, last paragraph (cites Rajeev 1991 for the reduced density of states near the Fermi energy)"
+    }
+   ]
+  },
+  {
+   "id": "karunanithi1991mosfets.1",
+   "paper": "karunanithi1991mosfets",
+   "n": 1,
+   "text": "Commercial n- and p-channel Siemens power MOSFETs (SIPMOS, types BSS91 and BSS92) behave normally down to about 35 K: the on-resistance is set by the gate voltage, so they can serve as voltage-controlled resistors and switches there. Below that temperature their operating characteristics make them unsuitable.",
+   "where": "Abstract; Temperature dependence of Rds(on), Figs 2–3 (pp. 1066–1067)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "karunanithi1991mosfets.2",
+   "paper": "karunanithi1991mosfets",
+   "n": 2,
+   "text": "The failure is due to carrier freeze-out in the lightly doped n⁻ drift region that forms the drain. Below 35 K the on-resistance climbs sharply and no longer depends on gate voltage, reaching about 10 kΩ for the n-channel and 1 kΩ for the p-channel device at 4.2 K; at the lowest temperatures conduction in this layer follows variable-range hopping (log resistance linear in T^(−1/4)).",
+   "where": "Temperature dependence of Rds(on), Figs 2–4, Eq. 1 (pp. 1066–1067)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "karunanithi1991mosfets.3",
+   "paper": "karunanithi1991mosfets",
+   "n": 3,
+   "text": "As a switch, the ratio of on- to off-resistance is nearly independent of temperature, about 10⁻⁵ to 10⁻⁶, above 35 K, but over a narrow range below it the ratio rises by orders of magnitude to nearly 1, so the device behaves like an ohmic resistor. The threshold voltage rises at least twofold from 300 to 4.2 K, as in other MOSFETs.",
+   "where": "Switching characteristics, Figs 5–8 (pp. 1067–1068)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "karunanithi1991mosfets.4",
+   "paper": "karunanithi1991mosfets",
+   "n": 4,
+   "text": "At 4.2 K the drain characteristics show no transistor action; in the n-channel device the breakdown voltage grows with falling temperature, and the p-channel device at 4.2 K resembles the n-channel one at 17 K. The authors expect the n-channel behaviour at 4.2 K to appear at lower temperature in the p-channel device.",
+   "where": "Drain characteristics, Figs 9–12 (p. 1068)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "srikanth1992tunneling.1",
+   "paper": "srikanth1992tunneling",
+   "n": 1,
+   "text": "In the disordered perovskite LaNi1−xCoxO3, the tunnelling conductance has a cusp at zero bias that follows G(V) = G0[1 + |V/V*|ⁿ]. Far from the metal–insulator transition the exponent n is about 0.4 to 0.5, as expected for electron–electron interaction in a disordered conductor; close to the transition (x about 0.65) it grows towards 1, and on the insulating side a gap opens.",
+   "where": "Results and discussion, Figs 1–2 (p. 88)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "finding",
+   "pre": [
+    {
+     "id": "rajeev1991lani.4",
+     "where": "Results and discussion, p. 88, LaNiO3 paragraph (cites refs 13 and 14; ref. 14 is Rajeev et al., 1991)"
+    }
+   ]
+  },
+  {
+   "id": "srikanth1992tunneling.2",
+   "paper": "srikanth1992tunneling",
+   "n": 2,
+   "text": "The superconducting oxide Na0.3WO3 also shows a cusp with a sub-linear normal-state conductance, with an exponent of about 0.85 in a lead-counterelectrode junction and 0.7 in a gold point contact. The authors conclude that in disordered oxides the exponent n is not fixed at 0.5 but depends on the closeness to the metal–insulator transition.",
+   "where": "Results and discussion, Figs 3–4 (p. 89)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "srikanth1992tunneling.3",
+   "paper": "srikanth1992tunneling",
+   "n": 3,
+   "text": "In the cuprate Bi2Sr2CaCu2O8, the normal-state tunnelling conductance is linear in bias (n about 1), but replacing part of the calcium by yttrium makes it sub-linear, with n about 0.6. This is the first case in high-temperature oxides where the linear conductance was changed, and the authors suggest closeness to the metal–insulator transition as a likely cause of the linear form.",
+   "where": "Results and discussion, Fig. 5 (pp. 89–90); Abstract",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "interpretation",
+   "pre": []
+  },
+  {
+   "id": "srikanth1992tunneling.4",
+   "paper": "srikanth1992tunneling",
+   "n": 4,
+   "text": "For materials with a linear conductance, the slope of the conductance against bias grows in proportion to the zero-bias conductance (exponent about 1) across several oxide superconductors and junction types, so that the energy scale V* is intrinsic to each oxide; it lies between 25 and 75 meV and within a factor of three for the three superconductors.",
+   "where": "Abstract; Results and discussion, Fig. 6 (p. 90)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "finding",
    "pre": []
   },
   {

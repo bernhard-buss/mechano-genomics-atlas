@@ -2,6 +2,12 @@
 
 Newest version first. Each entry says what you can do or see differently.
 
+## 0.13.1 — 2026-12-03
+
+Data:
+
+- **129 more papers show a figure; 176 papers in all now have one.** The papers from 2023 back to 2013 are in, together with part of the earlier ones, in the fields of skin ageing and imaging, nuclear and chromatin mechanics, cell geometry, TGF-β and drug delivery, and modelling tools. The open CC BY papers show the figure itself, the others a link card to the publisher's article with a short caption; 101 papers show an image. A paper with no suitable figure (a review without one, a table-only study, chapter-numbered figures) or whose figure is borrowed from another source shows none. The papers up to 2010 follow in the next release.
+
 ## 0.13.0 — 2026-12-03
 
 Details panel:
