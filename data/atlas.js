@@ -10752,6 +10752,29 @@ window.MGA = {
    }
   },
   {
+   "key": "fda2011laviv",
+   "first": "Fibrocell Technologies",
+   "authors": [
+    [
+     "Fibrocell Technologies",
+     "Inc."
+    ]
+   ],
+   "year": 2011,
+   "title": "LAVIV (azficel-T): Package Insert and Patient Information Sheet",
+   "field": "delivery/cell-therapy",
+   "role": "other",
+   "gap_aim": {
+    "gap": "Clinicians who inject an autologous fibroblast product into nasolabial fold wrinkles need its use, dose, evidence of effect and risks set out in one place.",
+    "aim": "To state, for the product's approved use, what it is, how to dose and inject it, and what the two trials showed about benefit and safety.",
+    "basis": "inferred"
+   },
+   "marks": {
+    "gap": "36,46,82;76,84,46;99,103,103",
+    "aim": "61,65,103"
+   }
+  },
+  {
    "key": "burton2011hmts",
    "first": "Burton",
    "authors": [
@@ -28946,6 +28969,132 @@ window.MGA = {
    }
   },
   {
+   "key": "choi2026microtubule",
+   "first": "Choi",
+   "authors": [
+    [
+     "Choi",
+     "Sung Ryul"
+    ],
+    [
+     "Blum",
+     "Thorsten B."
+    ],
+    [
+     "Giono",
+     "Matteo"
+    ],
+    [
+     "Roy",
+     "Bibhas"
+    ],
+    [
+     "Vakonakis",
+     "Ioannis"
+    ],
+    [
+     "Schmid",
+     "Dominic"
+    ],
+    [
+     "Oelgarth",
+     "Nicole"
+    ],
+    [
+     "Ranganathan",
+     "Apisha"
+    ],
+    [
+     "Gossert",
+     "Alvar D."
+    ],
+    [
+     "Shivashankar",
+     "G.V."
+    ],
+    [
+     "Zippelius",
+     "Alfred"
+    ],
+    [
+     "Steinmetz",
+     "Michel O."
+    ]
+   ],
+   "year": 2026,
+   "month": 1,
+   "title": "Structural basis of microtubule-mediated signal transduction",
+   "venue": "Cell",
+   "doi": "10.1016/j.cell.2025.11.011",
+   "pmid": "41365297",
+   "openalex": "W4417122962",
+   "field": "mechanotransduction/cytoskeleton",
+   "role": "group",
+   "gap_aim": {
+    "gap": "Microtubules are known to act upstream in signalling, and GEFH1, an activator of RhoA, is regulated by them, but it was unsettled whether GEFH1 binds microtubules directly or only through adaptors, and how any binding controls it.",
+    "aim": "To clarify, with structural, biophysical, biochemical and cell-biological methods, how microtubules bind GEFH1 and regulate RhoA signalling, and whether other signalling proteins work in the same way.",
+    "basis": "stated"
+   },
+   "figures": [
+    {
+     "id": "choi2026microtubule.f4",
+     "label": "Fig. 4",
+     "role": "top",
+     "claims": [
+      "choi2026microtubule.5"
+     ],
+     "licence": "cc-by",
+     "link": "https://doi.org/10.1016/j.cell.2025.11.011",
+     "link_level": "paper",
+     "caption": "Density map of two neighbouring tubulin heterodimers carrying one GEFH1 C1 domain on their outer face (A), and the C1 residues in contact with each of the four tubulin monomers (B).",
+     "caption_source": "own",
+     "img": "data/figures/choi2026microtubule.f4.png",
+     "thumb": "data/figures/choi2026microtubule.f4.thumb.webp",
+     "w": 1385,
+     "h": 2140,
+     "attribution": "Choi et al., Cell (2026), Fig. 4, doi:10.1016/j.cell.2025.11.011, CC BY 4.0"
+    },
+    {
+     "id": "choi2026microtubule.f5",
+     "label": "Fig. 5",
+     "role": "claim",
+     "claims": [
+      "choi2026microtubule.6",
+      "choi2026microtubule.7"
+     ],
+     "licence": "cc-by",
+     "link": "https://doi.org/10.1016/j.cell.2025.11.011",
+     "link_level": "paper",
+     "caption": "The conserved C1 residues that touch microtubules (A), loss of microtubule co-localisation of the GEFH1 mutants in HMF3a cells (B, C), and higher RhoA-GTP in HeLa cells and higher activation markers in dendritic cells for the α′β′ mutant (D, E).",
+     "caption_source": "own",
+     "img": "data/figures/choi2026microtubule.f5.png",
+     "thumb": "data/figures/choi2026microtubule.f5.thumb.webp",
+     "w": 1738,
+     "h": 2195,
+     "attribution": "Choi et al., Cell (2026), Fig. 5, doi:10.1016/j.cell.2025.11.011, CC BY 4.0"
+    },
+    {
+     "id": "choi2026microtubule.f1",
+     "label": "Fig. 1",
+     "role": "claim",
+     "claims": [
+      "choi2026microtubule.1",
+      "choi2026microtubule.2"
+     ],
+     "licence": "cc-by",
+     "link": "https://doi.org/10.1016/j.cell.2025.11.011",
+     "link_level": "paper",
+     "caption": "The domain layout of GEFH1 and the fragments tested (A), with microtubule pelleting of full-length GEFH1 (B) and of the C1-containing variants (C).",
+     "caption_source": "own",
+     "img": "data/figures/choi2026microtubule.f1.png",
+     "thumb": "data/figures/choi2026microtubule.f1.thumb.webp",
+     "w": 1346,
+     "h": 1369,
+     "attribution": "Choi et al., Cell (2026), Fig. 1, doi:10.1016/j.cell.2025.11.011, CC BY 4.0"
+    }
+   ]
+  },
+  {
    "key": "zhang2026embedding",
    "first": "Zhang",
    "authors": [
@@ -41803,6 +41952,118 @@ window.MGA = {
    "pre": []
   },
   {
+   "id": "fda2011laviv.1",
+   "paper": "fda2011laviv",
+   "n": 1,
+   "text": "The label's regimen for this autologous fibroblast product is an intradermal injection into the superficial papillary dermis of nasolabial fold wrinkles at 0.1 mL per linear centimetre, in three sessions 3 to 6 weeks apart, with up to 2 mL (2 vials) per session. One vial holds about 18 million autologous fibroblasts in 1.2 mL of suspension, enough to administer 1 mL.",
+   "where": "Sections 2.1, 2.3 and 3 (pp. 2–3)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "method",
+   "marks": "40,50,82;108,117,66;118,124,65;144,152,46",
+   "pre": [],
+   "background": [
+    {
+     "id": "munavalli2013azficel.1",
+     "why": "the same product tested in a split-face acne-scar trial, with a dose per session and a session interval that differ from the label's"
+    }
+   ]
+  },
+  {
+   "id": "fda2011laviv.2",
+   "paper": "fda2011laviv",
+   "n": 2,
+   "text": "The label rests on two identically designed multicentre, randomised, double-blind, vehicle-controlled studies of 421 adults aged 23 to 81 with moderate to severe bilateral nasolabial fold wrinkles (210 given the product, 211 vehicle). Each subject gave three post-auricular biopsies from which the cells were grown, which took about 11 to 22 weeks; the dose was 0.1 mL per linear centimetre, up to 2 mL (1 to 2 × 10⁷ cells/mL) per session, in three sessions 5 ± 1 weeks apart.",
+   "where": "Section 14 (pp. 7–8)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "method",
+   "marks": "188,196,46;274,282,90;353,357,103",
+   "pre": []
+  },
+  {
+   "id": "fda2011laviv.3",
+   "paper": "fda2011laviv",
+   "n": 3,
+   "text": "Because the cells are grown from each subject's own biopsy, production can fail. In the two trials 6.2% of subjects randomised to the product received none, a further 5.7% had too little to complete the three sessions, and 1.5% needed a repeat biopsy because of shipping errors.",
+   "where": "Section 14 (p. 8)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "finding",
+   "marks": "52,58,90",
+   "pre": []
+  },
+  {
+   "id": "fda2011laviv.4",
+   "paper": "fda2011laviv",
+   "n": 4,
+   "text": "Six months after the third session, a two-point improvement in the nasolabial fold wrinkles was reached, by the subjects' own assessment, by 57% (Study One) and 45% (Study Two) with the product against 30% and 18% with vehicle (57/100 against 31/103, and 50/110 against 19/108). By the physicians' assessment it was 33% and 19% against 7% in both studies (33/100 and 21/110 against 7/103 and 8/108), and all four comparisons gave p of 0.0075 or less.",
+   "where": "Section 14, Table 2 (pp. 8–9)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "finding",
+   "marks": "83,91,46",
+   "pre": []
+  },
+  {
+   "id": "fda2011laviv.5",
+   "paper": "fda2011laviv",
+   "n": 5,
+   "text": "The label limits what the evidence shows. Efficacy beyond six months after the third treatment is not established and no study tested repeating the treatment; safety and efficacy outside the nasolabial folds are not established. Non-White subjects were 8% of the trial population and 71 (17%) of the 421 were 65 or older, too few to judge whether either group responds differently.",
+   "where": "Sections 1, 8.5, 8.6 and 14 (pp. 2, 7–8)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "fda2011laviv.6",
+   "paper": "fda2011laviv",
+   "n": 6,
+   "text": "Across seven trials, injection-site reactions occurred in 343 (67%) of 508 subjects given the product and 144 (40%) of 354 given vehicle, most often erythema (81, 16%, against 9% with vehicle), swelling (69, 14%, against 4%) and bruising (54, 11%, against 14%). More than 80% of all adverse reactions were local and needed no treatment, and eighty-six percent of injection-site reactions resolved within one week. Reactions to vehicle reflect its non-cellular part or the injection.",
+   "where": "Section 6.1, Table 1 (pp. 5–6)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "fda2011laviv.7",
+   "paper": "fda2011laviv",
+   "n": 7,
+   "text": "In a biopsy study of 29 earlier trial subjects given the same dose, blinded histology found inflammatory cell infiltration in 50% of treated sites at 3 months against 7% of saline-treated or untreated sites, and in 27% against 12% at 6 months. There was no abnormal fibroblast, significant scar formation or disorganised matrix, and no difference in epidermal or dermal thickness or cellularity between treated and saline-injected skin.",
+   "where": "Section 6.1, Skin Biopsy Study (p. 6)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "finding",
+   "marks": "5,11,90;62,66,103;266,276,82;290,294,48;350,359,64;363,379,73;431,435,63",
+   "pre": []
+  },
+  {
+   "id": "fda2011laviv.8",
+   "paper": "fda2011laviv",
+   "n": 8,
+   "text": "Because treatment needs three post-auricular biopsies and many injections, the label warns that it may cause keloids or hypertrophic scars in susceptible people and does not recommend it with a history of either. None was seen in the trials, but these included only four African-American subjects and did not record Fitzpatrick skin types.",
+   "where": "Section 5.6 (p. 4)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "finding",
+   "marks": "45,53,90;133,138,48;271,278,85",
+   "pre": []
+  },
+  {
+   "id": "fda2011laviv.9",
+   "paper": "fda2011laviv",
+   "n": 9,
+   "text": "The label states that how the product improves the appearance of nasolabial fold wrinkles is unknown.",
+   "where": "Section 12.1 (p. 7)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "finding",
+   "marks": "81,89,46",
+   "pre": []
+  },
+  {
    "id": "burton2011hmts.1",
    "paper": "burton2011hmts",
    "n": 1,
@@ -42104,7 +42365,12 @@ window.MGA = {
     "lamina"
    ],
    "marks": "95,108,0;147,160,34;168,175,15;410,416,19;420,434,40",
-   "pre": []
+   "pre": [
+    {
+     "id": "krishna2005longtailed.2",
+     "where": "Closing paragraph on how mechanosignals and gene regulation are integrated: the stochastic aspects of transcription control are to be included, given the small number of regulatory molecules (cites Krishna et al. 2005, ref. 59, with refs 14 and 97)"
+    }
+   ]
   },
   {
    "id": "nakerakanti2011ccn2.1",
@@ -54932,6 +55198,286 @@ window.MGA = {
    "kind": "finding",
    "marks": "6,10,63;15,27,71",
    "pre": []
+  },
+  {
+   "id": "choi2026microtubule.1",
+   "paper": "choi2026microtubule",
+   "n": 1,
+   "text": "Full-length human GEFH1, an activator of the Rho GTPase RhoA, is a coiled-coil dimer (SEC-MALS 228.9 ± 6.8 kDa, against 110.4 kDa calculated for a monomer) that binds paclitaxel-stabilised microtubules directly: in a pelleting assay it stays in the supernatant alone and goes down with the microtubules. The N-terminal fragment with the C1, DH and PH domains is monomeric, while the C-terminal fragment and the isolated coiled-coil domain are dimers.",
+   "where": "Results, Direct binding of GEFH1 to microtubules, Fig. 1A–B and S1 (pp. 462–463)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "finding",
+   "model": {
+    "from": {
+     "level": "cytoskeleton",
+     "term": "cytoskeleton",
+     "what": "paclitaxel-stabilised microtubules"
+    },
+    "to": {
+     "level": "molecule",
+     "what": "full-length GEFH1 as a coiled-coil dimer, pelleting with the microtubules"
+    },
+    "effect": "alters",
+    "system": "purified human GEFH1 and paclitaxel-stabilised microtubules, in vitro",
+    "readout": "SEC-MALS molecular weight and microtubule pelleting assay"
+   },
+   "terms": [
+    "cytoskeleton"
+   ],
+   "pre": []
+  },
+  {
+   "id": "choi2026microtubule.2",
+   "paper": "choi2026microtubule",
+   "n": 2,
+   "text": "The C1 domain is the central element of microtubule binding. Fragments with C1 (C1-PH, C1-G4, C1-PH-G4) all bind, with dimerisation through the GCN4 coiled coil strengthening it, while PH alone binds weakly and the coiled-coil domain not at all. The basic C1–DH linker (calculated isoelectric point 12.1) and the PH domain support it: increasing salt weakens the binding, and microtubules stripped of their C-terminal tubulin tails with subtilisin bind much less.",
+   "where": "Results, Direct binding of GEFH1 to microtubules, Fig. 1C and S1H–S1K (p. 463)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "finding",
+   "model": {
+    "from": {
+     "level": "molecule",
+     "what": "GEFH1 C1 domain, with the basic C1–DH linker, the PH domain and dimerisation as supports"
+    },
+    "to": {
+     "level": "cytoskeleton",
+     "term": "cytoskeleton",
+     "what": "binding to microtubules, dependent on the tubulin tails and on salt"
+    },
+    "effect": "necessary",
+    "system": "recombinant GEFH1 fragments and variants, paclitaxel-stabilised microtubules, in vitro",
+    "readout": "microtubule pelleting assays, with salt titration and subtilisin-treated microtubules"
+   },
+   "terms": [
+    "cytoskeleton"
+   ],
+   "pre": []
+  },
+  {
+   "id": "choi2026microtubule.3",
+   "paper": "choi2026microtubule",
+   "n": 3,
+   "text": "The solution NMR structure of the C1 domain, from 1,895 NOE constraints and 20 representative structures, shows a globular domain of about 55 amino acids (residues 35–89), with an RMSD of 0.09 ± 0.04 Å over its 55 Cα atoms. Its topology is that of typical C1 domains, but it is an atypical one, with features distinct from the C1 domains that bind phorbol ester or diacylglycerol (PDB 9H75).",
+   "where": "Results, Solution NMR structure of the GEFH1 C1 domain, Fig. 2 and Table S2 (pp. 463–464); Data availability (p. 473)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "finding",
+   "model": {
+    "measures": {
+     "level": "molecule",
+     "what": "the three-dimensional structure of the GEFH1 C1 domain"
+    },
+    "system": "15N/13C-labelled C1 domain in solution",
+    "readout": "NMR spectroscopy with NOESY constraints"
+   },
+   "pre": []
+  },
+  {
+   "id": "choi2026microtubule.4",
+   "paper": "choi2026microtubule",
+   "n": 4,
+   "text": "SAXS gives a radius of gyration of 38.5 Å and a maximal dimension of 13.4 nm for the N-terminal fragment (C1, DH, PH) and 27.7 Å and 8.0 nm without C1. The C1-DH linker is flexible, and a rigid fit of the VAV1 DH-PH-C1 crystal structure is poor, so unlike in VAV1 the C1 domain of GEFH1 does not bind the DH-PH domain, and no autoinhibited form is seen; C1 appears to act as an autonomous module.",
+   "where": "Results, SAXS analysis of the N-terminal portion of GEFH1, Fig. 3 and S3 (pp. 464–466)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "finding",
+   "model": {
+    "measures": {
+     "level": "molecule",
+     "what": "the overall shape of the GEFH1 N-terminal fragment and the position of C1 relative to DH-PH"
+    },
+    "system": "recombinant GEFH1 Nter and NterΔC1 in solution",
+    "readout": "small-angle X-ray scattering (Rg, Dmax, ab initio envelopes, ensemble models), SEC-MALS"
+   },
+   "pre": []
+  },
+  {
+   "id": "choi2026microtubule.5",
+   "paper": "choi2026microtubule",
+   "n": 5,
+   "text": "Cryo-EM of microtubules decorated with C1 reaches about 3.3 Å for tubulin and about 3.5 Å for C1, which occupies about 40% of the lattice sites. C1 sits on the outer surface in the cleft between two adjacent protofilaments, binds with its positively charged face, and touches four tubulin monomers (α, β, α′, β′) through specific contacts. This overlaps the site of the CAMSAP1 CKK domain, so the two probably compete, and differs from doublecortin and EB1 (PDB 9H1O).",
+   "where": "Results, Cryo-EM structure of the microtubule-GEFH1 C1 complex, Fig. 4 and S4–S5 (pp. 466–468); Data availability (p. 473)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "finding",
+   "model": {
+    "measures": {
+     "level": "cytoskeleton",
+     "term": "cytoskeleton",
+     "what": "where and how the C1 domain binds the microtubule lattice, between two protofilaments"
+    },
+    "system": "paclitaxel-stabilised microtubules decorated with the C1 domain, in vitro",
+    "readout": "cryo-EM reconstruction, with the NMR structure and a paclitaxel-bound microtubule model fitted"
+   },
+   "terms": [
+    "cytoskeleton"
+   ],
+   "pre": []
+  },
+  {
+   "id": "choi2026microtubule.6",
+   "paper": "choi2026microtubule",
+   "n": 6,
+   "text": "Alanine mutations of the C1 residues that touch the lattice (site αβ: S46A, K63A, E64A; site α′β′: K58A, R78A; site ββ′: M50A, M52A, S59A) and the earlier C53R mutant each markedly reduce the co-localisation of full-length GEFH1 with microtubules in HMF3a cells (Manders coefficient), and the C53R change unfolds the isolated C1 domain.",
+   "where": "Results, Functional role of the microtubule-GEFH1 interaction, Fig. 5A–C (p. 468)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "finding",
+   "model": {
+    "from": {
+     "level": "molecule",
+     "what": "point mutations of the C1 residues that contact the microtubule lattice"
+    },
+    "to": {
+     "level": "cytoskeleton",
+     "term": "cytoskeleton",
+     "what": "co-localisation of full-length GEFH1 with microtubules"
+    },
+    "effect": "decreases",
+    "system": "eGFP-tagged GEFH1 variants in human HMF3a cells",
+    "readout": "fluorescence microscopy, Manders' M1 coefficient"
+   },
+   "terms": [
+    "cytoskeleton"
+   ],
+   "pre": []
+  },
+  {
+   "id": "choi2026microtubule.7",
+   "paper": "choi2026microtubule",
+   "n": 7,
+   "text": "The microtubule-binding-deficient mutant FL-α′β′ raises active RhoA 1.4-fold over wild type in HeLa cells (G-LISA), to about the level of wild type treated with the microtubule-destabilising ansamitocin P3. In mouse dendritic cells it raises the maturation markers CD40, CD80, CD86 and MHC class II to levels comparable to those after ansamitocin P3. The mutant thus phenocopies the effects of microtubule-destabilising drugs.",
+   "where": "Results, Functional role of the microtubule-GEFH1 interaction, Fig. 5D–E and S6 (pp. 468–469)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "finding",
+   "model": {
+    "from": {
+     "level": "cytoskeleton",
+     "term": "cytoskeleton",
+     "what": "loss of microtubule binding by GEFH1 (the FL-α′β′ mutant), as after ansamitocin P3"
+    },
+    "to": {
+     "level": "cell-state",
+     "what": "active RhoA and dendritic-cell activation markers (CD40, CD80, CD86, MHC II)"
+    },
+    "effect": "increases",
+    "system": "HeLa cells and mouse bone-marrow-derived dendritic cells transfected with GEFH1 variants",
+    "readout": "RhoA G-LISA; flow-cytometric mean fluorescence intensity of activation markers"
+   },
+   "terms": [
+    "cytoskeleton"
+   ],
+   "pre": []
+  },
+  {
+   "id": "choi2026microtubule.8",
+   "paper": "choi2026microtubule",
+   "n": 8,
+   "text": "C1 domains of other signalling proteins also bind microtubules. In pelleting assays the C1 domains of AKAP13, RASSF1A, RACGAP1 and RAF-1 saturate at about 10 µM tubulin with 1.25 µM C1-G4, suggesting low-micromolar affinity, and decorate microtubules in cryo-EM with an 8 nm layer line (one C1 per tubulin heterodimer). The C1 domains of VAV1 (the negative control), PKCζ and p190RhoGEF did not bind under these conditions. AKAP13 C1 binds between protofilaments but at a shifted site, defined by two α-tubulin monomers.",
+   "where": "Results, C1 domains in other microtubule-associated signaling proteins, Fig. 6 and S7 (pp. 469–470)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "finding",
+   "model": {
+    "from": {
+     "level": "molecule",
+     "what": "C1 domains of AKAP13, RASSF1A, RACGAP1 and RAF-1 (not VAV1, PKCζ or p190RhoGEF)"
+    },
+    "to": {
+     "level": "cytoskeleton",
+     "term": "cytoskeleton",
+     "what": "binding to the outer surface of microtubules, one domain per tubulin heterodimer"
+    },
+    "effect": "alters",
+    "system": "recombinant C1-G4 variants and paclitaxel-stabilised microtubules, in vitro",
+    "readout": "microtubule pelleting binding curves and cryo-EM, with Fourier transforms"
+   },
+   "terms": [
+    "cytoskeleton"
+   ],
+   "pre": []
+  },
+  {
+   "id": "choi2026microtubule.9",
+   "paper": "choi2026microtubule",
+   "n": 9,
+   "text": "In HMF3a cells, RASSF1A, a tumour suppressor, co-localises with microtubules through its C1 domain. A deletion of the N-terminal C1-containing part and the cancer-associated single-residue changes C65R and R53A markedly reduce that co-localisation, and each increases cell proliferation (EdU incorporation) in the transfected cells.",
+   "where": "Results, Functional role of the C1 domain of RASSF1A, Fig. 7 (pp. 471–472)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "finding",
+   "model": {
+    "from": {
+     "level": "cytoskeleton",
+     "term": "cytoskeleton",
+     "what": "loss of microtubule association of RASSF1A through C1 mutations or deletion"
+    },
+    "to": {
+     "level": "cell-state",
+     "term": "cell-proliferation",
+     "what": "cell proliferation of transfected HMF3a cells"
+    },
+    "effect": "increases",
+    "system": "eGFP-tagged RASSF1A variants in human HMF3a cells",
+    "readout": "Manders' M1 co-localisation and EdU-positive cells"
+   },
+   "terms": [
+    "cytoskeleton",
+    "cell-proliferation",
+    "cancer"
+   ],
+   "marks": "27,33,50;273,286,38",
+   "pre": []
+  },
+  {
+   "id": "choi2026microtubule.10",
+   "paper": "choi2026microtubule",
+   "n": 10,
+   "text": "The authors read the findings as a \"microtubule sequestration-and-release\" model: the lattice binds the C1 domain of a signalling protein and holds it inactive, and its release, as when microtubules are destabilised, activates it. They suggest that the binding mode lets GEFH1 probe lattice bending, stretching, twisting and compression, so that microtubules act as signal sensors and the same model may hold for other C1 proteins. This remains an inference from the structures, mutants and cell assays shown.",
+   "where": "Discussion (pp. 471–472)",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "interpretation",
+   "model": {
+    "from": {
+     "level": "cytoskeleton",
+     "term": "cytoskeleton",
+     "what": "the microtubule lattice, binding the C1 domains of signalling proteins and sensing its own deformation"
+    },
+    "to": {
+     "level": "cell-state",
+     "what": "activity of the sequestered signalling proteins, for example RhoA activation through GEFH1"
+    },
+    "effect": "alters",
+    "system": "conceptual model from in vitro structures and cell assays",
+    "readout": "none, an interpretation of the experiments above"
+   },
+   "terms": [
+    "cytoskeleton",
+    "mechanotransduction"
+   ],
+   "pre": [],
+   "background": [
+    {
+     "id": "shivashankar2023mechanical.2",
+     "why": "a review of mechanosensing in which microtubules are described as one of the cytoskeletal elements acting on the nucleus"
+    },
+    {
+     "id": "mazumder2010prestressed.1",
+     "why": "microtubule depolymerisation enlarged the nucleus, taken to mean that microtubules push on it while actomyosin pulls"
+    },
+    {
+     "id": "ramdas2015cytoskeletal.1",
+     "why": "actin and microtubule assemblies had opposite effects on nuclear shape, microtubule disruption being one of them"
+    },
+    {
+     "id": "liu2025compressive.3",
+     "why": "compressive load made the microtubule network of fibroblasts more complex, so load reaches the microtubules"
+    }
+   ]
   },
   {
    "id": "zhang2026embedding.1",

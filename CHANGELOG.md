@@ -2,6 +2,13 @@
 
 Newest version first. Each entry says what you can do or see differently.
 
+## 0.13.5 — 2026-12-03
+
+Data:
+
+- **Two more papers drawn from their full texts, 19 claims.** *Mechanotransduction, cytoskeleton:* Choi et al. 2026 on how the Rho activator GEFH1 binds microtubules (10 claims, with three figures under their CC BY licence), linked to the group's earlier reviews and to Mazumder 2010, Ramdas 2015 and Liu 2025. *Delivery, cell therapy:* the US label of the cell product LAVIV (azficel-T) (9 claims: dose, sessions, trial results, safety), linked to the split-face trial of Munavalli 2013. Both papers carry a gap or aim, stated or inferred.
+- **The group's work on molecules is now linked.** Krishna 2005 (protein numbers in single cells) is cited from the 2011 review of mechanosignalling, and Shivashankar 2000 (heaters that switch gene expression) from the ribosome paper of Sinha 2004. With the condensed-matter and molecule papers added earlier today, all 11 papers with a full text that were left out before are now in the atlas.
+
 ## 0.13.4 — 2026-12-03
 
 Help:
