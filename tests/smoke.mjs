@@ -55,7 +55,7 @@ function run(screen, opts = {}) {
     set textContent(v) { this._text = String(v); this.children = []; }
     get innerHTML() { return this._html; }
     set innerHTML(v) {
-      this._html = String(v); this.children = []; this._text = this._html.replace(/<[^>]+>/g, "");
+      this._html = String(v); this.children = []; this._text = this._html.replace(/<[^>]+>/g, ""); this._opts = null;
       if (/data-act="undefined"|data-id="undefined"|undefined<|>undefined|NaN/.test(this._html)) fail(`${screen}: rendered "undefined" or NaN into #${this.attrs.get("id") || this.tagName}`);
     }
     addEventListener(t, f) { (this.listeners[t] ||= []).push(f); }
@@ -67,7 +67,18 @@ function run(screen, opts = {}) {
     }
     matches() { return false; }
     querySelector() { return new El("div"); }
-    querySelectorAll() { return []; }
+    // only the options of a listbox (the search's dropdown) are found, as elements made from the markup, the same
+    // ones until the markup changes, so a test can read the highlight the page script set on them
+    querySelectorAll(sel) {
+      if (sel !== "[role=option]") return [];
+      if (!this._opts) this._opts = [...this._html.matchAll(/<button\b[^>]*\brole="option"[^>]*>/g)].map(m => {
+        const e = new El("button");
+        for (const [, k, v] of m[0].matchAll(/([\w-]+)="([^"]*)"/g)) e.setAttribute(k, v);
+        e.parentNode = this;
+        return e;
+      });
+      return this._opts;
+    }
     contains() { return false; }
     getBoundingClientRect() { return { left: 0, top: 0, width: W, height: H, right: W, bottom: H }; }
     get clientWidth() { return W; } get clientHeight() { return H; }
@@ -832,6 +843,40 @@ function run(screen, opts = {}) {
       if (st().sel !== b || !box.hidden || M.recent()[0].id !== b) fail(`${screen}: picking a recent row does not open it (sel ${st().sel})`);
       q.fire("focus"); await drain(); q.fire("keydown", { key: "Escape" }); await drain();
       if (!box.hidden) fail(`${screen}: Esc does not close recently viewed`);
+      // the keys, as for the search results: ↓ ↑ move the highlight and wrap round at either end, Enter opens the
+      // highlighted row; nothing is highlighted at first, so Enter alone opens nothing
+      {
+        const key = k => q.fire("keydown", { key: k, target: q });
+        const opts = () => box.querySelectorAll("[role=option]");
+        const lit = () => opts().map(o => o.getAttribute("aria-selected") === "true");
+        const at = () => lit().indexOf(true);
+        q.value = ""; q.fire("focus"); await drain();
+        const ids = opts().map(o => o.getAttribute("data-id")), n = ids.length, sel0 = st().sel;
+        if (n < 3) fail(`${screen}: too few recent rows (${n}) to test the keys`);
+        if (lit().some(Boolean)) fail(`${screen}: a recent row is highlighted before any key`);
+        key("Enter"); await drain();
+        if (st().sel !== sel0 || box.hidden) fail(`${screen}: Enter with nothing highlighted opens something (${st().sel}) or closes the list`);
+        key("ArrowDown"); if (at() !== 0) fail(`${screen}: ↓ does not highlight the first recent row (${at()})`);
+        key("ArrowDown"); if (at() !== 1 || lit().filter(Boolean).length !== 1) fail(`${screen}: ↓ does not move to the second row alone (${lit()})`);
+        key("ArrowUp"); if (at() !== 0) fail(`${screen}: ↑ does not move back (${at()})`);
+        key("ArrowUp"); if (at() !== n - 1) fail(`${screen}: ↑ on the first row does not wrap to the last (${at()} of ${n})`);
+        key("ArrowDown"); if (at() !== 0) fail(`${screen}: ↓ on the last row does not wrap to the first (${at()})`);
+        key("ArrowDown"); key("ArrowDown");
+        key("Enter"); await drain();
+        if (st().sel !== ids[2] || !box.hidden) fail(`${screen}: Enter does not open the highlighted recent row ${ids[2]} (sel ${st().sel})`);
+        q.value = ""; q.fire("focus"); await drain();
+        key("ArrowUp"); if (at() !== opts().length - 1) fail(`${screen}: ↑ with nothing highlighted does not start at the last row (${at()})`);
+        key("Escape"); await drain();
+        if (!box.hidden) fail(`${screen}: Esc after the keys does not close the list`);
+        // the search results behave the same: the first is highlighted, ↓ ↑ wrap, Enter opens
+        q.value = "mazumder"; q.fire("input"); await drain();
+        const r = opts().map(o => o.getAttribute("data-id"));
+        if (at() !== 0) fail(`${screen}: the first search result is not highlighted (${at()})`);
+        key("ArrowUp"); if (at() !== r.length - 1) fail(`${screen}: ↑ on the first result does not wrap (${at()})`);
+        key("ArrowDown"); key("ArrowDown"); key("Enter"); await drain();
+        if (st().sel !== r[1]) fail(`${screen}: Enter does not open the highlighted result ${r[1]} (sel ${st().sel})`);
+        q.value = ""; byId.get("results").hidden = true;
+      }
       for (const pp of D.papers.slice(0, 12)) { M.select(pp.key); await drain(); }
       if (M.recent().length !== 10) fail(`${screen}: recently viewed holds ${M.recent().length}, not the last ten`);
       const t0 = Date.parse("2026-12-03T12:00:00Z");
