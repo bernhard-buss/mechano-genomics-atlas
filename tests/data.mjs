@@ -143,7 +143,7 @@ for (const p of D.papers) {
   for (const k of ["gap", "aim"]) if (typeof g[k] !== "string" || !g[k].trim() || g[k].split(/\s+/).length > 70) fail(`paper ${p.key}: gap_aim.${k} is empty or too long`);
   if (!["stated", "inferred"].includes(g.basis)) fail(`paper ${p.key}: gap_aim.basis ${g.basis}`);
 }
-// figures (optional per paper, additive): papers from 2020 on only. An image (img, thumb) only under an allowed licence
+// figures (optional per paper, additive): papers from 2010 on only. An image (img, thumb) only under an allowed licence
 // and not third-party material; any other figure has no image, only a link to the publisher (https, new tab in the
 // viewer). A caption is ours (own) or the published one (verbatim, only with an image), or there is none.
 const ALLOWED = new Set(["cc-by", "cc-by-sa", "cc0"]);
@@ -151,7 +151,7 @@ const figIds = new Set(), figFiles = new Set();
 let nImg = 0, nLink = 0;
 for (const p of D.papers) {
   if (!("figures" in p)) continue;
-  if (p.year < 2020) fail(`paper ${p.key} (${p.year}): figures are only for papers from 2020 on`);
+  if (p.year < 2010) fail(`paper ${p.key} (${p.year}): figures are only for papers from 2010 on`);
   if (!Array.isArray(p.figures) || !p.figures.length) fail(`paper ${p.key}: figures is an empty or no list`);
   if ((p.figures || []).filter(f => f.role === "top").length > 1) fail(`paper ${p.key}: more than one top figure`);
   for (const f of p.figures || []) {

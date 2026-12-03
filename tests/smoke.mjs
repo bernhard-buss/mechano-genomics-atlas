@@ -709,7 +709,7 @@ function run(screen, opts = {}) {
       const figs = D.papers.flatMap(pp => (pp.figures || []).map(f => ({ ...f, paper: pp.key, year: pp.year })));
       if (!figs.some(f => f.img) || !figs.some(f => !f.img)) fail(`${screen}: the data have no image or no link figure to test`);
       for (const f of figs) {
-        if (f.year < 2020) fail(`${screen}: figure ${f.id} on a paper before 2020`);
+        if (f.year < 2010) fail(`${screen}: figure ${f.id} on a paper before 2010`);
         if (f.img && (!ALLOWED.includes(f.licence) || f.third_party)) fail(`${screen}: figure ${f.id} is an image under ${f.licence}`);
       }
       const esc_ = t => t.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
@@ -733,7 +733,8 @@ function run(screen, opts = {}) {
       {
         const withGap = D.papers.filter(pp => pp.gap_aim);
         const pk = (figs.find(f => f.role === "top") || {}).paper, pp = D.papers.find(x => x.key === pk);
-        const own = pp.gap_aim;
+        const own = pp.gap_aim, ownMarks = pp.marks;
+        delete pp.marks;                                   // the real marks belong to the real texts, not to the stand-ins below
         for (const basis of ["stated", "inferred"]) {
           pp.gap_aim = { gap: "What was open <before>.", aim: "What they set out to do.", basis };
           const h = M.paperPanel(pk), iG = h.indexOf('class="gapaim"'), iF = h.indexOf('class="fig'), iL = h.indexOf('<div class="links">'), iC = h.indexOf("<h3>Claims");
@@ -743,6 +744,7 @@ function run(screen, opts = {}) {
           if (!/data-help="papers\/gap"/.test(h)) fail(`${screen}: Gap and aim has no help link`);
         }
         pp.gap_aim = own; if (!own) delete pp.gap_aim;
+        if (ownMarks) pp.marks = ownMarks;
         const none = D.papers.find(x => !x.gap_aim);
         if (none && /class="gapaim"/.test(M.paperPanel(none.key))) fail(`${screen}: a paper without a gap shows the section`);
         for (const x of withGap) if (!/class="gapaim"/.test(M.paperPanel(x.key))) fail(`${screen}: ${x.key} has a gap_aim but no section`);
