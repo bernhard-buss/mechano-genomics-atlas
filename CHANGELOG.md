@@ -2,6 +2,12 @@
 
 Newest version first. Each entry says what you can do or see differently.
 
+## 0.13.3 — 2026-12-03
+
+Data:
+
+- **Every paper from 2010 on that has a suitable figure now shows it: 246 papers.** The older papers, from 2012 back to 2010, and the last open papers are in, so the figures reach all the way down to 2010. In all, 156 figures are shown as images (92 papers, the open CC BY ones) and 258 as link cards to the publisher's article with a short caption. The additions since 0.13.1 are mostly in the fields of nuclear and chromatin mechanics, cell geometry, TGF-β and the ageing of skin, and imaging of the skin. Sixteen papers have no figure to show (reviews and editorials without one, table-only studies, chapter-numbered figures, and clinical photographs); seven figures carry a licence we could not confirm and are shown as link cards.
+
 ## 0.13.2 — 2026-12-03
 
 Display:
