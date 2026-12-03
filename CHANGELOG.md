@@ -2,6 +2,16 @@
 
 Newest version first. Each entry says what you can do or see differently.
 
+## 0.13.0 — 2026-12-03
+
+Details panel:
+
+- **The details come in sections.** Under the title, authors, links, Gap and aim and the main figure, a paper's or claim's details are now closed sections with a count: the claims, what builds on it, what it builds on, work outside the atlas, background and further figures. A paper with one or two claims opens on them. A click on a heading opens or closes its section, and one you open or close stays so for the next paper in this browser.
+- **One row of links to jump between them.** The row sits above the sections, scrolls up with the page and then stays at the top of the panel; a link opens its section and takes you there, and *Expand all* / *Collapse all* sit at its end. It is the same on a wide screen, a narrow one and a phone, upright or on its side.
+- **Long lists are shorter.** The later work that builds on a paper shows its first 20 entries, with *Show all* for the rest.
+- **Links still land where they point.** A link to a figure, or a claim selected on the map, opens the section it is in. Back, starring, recently viewed, the glossary cards and the term filter work as before.
+- **Keyboard.** Tab to a heading, Enter or Space opens it, ↑ ↓ Home End move between headings, Esc inside a section returns to its heading. The help has a new entry, *Sections of the details*.
+
 ## 0.12.1 — 2026-12-03
 
 Data:
