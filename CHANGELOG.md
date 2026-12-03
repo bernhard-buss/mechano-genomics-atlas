@@ -2,6 +2,14 @@
 
 Newest version first. Each entry says what you can do or see differently.
 
+## 0.12.0 — 2026-12-03
+
+Glossary:
+
+- **A term on the map.** *Show on the map*, on a term's card, in its panel or in the glossary, fades every paper and claim that does not carry the term, so you see where it sits in the atlas; nothing is removed, and a chip at the lower left of the map, above *Starred only*, names the term and counts its claims and papers. A term brings its narrower terms with it (chromatin includes heterochromatin, euchromatin and chromatin compaction); a tick box turns that off. The filter stays while you move about, also through Back, *Starred only* and *Recently viewed*, and a copied link carries it. Esc, the chip's × or *Clear the filter* removes it.
+- **Comparing terms.** *Compare with…*, on a card, in a term's panel or on a row of the glossary, opens the glossary to pick more terms; the map then rings what carries all of them. The panel counts the claims and papers of each term and of all together, lists the claims with all the terms first, then each term's own claims, then the steps of the model that name each term and the papers behind them. Claims are shown as the papers state them.
+- **In the glossary.** Each row has *On the map* and *Compare with…*; in the help, two new entries explain the filter and the comparison.
+
 ## 0.11.6 — 2026-12-03
 
 - **The term card's × closes it reliably.** Clicking the × on a glossary term's popup no longer brings the card straight back; Esc still closes it, and the close button is a larger target, especially on a phone.
