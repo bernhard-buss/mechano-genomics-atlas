@@ -26,8 +26,8 @@ they are published. The claims are drafted by AI models (Claude Opus and Fable,
 Gemini Carbon and Neon, ChatGPT Astra and Sol, and Grok 4.8) from the full
 texts, their numbers are checked by script against the papers, and they are
 reviewed in samples. The page says how each claim was checked (Help › Claims).
-Every paper has a short gap and aim (stated, or inferred and marked so). Some
-papers from 2010 on show a figure, where the licence allows it, or a link to
+Every paper has a short gap and aim (stated, or inferred and marked so). Many
+papers show a figure, where the licence allows it, or a link to
 the publisher. The tree of fields is a draft.
 
 ## How it is made

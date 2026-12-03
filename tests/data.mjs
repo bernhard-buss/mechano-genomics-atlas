@@ -143,24 +143,23 @@ for (const p of D.papers) {
   for (const k of ["gap", "aim"]) if (typeof g[k] !== "string" || !g[k].trim() || g[k].split(/\s+/).length > 70) fail(`paper ${p.key}: gap_aim.${k} is empty or too long`);
   if (!["stated", "inferred"].includes(g.basis)) fail(`paper ${p.key}: gap_aim.basis ${g.basis}`);
 }
-// figures (optional per paper, additive): papers from 2010 on only. An image (img, thumb) only under an allowed licence
+// figures (optional per paper, additive): any year. A label is as printed (Fig. 3, Fig. 31.1, Fig. 2-1, Fig. II). An image (img, thumb) only under an allowed licence
 // and not third-party material; any other figure has no image, only a link to the publisher (https, new tab in the
 // viewer). A caption is ours (own) or the published one (verbatim, only with an image), or there is none.
-const ALLOWED = new Set(["cc-by", "cc-by-sa", "cc0"]);
+const ALLOWED = new Set(["cc-by", "cc-by-sa", "cc0", "public-domain"]);
 const figIds = new Set(), figFiles = new Set();
 let nImg = 0, nLink = 0;
 for (const p of D.papers) {
   if (!("figures" in p)) continue;
-  if (p.year < 2010) fail(`paper ${p.key} (${p.year}): figures are only for papers from 2010 on`);
   if (!Array.isArray(p.figures) || !p.figures.length) fail(`paper ${p.key}: figures is an empty or no list`);
   if ((p.figures || []).filter(f => f.role === "top").length > 1) fail(`paper ${p.key}: more than one top figure`);
   for (const f of p.figures || []) {
     if (figIds.has(f.id)) fail(`figure ${f.id}: twice`);
     figIds.add(f.id);
-    if (!f.id.startsWith(p.key + ".f") || !/^Fig\. \d+$/.test(f.label) || !["top", "claim"].includes(f.role)) fail(`figure ${f.id}: id, label or role`);
+    if (!f.id.startsWith(p.key + ".f") || !/^Fig\. (\d+([.-]\d+)?|[IVXL]+)$/.test(f.label) || !["top", "claim"].includes(f.role)) fail(`figure ${f.id}: id, label or role`);
     for (const c of f.claims || []) if (!claims.has(c) || claims.get(c).paper !== p.key) fail(`figure ${f.id}: claim ${c} is no claim of ${p.key}`);
     if (!/^https:\/\//.test(f.link || "") || !["figure", "paper"].includes(f.link_level)) fail(`figure ${f.id}: link ${f.link}`);
-    if (p.doi && p.doi.toLowerCase().startsWith("10.1038/") ? f.link !== `https://www.nature.com/articles/${p.doi.split("/").slice(1).join("/")}#Fig${f.label.slice(5)}` : f.link !== `https://doi.org/${p.doi}`) fail(`figure ${f.id}: link ${f.link} is not the figure (nature.com) or DOI address`);
+    if (p.doi && p.doi.toLowerCase().startsWith("10.1038/") && /^Fig\. \d+$/.test(f.label) ? f.link !== `https://www.nature.com/articles/${p.doi.split("/").slice(1).join("/")}#Fig${f.label.slice(5)}` : f.link !== `https://doi.org/${p.doi}`) fail(`figure ${f.id}: link ${f.link} is not the figure (nature.com) or DOI address`);
     if ("caption" in f ? !(typeof f.caption === "string" && f.caption.trim() && ["own", "verbatim"].includes(f.caption_source)) : "caption_source" in f) fail(`figure ${f.id}: caption and caption_source`);
     if (f.caption_source === "verbatim" && !f.img) fail(`figure ${f.id}: a verbatim caption without an image`);
     if ("img" in f) {

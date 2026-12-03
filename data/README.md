@@ -34,9 +34,9 @@ Optional top-level `start` (a field id): the field the viewer opens on at a bare
 
 `fields` holds only the fields that have a drawn paper, and their ancestors (a field without papers is left out until it has one), in tree order with `order` counting from 0. A field's `parent` is its place in the tree; its `id` is a path below the parent, except below a top-level field that keeps the ids its children had (`physics`, not `mechano-genomics/physics`), so a field is found by following `parent`, never by the spelling of its id. Ids are unique. Optional `vocab.chains` (additive): the model chains of other top-level fields, `{name: {label, levels: [{id, label}]}}`; a claim's `model` is exported only where it is on the default chain (`vocab.levels`), which is all the viewer draws.
 
-Optional per paper (additive, `schema` stays 1), only for papers from 2010 on: `figures`, a list of
-`{id, label, role (top | claim), claims (claim ids), licence, link, link_level (figure | paper), caption?, caption_source? (own | verbatim)}`.
-A figure whose licence allows it here (CC BY, CC BY-SA, CC0, not third-party material) also has `img` and `thumb`
+Optional per paper (additive, `schema` stays 1): `figures`, a list of
+`{id, label (as printed: `Fig. 3`, `Fig. 31.1`, `Fig. 2-1`, `Fig. II`), role (top | claim), claims (claim ids), licence, link, link_level (figure | paper), caption?, caption_source? (own | verbatim)}`.
+A figure whose licence allows it here (CC BY, CC BY-SA, CC0, public domain, not third-party material) also has `img` and `thumb`
 (files in `data/figures/`: the original as published and an 800 px WebP preview), `w`, `h` and `attribution`; any other
 figure has no image (optional `third_party: true`), and the viewer links to it at the publisher. `data/figures/` holds
 only the images that figures name.

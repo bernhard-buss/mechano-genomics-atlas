@@ -672,7 +672,7 @@ body.tfon #hovercard{bottom:calc(54px + var(--tbh,60px))}
 <script src="data/atlas.js"></script>
 <script>
 "use strict";
-const VERSION = "0.13.5";
+const VERSION = "0.13.6";
 
 // >>> layout
 // Pure functions: the same data and view give the same picture (tests/layout.mjs runs this block).
@@ -2167,7 +2167,7 @@ function gapHtml(key) {
     `<p><b>Gap.</b> ${marked(g.gap, (P.get(key).marks || {}).gap)}</p><p><b>Aim.</b> ${marked(g.aim, (P.get(key).marks || {}).aim)}</p></section>`;
 }
 // ---------- figures ----------
-// A paper's figures (papers from 2010 on): `img` only where the licence allows it on this site (CC BY, CC BY-SA,
+// A paper's figures: `img` only where the licence allows it on this site (CC BY, CC BY-SA,
 // CC0, not third-party material: the export decides); every other figure is a link card that opens the publisher in a
 // new tab. In one panel a figure appears once: later claims that show it get a chip pointing at it.
 const FIG = new Map(), claimFigs = new Map();
@@ -2175,11 +2175,11 @@ for (const p of D.papers) for (const f of p.figures || []) {
   FIG.set(f.id, { ...f, paper: p.key });
   for (const c of f.claims) { if (!claimFigs.has(c)) claimFigs.set(c, []); claimFigs.get(c).push(f.id); }
 }
-const LICENCE = { "cc-by": "CC BY", "cc-by-sa": "CC BY-SA", "cc0": "CC0", "cc-by-nc": "CC BY-NC", "cc-by-nd": "CC BY-ND",
+const LICENCE = { "cc-by": "CC BY", "cc-by-sa": "CC BY-SA", "cc0": "CC0", "public-domain": "public domain", "cc-by-nc": "CC BY-NC", "cc-by-nd": "CC BY-ND",
   "cc-by-nc-sa": "CC BY-NC-SA", "cc-by-nc-nd": "CC BY-NC-ND", "all rights reserved": "all rights reserved", "unknown": "unknown" };
 const extA = (href, inner, cls) => `<a${cls ? ` class="${cls}"` : ""} href="${esc(href)}" target="_blank" rel="noopener noreferrer">${inner}</a>`;
 const ficon = `<span class="ficon" aria-hidden="true"><svg width="22" height="18" viewBox="0 0 22 18"><rect x="1" y="1" width="20" height="16" rx="2" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M3 15l5-6 4 4 3-3 4 5" fill="none" stroke="currentColor" stroke-width="1.4"/><circle cx="15.5" cy="5.5" r="1.6" fill="currentColor"/></svg></span>`;
-const figWhy = f => f.third_party ? "Not shown here: it holds third-party material." : ["cc-by", "cc-by-sa", "cc0"].includes(f.licence) ? "Not stored here yet." : `Not shown here: its licence (${LICENCE[f.licence] || f.licence}) does not allow it on this site.`;
+const figWhy = f => f.third_party ? "Not shown here: it holds third-party material." : ["cc-by", "cc-by-sa", "cc0", "public-domain"].includes(f.licence) ? "Not stored here yet." : `Not shown here: its licence (${LICENCE[f.licence] || f.licence}) does not allow it on this site.`;
 const figWhere = f => f.link_level === "figure" ? "" : ` The link opens the paper; ${f.label} is in it.`;
 // the caption: ours (caption_source own) or the published one (verbatim, only with an image); none rather than invented
 const figCaption = f => !f.caption ? "" : f.caption_source === "verbatim" ? ` · <q class="fcap">${esc(f.caption)}</q>` : ` · <span class="fcap">${esc(f.caption)}</span>`;
@@ -3048,10 +3048,10 @@ const HELP = [
       <p>Abstracts are not shown: most belong to their publishers. The links lead to the paper (DOI), PubMed and OpenAlex, where those numbers exist.</p>`],
     ["gap", "Gap and aim", () => `<p>Under a paper's title and links, <b>Gap and aim</b> says in two short sentences which gap in knowledge (or in method) the authors set out to close, and what they did to close it. It is written in our own words from the paper's full text, never from its abstract alone, and nothing in it goes beyond what the paper says. It is given for ${n("gapReach")} papers.</p>
       <p>Most papers state their gap and aim themselves (${n("gapStated")}), typically at the end of the introduction. Where a paper does not, it is read from the paper as a whole and marked <span class="inf">inferred</span> (${n("gapInferred")}).</p>`],
-    ["figures", "Figures", () => `<p>Some papers from 2010 on show a figure in the details: the main one sits under <b>Gap and aim</b>, always in view; any further figures have their own section (${hl("papers/groups", "sections of the details")}).</p>
-      <p>Where the licence allows it on this site (CC BY, CC BY-SA or CC0, and the figure is not borrowed from a third party), a preview is shown. A click opens it at full size: <kbd>Esc</kbd>, a click outside, the close button or Back closes it; <kbd>←</kbd> <kbd>→</kbd> step through the figures of the panel; <kbd>F</kbd> (or a click on the image) switches between fitting the window and 100%.</p>
+    ["figures", "Figures", () => `<p>Many papers show a figure in the details: the main one sits under <b>Gap and aim</b>, always in view; any further figures have their own section (${hl("papers/groups", "sections of the details")}).</p>
+      <p>Where the licence allows it on this site (CC BY, CC BY-SA, CC0 or public domain, and the figure is not borrowed from a third party), a preview is shown. A click opens it at full size: <kbd>Esc</kbd>, a click outside, the close button or Back closes it; <kbd>←</kbd> <kbd>→</kbd> step through the figures of the panel; <kbd>F</kbd> (or a click on the image) switches between fitting the window and 100%.</p>
       <p>Otherwise the figure is a card with a link to the publisher (or to the paper, when the publisher has no direct link to the figure). The card says why it is not shown here: the licence does not allow it, it holds third-party material, or it is not stored here yet.</p>
-      <p>Each figure carries a short caption (ours, or the published wording in quotation marks) and a credit with the licence. A copied address can open a figure with <code>#fig/…</code> (${hl("start/share", "share a view")}).</p>`],
+      <p>Each figure carries a short caption (ours, or the published wording in quotation marks) and a credit with the licence. Its label is as printed in the paper (for example <i>Fig. 3</i>, <i>Fig. 31.1</i> in a book chapter, or <i>Fig. II</i> in a box). A copied address can open a figure with <code>#fig/…</code> (${hl("start/share", "share a view")}).</p>`],
     ["groups", "Sections of the details", () => `<p>Below the title, authors, links, <b>Gap and aim</b> and the top figure (always in view; ${hl("papers/figures", "figures")}), the details of a paper or claim come in <b>sections</b>: the claims, what builds on it, what it builds on, background, more figures. Each section is a heading with its count; it starts closed (a paper with one or two claims starts with them open). A click on the heading opens or closes it.</p>
       <p>The row of links above the sections jumps to one and opens it. It scrolls up with the page and then stays at the top of the panel, so it is always at hand; <b>Expand all</b> and <b>Collapse all</b> sit at its end. The row works the same on a wide screen, on a narrow one and on a phone.</p>
       <p>A section you open or close with its heading stays so for the next paper (or claim) too, in this browser; the links and <b>Expand all</b> do not change that. With the keyboard: Tab to a heading, Enter or Space opens it, ↑ ↓ Home End move between headings, Esc inside a section goes back to its heading. A section with nothing in it is left out. A link to a figure or a claim opens the section it is in.</p>`],

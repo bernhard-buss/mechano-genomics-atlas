@@ -15594,6 +15594,86 @@ window.MGA = {
     "aim": "To describe fluorescence anisotropy imaging as a method for probing chromatin structure and dynamics in living cells.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "makhija2014anisotropy.f1",
+     "label": "Fig. 31.1",
+     "role": "top",
+     "claims": [
+      "makhija2014anisotropy.1"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1201/b17566-35",
+     "link_level": "paper",
+     "caption": "Principle of fluorescence anisotropy imaging, where depolarization of the emission reports the rotational mobility of the fluorophore, and the microscope set-up.",
+     "caption_source": "own"
+    },
+    {
+     "id": "makhija2014anisotropy.f2",
+     "label": "Fig. 31.2",
+     "role": "claim",
+     "claims": [
+      "makhija2014anisotropy.1"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1201/b17566-35",
+     "link_level": "paper",
+     "caption": "Anisotropy of H2B-EGFP maps chromatin structure: heterochromatin, marked by HP1α, shows high anisotropy, euchromatin low, with histograms of the two regions.",
+     "caption_source": "own"
+    },
+    {
+     "id": "makhija2014anisotropy.f3",
+     "label": "Fig. 31.3",
+     "role": "claim",
+     "claims": [
+      "makhija2014anisotropy.1"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1201/b17566-35",
+     "link_level": "paper",
+     "caption": "The anisotropy maps compared with markers of silent chromatin (H3K9me3), active chromatin (H3K9ac) and active RNA polymerase II.",
+     "caption_source": "own"
+    },
+    {
+     "id": "makhija2014anisotropy.f4",
+     "label": "Fig. 31.6",
+     "role": "claim",
+     "claims": [
+      "makhija2014anisotropy.2"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1201/b17566-35",
+     "link_level": "paper",
+     "caption": "Chromatin dynamics at local sites: anisotropy time series and correlation curves for heterochromatin and euchromatin regions.",
+     "caption_source": "own"
+    },
+    {
+     "id": "makhija2014anisotropy.f5",
+     "label": "Fig. 31.7",
+     "role": "claim",
+     "claims": [
+      "makhija2014anisotropy.2"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1201/b17566-35",
+     "link_level": "paper",
+     "caption": "Cells on triangular and circular micropatterns differ in chromatin dynamics, from the anisotropy correlation curves and drop rates.",
+     "caption_source": "own"
+    },
+    {
+     "id": "makhija2014anisotropy.f6",
+     "label": "Fig. 31.8",
+     "role": "claim",
+     "claims": [
+      "makhija2014anisotropy.2"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1201/b17566-35",
+     "link_level": "paper",
+     "caption": "Chromatin dynamics of embryonic stem cells compared with differentiated embryonic fibroblasts, from anisotropy correlation curves and local drop rates.",
+     "caption_source": "own"
+    }
+   ],
    "marks": {
     "title": "8,17,21",
     "gap": "12,21,21;22,32,24",
@@ -17004,6 +17084,73 @@ window.MGA = {
     "aim": "To summarize the physical and chemical links between the matrix and 3D chromosome organization, from LINC complexes and nuclear mechanotransduction to the role of cell geometry in modular gene regulation.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "wang2016geometry.f1",
+     "label": "Fig. 10.1",
+     "role": "top",
+     "claims": [
+      "wang2016geometry.1"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1007/978-1-4939-5617-3_10",
+     "link_level": "paper",
+     "caption": "Cells on micropatterned fibronectin of different shapes show a different actin organization and nuclear shape, imaged with phalloidin and Hoechst.",
+     "caption_source": "own"
+    },
+    {
+     "id": "wang2016geometry.f2",
+     "label": "Fig. 10.2",
+     "role": "claim",
+     "claims": [
+      "wang2016geometry.1"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1007/978-1-4939-5617-3_10",
+     "link_level": "paper",
+     "caption": "Cell geometry changes nuclear area fluctuations and the forces on the nucleus: time traces and kymographs of the nuclear periphery, and a sketch of the actin and microtubule forces.",
+     "caption_source": "own"
+    },
+    {
+     "id": "wang2016geometry.f3",
+     "label": "Fig. 10.3",
+     "role": "claim",
+     "claims": [
+      "wang2016geometry.2"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1007/978-1-4939-5617-3_10",
+     "link_level": "paper",
+     "caption": "Geometric constraints change the epigenetic state of chromatin: heterochromatin and euchromatin marks (H3K9ac, H3K27me3, H3K9me3, CENP-A) compared in cells on rectangular and circular patterns.",
+     "caption_source": "own"
+    },
+    {
+     "id": "wang2016geometry.f4",
+     "label": "Fig. 10.4",
+     "role": "claim",
+     "claims": [
+      "wang2016geometry.2"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1007/978-1-4939-5617-3_10",
+     "link_level": "paper",
+     "caption": "Fluorescence anisotropy maps and anisotropy correlation curves show that cell geometry changes how fast chromatin compaction fluctuates.",
+     "caption_source": "own"
+    },
+    {
+     "id": "wang2016geometry.f5",
+     "label": "Fig. 10.7",
+     "role": "claim",
+     "claims": [
+      "wang2016geometry.2"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1007/978-1-4939-5617-3_10",
+     "link_level": "paper",
+     "caption": "Cell geometry shifts the nuclear positions of two chromosomes and their distance, from labelled chromosome territories in cells on rectangular and circular patterns.",
+     "caption_source": "own"
+    }
+   ],
    "marks": {
     "title": "8,21,3;25,42,17;75,90,36",
     "gap": "25,32,15;44,53,21",
@@ -17122,6 +17269,23 @@ window.MGA = {
     "aim": "To argue, from recent work, that dermal adipocytes, including their transition into myofibroblasts, are a distinct tissue and a possible metabolic target.",
     "basis": "inferred"
    },
+   "figures": [
+    {
+     "id": "kruglikov2016dermal.f1",
+     "label": "Fig. I",
+     "role": "top",
+     "claims": [
+      "kruglikov2016dermal.1",
+      "kruglikov2016dermal.2"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1016/j.tem.2015.11.002",
+     "link_level": "paper",
+     "caption": "Box 1: layered dermal white adipose tissue in mouse skin at room temperature and after cold exposure, where it thickens, and in human skin, where it clusters around the hair follicle units.",
+     "caption_source": "own",
+     "third_party": true
+    }
+   ],
    "marks": {
     "title": "0,6,65;7,17,72",
     "gap": "0,20,72;75,87,71;130,135,49",
@@ -22998,6 +23162,36 @@ window.MGA = {
     "aim": "To count and measure the components of sole skin from six formalin-fixed cadavers, three men and three women, by histology.",
     "basis": "inferred"
    },
+   "figures": [
+    {
+     "id": "kumar2021sole.f1",
+     "label": "Fig. 1.1",
+     "role": "top",
+     "claims": [
+      "kumar2021sole.1",
+      "kumar2021sole.2"
+     ],
+     "licence": "unknown",
+     "link": "https://doi.org/10.31782/ijcrr.2021.132422",
+     "link_level": "paper",
+     "caption": "H&E micrographs of the sole skin of a male cadaver at three magnifications, with the stratum corneum, sweat glands and the dermal layers labelled.",
+     "caption_source": "own"
+    },
+    {
+     "id": "kumar2021sole.f2",
+     "label": "Fig. 1.2",
+     "role": "claim",
+     "claims": [
+      "kumar2021sole.1",
+      "kumar2021sole.2"
+     ],
+     "licence": "unknown",
+     "link": "https://doi.org/10.31782/ijcrr.2021.132422",
+     "link_level": "paper",
+     "caption": "H&E micrographs of the sole skin of a female cadaver at two magnifications, with the epidermis, sweat glands, stratum corneum and stratum granulosum labelled.",
+     "caption_source": "own"
+    }
+   ],
    "marks": {
     "title": "42,46,63",
     "gap": "10,29,73;43,47,63",
@@ -25137,6 +25331,73 @@ window.MGA = {
     "aim": "To work out, in a doctoral thesis, the transcriptional regulation (including Lef1), the cytoskeletal pathways and the chromatin reorganization of mechanically induced reprogramming, and to rejuvenate aged fibroblasts in a human skin model.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "yuan2023thesis.f1",
+     "label": "Fig. 2-7",
+     "role": "top",
+     "claims": [
+      "yuan2023thesis.1"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.3929/ethz-b-000651319",
+     "link_level": "paper",
+     "caption": "Network analysis of the time-lapse RNA-seq of confined fibroblasts: Lef1 emerges as a central regulator, with regulators and reprogramming factors marked, and a table of the top regulators by fold change and number of targets.",
+     "caption_source": "own"
+    },
+    {
+     "id": "yuan2023thesis.f2",
+     "label": "Fig. 2-3",
+     "role": "claim",
+     "claims": [
+      "yuan2023thesis.2"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.3929/ethz-b-000651319",
+     "link_level": "paper",
+     "caption": "Live and dead cells in the confined colonies at day 2, 4 and 10, with the dead fraction rising over time.",
+     "caption_source": "own"
+    },
+    {
+     "id": "yuan2023thesis.f3",
+     "label": "Fig. 3-1",
+     "role": "claim",
+     "claims": [
+      "yuan2023thesis.3"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.3929/ethz-b-000651319",
+     "link_level": "paper",
+     "caption": "Schematic of the sequence: fibroblasts on micropatterns form spheroids by day 6, then are embedded in a collagen hydrogel and re-differentiate into a fibroblast network.",
+     "caption_source": "own"
+    },
+    {
+     "id": "yuan2023thesis.f4",
+     "label": "Fig. 3-8",
+     "role": "claim",
+     "claims": [
+      "yuan2023thesis.4"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.3929/ethz-b-000651319",
+     "link_level": "paper",
+     "caption": "Linear discriminant analysis on nuclear shape and chromatin features separates young from old fibroblasts (70% accuracy), with the top features and the nuclear aspect ratio of young, old and rejuvenated cells.",
+     "caption_source": "own"
+    },
+    {
+     "id": "yuan2023thesis.f5",
+     "label": "Fig. 4-2",
+     "role": "claim",
+     "claims": [
+      "yuan2023thesis.5"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.3929/ethz-b-000651319",
+     "link_level": "paper",
+     "caption": "Collagen I, elastin and fibronectin in the aged skin model after implanting old, young or partially reprogrammed cells: sections stained and quantified, with the partially reprogrammed cells giving the largest increase.",
+     "caption_source": "own"
+    }
+   ],
    "marks": {
     "title": "0,15,34;31,40,21;89,102,42",
     "gap": "10,28,1;33,42,42",

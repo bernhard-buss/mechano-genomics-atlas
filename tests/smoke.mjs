@@ -764,11 +764,10 @@ function run(screen, opts = {}) {
     // link card to the publisher in a new tab with its caption; one figure once per panel; the lightbox closes by Esc,
     // a click outside the image, its close button and the browser's back
     {
-      const ALLOWED = ["cc-by", "cc-by-sa", "cc0"];
+      const ALLOWED = ["cc-by", "cc-by-sa", "cc0", "public-domain"];
       const figs = D.papers.flatMap(pp => (pp.figures || []).map(f => ({ ...f, paper: pp.key, year: pp.year })));
       if (!figs.some(f => f.img) || !figs.some(f => !f.img)) fail(`${screen}: the data have no image or no link figure to test`);
       for (const f of figs) {
-        if (f.year < 2010) fail(`${screen}: figure ${f.id} on a paper before 2010`);
         if (f.img && (!ALLOWED.includes(f.licence) || f.third_party)) fail(`${screen}: figure ${f.id} is an image under ${f.licence}`);
       }
       const esc_ = t => t.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
@@ -807,6 +806,20 @@ function run(screen, opts = {}) {
         const none = D.papers.find(x => !x.gap_aim);
         if (none && /class="gapaim"/.test(M.paperPanel(none.key))) fail(`${screen}: a paper without a gap shows the section`);
         for (const x of withGap) if (!/class="gapaim"/.test(M.paperPanel(x.key))) fail(`${screen}: ${x.key} has a gap_aim but no section`);
+      }
+      // labels as printed: chapter-numbered (Fig. 31.1, Fig. 2-1) and Roman (Fig. II) ones show in the panel, the large view
+      // and the address like any other, and the address parses back to the figure
+      {
+        const odd = figs.filter(f => !/^Fig\. \d+$/.test(f.label));
+        if (!odd.length || !odd.some(f => /^Fig\. \d+[.-]\d+$/.test(f.label)) || !odd.some(f => /^Fig\. [IVXL]+$/.test(f.label))) fail(`${screen}: the data have no chapter-numbered and no Roman-numbered figure label to test`);
+        for (const f of odd) {
+          M.select(f.paper); await drain();
+          if (!M.paperPanel(f.paper).includes(f.label)) fail(`${screen}: ${f.id} (${f.label}) is not labelled in its panel`);
+          M.openFig(f.id); await drain();
+          if (!byId.get("lightbox").open || location.hash !== "#fig/" + encodeURIComponent(f.id) || !byId.get("lbtitle").textContent.includes(f.label) || !byId.get("lbcap").innerHTML.includes("<b>" + f.label + "</b>")) fail(`${screen}: the large view of ${f.id} does not show ${f.label}`);
+          document.fire("keydown", { key: "Escape" }); await drain();
+          if (byId.get("lightbox").open) fail(`${screen}: Esc does not close the large view of ${f.id}`);
+        }
       }
       // the lightbox
       const lb = byId.get("lightbox"), img = figs.find(f => f.img), link = figs.find(f => !f.img);

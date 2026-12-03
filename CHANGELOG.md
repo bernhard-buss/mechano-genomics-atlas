@@ -2,6 +2,17 @@
 
 Newest version first. Each entry says what you can do or see differently.
 
+## 0.13.6 — 2026-12-03
+
+Data:
+
+- **Figures for five more papers, including book chapters and a thesis.** *Chromatin, nuclear mechanics:* the Wang 2016 chapter on cell geometry and chromosome organization and the Makhija 2014 handbook chapter on fluorescence anisotropy imaging. *Mechanotransduction, reprogramming:* Yuan 2023 (ETH thesis on confined-growth reprogramming and rejuvenation). *Skin structure:* Kumar 2021 (sole skin) and Kruglikov 2016 (dermal fat). All five are closed or without an open licence, so each figure is a card that opens the publisher, with a short caption.
+- **Figures are now allowed for papers of any year.** Until now they were limited to papers from 2010 on.
+
+What you see:
+
+- **Figure labels are shown as printed.** Chapter-numbered figures (*Fig. 31.1*, *Fig. 2-7*) and Roman-numbered ones from boxes (*Fig. I*) now appear in the details, the large view and `#fig/…` links like any other label. Public-domain images (US government work, or an expired copyright) may now be shown; the Figures help topic and the licence credit know the term.
+
 ## 0.13.5 — 2026-12-03
 
 Data:
