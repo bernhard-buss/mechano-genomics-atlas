@@ -2,6 +2,13 @@
 
 Newest version first. Each entry says what you can do or see differently.
 
+## 0.9.3 — 2026-12-03
+
+Navigation:
+
+- **Recently viewed, in the search box.** A click in the empty search box (or the `/` key) opens a *Recently viewed* list under it: the last ten papers and claims you opened in the details, newest first, each once (looking at one again moves it to the top). Each row shows a dot for a paper or a diamond for a claim in its field's colour, a ★ if it is starred, its name and text, and when you looked at it (*5 min ago*; the exact time on hover). Pick one with a click, or with the arrow keys and Enter, as you would a search result; Esc closes the list. As soon as you type, the search results take its place, and clearing the box brings it back. With nothing viewed yet the list says so.
+- **Kept in this browser.** The list survives a reload and the logo's reset, but is not shared between browsers. In private mode it lasts as long as the page. Papers or claims that have left the atlas drop out, and a claim that was merged into another shows as that claim.
+
 ## 0.9.2 — 2026-12-03
 
 - **Figures in the panels.** A paper from 2020 on can now show its figures: its main figure under the title and links, above the claims, and a claim's figure under the claim it supports. A figure appears once per panel; a later claim that rests on the same figure shows a small *shown above* link instead of repeating it. Papers before 2020 have no figures yet.

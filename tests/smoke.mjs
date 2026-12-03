@@ -140,6 +140,7 @@ function run(screen, opts = {}) {
     if (opts.start) ctx.MGA.start = opts.start;            // the data may name the field the atlas opens on
     else delete ctx.MGA.start;                             // the plain runs open on the whole atlas, whatever the real data names
     if (opts.stars) store.set("mga_stars", JSON.stringify(opts.stars));
+    if (opts.recent) store.set("mga_recent", JSON.stringify(opts.recent));
     for (const [i, s] of scripts.entries()) vm.runInContext(s, ctx, { filename: `index.html#script${i}` });
     await drain();
     const M = ctx.__mga;
@@ -154,6 +155,7 @@ function run(screen, opts = {}) {
     // no prototype note and no talk of a pilot: the atlas holds every paper with its claims
     if (/prototype|pilot/i.test(html)) fail(`${screen}: the page still speaks of a prototype or a pilot`);
     if (!M.labels().length) fail(`${screen}: no names on the map`);
+    if (opts.recent) return recentScenario(opts, { M, D, st, byId, drain, store, screen });
     if (opts.stars || opts.noStorage) return starScenario(opts, { M, D, st, byId, drain, store, screen });
 
     // light or dark: the system's (light in this stub) until the switch in the header picks one, which then
@@ -805,12 +807,56 @@ function run(screen, opts = {}) {
       byId.get("backbtn").fire("click"); await drain();
       if (hi_() !== h1 || st().sel === p0) fail(`${screen}: Back does not step back (sel ${st().sel})`);
     }
+    // recently viewed: in the search's dropdown while the box is empty; newest first, each once, at most ten
+    {
+      const q = byId.get("q"), box = byId.get("results");
+      const [a, b] = D.papers.slice(-2).map(pp => pp.key), c = D.claims[3].id;
+      M.select(a); await drain(); M.select(b); await drain(); M.select(c); await drain(); M.select(a); await drain();
+      const r = M.recent().map(x => x.id);
+      if (r[0] !== a || r[1] !== c || r[2] !== b || new Set(r).size !== r.length) fail(`${screen}: recently viewed is not newest first and once each (${r.slice(0, 4)})`);
+      if (!JSON.parse(store.get("mga_recent") || "[]").some(x => x.id === c)) fail(`${screen}: recently viewed is not kept`);
+      M.toggleStar(c, true); M.select(null); await drain();
+      q.value = ""; q.fire("focus"); await drain();
+      const h = box.innerHTML;
+      if (box.hidden || !/Recently viewed/.test(h) || h.indexOf(`data-id="${a}"`) > h.indexOf(`data-id="${b}"`)) fail(`${screen}: focusing the empty search does not show recently viewed, newest first`);
+      const crow = (h.match(new RegExp(`<button[^>]*data-id="${c.replace(/\./g, "\\.")}"[\\s\\S]*?</button>`)) || [""])[0];
+      if (!/class="sw dia"/.test(crow) || !/favmark/.test(crow) || !/ago|just now/.test(crow) || !/title="[^"]+"/.test(crow)) fail(`${screen}: the claim's row lacks its diamond, its star or its time (${crow.slice(0, 200)})`);
+      if (!/<button[^>]*data-id="[^"]*"[^>]*><span class="sw" /.test(h.slice(h.indexOf(`data-id="${a}"`) - 60))) fail(`${screen}: the paper's row has no dot`);
+      M.toggleStar(c, false);
+      q.value = "mazumder"; q.fire("input"); await drain();
+      if (/Recently viewed/.test(box.innerHTML) || box.hidden) fail(`${screen}: typing does not switch to the search results`);
+      q.value = ""; q.fire("input"); await drain();
+      if (!/Recently viewed/.test(box.innerHTML) || box.hidden) fail(`${screen}: clearing the box does not bring recently viewed back`);
+      const pick = document.createElement("button"); pick.setAttribute("data-id", b);
+      box.fire("click", { target: pick }); await drain();
+      if (st().sel !== b || !box.hidden || M.recent()[0].id !== b) fail(`${screen}: picking a recent row does not open it (sel ${st().sel})`);
+      q.fire("focus"); await drain(); q.fire("keydown", { key: "Escape" }); await drain();
+      if (!box.hidden) fail(`${screen}: Esc does not close recently viewed`);
+      for (const pp of D.papers.slice(0, 12)) { M.select(pp.key); await drain(); }
+      if (M.recent().length !== 10) fail(`${screen}: recently viewed holds ${M.recent().length}, not the last ten`);
+      const t0 = Date.parse("2026-12-03T12:00:00Z");
+      if (M.ago(t0 - 5 * 60000, t0) !== "5 min ago" || M.ago(t0 - 10000, t0) !== "just now" || M.ago(t0 - 3 * 3600000, t0) !== "3 h ago" || M.ago(t0 - 86400000, t0) !== "yesterday") fail(`${screen}: relative times`);
+      M.select(null); await drain();
+    }
     for (const pp of D.papers) M.focus(pp.key);
     for (const c of D.claims) M.focus(c.id);
     await drain();
     M.select(null); await drain();
     return `${screen}: ${targets.length} help entries, ${D.papers.length} paper and ${D.claims.length} claim panels`;
   })().catch(e => fail(`${screen}: ${e.stack || e}`));
+}
+
+// Recently viewed from an earlier visit: a merged claim's old id is read as its claim, ids no longer in the atlas
+// are dropped, an id listed twice once, newest first; nothing viewed shows a hint
+async function recentScenario(opts, { M, D, st, byId, drain, store, screen }) {
+  const r = M.recent().map(x => x.id), [old, into] = Object.entries(D.same_as || {})[0] || [];
+  if (r.includes("gone1999paper") || r.includes(old) || (old && !r.includes(into))) fail(`${screen}+recent: kept ids not read right (${r})`);
+  if (r[0] !== D.papers[0].key || r.filter(x => x === D.papers[0].key).length !== 1) fail(`${screen}+recent: not newest first, once each (${r})`);
+  store.set("mga_recent", "not json"); M.loadRecent();
+  if (M.recent().length) fail(`${screen}+recent: broken storage is not read as nothing`);
+  byId.get("q").value = ""; M.showRecent();
+  if (!/Nothing viewed yet/.test(byId.get("results").innerHTML)) fail(`${screen}+recent: no hint with nothing viewed`);
+  return `${screen}+recent: ok`;
 }
 
 // Stars kept from an earlier visit: a merged claim's old id counts as the claim it went into, an id no longer in the
@@ -820,6 +866,8 @@ async function starScenario(opts, { M, D, st, byId, drain, store, screen }) {
     const k = D.papers[0].key;
     M.toggleStar(k); await drain();
     if (!M.stars().includes(k)) fail(`${screen}+nostorage: starring without storage fails`);
+    M.select(k); await drain();
+    if (!M.recent().length || M.recent()[0].id !== k) fail(`${screen}+nostorage: recently viewed without storage fails`);
     return `${screen}+nostorage: ok`;
   }
   const [old, into] = Object.entries(D.same_as || {})[0] || [];
@@ -858,6 +906,8 @@ for (const screen of ["desktop", "phone", "sideways"]) done.push(await run(scree
 done.push(await run("desktop", { start: "nucleus" }));
 { const d0 = JSON.parse(readFileSync(join(root, "data", "atlas.json"), "utf8")); done.push(await run("desktop", { stars: [...Object.keys(d0.same_as || {}).slice(0, 1), "gone1999paper", d0.papers[0].key] })); }
 done.push(await run("phone", { noStorage: true }));
+{ const d0 = JSON.parse(readFileSync(join(root, "data", "atlas.json"), "utf8")), n = Date.now(), old = Object.keys(d0.same_as || {})[0];
+  done.push(await run("desktop", { recent: [{ id: d0.papers[0].key, t: n - 1000 }, ...(old ? [{ id: old, t: n - 60000 }] : []), { id: "gone1999paper", t: n - 2000 }, { id: d0.papers[0].key, t: n - 90000 }, { id: d0.papers[1].key, t: n - 7200000 }] })); }
 done.push(await run("phone", { start: "mechanotransduction" }));
 { const real = JSON.parse(readFileSync(join(root, "data", "atlas.json"), "utf8")).start; if (real) done.push(await run("desktop", { start: real })); }   // the start the data names itself
 if (failures) process.exitCode = 1;

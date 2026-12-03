@@ -72,6 +72,9 @@ a{color:var(--accent)}
 #results .rk{font-weight:600}
 #results .rt{display:block;color:var(--soft);font-size:12.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 #results .none{padding:8px 10px;color:var(--soft)}
+#results .rhead{padding:6px 9px 3px;font-size:11.5px;font-weight:600;color:var(--soft)}
+#results .rago{float:right;margin-left:8px;color:var(--soft);font-size:11.5px;font-weight:400}
+.sw.dia{border-radius:1.5px;transform:rotate(45deg) scale(.82)}       /* a claim's diamond, as on the map */
 .tools{display:flex;align-items:center;gap:6px;order:3}
 .seg{display:inline-flex;border:1px solid var(--rule);border-radius:8px;overflow:hidden;background:var(--bg)}
 .seg button{border:0;background:transparent;padding:6px 11px;cursor:pointer;font-size:13px;white-space:nowrap}
@@ -526,7 +529,7 @@ kbd{font:11.5px ui-monospace,Menlo,monospace;border:1px solid var(--rule);border
 <script src="data/atlas.js"></script>
 <script>
 "use strict";
-const VERSION = "0.9.2";
+const VERSION = "0.9.3";
 
 // >>> layout
 // Pure functions: the same data and view give the same picture (tests/layout.mjs runs this block).
@@ -2113,6 +2116,7 @@ function overviewPanel() {
 function renderPanel() {
   const body = $("pbody");
   const id = S.sel || S.view.focus;     // with nothing selected, a centred paper's own details
+  if (id && !S.ext) noteViewed(id);
   body.innerHTML = backLink() + (S.ext ? externalPanel(S.ext) : !id ? overviewPanel() : isClaim(id) ? claimPanel(id) : paperPanel(id));
   body.scrollTop = 0;
 }
@@ -2450,6 +2454,52 @@ function searchAll(q, max = 12) {
   return out.slice(0, max);
 }
 let resIdx = -1;
+// ---------- recently viewed ----------
+// The papers and claims last opened in the panel, newest first, each once (a second look moves it to the top), kept
+// in this browser (mga_recent: [{ id, t }], not cleared by the logo's reset). Shown in the search's dropdown while the
+// box is empty. A merged claim's old id counts as the claim it went into; ids no longer in the atlas are dropped.
+// Without storage (private mode) the list lasts as long as the page.
+const RECENT_KEY = "mga_recent", RECENT_MAX = 10;
+let RECENT = [];
+function loadRecent() {
+  let a;
+  try { a = JSON.parse(store.get(RECENT_KEY) || "[]"); } catch (e) { a = []; }
+  RECENT = [];
+  for (const r of Array.isArray(a) ? a : []) {
+    if (!r || typeof r.id !== "string" || !Number.isFinite(+r.t)) continue;
+    const id = SAME.get(r.id) || r.id;
+    if ((P.has(id) || C.has(id)) && !RECENT.some(x => x.id === id)) RECENT.push({ id, t: +r.t });
+  }
+  RECENT.sort((x, y) => y.t - x.t);
+  RECENT = RECENT.slice(0, RECENT_MAX);
+  return RECENT;
+}
+function noteViewed(id) {
+  if (!P.has(id) && !C.has(id)) return;
+  const t = Date.now();
+  if (RECENT[0] && RECENT[0].id === id && t - RECENT[0].t < 60000) return;   // the same one, again within the minute
+  RECENT = [{ id, t }, ...RECENT.filter(r => r.id !== id)].slice(0, RECENT_MAX);
+  store.set(RECENT_KEY, JSON.stringify(RECENT));
+}
+function ago(t, now = Date.now()) {
+  const s = Math.max(0, Math.round((now - t) / 1000)), m = Math.round(s / 60), h = Math.round(s / 3600), d = Math.round(s / 86400);
+  return s < 45 ? "just now" : m < 60 ? `${m} min ago` : h < 24 ? `${h} h ago` : d === 1 ? "yesterday" : d < 7 ? `${d} days ago`
+    : new Date(t).toLocaleDateString(undefined, { day: "numeric", month: "short", year: "numeric" });
+}
+function showRecent() {
+  const box = $("results");
+  const rows = RECENT.filter(r => P.has(r.id) || C.has(r.id)).map(r => {
+    const claim = isClaim(r.id), fld = P.get(claim ? C.get(r.id).paper : r.id).field;
+    const when = `<span class="rago" title="${esc(new Date(r.t).toLocaleString())}">${esc(ago(r.t))}</span>`;
+    return `<button type="button" role="option" data-id="${esc(r.id)}" aria-selected="false"><span class="sw${claim ? " dia" : ""}" style="--c:${colour(fld)}" aria-hidden="true"></span> ` +
+      `${when}<span class="rk">${esc(claim ? clabel(r.id) : plabel(r.id))}</span>${favMark(r.id)}<span class="sr">${claim ? ", claim" : ", paper"}</span><span class="rt">${esc(claim ? C.get(r.id).text : P.get(r.id).title)}</span></button>`;
+  });
+  resIdx = -1;
+  box.innerHTML = rows.length ? `<div class="rhead" role="presentation">Recently viewed</div>` + rows.join("")
+    : `<div class="none">Nothing viewed yet: the papers and claims you open appear here.</div>`;
+  box.hidden = false;
+  $("q").setAttribute("aria-expanded", "true");
+}
 function showResults() {
   const q = $("q").value.trim(), box = $("results");
   if (S.list) renderList();
@@ -2468,14 +2518,15 @@ function pickResult(id) {
   $("q").setAttribute("aria-expanded", "false");
   select(id);
 }
-$("q").addEventListener("input", showResults);
-$("q").addEventListener("focus", () => { if ($("q").value.trim()) showResults(); });
+$("q").addEventListener("input", () => { showResults(); if (!$("q").value.trim()) showRecent(); });   // typing: results; cleared: recent again
+$("q").addEventListener("focus", () => { if ($("q").value.trim()) showResults(); else showRecent(); });
+$("q").addEventListener("click", () => { if (!$("q").value.trim() && $("results").hidden) showRecent(); });
 $("q").addEventListener("keydown", e => {
   const opts = [...$("results").querySelectorAll("[role=option]")];
   if (e.key === "ArrowDown" || e.key === "ArrowUp") {
     e.preventDefault();
     if (!opts.length) return;
-    resIdx = (resIdx + (e.key === "ArrowDown" ? 1 : -1) + opts.length) % opts.length;
+    resIdx = resIdx < 0 ? (e.key === "ArrowDown" ? 0 : opts.length - 1) : (resIdx + (e.key === "ArrowDown" ? 1 : -1) + opts.length) % opts.length;
     opts.forEach((o, i) => o.setAttribute("aria-selected", String(i === resIdx)));
     opts[resIdx].scrollIntoView && opts[resIdx].scrollIntoView({ block: "nearest" });
   } else if (e.key === "Enter") {
@@ -2593,7 +2644,8 @@ const HELP = [
       <p>The path at the top says where you are: <b>Atlas</b> › field › sub-field, then the centred paper (and claim). <b>Atlas</b> shows every top-level field side by side; the logo and the title at the top left are a link back to the start (${hl("start/home", "back to the start")}). Click a field in it to see that field: the paper stays selected there, on its rings if it belongs to the field, otherwise in the band near the centre marked <i>outside the field</i>; a click on it again (or its name in the path) centres it again, the × beside it unselects it. A click outside the disc does the same as the arrow ↑ and keeps the selection. The arrow <b>↑</b> (key <kbd>U</kbd>) goes up one step (claim → paper → field → parent field), <b>‹</b> at the left of the header (or the browser's back, or <kbd>Backspace</kbd>) returns to the view before; with a figure open, it closes the figure.</p>
       <p>The <b>☆</b> in the header of a paper's or a claim's details stars it (and unstars it again), kept in this browser. On the map a starred paper or claim keeps its dot or diamond and gets a thin golden ring and a ★ after its name; <b>★ Starred only</b>, in the lower left of the map, shows only the starred, with the paper of each starred claim.</p>`],
     ["search", "Search", () => `<p>The search box finds papers by author (any author's family name), words of the title, the journal, the year or the key, and claims by their text.
-      <kbd>/</kbd> puts the cursor there; arrow keys and <kbd>Enter</kbd> pick a result, which is then selected (and comes into view: in a field in the band near the centre, from a centred paper in the whole atlas). In the list, the search filters the rows.</p>`],
+      <kbd>/</kbd> puts the cursor there; arrow keys and <kbd>Enter</kbd> pick a result, which is then selected (and comes into view: in a field in the band near the centre, from a centred paper in the whole atlas). In the list, the search filters the rows.</p>
+      <p>With the box empty, a click in it (or <kbd>/</kbd>) shows <b>Recently viewed</b>: the last ten papers and claims you opened, newest first, each with its symbol (a dot for a paper, a diamond for a claim, ★ if starred) and when you looked at it (the exact time on hover). Pick one as you would a result. The list is kept in this browser only (not in private mode); typing switches to the search results, clearing the box brings it back.</p>`],
     ["list", "The list", () => `<p><b>List</b> shows the papers of the current view (or its claims, in the claims view) as a table, sorted by date, author or field. By date it starts newest first, by author A to Z, by field in the order of the map; the arrow beside them (or a second click on the same one) turns the order round. Your order is kept in this browser and in the address while the list is shown (<code>o=date-desc</code>). It is the way into the atlas without the map, by keyboard or with a screen reader; a row selects that paper (or claim).</p>`],
     ["share", "Share a view", () => `<p>The address always holds the view, so a link opens the same view for anyone:</p>
       <table><tr><th>In the address</th><th>Means</th></tr>
@@ -2856,6 +2908,7 @@ DARK.addEventListener && DARK.addEventListener("change", applyTheme);     // fol
 (function boot() {
   computeNumbers();
   loadStars();
+  loadRecent();
   updateStarBar();
   $("ver").textContent = "v" + VERSION;
   const seen = store.get("mga_seen_version");
@@ -2887,7 +2940,7 @@ window.__mga = {
   version: VERSION, data: D, layout: (v, m) => LAYOUT.layout(D, v, m || S.mode),
   state: () => ({ view: { ...S.view }, mode: S.mode, sel: S.sel, ext: S.ext, level: S.level, list: S.list, order: `${S.sort}-${S.sortDir}`, depth: S.depth, depthMax: DEPTH_MAX, z: { ...S.z }, query: stateQuery() }),
   frame: () => S.frame, resetAll, showExternal, closeExternal, select, focus, drill, up, fullAtlas, setMode, setList, setLevel, moveCursor, setHover, setDepth, setSort, pictureSvg, pictureName, pictureCaption, disc: () => ({ x: S.cx + S.z.px, y: S.cy + S.z.py, r: R * sc() }), search: searchAll,
-  openHelp, closeHelp, helpTargets, toggleStar, setStarOnly, loadStars, stars: () => [...STARS], starOnly: () => !!S.starOnly,
+  openHelp, closeHelp, helpTargets, toggleStar, setStarOnly, loadStars, stars: () => [...STARS], starOnly: () => !!S.starOnly, recent: () => RECENT.map(r => ({ ...r })), loadRecent, showRecent, ago,
   fav: id => { const d = pool.dot.get(id) || pool.cdot.get(id), ch = pool.chip.get(id); return { ring: !!d && d.ring.getAttribute("display") !== "none", dot: d ? d.dot.getAttribute("class") : null, chip: ch && ch.g.getAttribute("display") !== "none" ? ch.g.getAttribute("class") : null, star: !!ch && ch.st.getAttribute("display") !== "none" && ch.st.textContent === "★", width: ch ? +ch.rect.getAttribute("width") : 0, name: ch ? ch.nm.textContent : "" }; }, openFig, closeFig, stepFig, figure: () => ({ id: LB.id, fit: LB.fit, open: $("lightbox").open, list: [...LB.list] }), paperPanel, claimPanel, stateQuery, readUrl, labels: () => [...pool.chip].filter(([, e]) => e.g.getAttribute("display") !== "none").map(([id]) => id),
 };
 </script>
