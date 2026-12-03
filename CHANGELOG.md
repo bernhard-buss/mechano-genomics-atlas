@@ -2,6 +2,13 @@
 
 Newest version first. Each entry says what you can do or see differently.
 
+## 0.9.4 — 2026-12-03
+
+Internal and reliability (nothing changes in the page itself):
+
+- **A steadier publishing step.** Publishing the site sometimes failed right after a successful build, because GitHub had not yet listed the freshly built site when the publishing step looked for it, and running that step again then found two copies. Building and publishing are now separate steps: publishing waits until the built site is listed, and a second try reuses the same copy. Publishing runs are never cancelled half-way.
+- **Keyboard checks for Recently viewed.** The automatic tests now also check the keys in the search box's *Recently viewed* list: ↓ and ↑ move the highlight and wrap round at either end, as for search results; Enter opens the highlighted row, and does nothing while no row is highlighted; Esc closes the list.
+
 ## 0.9.3 — 2026-12-03
 
 Navigation:
