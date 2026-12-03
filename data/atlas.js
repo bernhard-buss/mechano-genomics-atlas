@@ -398,7 +398,10 @@ window.MGA = {
    "pmid": "14354667",
    "openalex": "W2020322449",
    "field": "skin/ethnicity",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "75,79,63;97,105,82"
+   }
   },
   {
    "key": "andrew1964dermis",
@@ -421,7 +424,10 @@ window.MGA = {
    "title": "Changes with advancing age in the cell population of human dermis",
    "venue": "Gerontologia",
    "field": "skin/matrix",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "59,65,65"
+   }
   },
   {
    "key": "ogston1973transport",
@@ -447,7 +453,10 @@ window.MGA = {
    "doi": "10.1098/rspa.1973.0064",
    "openalex": "W2158473853",
    "field": "transport/diffusion",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "65,73,100"
+   }
   },
   {
    "key": "whitton1973epidermis",
@@ -470,7 +479,10 @@ window.MGA = {
    "pmid": "4753709",
    "openalex": "W2114056631",
    "field": "skin/epidermis",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "21,30,64"
+   }
   },
   {
    "key": "weigand1974negro",
@@ -497,7 +509,10 @@ window.MGA = {
    "pmid": "4835777",
    "openalex": "W2006071776",
    "field": "skin/ethnicity",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "36,45,82;46,61,69"
+   }
   },
   {
    "key": "blumenkrantz1975collagen",
@@ -524,7 +539,10 @@ window.MGA = {
    "pmid": "58530",
    "openalex": "W189200050",
    "field": "skin/matrix",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "20,28,73;71,75,63;76,84,87"
+   }
   },
   {
    "key": "elias1975permeability",
@@ -547,7 +565,10 @@ window.MGA = {
    "pmid": "1127009",
    "openalex": "W2169484065",
    "field": "transport/skin",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "38,47,64"
+   }
   },
   {
    "key": "shuster1975collagen",
@@ -574,7 +595,10 @@ window.MGA = {
    "pmid": "1220811",
    "openalex": "W1981224048",
    "field": "skin/thickness",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "32,46,71;48,52,63;53,61,73"
+   }
   },
   {
    "key": "squier1976peroxidase",
@@ -597,7 +621,10 @@ window.MGA = {
    "pmid": "952748",
    "openalex": "W2031626975",
    "field": "transport/skin",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "39,48,64"
+   }
   },
   {
    "key": "wada1978epidermis",
@@ -615,7 +642,10 @@ window.MGA = {
    "pmid": "652269",
    "openalex": "W2065242058",
    "field": "skin/epidermis",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "28,37,64;50,56,46"
+   }
   },
   {
    "key": "bergstresser1978counting",
@@ -642,7 +672,10 @@ window.MGA = {
    "pmid": "641379",
    "openalex": "W1975388425",
    "field": "skin/epidermis",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "23,32,64;55,59,63"
+   }
   },
   {
    "key": "squier1978coating",
@@ -669,7 +702,10 @@ window.MGA = {
    "pmid": "206629",
    "openalex": "W2049655737",
    "field": "transport/skin",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "20,29,64"
+   }
   },
   {
    "key": "alexander1979pulsed",
@@ -692,7 +728,10 @@ window.MGA = {
    "pmid": "762445",
    "openalex": "W2003043712",
    "field": "skin/thickness",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "12,26,71"
+   }
   },
   {
    "key": "lavker1979aged",
@@ -711,7 +750,10 @@ window.MGA = {
    "pmid": "448178",
    "openalex": "W2072310852",
    "field": "skin/matrix",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "48,57,46"
+   }
   },
   {
    "key": "kaidbey1979photoprotection",
@@ -742,7 +784,10 @@ window.MGA = {
    "pmid": "512075",
    "openalex": "W2080349213",
    "field": "skin/ethnicity",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "19,26,81;53,62,82;63,67,63"
+   }
   },
   {
    "key": "tan1982ultrasound",
@@ -771,7 +816,10 @@ window.MGA = {
    "venue": "British Journal of Dermatology",
    "doi": "10.1111/j.1365-2133.1982.tb14702.x",
    "field": "skin/thickness",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "0,14,71;37,47,83"
+   }
   },
   {
    "key": "brincat1983hormones",
@@ -810,7 +858,10 @@ window.MGA = {
    "pmid": "6416400",
    "openalex": "W2054548124",
    "field": "skin/hormones",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "17,21,63;22,30,73"
+   }
   },
   {
    "key": "frolik1984receptor",
@@ -841,7 +892,10 @@ window.MGA = {
    "pmid": "6088525",
    "openalex": "W2144464927",
    "field": "tgfb/signalling",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "44,70,52;97,108,79"
+   }
   },
   {
    "key": "tucker1984binding",
@@ -876,7 +930,10 @@ window.MGA = {
    "pmid": "6208555",
    "openalex": "W2041029576",
    "field": "tgfb/signalling",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "61,87,52"
+   }
   },
   {
    "key": "brincat1985thickness",
@@ -919,7 +976,10 @@ window.MGA = {
    "pmid": "3978054",
    "openalex": "W2031184539",
    "field": "skin/hormones",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "25,34,62;55,69,71"
+   }
   },
   {
    "key": "ignotz1985adipogenesis",
@@ -942,7 +1002,10 @@ window.MGA = {
    "pmid": "3001708",
    "openalex": "W2020774254",
    "field": "tgfb/responses",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "10,36,52;61,76,40;84,95,79"
+   }
   },
   {
    "key": "ignotz1986fibronectin",
@@ -965,7 +1028,10 @@ window.MGA = {
    "pmid": "3456347",
    "openalex": "W1505978562",
    "field": "tgfb/responses",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "0,26,52;61,72,77;77,85,73;119,139,76"
+   }
   },
   {
    "key": "kehrl1986tcells",
@@ -1012,7 +1078,10 @@ window.MGA = {
    "pmid": "2871125",
    "openalex": "W2118857294",
    "field": "tgfb/responses",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "14,40,52"
+   }
   },
   {
    "key": "roberts1986fibrosis",
@@ -1067,7 +1136,10 @@ window.MGA = {
    "pmid": "2424019",
    "openalex": "W2168476587",
    "field": "tgfb/responses",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "0,26,52;57,65,48;110,118,73"
+   }
   },
   {
    "key": "massague1986internalization",
@@ -1090,7 +1162,10 @@ window.MGA = {
    "pmid": "2874147",
    "openalex": "W2063181556",
    "field": "tgfb/signalling",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "19,45,52;79,90,79"
+   }
   },
   {
    "key": "sprugel1987kinetics",
@@ -1117,7 +1192,10 @@ window.MGA = {
    "title": "Effects of growth factors in vivo. I. Cell ingrowth into porous subcutaneous chambers",
    "venue": "The American journal of pathology",
    "field": "tgfb/signalling",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "64,76,70"
+   }
   },
   {
    "key": "brincat1987oestradiol",
@@ -1160,7 +1238,10 @@ window.MGA = {
    "pmid": "3600420",
    "openalex": "W2007453240",
    "field": "skin/hormones",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "0,4,63;5,13,73;30,40,62"
+   }
   },
   {
    "key": "wahl1987monocyte",
@@ -1203,7 +1284,10 @@ window.MGA = {
    "pmid": "2886992",
    "openalex": "W2062199188",
    "field": "tgfb/responses",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "0,26,52"
+   }
   },
   {
    "key": "wakefield1987receptor",
@@ -1238,7 +1322,10 @@ window.MGA = {
    "pmid": "2887577",
    "openalex": "W2164279207",
    "field": "tgfb/signalling",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "57,83,52"
+   }
   },
   {
    "key": "lovell1987collagen",
@@ -1277,7 +1364,10 @@ window.MGA = {
    "pmid": "3676091",
    "openalex": "W2139238288",
    "field": "skin/matrix",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "15,23,73;71,75,63;83,89,46"
+   }
   },
   {
    "key": "varga1987collagen",
@@ -1304,7 +1394,10 @@ window.MGA = {
    "pmid": "3501287",
    "openalex": "W1508850474",
    "field": "tgfb/responses",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "0,26,52;112,120,73;125,136,77;159,165,65;166,177,79"
+   }
   },
   {
    "key": "lyons1988proteolytic",
@@ -1331,7 +1424,10 @@ window.MGA = {
    "pmid": "2967299",
    "openalex": "W2155383324",
    "field": "tgfb/activation",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "33,59,52;70,80,79"
+   }
   },
   {
    "key": "montesano1988contraction",
@@ -1354,7 +1450,10 @@ window.MGA = {
    "pmid": "3164478",
    "openalex": "W2066525457",
    "field": "tgfb/responses",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "0,26,52;43,51,73;74,85,79;104,109,49"
+   }
   },
   {
    "key": "coffey1988keratinocytes",
@@ -1393,7 +1492,10 @@ window.MGA = {
    "pmid": "2463471",
    "openalex": "W1852725426",
    "field": "tgfb/responses",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "39,54,36;65,78,80;82,108,52"
+   }
   },
   {
    "key": "kazama1988charge",
@@ -1424,7 +1526,10 @@ window.MGA = {
    "pmid": "2461418",
    "openalex": "W2077487245",
    "field": "transport/skin",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "33,48,68"
+   }
   },
   {
    "key": "rabilloud1988albumin",
@@ -1450,7 +1555,10 @@ window.MGA = {
    "pmid": "3078447",
    "openalex": "W1969384839",
    "field": "transport/skin",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "42,51,64"
+   }
   },
   {
    "key": "overall1989collagenase",
@@ -1477,7 +1585,10 @@ window.MGA = {
    "pmid": "2536374",
    "openalex": "W1600831053",
    "field": "tgfb/responses",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "26,37,73;117,128,79;132,158,52"
+   }
   },
   {
    "key": "herzberg1989chronologic",
@@ -1500,7 +1611,10 @@ window.MGA = {
    "pmid": "2774101",
    "openalex": "W1975832600",
    "field": "skin/ethnicity",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "12,17,46;27,31,63"
+   }
   },
   {
    "key": "escoffier1989mechanical",
@@ -1539,7 +1653,10 @@ window.MGA = {
    "pmid": "2768836",
    "openalex": "W1982078232",
    "field": "skin/matrix",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "43,47,63"
+   }
   },
   {
    "key": "derigal1989ultrasound",
@@ -1578,7 +1695,10 @@ window.MGA = {
    "pmid": "2677155",
    "openalex": "W1971190125",
    "field": "skin/thickness",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "14,19,46;33,37,63"
+   }
   },
   {
    "key": "kazama1989enzyme",
@@ -1605,7 +1725,10 @@ window.MGA = {
    "pmid": "2584748",
    "openalex": "W2079434989",
    "field": "transport/skin",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "81,96,68"
+   }
   },
   {
    "key": "reed1989exclusion",
@@ -1632,7 +1755,10 @@ window.MGA = {
    "pmid": "2603970",
    "openalex": "W2409715956",
    "field": "transport/diffusion",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "41,47,65"
+   }
   },
   {
    "key": "branchet1990thickness",
@@ -1659,7 +1785,10 @@ window.MGA = {
    "title": "Skin thickness changes in normal aging skin",
    "venue": "Gerontology",
    "field": "skin/thickness",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "0,14,71;33,38,46;39,43,63"
+   }
   },
   {
    "key": "denda1990facial",
@@ -1680,7 +1809,10 @@ window.MGA = {
    "doi": "10.5107/sccj.23.316",
    "openalex": "W2009879919",
    "field": "skin/thickness",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "22,36,71;40,50,83"
+   }
   },
   {
    "key": "supersaxo1990lymphatic",
@@ -1707,7 +1839,10 @@ window.MGA = {
    "pmid": "2137911",
    "openalex": "W1586699825",
    "field": "transport/skin",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "92,104,70"
+   }
   },
   {
    "key": "needleman1990fibroblasts",
@@ -1738,7 +1873,10 @@ window.MGA = {
    "pmid": "2161232",
    "openalex": "W2150535279",
    "field": "tgfb/signalling",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "25,51,52;80,86,65;87,98,79"
+   }
   },
   {
    "key": "yamaguchi1990decorin",
@@ -1765,7 +1903,10 @@ window.MGA = {
    "pmid": "2374594",
    "openalex": "W2053352199",
    "field": "tgfb/signalling",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "23,49,52;59,71,78"
+   }
   },
   {
    "key": "cua1990elastic",
@@ -1792,7 +1933,10 @@ window.MGA = {
    "pmid": "2221979",
    "openalex": "W2002505890",
    "field": "skin/matrix",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "28,32,63"
+   }
   },
   {
    "key": "kurban1990histologic",
@@ -1815,7 +1959,10 @@ window.MGA = {
    "pmid": "2229632",
    "openalex": "W2051046695",
    "field": "skin/matrix",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "0,10,87;22,26,63;43,48,46"
+   }
   },
   {
    "key": "varga1990ifn",
@@ -1854,7 +2001,10 @@ window.MGA = {
    "pmid": "2124978",
    "openalex": "W2163755233",
    "field": "tgfb/signalling",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "41,49,73;58,69,77;70,85,36;89,115,52;135,146,79"
+   }
   },
   {
    "key": "battegay1990bimodal",
@@ -1889,7 +2039,10 @@ window.MGA = {
    "pmid": "2171777",
    "openalex": "W2021218223",
    "field": "tgfb/responses",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "0,5,52;22,35,38"
+   }
   },
   {
    "key": "cheifetz1990isoforms",
@@ -1928,7 +2081,10 @@ window.MGA = {
    "pmid": "1700790",
    "openalex": "W2246378037",
    "field": "tgfb/signalling",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "9,35,52"
+   }
   },
   {
    "key": "wakefield1990halflife",
@@ -1967,7 +2123,10 @@ window.MGA = {
    "pmid": "2254455",
    "openalex": "W1972456273",
    "field": "tgfb/signalling",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "19,45,52;73,82,99"
+   }
   },
   {
    "key": "corcuff1991racial",
@@ -1998,7 +2157,10 @@ window.MGA = {
    "pmid": "1675524",
    "openalex": "W18846665",
    "field": "skin/ethnicity",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "82,86,63"
+   }
   },
   {
    "key": "paralkar1991collagen",
@@ -2025,7 +2187,10 @@ window.MGA = {
    "pmid": "1991553",
    "openalex": "W2088012334",
    "field": "tgfb/signalling",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "0,26,52;45,53,73;60,77,68"
+   }
   },
   {
    "key": "montagna1991architecture",
@@ -2048,7 +2213,10 @@ window.MGA = {
    "pmid": "1714469",
    "openalex": "W1998577063",
    "field": "skin/ethnicity",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "43,47,63"
+   }
   },
   {
    "key": "branchet1991collagen",
@@ -2083,7 +2251,10 @@ window.MGA = {
    "pmid": "15374431",
    "openalex": "W2130284011",
    "field": "skin/matrix",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "25,31,65;32,40,73;64,68,63"
+   }
   },
   {
    "key": "duncan1991il6",
@@ -2106,7 +2277,10 @@ window.MGA = {
    "pmid": "1940439",
    "openalex": "W1993296447",
    "field": "tgfb/signalling",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "15,23,73;28,45,78;81,87,65;88,99,79;121,132,57"
+   }
   },
   {
    "key": "castelobranco1992hrt",
@@ -2133,7 +2307,10 @@ window.MGA = {
    "pmid": "1345134",
    "openalex": "W2002085952",
    "field": "skin/hormones",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "0,4,63;5,13,73"
+   }
   },
   {
    "key": "shull1992null",
@@ -2196,7 +2373,10 @@ window.MGA = {
    "pmid": "1436033",
    "openalex": "W2044069347",
    "field": "tgfb/in-vivo",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "33,59,52"
+   }
   },
   {
    "key": "pepper1993angiogenesis",
@@ -2227,7 +2407,10 @@ window.MGA = {
    "pmid": "7679998",
    "openalex": "W2026325139",
    "field": "tgfb/responses",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "19,45,52"
+   }
   },
   {
    "key": "kelley1993autoinduction",
@@ -2262,7 +2445,10 @@ window.MGA = {
    "pmid": "8476635",
    "openalex": "W2051969580",
    "field": "tgfb/responses",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "18,44,52;62,73,79"
+   }
   },
   {
    "key": "desmouliere1993asma",
@@ -2293,7 +2479,10 @@ window.MGA = {
    "pmid": "8314838",
    "openalex": "W2096280264",
    "field": "tgfb/responses",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "0,26,52;48,67,47;154,165,79"
+   }
   },
   {
    "key": "lopezcasillas1993betaglycan",
@@ -2320,7 +2509,10 @@ window.MGA = {
    "pmid": "8391934",
    "openalex": "W1994560336",
    "field": "tgfb/signalling",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "34,38,52"
+   }
   },
   {
    "key": "schultzcherry1993thrombospondin",
@@ -2339,7 +2531,10 @@ window.MGA = {
    "pmid": "8349738",
    "openalex": "W2097273361",
    "field": "tgfb/activation",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "43,69,52"
+   }
   },
   {
    "key": "seidenari1994echography",
@@ -2366,7 +2561,10 @@ window.MGA = {
    "title": "Echographic evaluation with image analysis of normal skin: variations according to age and sex",
    "venue": "Skin pharmacology : the official journal of the Skin Pharmacology Society",
    "field": "skin/thickness",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "53,57,63"
+   }
   },
   {
    "key": "reed1994aged",
@@ -2397,7 +2595,10 @@ window.MGA = {
    "pmid": "8263022",
    "openalex": "W2052413295",
    "field": "tgfb/responses",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "33,48,74;88,96,73;106,117,79;133,144,46"
+   }
   },
   {
    "key": "taipale1994ltbp",
@@ -2428,7 +2629,10 @@ window.MGA = {
    "pmid": "8294500",
    "openalex": "W2166224134",
    "field": "tgfb/activation",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "7,33,52;55,65,79;66,86,76;91,101,53"
+   }
   },
   {
    "key": "maheux1994estrogens",
@@ -2471,7 +2675,10 @@ window.MGA = {
    "pmid": "8116726",
    "openalex": "W1997170157",
    "field": "skin/hormones",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "81,90,62;94,108,71"
+   }
   },
   {
    "key": "vitellaro1994stereology",
@@ -2502,7 +2709,10 @@ window.MGA = {
    "pmid": "8154602",
    "openalex": "W2123250684",
    "field": "skin/matrix",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "26,34,73;39,53,75;74,80,65"
+   }
   },
   {
    "key": "hoffmann1994sonography",
@@ -2548,7 +2758,10 @@ window.MGA = {
    "doi": "10.1111/j.1468-3083.1994.tb00367.x",
    "openalex": "W2025840184",
    "field": "skin/thickness",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "7,10,83;51,65,71;87,91,63"
+   }
   },
   {
    "key": "wrana1994receptor",
@@ -2583,7 +2796,10 @@ window.MGA = {
    "pmid": "8047140",
    "openalex": "W1494055834",
    "field": "tgfb/signalling",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "31,45,54"
+   }
   },
   {
    "key": "hildebrand1994decorin",
@@ -2626,7 +2842,10 @@ window.MGA = {
    "pmid": "8093006",
    "openalex": "W1544527238",
    "field": "tgfb/signalling",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "38,51,78;92,118,52"
+   }
   },
   {
    "key": "takema1994facial",
@@ -2657,7 +2876,10 @@ window.MGA = {
    "pmid": "7999594",
    "openalex": "W2058443261",
    "field": "skin/matrix",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "76,80,63"
+   }
   },
   {
    "key": "shah1995scarring",
@@ -2684,7 +2906,10 @@ window.MGA = {
    "pmid": "7542672",
    "openalex": "W2123550509",
    "field": "tgfb/in-vivo",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "18,24,52;85,91,49;100,108,48"
+   }
   },
   {
    "key": "lasagni1995echographic",
@@ -2707,7 +2932,10 @@ window.MGA = {
    "pmid": "27328387",
    "openalex": "W1532010693",
    "field": "skin/thickness",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "54,68,71"
+   }
   },
   {
    "key": "olsen1995ultrasound",
@@ -2734,7 +2962,10 @@ window.MGA = {
    "pmid": "27328386",
    "openalex": "W2063650333",
    "field": "skin/thickness",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "15,25,83;53,57,63;59,73,71"
+   }
   },
   {
    "key": "zambruno1995integrins",
@@ -2777,7 +3008,10 @@ window.MGA = {
    "pmid": "7537276",
    "openalex": "W2013214195",
    "field": "tgfb/responses",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "0,26,52;62,70,8;166,179,80;198,203,49"
+   }
   },
   {
    "key": "dimri1995biomarker",
@@ -2832,7 +3066,10 @@ window.MGA = {
    "pmid": "7568133",
    "openalex": "W2104908670",
    "field": "senescence/markers",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "28,37,45;68,73,46;74,78,63"
+   }
   },
   {
    "key": "proetzel1995tgfb3",
@@ -2883,7 +3120,10 @@ window.MGA = {
    "pmid": "7493021",
    "openalex": "W2064050439",
    "field": "tgfb/in-vivo",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "0,26,52"
+   }
   },
   {
    "key": "quaglino1996dermis",
@@ -2910,7 +3150,10 @@ window.MGA = {
    "title": "Ultrastructural and morphometrical evaluations on normal human dermal connective tissue--the influence of age, sex and body region",
    "venue": "The British journal of dermatology",
    "field": "skin/matrix",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "63,69,65"
+   }
   },
   {
    "key": "barcelloshoff1996redox",
@@ -2933,7 +3176,10 @@ window.MGA = {
    "pmid": "8885242",
    "openalex": "W2056674311",
    "field": "tgfb/activation",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "36,62,52"
+   }
   },
   {
    "key": "koli1997processing",
@@ -2956,7 +3202,10 @@ window.MGA = {
    "pmid": "9045666",
    "openalex": "W2003244991",
    "field": "tgfb/signalling",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "18,44,52"
+   }
   },
   {
    "key": "murata1997tgfb3",
@@ -2995,7 +3244,10 @@ window.MGA = {
    "pmid": "9036921",
    "openalex": "W2021400005",
    "field": "tgfb/responses",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "0,6,52;32,40,73"
+   }
   },
   {
    "key": "lyon1997heparan",
@@ -3022,7 +3274,10 @@ window.MGA = {
    "pmid": "9218427",
    "openalex": "W2012180376",
    "field": "tgfb/signalling",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "23,49,52"
+   }
   },
   {
    "key": "sanford1997tgfb2",
@@ -3069,7 +3324,10 @@ window.MGA = {
    "pmid": "9217007",
    "openalex": "W2101314011",
    "field": "tgfb/in-vivo",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "0,5,52"
+   }
   },
   {
    "key": "lockandersen1997epidermis",
@@ -3112,7 +3370,10 @@ window.MGA = {
    "pmid": "9453085",
    "openalex": "W1993886329",
    "field": "skin/epidermis",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "0,19,71;21,25,63"
+   }
   },
   {
    "key": "shinozaki1997fibrosis",
@@ -3151,7 +3412,10 @@ window.MGA = {
    "pmid": "9268703",
    "openalex": "W2016238697",
    "field": "tgfb/responses",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "13,25,70;33,41,48;61,87,52;126,136,79"
+   }
   },
   {
    "key": "braverman1997microcirculation",
@@ -3229,7 +3493,10 @@ window.MGA = {
    "pmid": "9311995",
    "openalex": "W2150073419",
    "field": "tgfb/signalling",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "43,48,55"
+   }
   },
   {
    "key": "nakao1997smad7",
@@ -3288,7 +3555,10 @@ window.MGA = {
    "pmid": "9335507",
    "openalex": "W1553444759",
    "field": "tgfb/signalling",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "18,23,55;27,31,52"
+   }
   },
   {
    "key": "francis1997distances",
@@ -3311,7 +3581,10 @@ window.MGA = {
    "pmid": "9356436",
    "openalex": "W2086335524",
    "field": "transport/range",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "127,136,95"
+   }
   },
   {
    "key": "shivashankar1997grafting",
@@ -3333,7 +3606,10 @@ window.MGA = {
    "doi": "10.1063/1.120495",
    "openalex": "W2083876734",
    "field": "physics/molecules",
-   "role": "group"
+   "role": "group",
+   "marks": {
+    "title": "63,75,91;102,109,92"
+   }
   },
   {
    "key": "ghahary1998igf1",
@@ -3368,7 +3644,10 @@ window.MGA = {
    "pmid": "9462692",
    "openalex": "W1978081956",
    "field": "tgfb/signalling",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "13,39,52;78,84,65;85,96,79"
+   }
   },
   {
    "key": "shivashankar1998backscattering",
@@ -3459,7 +3738,10 @@ window.MGA = {
    "pmid": "9700173",
    "openalex": "W2018128871",
    "field": "tgfb/responses",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "4,15,77;43,58,47;82,108,52"
+   }
   },
   {
    "key": "raghunath1998ltbp",
@@ -3498,7 +3780,10 @@ window.MGA = {
    "pmid": "9764833",
    "openalex": "W2012297781",
    "field": "tgfb/activation",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "55,81,52;103,107,53"
+   }
   },
   {
    "key": "amsden1998hydrogels",
@@ -3516,7 +3801,10 @@ window.MGA = {
    "doi": "10.1021/ma980765f",
    "openalex": "W2029375419",
    "field": "transport/diffusion",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "7,16,95"
+   }
   },
   {
    "key": "gniadecka1998ageing",
@@ -3539,7 +3827,10 @@ window.MGA = {
    "pmid": "9892947",
    "openalex": "W1973944706",
    "field": "skin/thickness",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "41,47,46;85,89,63"
+   }
   },
   {
    "key": "pellacani1999facial",
@@ -3558,7 +3849,10 @@ window.MGA = {
    "title": "Variations in facial skin thickness and echogenicity with site and age",
    "venue": "Acta dermato-venereologica",
    "field": "skin/thickness",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "21,35,71"
+   }
   },
   {
    "key": "shivashankar1999thesis",
@@ -3573,7 +3867,10 @@ window.MGA = {
    "title": "DNA: Polymer and molecular code",
    "venue": "The Rockefeller University",
    "field": "physics/molecules",
-   "role": "group"
+   "role": "group",
+   "marks": {
+    "title": "5,12,100"
+   }
   },
   {
    "key": "krasagakis1999melanocytes",
@@ -3620,7 +3917,10 @@ window.MGA = {
    "pmid": "10048582",
    "openalex": "W2076541697",
    "field": "tgfb/responses",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "19,27,50;47,55,52"
+   }
   },
   {
    "key": "munger1999integrin",
@@ -3683,7 +3983,10 @@ window.MGA = {
    "pmid": "10025398",
    "openalex": "W1998975199",
    "field": "tgfb/activation",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "54,62,48;68,76,8;102,112,53"
+   }
   },
   {
    "key": "arora1999compliance",
@@ -3710,7 +4013,10 @@ window.MGA = {
    "pmid": "10079265",
    "openalex": "W1977815598",
    "field": "tgfb/responses",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "18,26,73;42,68,52;86,105,47;109,120,79"
+   }
   },
   {
    "key": "shivashankar1999reca",
@@ -3741,7 +4047,10 @@ window.MGA = {
    "pmid": "10393922",
    "openalex": "W2084856116",
    "field": "physics/molecules",
-   "role": "group"
+   "role": "group",
+   "marks": {
+    "title": "23,38,37;52,67,94"
+   }
   },
   {
    "key": "hebda1999transplanted",
@@ -3764,7 +4073,10 @@ window.MGA = {
    "pmid": "10471865",
    "openalex": "W1999286435",
    "field": "delivery/cell-therapy",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "19,30,79;84,90,65"
+   }
   },
   {
    "key": "mori1999ctgf",
@@ -3815,7 +4127,10 @@ window.MGA = {
    "pmid": "10457363",
    "openalex": "W2087027548",
    "field": "tgfb/responses",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "61,87,52;107,115,48"
+   }
   },
   {
    "key": "affinito1999hypoestrogenism",
@@ -3858,7 +4173,10 @@ window.MGA = {
    "pmid": "10656502",
    "openalex": "W2089390998",
    "field": "skin/hormones",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "45,49,63;50,58,73"
+   }
   },
   {
    "key": "seidenari2000children",
@@ -3892,7 +4210,10 @@ window.MGA = {
    "pmid": "11096192",
    "openalex": "W1971424661",
    "field": "skin/thickness",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "34,38,63;69,72,83"
+   }
   },
   {
    "key": "tsukahara2000echogenicity",
@@ -3930,7 +4251,10 @@ window.MGA = {
    "pmid": "10894960",
    "openalex": "W2011817013",
    "field": "skin/ethnicity",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "52,56,63"
+   }
   },
   {
    "key": "whitmore2000caliper",
@@ -3953,7 +4277,10 @@ window.MGA = {
    "pmid": "10607323",
    "openalex": "W2013450605",
    "field": "skin/ethnicity",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "17,31,71"
+   }
   },
   {
    "key": "yu2000mmp9",
@@ -3975,7 +4302,10 @@ window.MGA = {
    "doi": "10.1101/gad.14.2.163",
    "openalex": "W4294352168",
    "field": "tgfb/activation",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "30,47,56;76,81,52;95,100,50"
+   }
   },
   {
    "key": "olsson2000mastcells",
@@ -4006,7 +4336,10 @@ window.MGA = {
    "pmid": "10733095",
    "openalex": "W1845412871",
    "field": "tgfb/responses",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "16,25,14;56,82,52"
+   }
   },
   {
    "key": "foitzik2000catagen",
@@ -4100,7 +4433,10 @@ window.MGA = {
    "pmid": "10903323",
    "openalex": "W2033624423",
    "field": "tgfb/signalling",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "0,5,50;33,59,52;63,67,55;87,93,65;94,105,79"
+   }
   },
   {
    "key": "diridollou2000suction",
@@ -4147,7 +4483,10 @@ window.MGA = {
    "pmid": "11428960",
    "openalex": "W2160911470",
    "field": "skin/matrix",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "56,60,63"
+   }
   },
   {
    "key": "kavsak2000smurf2",
@@ -4190,7 +4529,10 @@ window.MGA = {
    "pmid": "11163210",
    "openalex": "W2009396278",
    "field": "tgfb/signalling",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "0,5,55;70,83,54"
+   }
   },
   {
    "key": "phillips2000hindered",
@@ -4209,7 +4551,10 @@ window.MGA = {
    "pmid": "11203465",
    "openalex": "W1993651535",
    "field": "transport/diffusion",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "34,43,95"
+   }
   },
   {
    "key": "frippiat2001senescence",
@@ -4248,7 +4593,10 @@ window.MGA = {
    "pmid": "11060295",
    "openalex": "W2143177569",
    "field": "senescence/markers",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "47,73,52;115,125,45;143,154,79"
+   }
   },
   {
    "key": "bauer2001langerhans",
@@ -4287,7 +4635,10 @@ window.MGA = {
    "pmid": "11180009",
    "openalex": "W1975931490",
    "field": "skin/epidermis",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "70,79,64;95,99,63;163,171,85"
+   }
   },
   {
    "key": "eisenbeiss2001water",
@@ -4318,7 +4669,10 @@ window.MGA = {
    "pmid": "11359379",
    "openalex": "W2051009121",
    "field": "skin/thickness",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "40,54,71;90,100,83"
+   }
   },
   {
    "key": "hinz2001tension",
@@ -4353,7 +4707,10 @@ window.MGA = {
    "pmid": "11549593",
    "openalex": "W2031459560",
    "field": "tgfb/responses",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "47,58,4;72,85,47;86,101,40"
+   }
   },
   {
    "key": "diridollou2001ageing",
@@ -4404,7 +4761,10 @@ window.MGA = {
    "pmid": "18498486",
    "openalex": "W2019380163",
    "field": "skin/matrix",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "0,4,63;5,11,46"
+   }
   },
   {
    "key": "soni2002tweezer",
@@ -4431,7 +4791,10 @@ window.MGA = {
    "title": "Development of an optical tweezer combined with micromanipulation for DNA and protein nanobioscience",
    "venue": "Current Science",
    "field": "physics/molecules",
-   "role": "group"
+   "role": "group",
+   "marks": {
+    "title": "26,33,92"
+   }
   },
   {
    "key": "lee2002korean",
@@ -4454,7 +4817,10 @@ window.MGA = {
    "pmid": "12375070",
    "openalex": "W2075674528",
    "field": "skin/ethnicity",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "0,14,71"
+   }
   },
   {
    "key": "sauermann2002clsm",
@@ -4497,7 +4863,10 @@ window.MGA = {
    "pmid": "12005120",
    "openalex": "W2100749804",
    "field": "skin/thickness",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "29,33,63;80,88,85"
+   }
   },
   {
    "key": "shivashankar2002mesoscopic",
@@ -4534,7 +4903,10 @@ window.MGA = {
    "pmid": "11807469",
    "openalex": "W2073471880",
    "field": "skin/ethnicity",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "0,4,63"
+   }
   },
   {
    "key": "furuse2002claudin",
@@ -4585,7 +4957,10 @@ window.MGA = {
    "pmid": "11889141",
    "openalex": "W2132024007",
    "field": "transport/skin",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "60,69,64"
+   }
   },
   {
    "key": "mu2002integrin",
@@ -4636,7 +5011,10 @@ window.MGA = {
    "pmid": "11970960",
    "openalex": "W1931073059",
    "field": "tgfb/activation",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "4,12,8;62,65,56;90,96,52"
+   }
   },
   {
    "key": "sato2002p38",
@@ -4675,7 +5053,10 @@ window.MGA = {
    "pmid": "11918720",
    "openalex": "W2026620093",
    "field": "tgfb/signalling",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "20,46,52;64,72,73;111,117,65;118,129,79"
+   }
   },
   {
    "key": "chan2002latent",
@@ -4718,7 +5099,10 @@ window.MGA = {
    "pmid": "12100379",
    "openalex": "W2078234180",
    "field": "tgfb/activation",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "35,40,49;76,102,52"
+   }
   },
   {
    "key": "soma2002catagen",
@@ -4745,7 +5129,10 @@ window.MGA = {
    "pmid": "12060393",
    "openalex": "W2054186917",
    "field": "tgfb/responses",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "15,41,52"
+   }
   },
   {
    "key": "quan2002uv",
@@ -4780,7 +5167,10 @@ window.MGA = {
    "pmid": "12190876",
    "openalex": "W2061422048",
    "field": "tgfb/responses",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "31,57,52;60,64,55;82,86,63"
+   }
   },
   {
    "key": "lin2002ultrathick",
@@ -4849,7 +5239,10 @@ window.MGA = {
    "pmid": "12202388",
    "openalex": "W2100627342",
    "field": "transport/diffusion",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "0,9,95;28,36,73;77,82,50"
+   }
   },
   {
    "key": "eldomyati2002photoaging",
@@ -4896,7 +5289,10 @@ window.MGA = {
    "pmid": "12366692",
    "openalex": "W2117889420",
    "field": "skin/matrix",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "10,15,46;115,119,63"
+   }
   },
   {
    "key": "wesley2003racial",
@@ -4918,7 +5314,10 @@ window.MGA = {
    "pmid": "14640777",
    "openalex": "W365962133",
    "field": "skin/ethnicity",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "8,14,82;31,35,63"
+   }
   },
   {
    "key": "hanasono2003fibroblasts",
@@ -4953,7 +5352,10 @@ window.MGA = {
    "pmid": "12533134",
    "openalex": "W2144084989",
    "field": "tgfb/responses",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "64,70,65;71,82,79"
+   }
   },
   {
    "key": "roopa2003nanomechanics",
@@ -5057,7 +5459,10 @@ window.MGA = {
    "pmid": "12531888",
    "openalex": "W2053837765",
    "field": "tgfb/responses",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "0,13,47;14,29,40;33,59,52;100,108,8;123,137,7"
+   }
   },
   {
    "key": "fligiel2003collagen",
@@ -5096,7 +5501,10 @@ window.MGA = {
    "pmid": "12713591",
    "openalex": "W2019568643",
    "field": "skin/matrix",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "0,8,73;42,46,63;84,101,56"
+   }
   },
   {
    "key": "leddy2003cartilage",
@@ -5119,7 +5527,10 @@ window.MGA = {
    "pmid": "12971608",
    "openalex": "W1990859263",
    "field": "transport/diffusion",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "24,33,95"
+   }
   },
   {
    "key": "miller2003density",
@@ -5162,7 +5573,10 @@ window.MGA = {
    "pmid": "12930296",
    "openalex": "W2078371849",
    "field": "skin/matrix",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "51,61,79"
+   }
   },
   {
    "key": "sandbymoller2003epidermis",
@@ -5189,7 +5603,10 @@ window.MGA = {
    "pmid": "14690333",
    "openalex": "W1982974441",
    "field": "skin/epidermis",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "0,19,71;103,112,82"
+   }
   },
   {
    "key": "ozawa2004vegf",
@@ -5236,7 +5653,10 @@ window.MGA = {
    "pmid": "14966561",
    "openalex": "W2061940955",
    "field": "transport/range",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "49,53,99"
+   }
   },
   {
    "key": "grotendorst2004combinatorial",
@@ -5263,7 +5683,10 @@ window.MGA = {
    "pmid": "15003992",
    "openalex": "W2165568231",
    "field": "tgfb/responses",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "43,53,79;54,67,38;72,85,47;86,101,40"
+   }
   },
   {
    "key": "neerken2004oct",
@@ -5298,7 +5721,10 @@ window.MGA = {
    "pmid": "15065891",
    "openalex": "W2046155008",
    "field": "skin/thickness",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "49,53,63;88,96,85;127,144,84"
+   }
   },
   {
    "key": "yasui2004shg",
@@ -5325,7 +5751,10 @@ window.MGA = {
    "pmid": "15065889",
    "openalex": "W2081260335",
    "field": "skin/matrix",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "20,28,73;50,56,65"
+   }
   },
   {
    "key": "ghosh2004pparg",
@@ -5364,7 +5793,10 @@ window.MGA = {
    "pmid": "15077315",
    "openalex": "W1970779494",
    "field": "tgfb/signalling",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "14,40,52;89,93,63;94,105,79;120,132,38"
+   }
   },
   {
    "key": "omahony2004igg",
@@ -5450,7 +5882,10 @@ window.MGA = {
    "pmid": "15111419",
    "openalex": "W2128615006",
    "field": "physics/molecules",
-   "role": "group"
+   "role": "group",
+   "marks": {
+    "title": "40,55,36"
+   }
   },
   {
    "key": "roopa2004nanotubulation",
@@ -5516,7 +5951,10 @@ window.MGA = {
    "pmid": "15331399",
    "openalex": "W1975766417",
    "field": "tgfb/responses",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "38,46,73;50,59,46;66,70,63;83,109,52;129,133,55"
+   }
   },
   {
    "key": "soni2004collective",
@@ -5564,7 +6002,10 @@ window.MGA = {
    "doi": "10.1117/1.1792650",
    "openalex": "W1975156481",
    "field": "delivery/microneedles",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "74,86,3"
+   }
   },
   {
    "key": "sinha2004ribosome",
@@ -5653,7 +6094,10 @@ window.MGA = {
    "pmid": "15671065",
    "openalex": "W2171518963",
    "field": "senescence/markers",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "27,31,63;32,43,79;92,102,45;115,121,52"
+   }
   },
   {
    "key": "modi2005igg",
@@ -5692,7 +6136,10 @@ window.MGA = {
    "pmid": "15770081",
    "openalex": "W1998277181",
    "field": "transport/skin",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "100,106,50"
+   }
   },
   {
    "key": "ha2005facial",
@@ -5723,7 +6170,10 @@ window.MGA = {
    "pmid": "15861089",
    "openalex": "W2017915274",
    "field": "skin/thickness",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "19,33,71"
+   }
   },
   {
    "key": "belyakov2005skin",
@@ -5793,7 +6243,10 @@ window.MGA = {
    "pmid": "16221138",
    "openalex": "W2053566915",
    "field": "skin/thickness",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "8,12,63;97,107,83"
+   }
   },
   {
    "key": "nouveaurichard2005ageing",
@@ -5844,7 +6297,10 @@ window.MGA = {
    "pmid": "16154324",
    "openalex": "W1991092008",
    "field": "skin/ethnicity",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "0,4,63;5,11,46"
+   }
   },
   {
    "key": "martanto2006microinfusion",
@@ -5887,7 +6343,10 @@ window.MGA = {
    "pmid": "16308670",
    "openalex": "W2166140642",
    "field": "delivery/microneedles",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "27,39,93"
+   }
   },
   {
    "key": "mata2006multilayer",
@@ -5948,7 +6407,10 @@ window.MGA = {
    "pmid": "16456035",
    "openalex": "W2042000503",
    "field": "senescence/markers",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "9,19,45;23,28,46"
+   }
   },
   {
    "key": "sinha2006anisotropy",
@@ -5974,7 +6436,10 @@ window.MGA = {
    "doi": "10.1063/1.2183358",
    "openalex": "W2024978863",
    "field": "physics/molecules",
-   "role": "group"
+   "role": "group",
+   "marks": {
+    "title": "57,72,94"
+   }
   },
   {
    "key": "rawlings2006ethnic",
@@ -5993,7 +6458,10 @@ window.MGA = {
    "pmid": "18492142",
    "openalex": "W2026209513",
    "field": "skin/ethnicity",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "0,6,82;44,48,63"
+   }
   },
   {
    "key": "serpero2006polyp",
@@ -6036,7 +6504,10 @@ window.MGA = {
    "pmid": "16481045",
    "openalex": "W1983409792",
    "field": "tgfb/responses",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "14,40,52;78,88,79"
+   }
   },
   {
    "key": "varani2006collagen",
@@ -6079,7 +6550,10 @@ window.MGA = {
    "pmid": "16723701",
    "openalex": "W1631191622",
    "field": "skin/matrix",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "10,18,73;49,58,46"
+   }
   },
   {
    "key": "engler2006elasticity",
@@ -6110,7 +6584,10 @@ window.MGA = {
    "pmid": "16923388",
    "openalex": "W2134208433",
    "field": "mechanotransduction/force",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "26,35,44"
+   }
   },
   {
    "key": "banerjee2006heterogeneity",
@@ -6137,7 +6614,10 @@ window.MGA = {
    "pmid": "16815897",
    "openalex": "W2005502890",
    "field": "nucleus/structure",
-   "role": "group"
+   "role": "group",
+   "marks": {
+    "title": "0,9,21;75,82,15"
+   }
   },
   {
    "key": "bhattacharya2006histones",
@@ -6168,7 +6648,10 @@ window.MGA = {
    "pmid": "16815908",
    "openalex": "W2102733735",
    "field": "nucleus/structure",
-   "role": "group"
+   "role": "group",
+   "marks": {
+    "title": "28,36,26"
+   }
   },
   {
    "key": "ressler2006p16",
@@ -6211,7 +6694,10 @@ window.MGA = {
    "pmid": "16911562",
    "openalex": "W2088566849",
    "field": "senescence/markers",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "52,57,46;67,71,63"
+   }
   },
   {
    "key": "gambichler2006epidermis",
@@ -6246,7 +6732,10 @@ window.MGA = {
    "pmid": "17071059",
    "openalex": "W2070832439",
    "field": "skin/epidermis",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "16,35,71;49,66,84;103,112,82"
+   }
   },
   {
    "key": "roopa2006fluidity",
@@ -6269,7 +6758,10 @@ window.MGA = {
    "pmid": "17012315",
    "openalex": "W2082359849",
    "field": "nucleus/structure",
-   "role": "group"
+   "role": "group",
+   "marks": {
+    "title": "28,37,21;53,65,92"
+   }
   },
   {
    "key": "jeyapalan2007primates",
@@ -6300,7 +6792,10 @@ window.MGA = {
    "pmid": "17116315",
    "openalex": "W2086877549",
    "field": "senescence/markers",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "16,25,45;53,58,46"
+   }
   },
   {
    "key": "kicheva2007dpp",
@@ -6386,7 +6881,10 @@ window.MGA = {
    "pmid": "17196697",
    "openalex": "W2134241623",
    "field": "delivery/microneedles",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "10,21,93;135,139,63"
+   }
   },
   {
    "key": "weiss2007fibroblasts",
@@ -6415,7 +6913,10 @@ window.MGA = {
    "venue": "Dermatologic Surgery",
    "doi": "10.1111/j.1524-4725.2007.33060.x",
    "field": "delivery/cell-therapy",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "20,30,79"
+   }
   },
   {
    "key": "soni2007unfolding",
@@ -6449,7 +6950,10 @@ window.MGA = {
    "doi": "10.1063/1.2728031",
    "openalex": "W2078892366",
    "field": "physics/molecules",
-   "role": "group"
+   "role": "group",
+   "marks": {
+    "title": "53,60,26"
+   }
   },
   {
    "key": "nagapriya2007thermal",
@@ -6476,7 +6980,10 @@ window.MGA = {
    "pmid": "17655004",
    "openalex": "W2082100830",
    "field": "physics/molecules",
-   "role": "group"
+   "role": "group",
+   "marks": {
+    "title": "24,31,26"
+   }
   },
   {
    "key": "tsukahara2007wrinkles",
@@ -6523,7 +7030,10 @@ window.MGA = {
    "pmid": "17499481",
    "openalex": "W2066730603",
    "field": "skin/ethnicity",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "72,76,63"
+   }
   },
   {
    "key": "laurent2007needlelength",
@@ -6570,7 +7080,10 @@ window.MGA = {
    "pmid": "17640778",
    "openalex": "W1992894246",
    "field": "skin/thickness",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "27,41,71;70,80,83;107,118,93"
+   }
   },
   {
    "key": "swartz2007interstitial",
@@ -6616,7 +7129,10 @@ window.MGA = {
    "pmid": "17496030",
    "openalex": "W1974670138",
    "field": "nucleus/prestress",
-   "role": "group"
+   "role": "group",
+   "marks": {
+    "title": "49,58,21;95,102,15"
+   }
   },
   {
    "key": "vijayalakshmi2007sin",
@@ -6643,7 +7159,10 @@ window.MGA = {
    "pmid": "22632098",
    "openalex": "W2030618860",
    "field": "physics/molecules",
-   "role": "group"
+   "role": "group",
+   "marks": {
+    "title": "0,11,97;33,40,26"
+   }
   },
   {
    "key": "rao2007trichostatin",
@@ -6678,7 +7197,10 @@ window.MGA = {
    "pmid": "17869223",
    "openalex": "W1981348314",
    "field": "nucleus/structure",
-   "role": "group"
+   "role": "group",
+   "marks": {
+    "title": "47,54,26"
+   }
   },
   {
    "key": "rolfe2007fetal",
@@ -6717,7 +7239,10 @@ window.MGA = {
    "pmid": "17687390",
    "openalex": "W2091094644",
    "field": "tgfb/responses",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "11,17,52;52,57,49;77,85,48"
+   }
   },
   {
    "key": "rolfe2007igf1",
@@ -6756,7 +7281,10 @@ window.MGA = {
    "pmid": "17988375",
    "openalex": "W2099809497",
    "field": "tgfb/signalling",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "0,6,65;7,18,79"
+   }
   },
   {
    "key": "wipff2007contraction",
@@ -6787,7 +7315,10 @@ window.MGA = {
    "pmid": "18086923",
    "openalex": "W1995592152",
    "field": "tgfb/activation",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "0,13,47;36,46,53;59,79,76"
+   }
   },
   {
    "key": "mogensen2008oct",
@@ -6817,7 +7348,10 @@ window.MGA = {
    "pmid": "18309240",
    "openalex": "W2094127000",
    "field": "skin/epidermis",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "15,34,71;45,49,63;60,77,84"
+   }
   },
   {
    "key": "kretsos2008dermis",
@@ -6848,7 +7382,10 @@ window.MGA = {
    "pmid": "17703903",
    "openalex": "W2072208402",
    "field": "transport/skin",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "43,47,63;71,77,65"
+   }
   },
   {
    "key": "fisher2008lookingolder",
@@ -6906,7 +7443,10 @@ window.MGA = {
    "pmid": "18541909",
    "openalex": "W2172049535",
    "field": "transport/diffusion",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "8,17,95"
+   }
   },
   {
    "key": "marino2008sensitivity",
@@ -6972,7 +7512,10 @@ window.MGA = {
    "pmid": "18556763",
    "openalex": "W2050455213",
    "field": "nucleus/prestress",
-   "role": "group"
+   "role": "group",
+   "marks": {
+    "title": "12,21,21;22,36,24;88,99,13;100,107,15"
+   }
   },
   {
    "key": "wong2008rdeb",
@@ -7031,7 +7574,10 @@ window.MGA = {
    "pmid": "18385758",
    "openalex": "W2048704264",
    "field": "delivery/cell-therapy",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "13,23,79"
+   }
   },
   {
    "key": "sykova2008brain",
@@ -7054,7 +7600,10 @@ window.MGA = {
    "pmid": "18923183",
    "openalex": "W2106495485",
    "field": "transport/diffusion",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "0,9,95"
+   }
   },
   {
    "key": "coppe2008sasp",
@@ -7105,7 +7654,10 @@ window.MGA = {
    "pmid": "19053174",
    "openalex": "W239602587",
    "field": "senescence/markers",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "0,10,45;108,113,50"
+   }
   },
   {
    "key": "mine2008papillary",
@@ -7136,7 +7688,10 @@ window.MGA = {
    "pmid": "19115004",
    "openalex": "W2081747986",
    "field": "senescence/fibroblasts",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "0,5,46;32,48,72;49,60,79;69,78,67;106,110,63"
+   }
   },
   {
    "key": "sinha2008compartments",
@@ -7167,7 +7722,10 @@ window.MGA = {
    "pmid": "18805931",
    "openalex": "W2122417755",
    "field": "nucleus/structure",
-   "role": "group"
+   "role": "group",
+   "marks": {
+    "title": "36,49,34;88,95,15"
+   }
   },
   {
    "key": "fisher2009fragmentation",
@@ -7218,7 +7776,10 @@ window.MGA = {
    "pmid": "19116368",
    "openalex": "W1983125814",
    "field": "skin/matrix",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "0,8,73;69,86,56;92,103,79;118,122,63"
+   }
   },
   {
    "key": "shiwen2009tak1",
@@ -7269,7 +7830,10 @@ window.MGA = {
    "pmid": "19116914",
    "openalex": "W2065407763",
    "field": "tgfb/signalling",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "15,41,52;106,125,47;141,161,76;177,188,79"
+   }
   },
   {
    "key": "sugiyamanakagiri2009facial",
@@ -7308,7 +7872,10 @@ window.MGA = {
    "pmid": "18990545",
    "openalex": "W2042246468",
    "field": "skin/ethnicity",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "0,6,82;58,62,63"
+   }
   },
   {
    "key": "bhattacharya2009plasticity",
@@ -7339,7 +7906,10 @@ window.MGA = {
    "pmid": "19413989",
    "openalex": "W2002831389",
    "field": "nucleus/structure",
-   "role": "group"
+   "role": "group",
+   "marks": {
+    "title": "30,39,21;67,82,40"
+   }
   },
   {
    "key": "clarke2009depletion",
@@ -7374,7 +7944,10 @@ window.MGA = {
    "pmid": "19223462",
    "openalex": "W2160355017",
    "field": "tgfb/signalling",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "0,26,52;69,73,55"
+   }
   },
   {
    "key": "guyer2009fipy",
@@ -7423,7 +7996,10 @@ window.MGA = {
    "pmid": "19377507",
    "openalex": "W2014433188",
    "field": "transport/range",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "18,27,61;42,48,50"
+   }
   },
   {
    "key": "girardeau2009african",
@@ -7454,7 +8030,10 @@ window.MGA = {
    "pmid": "19469898",
    "openalex": "W2092414051",
    "field": "skin/ethnicity",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "4,13,82;86,92,65"
+   }
   },
   {
    "key": "hameed2009stability",
@@ -7485,7 +8064,10 @@ window.MGA = {
    "pmid": "19470378",
    "openalex": "W2093651431",
    "field": "nucleus/structure",
-   "role": "group"
+   "role": "group",
+   "marks": {
+    "title": "32,41,21"
+   }
   },
   {
    "key": "koehler2009multiphoton",
@@ -7528,7 +8110,10 @@ window.MGA = {
    "pmid": "19624433",
    "openalex": "W2037446306",
    "field": "skin/matrix",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "36,40,63;41,46,46;67,78,86"
+   }
   },
   {
    "key": "querleux2009ethnic",
@@ -7571,7 +8156,10 @@ window.MGA = {
    "pmid": "19624427",
    "openalex": "W2093106510",
    "field": "skin/ethnicity",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "0,4,63;18,24,82;37,42,46"
+   }
   },
   {
    "key": "kern2009fibroblasts",
@@ -7630,7 +8218,10 @@ window.MGA = {
    "pmid": "19568221",
    "openalex": "W1980369120",
    "field": "delivery/cell-therapy",
-   "role": "other"
+   "role": "other",
+   "marks": {
+    "title": "14,24,79;94,102,73;124,128,63"
+   }
   },
   {
    "key": "mazumder2010organization",
@@ -7668,7 +8259,17 @@ window.MGA = {
    "pmid": "20816237",
    "openalex": "W142782341",
    "field": "nucleus/prestress",
-   "role": "group"
+   "role": "group",
+   "gap_aim": {
+    "gap": "The nucleus may need a prestressed organization, held by chromatin and nuclear components inside and the cytoskeleton outside, but the principles of this organization were still unclear.",
+    "aim": "To describe methods for probing nuclear prestress, from isolated nuclei, entropic forces of chromatin and optical traps to cytoskeletal inhibitors and laser perturbation in cells.",
+    "basis": "stated"
+   },
+   "marks": {
+    "title": "0,11,13;12,32,31",
+    "gap": "4,11,15;23,34,13;57,66,21;105,117,9",
+    "aim": "32,39,15;40,49,13;82,88,1;92,101,21;106,119,92;123,135,9"
+   }
   },
   {
    "key": "rees2010epidermal",
@@ -7690,7 +8291,17 @@ window.MGA = {
    "pmid": "20574601",
    "openalex": "W2002924638",
    "field": "skin/epidermis",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "Studying the skin's response to factors such as UV light by biopsy is difficult, as repeated biopsies are ethically problematic and cannot follow one area over time or show 3D structure in vivo.",
+    "aim": "To compare two methods of estimating stratum corneum thickness by reflectance confocal microscopy and to compare epidermal thickness across 10 body sites in 39 subjects.",
+    "basis": "stated"
+   },
+   "marks": {
+    "title": "13,22,64;43,47,63;99,107,85",
+    "gap": "13,17,63;60,66,87",
+    "aim": "37,52,69;78,86,85;113,132,71"
+   }
   },
   {
    "key": "sinha2010factories",
@@ -7732,7 +8343,17 @@ window.MGA = {
    "pmid": "20816230",
    "openalex": "W24138420",
    "field": "nucleus/structure",
-   "role": "group"
+   "role": "group",
+   "gap_aim": {
+    "gap": "Regulatory proteins, nuclear bodies and chromatin are highly dynamic in the nucleus, and studying how this organization functions needs methods that follow it in living cells.",
+    "aim": "To describe live-cell fluorescence techniques and single particle tracking for probing chromatin dynamics, compaction, nuclear plasticity and transcription factories over space and time.",
+    "basis": "inferred"
+   },
+   "marks": {
+    "title": "24,33,21;47,60,34",
+    "gap": "21,28,15;40,49,21",
+    "aim": "87,105,25;107,117,24;119,126,15;142,155,34"
+   }
   },
   {
    "key": "quan2010aged",
@@ -7767,7 +8388,17 @@ window.MGA = {
    "pmid": "19641518",
    "openalex": "W2053402048",
    "field": "senescence/fibroblasts",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "Collagen production is reduced in chronologically aged skin, but the mechanisms behind it were largely unknown.",
+    "aim": "To test whether reduced CTGF along the TGF-β/Smad pathway mediates the loss of type I procollagen in fibroblasts of aged human skin.",
+    "basis": "stated"
+   },
+   "marks": {
+    "title": "75,83,73;119,123,63",
+    "gap": "0,8,73;50,59,46",
+    "aim": "39,44,52;45,49,55;86,97,74;101,112,79;127,131,63"
+   }
   },
   {
    "key": "stamatas2010infant",
@@ -7802,7 +8433,17 @@ window.MGA = {
    "pmid": "19804498",
    "openalex": "W2109840277",
    "field": "skin/thickness",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "Infant and adult skin differ in function, possibly due to microstructure, and in vivo confocal microscopy had not yet been used to study infant skin.",
+    "aim": "To compare in vivo the skin microstructure of the lower thigh in 20 mothers and their children aged 3–24 months, at the organ and cell level.",
+    "basis": "stated"
+   },
+   "marks": {
+    "title": "7,11,63",
+    "gap": "17,21,63;86,94,85",
+    "aim": "23,27,63"
+   }
   },
   {
    "key": "danysh2010capsule",
@@ -7845,7 +8486,15 @@ window.MGA = {
    "pmid": "20026402",
    "openalex": "W2144066609",
    "field": "transport/diffusion",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "Every molecule important for the lens must cross its capsule, yet the permeability of the capsule had not been studied extensively.",
+    "aim": "To describe the permeability of the lens capsule with a new approach based on fluorescence recovery after photobleaching of labelled molecules.",
+    "basis": "stated"
+   },
+   "marks": {
+    "title": "25,34,95"
+   }
   },
   {
    "key": "gibney2010insulin",
@@ -7876,7 +8525,17 @@ window.MGA = {
    "pmid": "20429833",
    "openalex": "W2132319148",
    "field": "skin/hypodermis",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "Needle length for insulin should suit skin thickness and the distance to muscle, but the one recent ultrasound study measured people without diabetes, few of them obese, at vaccination sites.",
+    "aim": "To measure skin and subcutaneous fat thickness by ultrasound at injection sites in 388 diabetic adults in the US, grouped by BMI, to judge appropriate needle lengths.",
+    "basis": "stated"
+   },
+   "marks": {
+    "title": "0,4,63;9,21,70;61,69,51",
+    "gap": "38,52,71;100,110,83;141,149,51",
+    "aim": "11,15,63;20,32,70;50,60,83;87,95,51"
+   }
   },
   {
    "key": "mazumder2010prestressed",
@@ -7899,7 +8558,17 @@ window.MGA = {
    "pmid": "20356876",
    "openalex": "W2155003718",
    "field": "nucleus/prestress",
-   "role": "group"
+   "role": "group",
+   "gap_aim": {
+    "gap": "Nuclear shape and size are emerging regulators of genome function, but how chromatin is coupled to nuclear and cytoplasmic scaffolds was poorly understood and nuclear prestress not fully elucidated.",
+    "aim": "To study how nuclei respond to physical and chemical stresses in living cells, and how a prestressed nucleus emerges as embryonic stem cells differentiate and during development.",
+    "basis": "stated"
+   },
+   "marks": {
+    "title": "15,26,13;38,45,15;62,77,40",
+    "gap": "0,13,16;75,84,21;99,106,15;167,176,13",
+    "aim": "13,19,15;89,100,13;130,140,44;141,154,40"
+   }
   },
   {
    "key": "muizzuddin2010barrier",
@@ -7938,7 +8607,17 @@ window.MGA = {
    "pmid": "20654785",
    "openalex": "W1975831236",
    "field": "skin/ethnicity",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "Skin structure and function differ with ethnic background, but these differences had not been thoroughly characterized.",
+    "aim": "To compare the structure and function of the skin barrier in people of African American, Caucasian and East Asian background, at baseline and after a challenge.",
+    "basis": "stated"
+   },
+   "marks": {
+    "title": "63,70,82;106,110,63",
+    "gap": "0,4,63;40,46,82",
+    "aim": "45,49,63;71,78,82"
+   }
   },
   {
    "key": "donnelly2010geometry",
@@ -7981,7 +8660,17 @@ window.MGA = {
    "pmid": "20727929",
    "openalex": "W2038317671",
    "field": "delivery/microneedles",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "Most studies of microneedle penetration relied on surface dye staining or water loss, which say nothing about depth, and designing dissolving microneedles needs to know how much of each needle sits in the skin.",
+    "aim": "To use OCT to study how microneedle height, spacing and insertion force affect penetration and in-skin dissolution of polymeric microneedles in neonatal porcine skin.",
+    "basis": "stated"
+   },
+   "marks": {
+    "title": "0,17,84;79,90,93;103,107,63",
+    "gap": "16,27,93;205,209,63",
+    "aim": "7,10,84;24,35,93;98,102,63"
+   }
   },
   {
    "key": "burton2011hmts",
@@ -8044,7 +8733,16 @@ window.MGA = {
    "pmid": "20582455",
    "openalex": "W2000657744",
    "field": "delivery/microneedles",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "Most commercially viable microneedle devices for intradermal delivery of liquids were limited to small volumes, typically below 200 µL.",
+    "aim": "To show that a hollow microneedle device can quickly infuse up to 1.5 mL of various formulations into the skin of swine with a design meant for self-application, with PK and skin tolerability.",
+    "basis": "stated"
+   },
+   "marks": {
+    "gap": "25,36,93",
+    "aim": "22,33,93;106,110,63"
+   }
   },
   {
    "key": "yuki2011tight",
@@ -8099,7 +8797,17 @@ window.MGA = {
    "pmid": "21160495",
    "openalex": "W2083702857",
    "field": "transport/skin",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "It had not been confirmed whether tight junctions form a barrier to paracellular permeation in adult human skin.",
+    "aim": "To test tight-junction permeability in human abdominal skin and cultured keratinocytes and skin equivalents, and examine how UVB disrupts this barrier.",
+    "basis": "stated"
+   },
+   "marks": {
+    "title": "73,82,64;96,109,80",
+    "gap": "107,111,63",
+    "aim": "55,59,63;73,86,80"
+   }
   },
   {
    "key": "gunin2011dermis",
@@ -8130,7 +8838,17 @@ window.MGA = {
    "pmid": "21106704",
    "openalex": "W2168917136",
    "field": "skin/matrix",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "Skin has many mast cells, a source of harmful compounds, but there were no reliable data on the mast cell pool of human skin from the fetal period to old age.",
+    "aim": "To examine mast cells and eosinophils in human dermis across different periods of age.",
+    "basis": "stated"
+   },
+   "marks": {
+    "title": "23,36,38;111,117,65",
+    "gap": "0,4,63",
+    "aim": "47,53,65"
+   }
   },
   {
    "key": "mccollum2011avotermin",
@@ -8181,7 +8899,17 @@ window.MGA = {
    "pmid": "21618480",
    "openalex": "W2163374272",
    "field": "tgfb/in-vivo",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "Scarring is a major problem after skin injury, and prospective trials of scar management had been lacking; in early trials avotermin (TGF-β3) improved scar appearance.",
+    "aim": "To find the best dose of a single intradermal avotermin injection at the wound margins for improving scar appearance after varicose vein surgery on both legs, against placebo.",
+    "basis": "stated"
+   },
+   "marks": {
+    "title": "67,71,48",
+    "gap": "0,8,48;34,38,63;134,140,52",
+    "aim": "17,21,99;73,78,49;101,105,48"
+   }
   },
   {
    "key": "meghana2011polarization",
@@ -8220,7 +8948,16 @@ window.MGA = {
    "pmid": "21571643",
    "openalex": "W2014733626",
    "field": "mechanotransduction/cytoskeleton",
-   "role": "group"
+   "role": "group",
+   "gap_aim": {
+    "gap": "How mechanochemical transduction is regulated in space and time to pattern tissues was poorly understood, and what makes the delamination of single amnioserosa cells stochastic remained unclear.",
+    "aim": "To investigate what drives cells to delaminate from the amnioserosa as the Drosophila embryo undergoes dorsal closure, using local laser perturbations that release cellular prestress, and the role of integrin adhesion.",
+    "basis": "stated"
+   },
+   "marks": {
+    "title": "0,8,8;61,73,9",
+    "aim": "173,182,13;200,208,8"
+   }
   },
   {
    "key": "song2011fgf2",
@@ -8253,7 +8990,17 @@ window.MGA = {
    "venue": "Brazilian Journal of Medical and Biological Research",
    "doi": "10.1590/s0100-879x2011007500041",
    "field": "tgfb/signalling",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "Basic FGF regulates skin wound healing, but the mechanism behind its effect, including its reduction of hypertrophic scars, remained to be defined.",
+    "aim": "To determine how bFGF affects growth and collagen and fibronectin expression in hypertrophic scar fibroblasts compared with normal skin fibroblasts, and whether mitochondria mediate these effects.",
+    "basis": "stated"
+   },
+   "marks": {
+    "title": "7,11,63;29,33,48;34,45,79;70,78,73;83,94,77",
+    "gap": "20,24,63;25,30,49;117,122,48",
+    "aim": "41,49,73;54,65,77;93,97,48;98,109,79;131,135,63"
+   }
   },
   {
    "key": "zi2011dynamics",
@@ -8300,7 +9047,17 @@ window.MGA = {
    "pmid": "21613981",
    "openalex": "W2165527951",
    "field": "tgfb/signalling",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "The duration of TGF-β signalling varies between cell types for reasons that were poorly understood, and whether negative feedback permanently desensitizes the pathway was unknown.",
+    "aim": "To characterize with modelling and experiments how cells turn different TGF-β doses into transient or sustained Smad, transcriptional and anti-proliferative responses.",
+    "basis": "stated"
+   },
+   "marks": {
+    "title": "49,75,52",
+    "gap": "16,21,52",
+    "aim": "72,77,52;78,83,99;112,116,55;118,133,34;143,156,38"
+   }
   },
   {
    "key": "shi2011latent",
@@ -8343,7 +9100,17 @@ window.MGA = {
    "pmid": "21677751",
    "openalex": "W2051816002",
    "field": "tgfb/activation",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "TGF-β is stored in the matrix as a latent complex with its prodomain, and its activation requires αv integrin binding and force on the prodomain, but the structure behind latency and this activation was not described.",
+    "aim": "To determine the crystal structure of latent TGF-β1 and explain the mechanisms of latency and of integrin- and force-dependent activation.",
+    "basis": "inferred"
+   },
+   "marks": {
+    "title": "0,10,53",
+    "gap": "0,5,52;101,109,8;171,178,53",
+    "aim": "38,48,53;97,105,8"
+   }
   },
   {
    "key": "shivashankar2011mechanosignaling",
@@ -8362,7 +9129,17 @@ window.MGA = {
    "pmid": "21391812",
    "openalex": "W2152241964",
    "field": "mechanotransduction",
-   "role": "group"
+   "role": "group",
+   "gap_aim": {
+    "gap": "How physicochemical signals from the microenvironment are integrated into the 3D organization of the nucleus in space and time to produce different gene expression programs was poorly understood.",
+    "aim": "To review current understanding of how mechanical signals reach the nucleus to regulate genes, through physical and chemical coupling and a prestressed nuclear organization.",
+    "basis": "stated"
+   },
+   "marks": {
+    "title": "0,16,0;29,36,15",
+    "gap": "101,108,15;148,163,36",
+    "aim": "39,57,1;68,75,15;140,151,13;152,172,31"
+   }
   },
   {
    "key": "nakerakanti2011ccn2",
@@ -8389,7 +9166,17 @@ window.MGA = {
    "pmid": "21760921",
    "openalex": "W2158956432",
    "field": "tgfb/signalling",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "CCN2 mediates pro-fibrotic effects of TGF-β in cultured cells, but its specific function in fibrosis, including why it is needed for TGF-β to raise collagen genes, had not been explained.",
+    "aim": "To characterize the CCN2-dependent signalling that TGF-β needs for its fibrogenic response in dermal fibroblasts, including Smad1, Erk1/2, β3 integrin and Src.",
+    "basis": "stated"
+   },
+   "marks": {
+    "title": "25,30,52;53,58,55",
+    "gap": "18,26,48;38,43,52;148,156,73",
+    "aim": "51,56,52;94,100,65;101,112,79;124,129,55;142,150,8"
+   }
   },
   {
    "key": "li2011fascial",
@@ -8412,7 +9199,17 @@ window.MGA = {
    "pmid": "21931632",
    "openalex": "W2084910354",
    "field": "skin/hypodermis",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "Fascial bands in the subcutaneous layer are commonly seen on ultrasound, but little was known about their function, let alone their structure.",
+    "aim": "To describe and measure the morphology of these bands by image analysis of ultrasound images in 28 healthy volunteers at upper arm, thigh and lower leg.",
+    "basis": "stated"
+   },
+   "marks": {
+    "title": "0,12,70",
+    "gap": "21,33,70;61,71,83",
+    "aim": "75,85,83"
+   }
   },
   {
    "key": "ploin2011children",
@@ -8455,7 +9252,17 @@ window.MGA = {
    "pmid": "21821081",
    "openalex": "W1983899145",
    "field": "skin/thickness",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "There were very few data on skin thickness in infants and young children, notably at body sites suitable for intradermal vaccination, and existing ones conflicted, probably because samples were small.",
+    "aim": "To measure by ultrasound the thickness of epidermis plus dermis in children under 6 years at the deltoid, suprascapular and two other possible injection sites.",
+    "basis": "stated"
+   },
+   "marks": {
+    "title": "27,41,71",
+    "gap": "28,42,71",
+    "aim": "14,24,83;42,51,64;57,63,65"
+   }
   },
   {
    "key": "crisan2012ultrasound",
@@ -8489,7 +9296,16 @@ window.MGA = {
    "pmid": "22772636",
    "openalex": "W2155967354",
    "field": "skin/thickness",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "High-frequency ultrasound gives non-invasive markers of how skin changes with physiological ageing, such as thickness, dermal density and echogenicity.",
+    "aim": "To assess these changes in 160 patients in four age groups at the dorsal forearm, medial arm and zygomatic area.",
+    "basis": "inferred"
+   },
+   "marks": {
+    "title": "0,16,83;31,35,63",
+    "gap": "15,25,83;60,64,63;92,98,46;119,125,65"
+   }
   },
   {
    "key": "swat2012compucell3d",
@@ -8527,7 +9343,12 @@ window.MGA = {
    "pmid": "22482955",
    "openalex": "W115452890",
    "field": "computational",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "Understanding how molecular machinery gives rise to tissues and organs is a key challenge, and turning the complexity of cells and tissues into a simple computational formalism is difficult.",
+    "aim": "To introduce the lattice-based Glazier–Graner–Hogeweg model and the open-source CompuCell3D environment, with a walkthrough of four biological models.",
+    "basis": "inferred"
+   }
   },
   {
    "key": "gupta2012anesthesia",
@@ -8558,7 +9379,17 @@ window.MGA = {
    "pmid": "21712713",
    "openalex": "W1095965261",
    "field": "delivery/microneedles",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "Hypodermic needles for local anaesthesia cause pain and anxiety, especially in children, while topical creams act slowly because they must diffuse through the stratum corneum.",
+    "aim": "To test in 15 subjects whether hollow microneedles inject lidocaine with less pain than hypodermic needles but with the same rapid onset and efficacy of anaesthesia.",
+    "basis": "stated"
+   },
+   "marks": {
+    "title": "58,70,93",
+    "gap": "159,174,69",
+    "aim": "38,50,93"
+   }
   },
   {
    "key": "kumar2012morphogenetic",
@@ -8581,7 +9412,17 @@ window.MGA = {
    "pmid": "22470437",
    "openalex": "W1981233981",
    "field": "mechanotransduction/force",
-   "role": "group"
+   "role": "group",
+   "gap_aim": {
+    "gap": "Adhesion and nuclear organization shape nuclear morphology and transcription, but how cell movements during development couple to nuclear function was poorly understood.",
+    "aim": "To perturb morphogenetic movements in Drosophila embryos by laser ablation and magnetic tweezers and probe the effect on nuclear morphology and segmental gene expression.",
+    "basis": "stated"
+   },
+   "marks": {
+    "title": "0,16,1;62,77,36",
+    "gap": "13,33,31;40,58,16;63,76,34;130,137,15",
+    "aim": "88,96,92;121,139,16;154,169,36"
+   }
   },
   {
    "key": "lagarrigue2012papilla",
@@ -8636,7 +9477,17 @@ window.MGA = {
    "pmid": "22417304",
    "openalex": "W1941104536",
    "field": "skin/ethnicity",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "Reflectance confocal microscopy could quantify changes in skin pigmentation caused by UV light or by treatment, which calls for parameters that measure pigmentation reliably in living skin.",
+    "aim": "To identify confocal parameters that quantify papilla density in the dermis and pigmentation in the epidermis, in 111 healthy women of phototypes I–VI, at exposed and protected sites.",
+    "basis": "inferred"
+   },
+   "marks": {
+    "title": "26,35,64;53,59,65;93,101,85;138,142,63",
+    "gap": "12,20,85;58,62,63",
+    "aim": "12,20,85;69,75,65;100,109,64"
+   }
   },
   {
    "key": "zhou2012dpp",
@@ -8679,7 +9530,17 @@ window.MGA = {
    "pmid": "22445299",
    "openalex": "W2054464790",
    "field": "transport/morphogen",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "How morphogen gradients form had long been disputed, with experiments and theory used to argue that morphogens cannot simply spread by free extracellular diffusion.",
+    "aim": "To test, with photoactivation, spatial FRAP, fluorescence correlation and pair correlation microscopy, whether free diffusion forms the Dpp gradient in the wing disc of Drosophila.",
+    "basis": "stated"
+   },
+   "marks": {
+    "title": "19,28,95",
+    "gap": "154,163,95",
+    "aim": "39,43,90;116,125,95"
+   }
   },
   {
    "key": "muller2012nodal",
@@ -8722,7 +9583,17 @@ window.MGA = {
    "pmid": "22499809",
    "openalex": "W2127071442",
    "field": "transport/morphogen",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "Activator–inhibitor systems need a short-range activator and long-range inhibitor, but how the ranges of Nodal and Lefty arise was unresolved, since their diffusion and clearance had never been measured.",
+    "aim": "To measure the diffusion and clearance of Nodal and Lefty in zebrafish embryos and test whether differential diffusivity explains their different ranges.",
+    "basis": "stated"
+   },
+   "marks": {
+    "title": "56,74,96",
+    "gap": "155,164,95",
+    "aim": "15,24,95"
+   }
   },
   {
    "key": "waaijer2012p16",
@@ -8777,7 +9648,17 @@ window.MGA = {
    "pmid": "22612594",
    "openalex": "W1533710382",
    "field": "senescence/markers",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "Senescent cells accumulate with age and are linked to age-related disease, and people age at different rates, which raises the question whether biological age is reflected in senescent cell numbers.",
+    "aim": "To compare p16INK4a-positive cells in upper inner arm skin of 89 middle-aged offspring from long-lived families with their 89 partners.",
+    "basis": "inferred"
+   },
+   "marks": {
+    "title": "47,51,63",
+    "gap": "0,9,45",
+    "aim": "54,58,63"
+   }
   },
   {
    "key": "wurm2012rcm",
@@ -8816,7 +9697,17 @@ window.MGA = {
    "pmid": "22428802",
    "openalex": "W1555847433",
    "field": "skin/thickness",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "Reflectance confocal microscopy shows age-related changes in skin, but a detailed evaluation of ageing on body sites with different sun exposure, such as the two sides of the forearm, across age groups had not been done.",
+    "aim": "To test whether such images can be obtained on both sides of the forearm to evaluate chronological ageing and photoageing, and how reliable various features are for assessing it.",
+    "basis": "stated"
+   },
+   "marks": {
+    "title": "36,42,46;70,74,63;93,101,85",
+    "gap": "12,20,85;61,65,63;96,102,46",
+    "aim": "99,105,46"
+   }
   },
   {
    "key": "gupta2012packaging",
@@ -8863,7 +9754,16 @@ window.MGA = {
    "pmid": "22957031",
    "openalex": "W2053356813",
    "field": "nucleus/structure",
-   "role": "group"
+   "role": "group",
+   "gap_aim": {
+    "gap": "Differentiation changes nuclear organization and gene expression, but the accompanying transitions in chromatin assembly in a developing system were poorly understood.",
+    "aim": "To map structural changes of chromatin organization during mouse T-cell development and their functional correlates, with confocal imaging of cells from bone marrow, thymus and spleen.",
+    "basis": "stated"
+   },
+   "marks": {
+    "gap": "0,15,40;24,44,31;49,64,36;102,111,21",
+    "aim": "29,38,21;122,130,85"
+   }
   },
   {
    "key": "kirsner2012spray",
@@ -8902,7 +9802,16 @@ window.MGA = {
    "pmid": "22863328",
    "openalex": "W2101215929",
    "field": "delivery/cell-therapy",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "Standard care leaves many venous leg ulcers unhealed.",
+    "aim": "To compare cell concentrations and dosing frequencies of a spray-applied therapy of growth-arrested allogeneic keratinocytes and fibroblasts against placebo for benefit and harm in chronic venous leg ulcers, in a phase 2 trial at 28 centres.",
+    "basis": "stated"
+   },
+   "marks": {
+    "title": "49,60,79;65,78,80",
+    "aim": "111,124,80;129,140,79"
+   }
   },
   {
    "key": "maharana2012compartments",
@@ -8933,7 +9842,17 @@ window.MGA = {
    "pmid": "23009834",
    "openalex": "W1976275802",
    "field": "nucleus/structure",
-   "role": "group"
+   "role": "group",
+   "gap_aim": {
+    "gap": "The dynamics of transcription machinery are essential to genome regulation, but the principles of its organization and its coupling to nuclear architecture were unclear.",
+    "aim": "To establish multicolour labelling of UTP-enriched transcription compartments in living cells and probe their dynamics and coupling to nuclear architecture.",
+    "basis": "stated"
+   },
+   "marks": {
+    "title": "24,37,34;78,85,15",
+    "gap": "16,29,34;135,142,15",
+    "aim": "51,64,34;135,142,15"
+   }
   },
   {
    "key": "hameed2012particles",
@@ -8960,7 +9879,17 @@ window.MGA = {
    "pmid": "23077497",
    "openalex": "W2118093752",
    "field": "physics/active",
-   "role": "group"
+   "role": "group",
+   "gap_aim": {
+    "gap": "Gene loci and large nuclear bodies move a great deal at 37 °C although they are embedded in dense chromatin, and this apparently free movement in a crowded nucleus needed explaining.",
+    "aim": "To follow passive micron-sized beads in live cell nuclei at 25 and 37 °C, with and without an external force, and test what their movement depends on.",
+    "basis": "stated"
+   },
+   "marks": {
+    "title": "53,60,15",
+    "gap": "20,27,15;98,107,21",
+    "aim": "50,56,15"
+   }
   },
   {
    "key": "iyer2012mkl",
@@ -8991,7 +9920,17 @@ window.MGA = {
    "pmid": "23062334",
    "openalex": "W2089751642",
    "field": "mechanotransduction/force",
-   "role": "group"
+   "role": "group",
+   "gap_aim": {
+    "gap": "It was unclear how physical cues at the plasma membrane are integrated in space and time into the chromatin organization of the nucleus and MKL signalling.",
+    "aim": "To apply force through magnetic particles on single cells and map changes in actin, nuclear shape, chromatin remodelling and nuclear transport of MKL with imaging and fluorescence anisotropy.",
+    "basis": "stated"
+   },
+   "marks": {
+    "title": "39,48,21;70,73,12;74,81,15",
+    "gap": "98,107,21;128,135,15;140,143,12",
+    "aim": "77,82,5;84,97,16;99,108,21;125,132,15;146,149,12"
+   }
   },
   {
    "key": "iyer2012transcription",
@@ -9030,7 +9969,17 @@ window.MGA = {
    "pmid": "23049710",
    "openalex": "W1984490935",
    "field": "mechanotransduction/force",
-   "role": "group"
+   "role": "group",
+   "gap_aim": {
+    "gap": "Chromosome territories may be organized around active gene clusters of shared signalling networks, but quantitative methods to relate chromosome positions and transcription factor networks were lacking.",
+    "aim": "To develop methods relating chromosome positions to gene expression in interphase fibroblasts and to test by simulation whether positions are optimized for network activity.",
+    "basis": "stated"
+   },
+   "marks": {
+    "title": "67,80,34",
+    "gap": "0,22,30;159,179,35",
+    "aim": "28,48,30;52,67,36;82,93,79;109,119,97"
+   }
   },
   {
    "key": "girardeauhubert2012papillary",
@@ -9057,7 +10006,17 @@ window.MGA = {
    "pmid": "23210936",
    "openalex": "W1528291192",
    "field": "skin/ethnicity",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "Most known differences between Caucasian and African skin concern the epidermis, although the dermis plays a critical role in how skin functions.",
+    "aim": "To investigate the role of the dermis in these differences, in skin biopsies and in skin equivalents built with papillary fibroblasts from both skin types, focusing on the dermal–epidermal junction.",
+    "basis": "stated"
+   },
+   "marks": {
+    "title": "73,82,82;135,144,66;145,151,65",
+    "gap": "31,40,82;53,57,63;70,79,64;94,100,65",
+    "aim": "31,37,65;63,67,63;68,76,87;112,121,66;122,133,79;144,154,82;179,188,64"
+   }
   },
   {
    "key": "gupta2012deformation",
@@ -9088,7 +10047,17 @@ window.MGA = {
    "pmid": "23285252",
    "openalex": "W2047172586",
    "field": "mechanotransduction/cytoskeleton",
-   "role": "group"
+   "role": "group",
+   "gap_aim": {
+    "gap": "Changes in nuclear shape and size correlate with changes in gene expression, but it was unclear whether deformation of the nucleus alone is enough to cause them.",
+    "aim": "To use T-cell activation with surrogate antigens to test how nuclear elongation is coupled to signalling and expression of CD69.",
+    "basis": "stated"
+   },
+   "marks": {
+    "title": "8,13,5;24,43,16;64,79,36",
+    "gap": "11,24,16;60,75,36;123,130,15",
+    "aim": "61,68,15"
+   }
   },
   {
    "key": "waaijer2012morphometric",
@@ -9143,7 +10112,17 @@ window.MGA = {
    "pmid": "21909657",
    "openalex": "W2106411181",
    "field": "skin/thickness",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "The histological effects of chronological age on skin had been studied for years, but the effect of biological age on skin had been studied only in facial photographs.",
+    "aim": "To compare epidermal and elastic fibre morphology in skin biopsies of middle-aged offspring of nonagenarian siblings with their partners, and test whether they depend on chronological and biological age.",
+    "basis": "stated"
+   },
+   "marks": {
+    "title": "13,17,63",
+    "gap": "4,16,87;49,53,63",
+    "aim": "11,20,64;25,38,75;53,57,63;58,66,87"
+   }
   },
   {
    "key": "talwar2013fluctuations",
@@ -9183,6 +10162,11 @@ window.MGA = {
     "gap": "Stem cell chromatin is known to be highly dynamic, but its plasticity had not been characterized quantitatively, and how it connects to differentiation was poorly understood.",
     "aim": "To image how nuclear architecture and chromatin compaction change in space and time in mouse embryonic stem cells and in differentiated cells such as embryonic fibroblasts.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "43,52,21;53,63,24;84,94,44",
+    "gap": "0,9,44;10,19,21;136,151,40",
+    "aim": "13,20,15;38,47,21;48,58,24;103,113,44;121,135,40;160,171,79"
    }
   },
   {
@@ -9223,6 +10207,11 @@ window.MGA = {
     "gap": "Skin ageing is assessed with clinical scores and instruments, and confocal microscopy had emerged as a way to see cell-level changes in living skin at a resolution close to histology.",
     "aim": "To describe by confocal microscopy the changes in facial skin, at the cheek, in 63 volunteers from distinct age groups, with histopathology for comparison in 4 cases.",
     "basis": "inferred"
+   },
+   "marks": {
+    "title": "0,4,63;5,10,46;46,55,64;60,66,65;87,95,85",
+    "gap": "0,4,63;5,11,46;66,74,85;173,182,87",
+    "aim": "15,23,85;57,61,63"
    }
   },
   {
@@ -9311,6 +10300,9 @@ window.MGA = {
     "gap": "Research code in computational biology is often written without software training, is hard to reuse and is discarded after a project, and its reliability is often uncertain because rigorous testing is rare.",
     "aim": "To present Chaste, an open-source C++ library built to industrial software standards for simulating models in physiology and biology, from cardiac electrophysiology to cell-based models.",
     "basis": "stated"
+   },
+   "marks": {
+    "aim": "89,99,97"
    }
   },
   {
@@ -9355,6 +10347,11 @@ window.MGA = {
     "gap": "Quantitative, experiment-based measurements of how molecules diffuse through the skin layers were lacking, so thorough mathematical analyses of this transport had not been done.",
     "aim": "To characterize, by experiments and computation, how macromolecules delivered with a microprojection patch diffuse within and across the epidermis and dermis.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "35,44,95;94,98,63",
+    "gap": "81,85,63",
+    "aim": "137,146,64;151,157,65"
    }
   },
   {
@@ -9403,6 +10400,11 @@ window.MGA = {
     "gap": "Shearing of synovial fluid activates latent TGF-β, but how its activity is regulated outside cells and how chondrocytes access it remained unclear, as did its secretion rate in the joint.",
     "aim": "To characterize how fast latent TGF-β is secreted into synovial fluid and how active TGF-β is transported across the articular surface into cartilage.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "36,41,52",
+    "gap": "37,47,53",
+    "aim": "25,35,53;85,90,52"
    }
   },
   {
@@ -9451,6 +10453,11 @@ window.MGA = {
     "gap": "Matrix responses to UV damage were well documented in Caucasians, but few studies had compared the extracellular matrix in skin of different ethnic groups.",
     "aim": "To compare the elastin fibre network and TGF-β signalling histologically in skin of Caucasian and African American people living on the US East Coast.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "23,30,75;42,47,52;65,69,63;73,83,82",
+    "gap": "54,64,82;99,119,76;123,127,63",
+    "aim": "15,22,75;41,46,52;58,72,87;76,80,63;84,93,82"
    }
   },
   {
@@ -9487,6 +10494,11 @@ window.MGA = {
     "gap": "Mechanical cues regulate gene expression, but how cell geometry controls it by moving regulatory molecules between cytoplasm and nucleus was still unclear.",
     "aim": "To alter cell shape, aspect ratio and size with micropatterns and study how this changes nuclear mechanotransduction, HDAC3 and MRTF-A localization, and gene expression programs.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "42,57,36;89,94,27;108,118,4",
+    "gap": "0,15,1;25,40,36;50,63,3;129,136,15",
+    "aim": "9,19,3;89,96,15;97,116,0;118,123,27;128,132,12;153,168,36"
    }
   },
   {
@@ -9607,6 +10619,11 @@ window.MGA = {
     "gap": "Senescent cells secrete a pro-inflammatory mix of factors, but it was unclear whether they can also act on neighbouring cells in a paracrine way and pass senescence to normal cells.",
     "aim": "To test whether cells in oncogene-induced senescence transmit senescence to normal cells, in culture and in mouse and human models, and identify the secreted factors involved.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "70,79,61;80,90,45",
+    "gap": "0,9,45;131,140,61",
+    "aim": "42,52,45"
    }
   },
   {
@@ -9643,6 +10660,11 @@ window.MGA = {
     "gap": "An earlier trial found that injections of autologous fibroblasts improved wrinkles and acne scars more than placebo, which left their effect on moderate to severe depressed acne scars to be tested in a dedicated trial.",
     "aim": "To compare efficacy and safety of autologous fibroblast injections with vehicle in 99 subjects with depressed, distensible acne scars on both cheeks, each serving as their own control.",
     "basis": "inferred"
+   },
+   "marks": {
+    "title": "52,57,48;75,86,79",
+    "gap": "53,64,79;92,97,48",
+    "aim": "45,55,79;128,133,48"
    }
   },
   {
@@ -9679,6 +10701,11 @@ window.MGA = {
     "gap": "Earlier biopsy-based measurements of skin thickness had problems, such as samples from affected sites, very few samples, or tissue deformed in preparation.",
     "aim": "To check how accurately epidermal and stratum corneum thickness can be determined from OCT images and to describe their differences by body site and with age in Japanese women.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "27,32,46;59,78,71;116,119,84",
+    "gap": "8,14,87;37,51,71",
+    "aim": "24,33,64;38,53,69;87,90,84"
    }
   },
   {
@@ -9723,6 +10750,11 @@ window.MGA = {
     "gap": "In mice the tight-junction barrier forms between the second-layer cells of the stratum granulosum, but the complexity of human epidermis made it hard to tell whether it has the same layers.",
     "aim": "To determine whether the stratum granulosum layers found in mice exist in human epidermis and where in it the functional tight-junction barrier lies.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "99,108,64",
+    "gap": "127,136,64",
+    "aim": "80,89,64"
    }
   },
   {
@@ -9759,6 +10791,11 @@ window.MGA = {
     "gap": "Actin structures are known to control the shape of the nucleus, but the mechanisms behind this were unknown.",
     "aim": "To model how a cylindrical actin layer formed after T-cell activation by antigen-coated beads deforms the nucleus by its elastic forces, with partial experimental support.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "16,35,16;52,57,5",
+    "gap": "0,5,5;55,62,15",
+    "aim": "27,32,5;106,113,15;129,135,1"
    }
   },
   {
@@ -9795,6 +10832,11 @@ window.MGA = {
     "gap": "Data on skin and subcutaneous tissue thickness in Indian people with type 2 diabetes were limited, although they may be useful for insulin injection technique.",
     "aim": "To measure skin and subcutaneous thickness at insulin injection sites across BMI in 101 Indian adults with type 2 diabetes who had not yet used insulin.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "14,18,63;23,35,70;113,121,51",
+    "gap": "8,12,63;17,29,70;76,84,51",
+    "aim": "11,15,63;20,32,70;114,122,51"
    }
   },
   {
@@ -9835,6 +10877,11 @@ window.MGA = {
     "gap": "Injecting allogeneic fibroblasts can modify the disease biology of recessive dystrophic epidermolysis bullosa, but whether it improves wound healing was not known.",
     "aim": "To test in a randomized, vehicle-controlled trial whether fibroblast cell therapy speeds the healing of erosions in this disease.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "0,10,79;95,101,49",
+    "gap": "21,32,79;135,140,49",
+    "aim": "58,68,79"
    }
   },
   {
@@ -9895,6 +10942,11 @@ window.MGA = {
     "gap": "Understanding of how sebaceous gland cells grow and differentiate lagged behind that of keratinocytes, partly for lack of an in vitro model.",
     "aim": "To develop a culture method for primary human sebocytes without transformation and use it to probe how TGFβ signalling affects their differentiation.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "0,4,52",
+    "gap": "52,65,40;88,101,80",
+    "aim": "103,107,52;133,148,40"
    }
   },
   {
@@ -9930,6 +10982,11 @@ window.MGA = {
     "gap": "T cells depend on cytokines for survival, but the machinery by which they sense and integrate changes in their surroundings remained uncharacterized.",
     "aim": "To ask, in a culture model of T-effector deletion after cytokine withdrawal, whether the linker histone H1.2 mediates the apoptotic response.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "11,18,26;50,59,39;72,80,57",
+    "gap": "18,27,57",
+    "aim": "56,64,57;96,103,26;122,131,39"
    }
   },
   {
@@ -9973,6 +11030,11 @@ window.MGA = {
     "gap": "Insulin needle length should match skin and fat thickness, but no study had measured these in Korean patients with diabetes, so the right needle length could not be determined.",
     "aim": "To measure skin and subcutaneous fat thickness at the abdomen and upper arm of Korean patients with type 2 diabetes and judge which needle lengths are appropriate.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "79,83,63;88,100,70;168,176,51",
+    "gap": "35,39,63;115,123,51",
+    "aim": "11,15,63;20,32,70;107,115,51"
    }
   },
   {
@@ -10029,6 +11091,11 @@ window.MGA = {
     "gap": "Skin thickness matters for choosing injection techniques and sites, especially in children with diabetes, whose subcutaneous insulin injections can reach muscle and alter absorption.",
     "aim": "To assess how age, sex, BMI and site affect dermis and subcutis thickness by ultrasound in 103 young people aged 5–19 years with type 1 diabetes and 140 adults with diabetes.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "52,66,71;95,103,51",
+    "gap": "0,14,71;96,104,51;112,124,70",
+    "aim": "44,50,65;77,87,83;136,144,51"
    }
   },
   {
@@ -10069,6 +11136,11 @@ window.MGA = {
     "gap": "The nucleus sits among active cytoskeletal filaments, but how it responds to their contractile stresses was largely unexplored.",
     "aim": "To follow the nuclei of single fibroblasts confined on micropatterns, where they rotate, and explain the rotation with an active hydrodynamic model of contractile filaments.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "0,10,4;42,49,15",
+    "gap": "4,11,15;30,42,9;83,103,1",
+    "aim": "14,20,15;31,42,79;43,51,3;151,162,4"
    }
   },
   {
@@ -10105,6 +11177,11 @@ window.MGA = {
     "gap": "Several studies point to links between the actin cytoskeleton and the nucleus, but how these links are organized in space and time, and how they keep the nucleus in balance and pass stress to chromatin, had not been shown.",
     "aim": "To test whether perinuclear actin presses on the nucleus, indenting and stabilizing its shape, and how matrix geometry regulates this dynamic coupling.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "54,59,5;60,72,9;77,84,15",
+    "gap": "43,48,5;49,61,9;70,77,15;192,201,21",
+    "aim": "28,33,5;49,56,15"
    }
   },
   {
@@ -10145,6 +11222,11 @@ window.MGA = {
     "gap": "The linker histone H1.2 carries apoptotic signals from nucleus to mitochondrion, but why H1.2 alone among the isoforms is involved in apoptosis and acts at the mitochondrial outer membrane was not known.",
     "aim": "To characterize the protein complexes through which linker histones act at the mitochondrion and the properties of the isoforms, including their C-terminal domain, that decide apoptotic outcomes.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "38,46,26;64,73,39",
+    "gap": "11,18,26;32,41,39;55,62,15",
+    "aim": "59,67,26;176,185,39"
    }
   },
   {
@@ -10177,6 +11259,11 @@ window.MGA = {
     "gap": "Embryonic stem cells vary in nuclear organization and mechanics, but how their mechanical and transcriptional states are coupled, and what role this plays as differentiation begins, had not been studied.",
     "aim": "To test whether nuclear mechanical properties influence how transcription factors move from cytoplasm to nucleus and so modulate gene expression at the onset of differentiation.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "18,33,36;50,65,40;69,87,17",
+    "gap": "10,20,44;29,49,31;94,109,34;158,173,40",
+    "aim": "16,34,17;60,81,35;105,112,15;129,144,36;161,176,40"
    }
   },
   {
@@ -10213,6 +11300,11 @@ window.MGA = {
     "gap": "Remodelling of local chromatin structure is essential for gene regulation, but how DNA is packed beyond the 10 nm fibre, in euchromatin and heterochromatin, was largely unclear.",
     "aim": "To image chromatin spreads from interphase cells by TIRF and super-resolution BALM microscopy and relate decondensed gap structures to transcription.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "36,47,24;48,57,21;71,84,34",
+    "gap": "21,30,21;124,135,23;140,155,22",
+    "aim": "9,18,21;105,116,24;135,148,34"
    }
   },
   {
@@ -10249,6 +11341,9 @@ window.MGA = {
     "gap": "Tissue-scale systems biology needs software that couples cell-based models with intra- and extracellular dynamics, and available environments mostly required programming or scripting to do so.",
     "aim": "To present Morpheus, an environment with a graphical interface for building, simulating and analysing multiscale cell-based models without writing code.",
     "basis": "stated"
+   },
+   "marks": {
+    "aim": "77,87,97"
    }
   },
   {
@@ -10289,6 +11384,11 @@ window.MGA = {
     "gap": "Oxidants cause cell changes linked to ageing, but how reactive oxygen species affect TGF-β/SMAD signalling and collagen genes in human skin fibroblasts had not been addressed.",
     "aim": "To test whether brief, low oxidative exposure raises cellular reactive oxygen species for a long time and so lowers type I procollagen by impairing TGF-β signalling in skin fibroblasts.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "27,32,52;79,84,55;94,98,63;99,110,79",
+    "gap": "38,44,46;85,90,52;91,95,55;111,119,73;135,139,63;140,151,79",
+    "aim": "123,134,74;148,153,52;168,172,63;173,184,79"
    }
   },
   {
@@ -10357,6 +11457,11 @@ window.MGA = {
     "gap": "ATR protects replication forks, which requires chromatin to be released from the nuclear envelope, but how ATR senses when this is needed remained unclear.",
     "aim": "To test whether ATR localizes at the nuclear envelope and responds to mechanical stress there, independent of DNA damage.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "33,49,18;65,82,1",
+    "gap": "47,56,21;81,97,18",
+    "aim": "37,53,18;70,87,1;110,120,37"
    }
   },
   {
@@ -10405,6 +11510,11 @@ window.MGA = {
     "gap": "The organization of dermal collagen matters in development, maturation and ageing of skin, but data on it were scarce and methodologically limited.",
     "aim": "To measure collagen organization parameters by image analysis in 45 human skin samples of different ages and model how they change with age.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "12,18,65;19,27,73;71,77,46",
+    "gap": "20,26,65;27,35,73;75,81,46;85,89,63;111,117,48",
+    "aim": "11,19,73;74,78,63"
    }
   },
   {
@@ -10449,6 +11559,11 @@ window.MGA = {
     "gap": "YAP and TAZ control organ size and tumour growth and respond to mechanical cues such as cell density and stretching, partly outside the canonical Hippo pathway; whether forces act in contact inhibition was unclear.",
     "aim": "To review current knowledge of how YAP and TAZ act as mechanosensors and mechanotransducers.",
     "basis": "inferred"
+   },
+   "marks": {
+    "title": "0,3,11;11,25,0;78,83,50",
+    "gap": "0,3,11;35,41,50;64,79,1",
+    "aim": "35,38,11;54,68,0"
    }
   },
   {
@@ -10489,6 +11604,11 @@ window.MGA = {
     "gap": "The fat layer beneath the reticular dermis has historically been called subcutaneous adipose, hypodermis or subcutis, although it shares a precursor with dermal fibroblasts and develops separately from subcutaneous fat.",
     "aim": "To discuss the organization and developmental origins of this skin-associated fat across species and propose the names intradermal adipocytes and dermal white adipose tissue.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "9,15,65;16,23,70",
+    "gap": "26,35,67;36,42,65;72,84,70;161,172,79",
+    "aim": "62,66,63;146,152,65;159,166,70"
    }
   },
   {
@@ -10549,6 +11669,11 @@ window.MGA = {
     "gap": "Mechanical activation of latent TGF-β1 by integrins was understood only as an acute step driven by cell contraction.",
     "aim": "To test whether remodelling of the matrix before activation primes latent TGF-β1 mechanically, using cell- derived matrices of controlled organization and prestrain and force applied by cells or magnetic beads.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "0,9,13;17,37,76;49,59,53",
+    "gap": "25,35,53;42,51,8",
+    "aim": "67,77,53"
    }
   },
   {
@@ -10644,6 +11769,11 @@ window.MGA = {
     "gap": "Methods for chromatin compaction miss its dynamics, and techniques for measuring local DNA compaction and its spatial heterogeneity and dynamics in living cells were limited.",
     "aim": "To describe fluorescence anisotropy imaging as a method for probing chromatin structure and dynamics in living cells.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "8,17,21",
+    "gap": "12,21,21;22,32,24",
+    "aim": "68,77,21"
    }
   },
   {
@@ -10684,6 +11814,10 @@ window.MGA = {
     "gap": "Studies of growth factors in cell migration were mostly done on 2D substrates, although tissue in vivo is 3D and growth factors behave differently in 3D models.",
     "aim": "To measure how PDGF-BB and TGF-β1 spread through collagen and fibrin gels in microfluidic devices, combining 3D diffusion experiments with ELISA.",
     "basis": "stated"
+   },
+   "marks": {
+    "gap": "34,43,14",
+    "aim": "27,33,52;49,57,73;112,121,95"
    }
   },
   {
@@ -10724,6 +11858,11 @@ window.MGA = {
     "gap": "Delivering vaccines with microneedles needs reproducible skin penetration, but how a single microneedle penetrates, and how penetration force relates to depth, were not well understood.",
     "aim": "To monitor the penetration of single microneedles with different tip diameters into skin and relate force to penetration depth.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "45,57,93",
+    "gap": "25,37,93;57,61,63",
+    "aim": "37,49,93;84,88,63"
    }
   },
   {
@@ -10755,6 +11894,10 @@ window.MGA = {
     "gap": "Mechanobiology seeks a quantitative understanding of how forces and physico-chemical design shape molecules, cells and tissues, which new tools for measuring forces and new models have begun to provide.",
     "aim": "To introduce a collection of papers in mechanobiology, from force-dependent folding of molecules to the mechanosensing of cells and tissues.",
     "basis": "inferred"
+   },
+   "marks": {
+    "gap": "57,63,1",
+    "aim": "104,118,0"
    }
   },
   {
@@ -10786,6 +11929,11 @@ window.MGA = {
     "gap": "The actin cytoskeleton influences nuclear integrity and chromatin, but how this physical coupling changes the dynamics of nuclear proteins such as lamin A, HP1α and H2B was not understood.",
     "aim": "To use micropatterns of different geometry and fluorescence correlation spectroscopy in NIH3T3 fibroblasts to measure how actin organization alters these proteins' dynamics and chromatin condensation.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "0,5,5;6,18,9;57,62,19;66,70,22;75,78,26;112,121,21;122,134,24",
+    "gap": "4,9,5;10,22,9;34,41,15;56,65,21;147,152,19;156,160,22;165,168,26",
+    "aim": "7,20,3;95,106,79;122,127,5;177,186,21;187,199,24"
    }
   },
   {
@@ -10822,6 +11970,11 @@ window.MGA = {
     "gap": "Intradermal delivery with microneedles is growing, but its kinetics differ from subcutaneous injection, and earlier pharmacokinetic fits of such data did not describe their models explicitly.",
     "aim": "To gain quantitative insight into how macromolecules are absorbed from dermis and subcutis in humans and minipigs, first for FSH and then for seven further peptides and proteins.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "80,92,70",
+    "gap": "26,38,93;80,92,70;116,131,99",
+    "aim": "71,77,65"
    }
   },
   {
@@ -10870,6 +12023,10 @@ window.MGA = {
     "gap": "Epidermal tight junctions appear impaired in filaggrin-deficient ichthyosis vulgaris and in atopic dermatitis, but it was unclear whether filaggrin deficiency alone or skin inflammation causes this.",
     "aim": "To test tight-junction barrier function in vivo with tracers of different sizes in filaggrin knockout mice and in mice with hapten-induced dermatitis.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "0,9,64;56,60,63;106,121,69",
+    "gap": "0,9,64;168,172,63"
    }
   },
   {
@@ -10898,6 +12055,11 @@ window.MGA = {
     "gap": "Cytoskeletal organization matters for how nuclear shape regulates chromatin, but the mechanisms by which the cytoskeleton controls chromatin remodelling were not well understood.",
     "aim": "To compare the influence of perinuclear actin and microtubule assemblies on nuclear architecture and chromatin in Drosophila cells, using inhibitors and RNA interference.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "0,12,9;24,42,16;47,56,21",
+    "gap": "0,12,9;42,55,16;66,75,21",
+    "aim": "40,45,5;76,83,15;101,110,21"
    }
   },
   {
@@ -10930,6 +12092,11 @@ window.MGA = {
     "gap": "Histological signs of skin ageing need invasive biopsies, and it was unknown whether epidermal cells and dermal papillae change with age and how chronological ageing and photoageing modify them.",
     "aim": "To examine with reflectance confocal microscopy the inner skin structures of the arm and face in 52 healthy Japanese aged 6 months to 81 years.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "60,64,63;97,105,85",
+    "gap": "0,12,87;22,26,63;27,33,46;85,94,64;105,120,72",
+    "aim": "28,36,85;58,62,63"
    }
   },
   {
@@ -10986,6 +12153,11 @@ window.MGA = {
     "gap": "Myofibroblasts accumulate in fibrotic skin in systemic sclerosis, but their origin remained unknown, as did the nature and consequences of the loss of intradermal fat that accompanies fibrosis.",
     "aim": "To study the loss of intradermal adipose tissue in cutaneous fibrosis and test whether dermal myofibroblasts derive from adipocytic progenitors.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "0,14,47;35,43,48;92,103,44",
+    "gap": "0,14,47;29,37,48;38,42,63",
+    "aim": "33,40,70;61,69,48;87,93,65;94,108,47;132,143,44"
    }
   },
   {
@@ -11022,6 +12194,11 @@ window.MGA = {
     "gap": "Physical links from focal adhesions to the nucleus were only recently being explored, and the intrinsic time scales of this coupling in unperturbed cells were unknown.",
     "aim": "To probe how micropillar deflections by traction forces at focal adhesions couple to displacements of the nucleus and of heterochromatin foci.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "34,49,10;83,90,15",
+    "gap": "20,35,7;43,50,15",
+    "aim": "40,55,10;59,74,7;106,113,15;121,136,22"
    }
   },
   {
@@ -11062,6 +12239,11 @@ window.MGA = {
     "gap": "Studies of force on actin had looked at structures where force is applied, such as focal adhesions and stress fibres, and the immediate effect of force on actin structures far from that site had not been assessed.",
     "aim": "To apply local force to cells and follow the fast reorganization of actin, including a perinuclear actin rim, and its dependence on formins and calcium.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "0,22,1;74,79,5",
+    "gap": "20,25,5;83,98,7;103,116,6",
+    "aim": "68,73,5"
    }
   },
   {
@@ -11102,6 +12284,11 @@ window.MGA = {
     "gap": "Why scars look different in different body regions of one person is not fully understood, and the relation between incision width and dermal thickness across regions had not been investigated.",
     "aim": "To find out how dermal thickness affects scar formation, in a retrospective study of 50 patients treated for breast hypertrophy.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "10,26,71;30,35,48;62,73,82;74,78,63",
+    "gap": "4,9,48;134,150,71",
+    "aim": "16,32,71;41,45,48"
    }
   },
   {
@@ -11146,6 +12333,10 @@ window.MGA = {
     "gap": "Intradermal vaccines are marketed in many countries, but before intradermal injection can be used in infants and children the right needle lengths have to be determined for them.",
     "aim": "To measure skin thickness by ultrasound in infants aged 2 months and adolescents aged 13–15 years, to inform intradermal vaccines and devices for children.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "0,14,71",
+    "aim": "11,25,71;29,39,83"
    }
   },
   {
@@ -11178,6 +12369,11 @@ window.MGA = {
     "gap": "Matrix signals act on the links between cytoskeleton and nucleus to regulate gene expression, but how actomyosin assembly shapes the nucleus was not well understood.",
     "aim": "To show quantitatively how cell geometry, set by micropatterning of fibroblasts, and specific actomyosin components control nuclear morphology.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "14,32,16;36,46,4;62,75,3",
+    "gap": "40,52,9;57,64,15;77,92,36;102,112,4",
+    "aim": "27,40,3;68,79,79;94,104,4;124,142,16"
    }
   },
   {
@@ -11218,6 +12414,11 @@ window.MGA = {
     "gap": "High-frequency ultrasound is an excellent tool for skin conditions, but because it depends on the operator, the normal skin structure and how histology corresponds to the sonographic image must be understood.",
     "aim": "To familiarize radiologists with basic skin histology and its correlation with 22 MHz ultrasound images, and to discuss the scanning technique.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "13,17,63;50,53,83;75,87,87",
+    "gap": "15,25,83;51,55,63;142,151,87",
+    "aim": "39,43,63;44,53,87;82,85,83"
    }
   },
   {
@@ -11262,6 +12463,11 @@ window.MGA = {
     "gap": "Skin biopsy is the standard for studying skin ageing but too invasive for the general population, and among non-invasive techniques only in vivo microscopy allows histometric measurement.",
     "aim": "To describe qualitatively and quantitatively, by high-definition OCT in 3D at the inner upper arm, the intrinsic age-related changes from the skin surface to the upper reticular dermis.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "16,33,84;55,59,63;60,66,46",
+    "gap": "0,4,63;5,11,87;46,52,46",
+    "aim": "65,68,84;142,146,63;168,177,67;178,184,65"
    }
   },
   {
@@ -11302,6 +12508,11 @@ window.MGA = {
     "gap": "Targeting drugs to particular skin layers needs insight into how molecules move through them, and how the diffusion coefficient varies within and between human skin layers was unknown.",
     "aim": "To determine the diffusion coefficient of two model compounds throughout the different layers of human skin, to improve targeted drug delivery.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "0,9,95;61,65,63;84,90,65",
+    "gap": "30,34,63;106,115,95",
+    "aim": "17,26,95;103,107,63"
    }
   },
   {
@@ -11366,6 +12577,11 @@ window.MGA = {
     "gap": "Facial surgery often spans several subunits, yet descriptions of facial skin thickness were few and none comprehensive, and an earlier biopsy study used only 3 cadavers and 15 sites.",
     "aim": "To report the relative thickness of epidermis and dermis across 39 subunits of the face from biopsies of 10 cadaver heads.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "56,60,63",
+    "gap": "72,86,71;135,141,87",
+    "aim": "36,45,64;50,56,65;93,101,87"
    }
   },
   {
@@ -11402,6 +12618,11 @@ window.MGA = {
     "gap": "Formins are key regulators of actin polymerization, but little was known about where in the cell they localize.",
     "aim": "To show that the formin mDia2 sits on the cytoplasmic face of the nuclear envelope and to find what delivers and retains it there, including its nuclear localization signal and importin β.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "113,129,18",
+    "gap": "30,35,5",
+    "aim": "66,82,18;145,152,15"
    }
   },
   {
@@ -11436,6 +12657,11 @@ window.MGA = {
     "gap": "Matrix signals reach the nucleus and change chromatin and chromosome organization, but the integrated mechanisms by which this signalling regulates the genome remained unclear.",
     "aim": "To summarize the physical and chemical links between the matrix and 3D chromosome organization, from LINC complexes and nuclear mechanotransduction to the role of cell geometry in modular gene regulation.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "8,21,3;25,42,17;75,90,36",
+    "gap": "25,32,15;44,53,21",
+    "aim": "101,105,20;120,127,15;128,147,0;163,176,3"
    }
   },
   {
@@ -11488,6 +12714,11 @@ window.MGA = {
     "gap": "Engineered cartilage grows well only in small constructs, larger clinically useful ones grow unevenly, and gradients of supplied TGF-β in constructs had not been characterized.",
     "aim": "To measure the gradients of active TGF-β supplied in the medium within engineered cartilage, test whether higher doses overcome them, and compare supplementation with latent TGF-β.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "94,99,52;157,167,53",
+    "gap": "129,134,52",
+    "aim": "35,40,52;113,118,99;167,177,53"
    }
   },
   {
@@ -11516,6 +12747,11 @@ window.MGA = {
     "gap": "Dermal white adipose tissue had received little attention as distinct from subcutaneous fat, although it contributes to immunity, wound healing, hair growth and thermoregulation, and many questions about it remain.",
     "aim": "To argue, from recent work, that dermal adipocytes, including their transition into myofibroblasts, are a distinct tissue and a possible metabolic target.",
     "basis": "inferred"
+   },
+   "marks": {
+    "title": "0,6,65",
+    "gap": "0,6,65;13,20,70;130,135,49",
+    "aim": "33,39,65;84,98,47"
    }
   },
   {
@@ -11548,6 +12784,11 @@ window.MGA = {
     "gap": "Cytoskeletal forces reach the nucleus and chromatin, but how they and cell geometry regulate nuclear deformability, chromatin and telomere dynamics was not well understood.",
     "aim": "To compare nuclear deformability and the dynamics of chromatin and telomeres in cells of different shapes on micropatterns, and to test the role of actomyosin contractility.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "0,21,16",
+    "gap": "0,12,9;13,19,1;30,37,15;42,51,21;70,83,3;93,114,16",
+    "aim": "11,32,16;53,62,21;109,122,3;148,158,4"
    }
   },
   {
@@ -11612,6 +12853,9 @@ window.MGA = {
     "gap": "Cells respond not only to chemical signals but also to the density and mechanics of the matrix, confinement and tension, which bio-functionalized substrates can control in vitro.",
     "aim": "To review what bio-functionalized and micro-fabricated substrates have shown about how cells respond to the cues of their environment.",
     "basis": "inferred"
+   },
+   "marks": {
+    "gap": "96,107,3"
    }
   },
   {
@@ -11660,6 +12904,11 @@ window.MGA = {
     "gap": "Fibroblasts in aged skin are smaller and less stretched, but the molecular basis of the link between fibroblast shape and matrix production was incompletely understood, and little was known about fibroblast mechanics in skin ageing.",
     "aim": "To test in 3D collagen lattices whether reduced fibroblast size and mechanical force down-regulate the TGF-β type II receptor and so impair TGF-β/Smad signalling and matrix production.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "13,23,79;29,45,1;109,113,63;114,119,46",
+    "gap": "0,11,79;15,24,46;220,224,63",
+    "aim": "14,22,73;48,58,79;68,84,1;85,98,36;103,108,52;146,150,55"
    }
   },
   {
@@ -11692,6 +12941,11 @@ window.MGA = {
     "gap": "Scarring after wounds and in fibrosing disorders is a major problem with few strategies to prevent or treat it, and the TGF-β isoforms may act differently, even oppositely, in repair.",
     "aim": "To review the roles of TGF-β1 and TGF-β3 in wound healing and scarring, and the case for TGF-β3 as a scar- reducing therapy.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "0,26,52;52,57,49;70,78,48",
+    "gap": "0,8,48;15,21,49;120,125,52",
+    "aim": "23,29,52;44,49,49;62,70,48"
    }
   },
   {
@@ -11732,6 +12986,11 @@ window.MGA = {
     "gap": "Ethnicity, sun habits and environment may change skin properties between populations, but no study had characterized skin completely with noninvasive imaging, biophysical methods and in vivo confocal microscopy in this light.",
     "aim": "To compare the morphology, structure and biophysics of photoaged skin in French and Brazilian women with biophysical and skin imaging techniques.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "77,86,46;87,91,63",
+    "gap": "0,9,82;49,53,63;191,199,85",
+    "aim": "55,64,46;65,69,63"
    }
   },
   {
@@ -11768,6 +13027,11 @@ window.MGA = {
     "gap": "Many types of microneedle exist for vaccinating through the skin, but little was known about how they influence the delivery and transport of an antigen and thus the immune response.",
     "aim": "To build a compartment model of antigen distribution in the skin, including binding and uptake by skin cells, and to find which parameters must be measured accurately in vivo.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "60,64,63",
+    "gap": "14,25,93;60,64,63",
+    "aim": "60,64,63"
    }
   },
   {
@@ -11800,6 +13064,11 @@ window.MGA = {
     "gap": "Models of multicellular systems must solve diffusion equations for many substrates in large 3D domains, and the solvers in existing simulation packages did not scale well beyond a few substrates.",
     "aim": "To present BioFVM, a parallel finite-volume solver for the release, uptake, decay and diffusion of many substrates in 3D, and test its accuracy and performance.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "35,44,95;81,92,97",
+    "gap": "43,52,95;132,142,97",
+    "aim": "30,43,96;86,95,95"
    }
   },
   {
@@ -11832,6 +13101,11 @@ window.MGA = {
     "gap": "Paxillin enters the nucleus, which seems important for its function, but the mechanism of this transport and the signals that control it had not been described.",
     "aim": "To test how focal adhesion turnover, set by cell shape on fibronectin islands, and the FAT domains of paxillin regulate its transport into the nucleus.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "0,7,15;21,29,7",
+    "gap": "0,8,7;20,27,15",
+    "aim": "12,26,7;44,54,3;58,69,77;143,150,15"
    }
   },
   {
@@ -11876,6 +13150,11 @@ window.MGA = {
     "gap": "Chromosome territories take tissue-specific positions in the nucleus, but the principles behind their relative organization were not yet clear, and chromosome length and gene density cannot explain why it differs between cell types.",
     "aim": "To map chromosome territory positions and transcription in mouse embryonic stem cells, early in their differentiation and in NIH3T3 cells, and relate chromosome intermingling to transcriptional activity.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "0,24,30;74,88,40",
+    "gap": "0,22,30;61,68,15",
+    "aim": "7,27,30;42,55,34;75,85,44;102,117,40"
    }
   },
   {
@@ -11904,6 +13183,11 @@ window.MGA = {
     "gap": "Genome sequencing and imaging of chromosome arrangements and contacts have advanced greatly, but the mechanical constraints acting on nucleus and genome were missing from this picture.",
     "aim": "To bring together evidence that the 3D organization of chromosomes links cell geometry to genomic programs, and to outline experiments and packing models to decipher this mechano-genomic code.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "41,54,42",
+    "gap": "134,141,15",
+    "aim": "73,86,3"
    }
   },
   {
@@ -11960,6 +13244,11 @@ window.MGA = {
     "gap": "Senescent cells are more frequent in aged human skin, but evidence linking them to other markers of ageing was scarce.",
     "aim": "To count p16INK4a-positive cells in sun-protected upper-inner-arm skin of 178 Leiden Longevity Study participants and relate them to elastic fibre morphology, facial wrinkles and perceived age.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "33,37,63;62,75,75",
+    "gap": "0,9,45;48,52,63;100,106,46;111,117,48",
+    "aim": "66,70,63;133,146,75"
    }
   },
   {
@@ -12028,6 +13317,10 @@ window.MGA = {
     "gap": "Caucasians are said to wrinkle more and East Asians to develop more pigment spots as skin ages extrinsically, but this rested on very few studies that did not include different East Asian populations.",
     "aim": "To compare pigment spots and coarse wrinkles in German, Japanese and Chinese women by age and facial site.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "10,14,63;15,21,46;115,121,82",
+    "gap": "0,10,82;85,89,63"
    }
   },
   {
@@ -12076,6 +13369,11 @@ window.MGA = {
     "gap": "Inclined and rotated UV lithography could make microneedles at scale, but conical needles had not yet been made this way, and no theory of the exposure existed to guide it.",
     "aim": "To analyse theoretically the 3D distribution of the UV dose in thick negative resist under inclined and rotated exposure, and to test the predicted needle shapes and heights in experiments.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "24,35,93",
+    "gap": "47,59,93",
+    "aim": "55,59,99"
    }
   },
   {
@@ -12112,6 +13410,11 @@ window.MGA = {
     "gap": "Cells sense matrix rigidity, but how the signal passes from adhesions on stiff or soft matrices to the nucleus to change gene expression remained largely unknown.",
     "aim": "To show how the mechanics of the substrate control the movement of FHL2 from adhesions to the nucleus, where it activates p21 expression.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "47,54,15",
+    "gap": "19,27,2;103,110,15;121,136,36",
+    "aim": "94,101,15"
    }
   },
   {
@@ -12164,6 +13467,11 @@ window.MGA = {
     "gap": "Millions of Chinese diabetes patients inject insulin, which must reach the subcutaneous tissue, yet there were no data on the anatomy of insulin injection sites in Chinese patients.",
     "aim": "To measure skin and subcutaneous tissue thickness at the usual insulin injection sites in Chinese adults with diabetes, and to draw conclusions for needle length and injection technique.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "0,4,63;9,21,70;77,85,51",
+    "gap": "20,28,51;75,87,70",
+    "aim": "11,15,63;20,32,70;110,118,51"
    }
   },
   {
@@ -12192,6 +13500,11 @@ window.MGA = {
     "gap": "The mechanical coupling between nucleus and cytoskeleton is crucial for passing forces from the matrix to chromatin, but this interaction had not been quantified.",
     "aim": "To characterize the link between nesprin2G and actin stress fibres with quantitative fluorescence methods in cells of different shapes, and see how removing the link changes the nucleus.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "28,33,5;38,46,20;65,72,15;78,89,13",
+    "gap": "32,39,15;44,56,9;80,86,1;106,115,21",
+    "aim": "33,42,20;47,52,5;53,66,6;178,185,15"
    }
   },
   {
@@ -12236,6 +13549,11 @@ window.MGA = {
     "gap": "High-frequency ultrasound measures epidermal and dermal thickness directly on unmodified skin, and how thickness and echo density vary with sex, age and body site needs reference data.",
     "aim": "To measure epidermal entrance echo thickness and dermal thickness and density at five body sites of 30 healthy volunteers in two age groups with 22 and 50 MHz ultrasound.",
     "basis": "inferred"
+   },
+   "marks": {
+    "title": "69,73,63",
+    "gap": "15,25,83;35,44,64;49,65,71;89,93,63",
+    "aim": "11,20,64;49,65,71;155,158,83"
    }
   },
   {
@@ -12268,6 +13586,11 @@ window.MGA = {
     "gap": "Co-expressed genes are thought to form physical chromosomal contacts, but FISH shows only where genes lie, and direct nanoscale views of such contacts had not been achieved in the crowded nucleus.",
     "aim": "To visualize transcription-dependent chromosomal contacts directly with super-resolution microscopy of open chromatin spreads from nuclei of cells in two mechanical states.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "37,56,31",
+    "gap": "48,68,31;188,195,15",
+    "aim": "13,26,34;37,57,31;108,117,21;131,137,15"
    }
   },
   {
@@ -12324,6 +13647,11 @@ window.MGA = {
     "gap": "Intradermal vaccination by the usual needle technique needs expertise, is not standardized, hurts and can leak, and the new intradermal devices being developed must deliver into skin layers of known thickness.",
     "aim": "To measure epidermal and dermal thickness by high-frequency ultrasound at the ventral and dorsal forearm and the deltoid in adults aged 18 to 65.",
     "basis": "inferred"
+   },
+   "marks": {
+    "title": "15,25,83;36,50,71",
+    "gap": "178,182,63",
+    "aim": "11,20,64;25,41,71;60,70,83"
    }
   },
   {
@@ -12376,6 +13704,11 @@ window.MGA = {
     "gap": "Myelination by oligodendrocytes remains incompletely understood and remyelination is hard to stimulate in diseases such as multiple sclerosis, while the effect of mechanical strain on these cells was an open question.",
     "aim": "To test whether tensile strains of physiological size, 10–15%, change the proliferation, differentiation and gene expression of oligodendrocyte progenitor cells.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "0,17,1;43,58,40;80,95,36",
+    "gap": "163,180,1",
+    "aim": "74,87,38;89,104,40;109,124,36;144,154,44"
    }
   },
   {
@@ -12428,6 +13761,11 @@ window.MGA = {
     "gap": "Immune cells communicate through cytokines, but over what distance this communication happens in tissue was unclear.",
     "aim": "To quantify, with theory and experiments in vitro and in vivo, how far cytokines such as IL-2 spread in tissue and how consuming cells shape their niches.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "10,19,95;45,53,57",
+    "gap": "33,42,57",
+    "aim": "71,80,57"
    }
   },
   {
@@ -12472,6 +13810,11 @@ window.MGA = {
     "gap": "The separate roles of soluble and mechanical signals in regulating genomic programs were well studied, but how cells respond when both act together was not well understood.",
     "aim": "To study in single cells on micropatterns how cell geometry alters TNFα-induced nuclear shuttling of transcription regulators and gene expression.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "0,13,3",
+    "gap": "34,52,1",
+    "aim": "28,41,3;80,87,15;101,114,34;130,145,36"
    }
   },
   {
@@ -12508,6 +13851,11 @@ window.MGA = {
     "gap": "Using the cell's own organelles as probes of its active interior had been little explored, and nuclear positioning and its dynamics in single cells under tissue-like boundary conditions had not been studied.",
     "aim": "To use the nucleus as a probe of the active cytoplasm in cells confined to two micropatterned geometries, and see how the cytoskeleton and cytokines change its position and dynamics.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "0,7,15;68,81,3",
+    "gap": "95,102,15",
+    "aim": "11,18,15;63,71,3;122,134,9;139,148,57"
    }
   },
   {
@@ -12544,6 +13892,11 @@ window.MGA = {
     "gap": "Mechanical constriction is thought to regulate the growth of the fly wing through Hippo signalling, but changing the constriction of an organ developing inside the body was too hard to test the idea definitively.",
     "aim": "To deform the Drosophila wing disc by changing its basement membrane and test whether the changed compression affects Hippo signalling and growth, and how the membrane otherwise acts on growth.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "0,17,68",
+    "gap": "82,87,11",
+    "aim": "51,68,68;118,123,11"
    }
   },
   {
@@ -12592,6 +13945,11 @@ window.MGA = {
     "gap": "During stem cell differentiation the nucleus stiffens, chromatin compacts and chromosomes reposition and intermingle, changes that go with gene regulation and call for methods to measure them.",
     "aim": "To summarize these biophysical changes and the imaging, molecular and computational methods to study chromosome intermingling and gene regulation during differentiation, with future directions.",
     "basis": "inferred"
+   },
+   "marks": {
+    "title": "17,41,30;78,93,40",
+    "gap": "7,16,44;17,32,40;37,44,15;55,64,21",
+    "aim": "101,125,30;153,168,40"
    }
   },
   {
@@ -12628,6 +13986,11 @@ window.MGA = {
     "gap": "Matrix signals regulate transcription, but how they are integrated within the 3D architecture of the nucleus was unclear, and geometric models linking chromosome organization to gene expression were lacking.",
     "aim": "To combine FISH on micropatterned fibroblasts of different shapes with ellipsoid packing models and relate cell geometry to where chromosome territories sit in 3D and to gene expression.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "60,73,3;84,99,36",
+    "gap": "24,37,34;101,108,15;178,193,36",
+    "aim": "19,33,3;34,45,79;130,152,30;170,185,36"
    }
   },
   {
@@ -12667,6 +14030,10 @@ window.MGA = {
     "gap": "Hi-C gives average contact frequencies between chromosomes, but deducing their spatial organization from these noisy, biased data remains a challenge.",
     "aim": "To combine Hi-C with 1D genomic features such as gene expression in a network analysis that finds interacting chromosome regions, and validate them by FISH.",
     "basis": "inferred"
+   },
+   "marks": {
+    "gap": "0,4,32",
+    "aim": "11,15,32;49,64,36"
    }
   },
   {
@@ -12695,6 +14062,11 @@ window.MGA = {
     "gap": "Facial biopsies are hard to obtain, so age-related changes in the facial dermis were poorly understood, and in vivo confocal microscopy had not been used to measure the dermal fibrous structures quantitatively.",
     "aim": "To extract features of dermal fibre-like structures from in vivo confocal images of the cheek of 90 healthy Japanese women by image analysis and measure how they change with age.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "23,29,65",
+    "gap": "7,15,87;73,79,65;116,124,85",
+    "aim": "23,29,65;65,73,85"
    }
   },
   {
@@ -12739,6 +14111,9 @@ window.MGA = {
     "gap": "Several models explain how BMP and its inhibitor Chordin pattern the dorsal-ventral axis of vertebrate embryos, but they assume different diffusion and stability of the two proteins, and these biophysical assumptions had not been tested.",
     "aim": "To measure in zebrafish embryos how fluorescent fusions of BMP2b and Chordin diffuse and how stable they are, and to use the measurements, with modelling, to test five major patterning models.",
     "basis": "stated"
+   },
+   "marks": {
+    "gap": "138,147,95"
    }
   },
   {
@@ -12783,6 +14158,11 @@ window.MGA = {
     "gap": "Understanding ageing and disease requires knowing the biomechanics of young healthy skin, and earlier comparisons between black African and white Northern European skin were inconclusive because their ages, sites and methods differed.",
     "aim": "To compare the biomechanics and dermal matrix organization of buttock and dorsal forearm skin between black African or African-Caribbean and white Northern European people.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "20,26,65;74,78,63",
+    "gap": "14,20,46;84,88,63;128,135,82",
+    "aim": "32,38,65;89,93,63;108,115,82"
    }
   },
   {
@@ -12811,6 +14191,11 @@ window.MGA = {
     "gap": "Signals from the environment reach a nucleus in which metres of DNA are packed into a few micrometres, so how the 3D arrangement of chromosomes integrates them is a central question.",
     "aim": "To review modes of mechanotransduction to the nucleus and the role of chromosome intermingling regions, and to put forward that these regions are mechanical hotspots for genome regulation.",
     "basis": "inferred"
+   },
+   "marks": {
+    "title": "0,24,30",
+    "gap": "37,44,15",
+    "aim": "19,38,0;46,53,15;70,94,30"
    }
   },
   {
@@ -12851,6 +14236,11 @@ window.MGA = {
     "gap": "Hi-C shows that chromosomes intermingle, but a systematic analysis linking 1D epigenetic marks with these 3D intermingling regions and their role in transcription was missing.",
     "aim": "To develop a network analysis that combines Hi-C with functional genomic data to find clusters of interchromosomal interactions, and validate them experimentally.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "28,52,30;88,101,34",
+    "gap": "0,4,32;78,88,29;149,162,34",
+    "aim": "44,48,32;98,114,31"
    }
   },
   {
@@ -12883,6 +14273,11 @@ window.MGA = {
     "gap": "Basic fibroblast growth factor acts against fibrosis in the skin, but the mechanisms and signalling pathways by which it blocks the fibrotic, TGFβ-driven response remained incompletely understood.",
     "aim": "To test which MAPK pathways mediate the effects of FGF2 on proliferation and myofibroblast activation of human dermal fibroblasts, using specific inhibitors.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "29,42,47;112,118,65;119,130,79",
+    "gap": "6,16,79;44,52,48;60,64,63;142,146,52",
+    "aim": "59,72,38;77,90,47;111,117,65;118,129,79"
    }
   },
   {
@@ -12963,6 +14358,11 @@ window.MGA = {
     "gap": "Small non-coding RNAs made at DNA double-strand breaks are needed to activate the DNA damage response, but it was unclear whether they come from existing transcripts or from RNAs induced by the damage.",
     "aim": "To show how these RNAs localize to their damaged sites and whether RNA polymerase II makes damage-induced long non-coding RNAs at the break that act as their precursors and recruit them.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "35,45,37",
+    "gap": "34,47,37",
+    "aim": "67,81,33"
    }
   },
   {
@@ -13003,6 +14403,11 @@ window.MGA = {
     "gap": "Nuclear morphometry allows accurate late-stage cancer prognosis, but it is subjective and early diagnosis remains a major challenge, while mechanical changes of cells and nuclei appear to drive cancer onset.",
     "aim": "To combine single-cell fluorescence imaging of nuclei with deep learning to tell normal from cancer cells and detect subtle early changes in nuclear morphometry.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "0,16,98;21,28,15;64,70,50",
+    "gap": "0,7,15;47,53,50",
+    "aim": "11,22,89;47,53,15;59,72,98;93,99,50"
    }
   },
   {
@@ -13031,6 +14436,11 @@ window.MGA = {
     "gap": "Mechanical cues can change gene expression, but how they do so was far from clear, including how mechanical signals activate specific transcription factors.",
     "aim": "To review how mechanical cues are passed to the nucleus and how they affect nuclear mechanics, 3D genome organization and transcription, using imaging, sequencing and modelling.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "14,33,31;38,53,36;57,64,15;65,84,0",
+    "gap": "0,15,1;27,42,36;134,155,35",
+    "aim": "14,29,1;48,55,15;76,93,17;95,104,31;122,135,34"
    }
   },
   {
@@ -13079,6 +14489,11 @@ window.MGA = {
     "gap": "Phosphoinositide lipids are enriched in the nucleus and gather at DNA damage sites, but very little was known about how they interact with nuclear proteins and at what stage they act in the damage response.",
     "aim": "To block specific nuclear phosphoinositides with nuclear-targeted PH domains and test their role in recruiting ATR and activating Chk1 after DNA damage.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "0,10,37",
+    "gap": "44,51,15;66,76,37",
+    "aim": "18,25,15;141,151,37"
    }
   },
   {
@@ -13130,6 +14545,11 @@ window.MGA = {
     "gap": "Women make up most of the patients who ask for skin treatments and cosmetic surgery, so the structure of their skin across Fitzpatrick phototypes matters for these procedures.",
     "aim": "To measure the histomorphometry of skin from 30 women aged 30 to 45, during their reproductive period, according to their Fitzpatrick phototype.",
     "basis": "inferred"
+   },
+   "marks": {
+    "title": "34,38,63",
+    "gap": "47,51,63;123,134,82",
+    "aim": "35,39,63;122,133,82"
    }
   },
   {
@@ -13168,6 +14588,11 @@ window.MGA = {
     "gap": "The nucleus moves, rotates and changes shape under forces from the cytoskeleton, and cells in tissue sit in geometric constraints that alter these forces.",
     "aim": "To discuss how cell geometry controls the translation, rotation, shape fluctuations and deformation of the nucleus, and what this means for the forces it receives.",
     "basis": "inferred"
+   },
+   "marks": {
+    "title": "26,33,15",
+    "gap": "4,11,15;51,57,1;67,79,9",
+    "aim": "15,28,3;107,114,15;144,150,1"
    }
   },
   {
@@ -13207,6 +14632,11 @@ window.MGA = {
     "gap": "Cells in the body feel complex, changing mechanical stimuli, but existing methods cannot reproduce them in vitro or apply controlled, local forces at several points of a cell at once.",
     "aim": "To build an active culture substrate of magnetic micropillars that, driven by external magnetic fields, gives synchronous nanoscale stimuli at several points of the membrane, and use it to study force transmission to the nucleus.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "10,32,1",
+    "gap": "41,59,1",
+    "aim": "221,228,15"
    }
   },
   {
@@ -13234,6 +14664,11 @@ window.MGA = {
     "gap": "Tumours are driven not only by mutations: the matrix around tumour cells strongly affects their growth, invasion and survival, which calls for in vitro models that mimic it.",
     "aim": "To review the role of the extracellular matrix in tumour environments and collagen-based matrices that mimic them in vitro.",
     "basis": "inferred"
+   },
+   "marks": {
+    "title": "11,16,50;44,52,73",
+    "gap": "0,7,50",
+    "aim": "26,46,76;50,56,50;74,82,73"
    }
   },
   {
@@ -13310,6 +14745,11 @@ window.MGA = {
     "gap": "TGFβ from the tumour environment promotes cancer, but whether it harms the genomic integrity of cancer cells, fuelling genomic instability from outside the cell, was unknown.",
     "aim": "To test whether TGFβ causes oxidative DNA damage in cancer cells lacking the tumour suppressor RUNX3, and through which redox regulators.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "0,4,52",
+    "gap": "0,4,52;14,20,50",
+    "aim": "16,20,52;38,48,37;52,58,50"
    }
   },
   {
@@ -13366,6 +14806,11 @@ window.MGA = {
     "gap": "How mammalian cells encode the strength of signals such as TGFβ and read it out remained poorly understood, which needs single-cell measurements of pathway dynamics combined with quantitative models.",
     "aim": "To measure TGFβ pathway activation in thousands of single cells over time, compare their dynamics by dynamic time warping, and explain the differences between cells with mathematical models.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "31,39,57;40,44,52",
+    "gap": "59,63,52;120,131,89",
+    "aim": "11,15,52"
    }
   },
   {
@@ -13406,6 +14851,11 @@ window.MGA = {
     "gap": "Multicellular problems need simulators of both the biochemical environment and many interacting cells, but existing agent-based tools were closed source, limited to few simulation types, or hard to extend and run across platforms.",
     "aim": "To build PhysiCell, an open-source, physics-based agent-based simulator that links cell phenotypes to many diffusing substrates and lets users extend or replace its functions.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "45,54,97",
+    "gap": "28,38,97",
+    "aim": "62,71,97;107,116,95"
    }
   },
   {
@@ -13458,6 +14908,11 @@ window.MGA = {
     "gap": "Mechanical cues influence how glial progenitor cells differentiate, but studies in oligodendrocytes had focused on molecules, and the cell-level biophysical changes in their response remained largely unknown.",
     "aim": "To compare, over the first 48 h of differentiation, the nuclear fluctuations, cytoskeleton and migration of oligodendrocyte progenitor cells given chemical cues alone or together with a static 10% tensile strain.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "0,17,1;38,45,15;90,105,40",
+    "gap": "0,15,1;36,46,44;53,66,40",
+    "aim": "35,50,40;56,63,15;78,90,9;95,104,14;124,134,44"
    }
   },
   {
@@ -13498,6 +14953,11 @@ window.MGA = {
     "gap": "The cell nucleus fluctuates in its actomyosin surroundings, but the physiological role of such fluctuations remained unclear, and how active stress fluctuations act on an inclusion in a confined gel needed a model.",
     "aim": "To model the active stress fluctuations felt by a rigid or elastic inclusion such as the nucleus in a confined viscous gel, including the effective attraction they cause towards the boundaries.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "24,32,3;33,43,4;71,78,15",
+    "gap": "9,16,15;35,45,4;186,194,3",
+    "aim": "89,96,15;102,110,3"
    }
   },
   {
@@ -13538,6 +14998,11 @@ window.MGA = {
     "gap": "Active gels such as the actomyosin cortex are confined in cells, but how their fluctuations generate forces at the boundaries had received little attention.",
     "aim": "To model the stochastic positioning and shape of a point-like and of an extended, deformable inclusion in a confined, fluctuating one-dimensional active viscoelastic gel.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "20,28,3",
+    "gap": "24,34,4;46,54,3;101,107,1",
+    "aim": "108,116,3"
    }
   },
   {
@@ -13566,6 +15031,11 @@ window.MGA = {
     "gap": "Abnormal nuclear and chromatin organization marks many diseases, including cancer, so how the cell environment shapes the nucleus and the genome matters for diagnosis.",
     "aim": "To review how the microenvironment regulates nuclear shape and the spatial organization of chromosomes and genes, how failing nuclear mechanotransduction leads to disease, and how nuclear morphometry with single-cell genomics could aid early cancer diagnosis.",
     "basis": "inferred"
+   },
+   "marks": {
+    "title": "0,7,15;29,35,50",
+    "gap": "9,16,15;21,30,21;75,81,50",
+    "aim": "45,58,16;126,133,15;134,153,0;205,216,89;242,248,50"
    }
   },
   {
@@ -13610,6 +15080,11 @@ window.MGA = {
     "gap": "Gestational age at birth is often uncertain because obstetric ultrasound is not available everywhere and postnatal scores are imprecise, and the link between noninvasively measured skin thickness and neonatal age or nutrition had not been established.",
     "aim": "To relate neonatal skin thickness, measured noninvasively, to the length of pregnancy, and to see how fetal growth profiles affect the thickness of the skin layers.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "0,14,71",
+    "gap": "62,72,83;181,195,71",
+    "aim": "19,33,71;152,156,63"
    }
   },
   {
@@ -13658,6 +15133,11 @@ window.MGA = {
     "gap": "Added biochemical factors can turn somatic cells into pluripotent stem cells, but the role of mechanical signals in reprogramming had not been well documented.",
     "aim": "To grow fibroblasts under lateral confinement for 10 days without added factors and follow their nuclear reprogramming towards stem-cell-like spheroids and the pathways activated.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "10,18,3;43,50,15;51,64,42",
+    "gap": "54,65,43;66,76,44;94,112,1;116,129,42",
+    "aim": "8,19,79;34,45,3;97,104,15;105,118,42"
    }
   },
   {
@@ -13690,6 +15170,11 @@ window.MGA = {
     "gap": "The cytoskeleton passes stresses to the nucleus, but the effect of its intrinsically fluctuating forces on the genome was less explored, and how extracellular signals regulate the mobility and stability of telomeres through actomyosin dynamics was unclear.",
     "aim": "To study how actomyosin force fluctuations, tuned by extracellular physical and chemical signals, drive telomere and chromatin dynamics, and which nuclear proteins couple them.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "0,5,5",
+    "gap": "4,16,9;40,47,15;97,103,1;224,234,4",
+    "aim": "13,23,4;117,135,25;147,154,15"
    }
   },
   {
@@ -13738,6 +15223,11 @@ window.MGA = {
     "gap": "Fibroblasts in connective tissue feel tension and compression, but how compressive forces, together with cell geometry, control chromatin condensation and gene expression had not been studied, and models coupling contractility and chromatin were lacking.",
     "aim": "To apply static compression to geometrically defined mouse fibroblasts and follow, with experiments and a mechanochemical model, actomyosin contractility, HDAC3 shuttling, heterochromatin and transcription.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "0,17,1;37,46,21;47,59,24;64,77,3;88,103,34",
+    "gap": "0,11,79;71,89,1;105,118,3;128,137,21;138,150,24;155,170,36;213,226,4",
+    "aim": "59,70,79;129,139,4;155,160,27;172,187,22;192,205,34"
    }
   },
   {
@@ -13794,6 +15284,11 @@ window.MGA = {
     "gap": "Biomarkers of ageing that could predict lifespan or judge interventions were needed, but earlier fibroblast transcriptome datasets covered few people (under 28) and only part of the lifespan.",
     "aim": "To sequence RNA of skin fibroblasts from 133 donors between 1 and 94 years old, build an ensemble machine- learning method that predicts age from them, and test it on progeria patients.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "24,37,36;47,53,65;54,65,79",
+    "gap": "14,20,46;97,107,79;108,121,36",
+    "aim": "19,23,63;24,35,79"
    }
   },
   {
@@ -13854,6 +15349,11 @@ window.MGA = {
     "gap": "Microneedle patches for vaccines and biomarker sampling depend on how macromolecules diffuse through the skin after delivery, which their clinical development needs to understand.",
     "aim": "To measure, in space and time, how macromolecules of different sizes diffuse through each layer of human skin after delivery with a high-density microneedle patch, the Nanopatch.",
     "basis": "inferred"
+   },
+   "marks": {
+    "title": "42,51,95;70,74,63;111,122,93",
+    "gap": "0,11,93;105,109,63",
+    "aim": "105,109,63;145,156,93"
    }
   },
   {
@@ -13889,6 +15389,11 @@ window.MGA = {
     "gap": "High-resolution images of the epidermis matter for understanding skin penetration, but the stratum corneum could not yet be shown and measured without artefacts.",
     "aim": "To measure in vivo the thickness of the epidermis and the stratum corneum at five body sites of 20 healthy people with two-photon microscopy and optical coherence tomography, considering site, age and sex.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "29,38,64;43,58,69;109,126,84",
+    "gap": "30,39,64;65,69,63;91,106,69",
+    "aim": "40,49,64;58,73,69;145,162,84"
    }
   },
   {
@@ -13919,6 +15424,11 @@ window.MGA = {
     "gap": "Computational human models for electromagnetic dosimetry are only a few millimetres fine, too coarse for the skin, whose importance is stressed by the standardization body, and few attempts had estimated skin thickness accurately.",
     "aim": "To build a head model whose skin thickness is tuned to measured values, a method that also works with conventional models, and compute its effect on the induced electric field for uniform magnetic exposure and transcranial magnetic stimulation.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "11,25,71",
+    "gap": "109,113,63;204,218,71",
+    "aim": "28,42,71"
    }
   },
   {
@@ -13951,6 +15461,11 @@ window.MGA = {
     "gap": "Visible signs of skin ageing such as sagging and wrinkles matter socially and individually, which creates a strong demand for research on how the dermis changes with age.",
     "aim": "To give an overview of what is known about how the dermis, its papillary and reticular fibroblasts and its matrix change from development through ageing.",
     "basis": "inferred"
+   },
+   "marks": {
+    "title": "30,36,65;54,64,79;69,89,76",
+    "gap": "17,21,63;22,28,46;146,152,65",
+    "aim": "51,57,65;63,72,66;77,86,67;87,98,79;146,152,46"
    }
   },
   {
@@ -13987,6 +15502,11 @@ window.MGA = {
     "gap": "Asian skin ages and responds differently from Caucasian skin, with pigment changes earlier and wrinkles later, and Asian patients are increasingly seen in clinics.",
     "aim": "To review the characteristics of Asian skin, its pigment disorders and common diseases, and their laser, light and cosmetic treatment, to improve their management.",
     "basis": "inferred"
+   },
+   "marks": {
+    "title": "34,39,82;40,44,63",
+    "gap": "0,5,82;6,10,63",
+    "aim": "33,38,82;39,43,63"
    }
   },
   {
@@ -14011,6 +15531,11 @@ window.MGA = {
     "gap": "Somatic cells can be reprogrammed by forced expression of transcription factors, and cells in the body change state without them, but very little was known about how physical cues regulate reprogramming.",
     "aim": "To review the evidence that cell architecture and mechanical cues regulate genome architecture, nuclear programs and cell-fate decisions, including reprogramming without exogenous factors.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "25,44,31",
+    "gap": "21,33,42;58,79,35",
+    "aim": "50,65,1;75,94,31;96,103,15;148,161,42"
    }
   },
   {
@@ -14059,6 +15584,11 @@ window.MGA = {
     "gap": "Most skin-ageing research concerns lightly pigmented skin, and no comparative study of skin biomechanics with age had been done in skin of colour.",
     "aim": "To measure the biomechanics and histology of intrinsically aged and photoaged skin of black African-American women, with a focus on elastic fibres.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "0,5,46;9,13,63;38,51,75",
+    "gap": "5,9,63;10,16,46",
+    "aim": "32,41,87;68,77,46;78,82,63;92,99,82;132,146,75"
    }
   },
   {
@@ -14095,6 +15625,11 @@ window.MGA = {
     "gap": "Forces passed from the matrix through the cytoskeleton change the nucleus, but how the physical properties of the matrix shape the coupling of adhesions, cytoskeleton and nucleus, and the stresses that reach the nucleus, was largely unknown.",
     "aim": "To build a 3D chemomechanical model of this coupling and use it, with experiments, to show how substrate shape, area and stiffness set nuclear architecture, mechanics and the shuttling of epigenetic factors.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "14,21,15;82,92,29",
+    "gap": "0,6,1;42,54,9;66,73,15",
+    "aim": "121,130,2;135,142,15;188,198,29"
    }
   },
   {
@@ -14131,6 +15666,11 @@ window.MGA = {
     "gap": "Cancer is graded by nuclear and chromatin features imaged with bulky, complex and expensive microscopes, which limits their use where infrastructure is lacking.",
     "aim": "To develop a portable fluorescence microscope attached to a mobile phone that images nuclei and chromatin well enough to tell cancer cells from normal cells.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "0,7,15;26,35,21;36,48,24",
+    "gap": "0,6,50;20,27,15;32,41,21",
+    "aim": "85,91,15;96,105,21;126,132,50"
    }
   },
   {
@@ -14163,6 +15703,11 @@ window.MGA = {
     "gap": "Skin of colour is becoming the norm in the United States while the population ages, yet data on how ethnic skin ages were scarce.",
     "aim": "To bring together what is known about the structural and functional ageing of Caucasian, African American, East Asian and Hispanic skin.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "0,5,46;9,13,63",
+    "gap": "0,4,63;100,106,82;122,128,48",
+    "aim": "68,74,46;78,87,82;131,135,63"
    }
   },
   {
@@ -14195,6 +15740,11 @@ window.MGA = {
     "gap": "The thin skin of preterm newborns cannot keep up homeostasis and heat regulation and is prone to infection, so knowing the thickness of skin and its layers around birth matters for care.",
     "aim": "To review systematically the histological measurements of the thickness of the whole skin and its layers in the late fetal and neonatal period.",
     "basis": "inferred"
+   },
+   "marks": {
+    "title": "0,14,71;29,41,87",
+    "gap": "9,13,63",
+    "aim": "29,41,87;85,89,63"
    }
   },
   {
@@ -14239,6 +15789,11 @@ window.MGA = {
     "gap": "Much is known about the chemistry and function of skin, but little about its thickness, roughness and undulation at different body sites, and at most sites these measures were still unknown.",
     "aim": "To map with optical coherence tomography the thickness of the epidermis and stratum corneum, surface roughness and junction undulation at 21 body sites.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "39,43,63;76,93,84",
+    "gap": "50,54,63",
+    "aim": "12,29,84;62,71,64;76,91,69"
    }
   },
   {
@@ -14287,6 +15842,11 @@ window.MGA = {
     "gap": "The link between cell senescence and ageing is still poorly understood, and only a few studies had measured how senescent cells accumulate with age in human tissues.",
     "aim": "To build tissue arrays of 10 major organs from young, middle-aged and old people and map the cells positive for senescence markers such as p16 and p21.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "10,19,45",
+    "gap": "22,32,45;37,43,46",
+    "aim": "112,122,45"
    }
   },
   {
@@ -14323,6 +15883,11 @@ window.MGA = {
     "gap": "Studies of how Caucasian and Asian skin age differently mostly looked at the stratum corneum, differences between individuals often outweighed those between groups, and none compared them histopathologically.",
     "aim": "To compare intrinsic ageing of Caucasian and Asian skin from a histopathological view with in vivo harmonic generation microscopy, measuring basal-cell and tissue parameters.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "34,38,63;39,44,46;53,62,82",
+    "gap": "15,24,82;35,39,63;77,92,69",
+    "aim": "21,27,46;31,40,82;51,55,63"
    }
   },
   {
@@ -14363,6 +15928,11 @@ window.MGA = {
     "gap": "The absorption and scattering of light in the skin layers shape laser treatment and diagnosis, but such values had been measured for Caucasian and African skin and were lacking for Asian skin.",
     "aim": "To measure the absorption and reduced scattering coefficients of Asian epidermis, dermis and subcutaneous fat from 400 to 1100 nm, and use them to estimate optical penetration depth and energy deposition.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "65,70,82;77,86,64;88,94,65;100,112,70",
+    "gap": "46,50,63;133,142,82",
+    "aim": "65,70,82;71,80,64;82,88,65;93,105,70"
    }
   },
   {
@@ -14415,6 +15985,11 @@ window.MGA = {
     "gap": "Fibroblast heterogeneity in human skin was well known but had not been analysed systematically, and an earlier single-cell study had used sun-exposed skin, where photoageing may confound the data.",
     "aim": "To sequence more than 5,000 fibroblasts from sun-protected skin of younger and older donors, define their subpopulations and see how they change with intrinsic ageing.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "0,11,89;12,26,36;40,44,63;72,82,79",
+    "gap": "0,10,79;34,38,63;111,122,89;162,173,46",
+    "aim": "28,39,79;59,63,63;160,166,46"
    }
   },
   {
@@ -14447,6 +16022,11 @@ window.MGA = {
     "gap": "Subpopulations of fibroblasts are activated in the stroma around tumours, but the mechanisms of this selective activation were not understood, and the link between cell geometry and nuclear mechanotransduction in 3D tumour settings had not been established.",
     "aim": "To test whether the varied geometry of fibroblasts tunes their activation, in a 3D coculture of fibroblasts and tumour spheroids, by mapping nuclear and chromatin features to activation levels.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "48,58,79;93,98,50",
+    "gap": "18,29,79;65,72,50;164,177,3;182,189,15;190,209,0",
+    "aim": "39,50,79;112,118,50;141,148,15;153,162,21"
    }
   },
   {
@@ -14491,6 +16071,10 @@ window.MGA = {
     "gap": "Many single-cell methods destroy the sample, so they give only snapshots of different cells at different times, which makes it hard to trace cell lineages.",
     "aim": "To develop ImageAEOT, which embeds single-cell data with an autoencoder and traces pseudo-lineages between time points by optimal transport, and to test it on single-cell imaging data.",
     "basis": "stated"
+   },
+   "marks": {
+    "gap": "5,16,89",
+    "aim": "35,46,89"
    }
   },
   {
@@ -14543,6 +16127,11 @@ window.MGA = {
     "gap": "Line-field confocal OCT gives real-time optical biopsies of the skin, but exactly which dermal area it shows had never been identified.",
     "aim": "To match LC-OCT images against histology of the very same skin area, validate a non-invasive measure of superficial dermis thickness, and use it to assess age-related changes.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "25,33,85;34,51,84;75,87,87;184,200,71",
+    "gap": "11,19,85;20,23,84;48,56,87;64,68,63;88,94,65",
+    "aim": "12,15,84;31,40,87;58,62,63;116,132,71"
    }
   },
   {
@@ -14587,6 +16176,11 @@ window.MGA = {
     "gap": "Replacing aged connective tissue with reprogrammed fibroblasts is a promising therapy, but major hurdles remain, as reprogramming methods can give cells mutations that raise their oncogenic potential.",
     "aim": "To rejuvenate fibroblasts by partially reprogramming them under lateral confinement and then letting them redifferentiate in 3D collagen-I matrices, and to compare the resulting cells with their parent fibroblasts.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "0,10,79;38,51,42",
+    "gap": "38,50,42;51,62,79",
+    "aim": "14,25,79;39,52,42;72,83,3;128,136,73"
    }
   },
   {
@@ -14615,6 +16209,11 @@ window.MGA = {
     "gap": "Coronaviruses are far more dangerous for older people, and why ageing host cells favour the virus was not explained by biochemical views alone.",
     "aim": "To present a mechano-genomic view in which ageing changes cytoskeletal signalling and 3D genome organization in host cells, and these genomic changes could fuel viral replication.",
     "basis": "inferred"
+   },
+   "marks": {
+    "title": "67,73,46",
+    "gap": "63,69,46",
+    "aim": "43,49,46;58,70,9;86,95,31"
    }
   },
   {
@@ -14659,6 +16258,10 @@ window.MGA = {
     "gap": "Few effective treatments exist for male and especially female pattern hair loss, while cell-based therapies with patients' own or donor cells had begun to be used clinically.",
     "aim": "To test the safety and efficacy of injecting cultured autologous dermal sheath cup cells for male and female pattern hair loss in a randomized, placebo-controlled, double-blind dose-finding trial.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "74,80,65;146,150,99",
+    "aim": "65,71,65;177,181,99"
    }
   },
   {
@@ -14723,6 +16326,11 @@ window.MGA = {
     "gap": "The established ways of making templates for microneedle arrays can be restrictive for complex needle designs and geometries.",
     "aim": "To print microneedle array templates of varied height, shape, base width and spacing by two-photon polymerization, make moulds and polymer arrays from them, and test their skin insertion and drug delivery.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "41,52,93",
+    "gap": "45,56,93",
+    "aim": "9,20,93;131,138,100;172,176,63"
    }
   },
   {
@@ -14751,6 +16359,11 @@ window.MGA = {
     "gap": "Earlier transcriptome studies of human cell ageing included only limited age groups, so systematic transcription signatures of ageing were hard to find.",
     "aim": "To run weighted gene co-expression network analysis on RNA-seq of fibroblasts from donors aged 1 to 96 and progeria patients, find modules tied to natural and premature ageing, and validate candidates by RT-qPCR.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "12,27,34;49,59,79;60,66,46",
+    "gap": "8,21,36;44,50,46;99,112,34",
+    "aim": "55,62,88;66,77,79;169,175,46"
    }
   },
   {
@@ -14803,6 +16416,11 @@ window.MGA = {
     "gap": "Intrinsic ageing and photoageing both alter the dermal matrix, but the changes in aged and sun-exposed skin had not been characterized in detail.",
     "aim": "To combine quantitative and global proteomics with second-harmonic and autofluorescence imaging on biopsies of young and aged people from hip, underarm and forearm, sites with different sun exposure.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "15,35,76;55,60,46;83,87,63",
+    "gap": "10,16,46;48,54,65;103,107,63",
+    "aim": "99,107,87"
    }
   },
   {
@@ -14883,6 +16501,11 @@ window.MGA = {
     "gap": "Reflectance confocal microscopy gives only horizontal sections and reaches about 250 µm, and conventional OCT sees deeper but too coarsely to tell single cells or the layers of the epidermis apart.",
     "aim": "To describe, qualitatively and quantitatively, healthy skin of young volunteers at seven body sites with a handheld line-field confocal OCT device.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "40,44,63;102,110,85;111,128,84",
+    "gap": "12,20,85;106,109,84;181,190,64",
+    "aim": "55,59,63;127,135,85;136,139,84"
    }
   },
   {
@@ -14925,6 +16548,11 @@ window.MGA = {
     "gap": "Values of epidermal thickness and of other skin components, and how they vary with site, age and sex, are needed in medical and biological research.",
     "aim": "To count and measure the components of sole skin from six formalin-fixed cadavers, three men and three women, by histology.",
     "basis": "inferred"
+   },
+   "marks": {
+    "title": "42,46,63",
+    "gap": "10,29,71;43,47,63",
+    "aim": "44,48,63;113,122,87"
    }
   },
   {
@@ -14977,6 +16605,10 @@ window.MGA = {
     "gap": "Methods existed to integrate different kinds of sequencing data, but combining imaging with sequencing of single cells was harder, and measuring both in the same cells at high throughput was still a major challenge.",
     "aim": "To map each data modality with autoencoders to a shared latent space so that single-cell images and sequencing data can be integrated and translated into each other, also without paired measurements.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "33,44,89",
+    "aim": "77,88,89"
    }
   },
   {
@@ -15025,6 +16657,11 @@ window.MGA = {
     "gap": "Repurposing approved drugs fast was a major need in the SARS-CoV-2 pandemic, but no platform systematically combined transcriptomic, proteomic and structural data, and the interplay of the host response with ageing had not been used for drug repurposing.",
     "aim": "To build a computational platform that combines these data with a causal network framework and autoencoders, and use it to propose drugs for SARS-CoV-2 that take ageing into account.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "51,56,46",
+    "gap": "117,131,36;208,214,46",
+    "aim": "162,168,46"
    }
   },
   {
@@ -15053,6 +16690,11 @@ window.MGA = {
     "gap": "COVID-19 hit older people hardest, which shows the need to understand how ageing tissue environments, including stiffer tissue, affect viral infection and replication.",
     "aim": "To argue that lung tissue stiffens with age and may favour SARS-CoV-2 replication through stiffness-dependent epithelial-to-mesenchymal transitions, and that drug discovery should take tissue mechanics into account.",
     "basis": "inferred"
+   },
+   "marks": {
+    "title": "39,48,2",
+    "gap": "74,80,46",
+    "aim": "90,99,2"
    }
   },
   {
@@ -15145,6 +16787,11 @@ window.MGA = {
     "gap": "Single-cell RNA sequencing makes it possible to follow changes of the transcriptome cell by cell, but it had not yet been applied to the ageing of whole human skin.",
     "aim": "To sequence single cells of eyelid skin from healthy women of different ages, map the cell-type-specific changes of ageing, and test regulators such as HES1 and KLF6 and the rejuvenating effect of quercetin.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "2,13,89;14,28,36;44,48,63;49,54,46",
+    "gap": "0,11,89;12,26,88;70,83,36;137,143,46;159,163,63",
+    "aim": "35,39,63;116,122,46"
    }
   },
   {
@@ -15181,6 +16828,11 @@ window.MGA = {
     "gap": "Embryonic stem cell nuclei are soft and their membranes fluctuate strongly, but a careful description of these nuclear and chromatin dynamics, and a theory for them, were lacking.",
     "aim": "To analyse live confocal images of stem cell nuclei taken every 10 s, describe how the nuclear membrane fluctuates along its contour over tens of minutes, and model these fluctuations.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "23,39,18;56,66,44",
+    "gap": "10,19,44;20,26,15;123,141,25",
+    "aim": "16,24,85;35,44,44;45,51,15;87,103,18"
    }
   },
   {
@@ -15213,6 +16865,11 @@ window.MGA = {
     "gap": "Adult cells make too little elastin to give skin substitutes functional elastic fibres, no method had yet formed a mature fibre network, and studies of female sex hormones on elastin had mostly involved older women.",
     "aim": "To test how female sex hormones, and cAMP, affect elastin synthesis by female and male dermal fibroblasts in engineered dermal substitutes.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "79,86,75;114,120,65",
+    "gap": "28,35,75;44,48,63",
+    "aim": "50,57,75;87,93,65;94,105,79"
    }
   },
   {
@@ -15321,6 +16978,11 @@ window.MGA = {
     "gap": "Subcutaneous injections of monoclonal antibodies are felt as unpleasant and painful, especially over long treatment and in children, which may harm adherence, so a less invasive route was sought.",
     "aim": "To compare intradermal adalimumab given with a hollow microneedle with subcutaneous injection in a randomized controlled trial in healthy volunteers, for pain, acceptability, local tolerability, safety and pharmacokinetics.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "28,39,93;82,94,70",
+    "gap": "0,12,70",
+    "aim": "54,65,93;71,83,70;206,222,99"
    }
   },
   {
@@ -15377,6 +17039,11 @@ window.MGA = {
     "gap": "Studies have found differences in skin barrier properties between racial and ethnic groups, but their clinical relevance had not been established.",
     "aim": "To review the literature and, in a panel of dermatologists, agree on statements about whether the stratum corneum barrier differs between ethnic groups and whether specific cleansers and moisturizers are needed.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "7,13,82;28,32,63",
+    "gap": "34,38,63;77,83,82",
+    "aim": "98,113,69;138,144,82"
    }
   },
   {
@@ -15409,6 +17076,11 @@ window.MGA = {
     "gap": "The layers and inner structures of the skin cannot be seen with the naked eye, so many studies of ageing still rely on invasive biopsies.",
     "aim": "To review how high-frequency ultrasound shows skin ageing and the effects of anti-ageing treatments, including dermatological and cosmetic products for rejuvenation.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "20,24,63;25,30,46;54,64,83",
+    "gap": "39,43,63;98,104,46;128,136,87",
+    "aim": "29,39,83;46,50,63;51,57,46"
    }
   },
   {
@@ -15501,6 +17173,11 @@ window.MGA = {
     "gap": "Many treatments against skin ageing have had limited success with little evidence, and hyperbaric oxygen, which acts on hallmarks of ageing in cells, had not been studied for its effects on ageing skin.",
     "aim": "To test in a prospective trial how a course of hyperbaric oxygen therapy changes the skin of healthy, independently living adults aged 64 and older, using skin biopsies.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "66,70,63;71,76,46",
+    "gap": "24,28,63;29,35,46",
+    "aim": "85,89,63;160,168,87"
    }
   },
   {
@@ -15537,6 +17214,11 @@ window.MGA = {
     "gap": "Histopathology gives biochemical markers of tumour progression, but a quantitative single-cell score that combines nuclear morphology and chromatin organization with mechanical coupling in the tumour environment was missing.",
     "aim": "To build an image-analysis pipeline for nuclear and chromatin features of single cells in tissue, use it to describe cell states during tumour progression, and test DNA stains such as Hoechst against H&E.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "26,35,21;51,56,50",
+    "gap": "44,50,50;83,94,89;115,133,16;138,147,21",
+    "aim": "40,47,15;52,61,21;136,142,50;200,203,87"
    }
   },
   {
@@ -15585,6 +17267,11 @@ window.MGA = {
     "gap": "Fibroblasts are widely used in tissue engineering and thought to suppress immune responses, but whether allogeneic fibroblasts survive and work after transplantation was controversial.",
     "aim": "To follow how the innate and the adaptive immune system respond to donor fibroblasts injected into the skin of immunocompetent and several immune-deficient mouse strains.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "62,73,79;98,102,63",
+    "gap": "0,11,79",
+    "aim": "73,84,79;103,107,63"
    }
   },
   {
@@ -15617,6 +17304,11 @@ window.MGA = {
     "gap": "Physical changes of breast lymphoedema after cancer treatment are hard to quantify; ultrasound of dermal thickness is used, but the reliability of the whole measurement process, not only of reading the image, had not been established.",
     "aim": "To determine how reliably ultrasound measures dermal thickness at four sites around the nipple in 82 women with breast oedema, and whether it relates to the symptoms they report.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "0,10,83;33,49,71",
+    "gap": "45,51,50;84,94,83;98,114,71",
+    "aim": "26,36,83;46,62,71"
    }
   },
   {
@@ -15665,6 +17357,11 @@ window.MGA = {
     "gap": "Topical treatments act on the microscopic scale while skin ageing is seen and felt at the macroscopic scale, so the link between microstructure and mechanics matters, yet ex vivo studies of skin mechanics are rare because samples are hard to get.",
     "aim": "To measure the mechanics of facial and mammary dermis layer by layer ex vivo across many donors of different ages, and relate them to its microstructure to point to targets.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "26,31,46;38,42,63;137,143,65",
+    "gap": "54,58,63;59,65,46",
+    "aim": "47,53,65"
    }
   },
   {
@@ -15697,6 +17394,11 @@ window.MGA = {
     "gap": "The dermis loses elasticity with age, but the mechanism is not fully understood because its complex 3D structure is hard to observe, and 2D sections give conflicting results, for example on whether the dermis thins.",
     "aim": "To image sun-protected human skin with X-ray micro-CT, reconstruct the dermis in 3D and analyse how its structure, including fat reaching into it from below, changes with age.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "16,28,70;52,58,65;70,75,46",
+    "gap": "4,10,65",
+    "aim": "29,33,63;71,77,65"
    }
   },
   {
@@ -15724,6 +17426,11 @@ window.MGA = {
     "gap": "Single-cell experiments are destructive, so each gives an incomplete picture: some modalities, conditions, time points or perturbations are always missing.",
     "aim": "To discuss machine-learning methods for integrating, translating between and predicting such single-cell data, with examples from the authors' work, open problems and a perspective on biology and machine learning.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "0,16,98;31,42,89",
+    "gap": "0,11,89",
+    "aim": "93,104,89;196,212,98"
    }
   },
   {
@@ -15792,6 +17499,11 @@ window.MGA = {
     "gap": "Skin ages faster at menopause, yet many women and health professionals know little about it, and how falling oestrogen affects the epidermis and the mechanics of skin needed study.",
     "aim": "To compare the epidermis, dermal matrix and skin mechanics of premenopausal and postmenopausal women and of women taking hormone replacement therapy.",
     "basis": "inferred"
+   },
+   "marks": {
+    "title": "13,22,62;58,67,64;68,74,46;79,83,63",
+    "gap": "0,4,63;20,29,62;131,140,64",
+    "aim": "15,24,64;26,32,65;44,48,63"
    }
   },
   {
@@ -15828,6 +17540,11 @@ window.MGA = {
     "gap": "Many skin diseases change epidermal thickness, so reference values for healthy skin, and how they depend on age, sex, phototype and ethnic origin, are needed in research and in the clinic.",
     "aim": "To review systematically the measurements of epidermal thickness in healthy humans and give reference values, with the effects of measurement method, age, sex, ethnic origin and phototype.",
     "basis": "inferred"
+   },
+   "marks": {
+    "title": "0,19,71",
+    "gap": "5,9,63;26,45,71;132,138,82",
+    "aim": "45,64,71;160,166,82"
    }
   },
   {
@@ -15888,6 +17605,11 @@ window.MGA = {
     "gap": "Measuring skin ageing in 3D without biopsies remains difficult, and earlier multiphoton studies of ageing mostly analysed dermal fibres in 2D by signal intensity or density.",
     "aim": "To design 3D image-analysis measures for in vivo multiphoton images and use them to assess skin ageing on the ventral and dorsal forearm and the temple.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "8,19,86;63,67,63;68,73,46",
+    "gap": "10,14,63;15,21,46;36,44,87;76,87,86;122,128,65",
+    "aim": "49,60,86;91,95,63;96,102,46"
    }
   },
   {
@@ -15924,6 +17646,10 @@ window.MGA = {
     "gap": "Cell-state transitions driven by mechano-chemical cues give mixed populations of cell states, and work on this heterogeneity had looked at gene regulation, while the part played by the cells' own mechanical properties was unknown.",
     "aim": "To map the cell-state transitions of fibroblasts grown under lateral confinement and test whether actomyosin contractility decides which cells change state.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "0,10,4",
+    "aim": "37,48,79;69,80,3;98,108,4"
    }
   },
   {
@@ -15984,6 +17710,11 @@ window.MGA = {
     "gap": "Nuclear analysis of tumour cells looks at the whole nucleus and misses the nanoscale invaginations and folds linked to malignancy, which are hard to probe, and whether nanopillar-induced nuclear deformation reflects them had not been explored.",
     "aim": "To guide subnuclear features into ordered patterns on nanopillar arrays and quantify them as an indicator of malignancy in breast and liver cancer cells.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "18,36,16;73,88,40;92,97,50",
+    "gap": "0,7,15;20,26,50;187,206,16",
+    "aim": "140,146,50"
    }
   },
   {
@@ -16024,6 +17755,11 @@ window.MGA = {
     "gap": "Laterally confined growth makes fibroblasts dedifferentiate, but the molecular mechanisms of such mechanically induced cell-state transitions were poorly understood.",
     "aim": "To find the transcription factors behind these transitions with time-lapse RNA-seq and network optimization, and to test the role of Lef1 in them.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "8,16,3;43,47,58",
+    "gap": "10,18,3;32,43,79;44,59,41",
+    "aim": "12,33,35;75,82,88;133,137,58"
    }
   },
   {
@@ -16072,6 +17808,11 @@ window.MGA = {
     "gap": "The modified Rodnan skin score, the standard for judging the skin in systemic sclerosis, is poorly reproducible and insensitive to change, and ultrasound measures that could help needed normal reference values.",
     "aim": "To set preliminary percentile reference curves for ultrasound dermal thickness and shear-wave stiffness at the 17 Rodnan sites in 140 healthy volunteers by sex and age, and to explore the effects of body mass index and menopause.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "39,43,63;44,54,83;69,78,2",
+    "gap": "20,24,63;143,153,83",
+    "aim": "51,61,83;62,78,71;94,103,2;219,228,62"
    }
   },
   {
@@ -16112,6 +17853,11 @@ window.MGA = {
     "gap": "Chromatin organization had been explained by affinity mediators and enzymes in thermodynamic terms, but each enzyme acts in its own way, and whether topoisomerase II shapes interphase chromatin had not been studied.",
     "aim": "To build a polymer model that follows the mechanism of topoisomerase II and simulate how it organizes interphase chromatin, including into eu- and heterochromatin.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "38,47,21",
+    "gap": "0,9,21",
+    "aim": "11,24,100;76,84,97;113,122,21;147,162,22"
    }
   },
   {
@@ -16152,6 +17898,11 @@ window.MGA = {
     "gap": "High-frequency ultrasound is used for normal skin, skin disease and aesthetic medicine, which calls for values of facial skin thickness at the sites that are treated and for how they vary between people.",
     "aim": "To measure epidermal and dermal thickness by ultrasound at eight facial sites in 118 healthy adults and relate them to age and body mass index.",
     "basis": "inferred"
+   },
+   "marks": {
+    "title": "30,40,83;58,72,71",
+    "gap": "15,25,83;45,49,63;121,135,71",
+    "aim": "11,20,64;25,41,71;45,55,83"
    }
   },
   {
@@ -16200,6 +17951,11 @@ window.MGA = {
     "gap": "Dense microneedle arrays with small features have long been hard to make, because dicing limits their size and density and other methods need complex etching, and arrays with needles of different heights were not simply made.",
     "aim": "To present a simple fabrication of dense silicon microneedle arrays with chosen heights and cross-sectional shapes, using one photolithography and two deep reactive ion etching steps.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "41,52,93",
+    "gap": "6,17,93",
+    "aim": "49,60,93"
    }
   },
   {
@@ -16236,6 +17992,11 @@ window.MGA = {
     "gap": "Spatial transcriptomics can measure cell organization, nuclear shape and gene expression together, but methods to analyse these modalities jointly in 3D were lacking, and earlier analyses took one modality at a time.",
     "aim": "To build STACI, a graph-based autoencoder that integrates spatial transcriptomics with chromatin images, and use it on brain tissue from a mouse model of Alzheimer's disease to find joint markers.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "43,58,36;64,73,21",
+    "gap": "8,23,36;55,68,16",
+    "aim": "66,81,36;87,96,21"
    }
   },
   {
@@ -16257,6 +18018,11 @@ window.MGA = {
     "gap": "Sustained mechanical signals can reprogram and rejuvenate cells, but the molecular mechanisms behind these mechanically induced transitions were poorly understood.",
     "aim": "To work out, in a doctoral thesis, the transcriptional regulation (including Lef1), the cytoskeletal pathways and the chromatin reorganization of mechanically induced reprogramming, and to rejuvenate aged fibroblasts in a human skin model.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "0,15,34;31,40,21;89,102,42",
+    "gap": "10,28,1;33,42,42",
+    "aim": "39,54,34;77,81,58;88,100,9;118,127,21;167,180,42;200,216,46;228,232,63"
    }
   },
   {
@@ -16325,6 +18091,11 @@ window.MGA = {
     "gap": "Confocal microscopy and optical coherence tomography are complex, reach only shallow depths and are not easy to access in clinics, and maps of skin-layer thickness and echo density across body sites in healthy Chinese people were lacking.",
     "aim": "To map epidermal and dermal thickness and echo density at 13 body sites in 189 healthy Chinese volunteers with 22 or 75 MHz ultrasound, and to assess the effects of sex, age and site.",
     "basis": "inferred"
+   },
+   "marks": {
+    "title": "13,27,71;90,100,83",
+    "gap": "0,8,85;24,41,84;143,147,63",
+    "aim": "7,16,64;21,37,71;120,123,83"
    }
   },
   {
@@ -16377,6 +18148,10 @@ window.MGA = {
     "gap": "The subepidermal low-echogenic band seen with high-frequency ultrasound is a recently described sign of skin ageing and of skin inflammation, and its clinical value had not been brought together.",
     "aim": "To review systematically the role of this band in diagnosing inflammatory and non-inflammatory skin conditions and monitoring their treatment, and its use as a disease marker.",
     "basis": "inferred"
+   },
+   "marks": {
+    "gap": "61,71,83;104,108,63;109,115,46",
+    "aim": "95,99,63"
    }
   },
   {
@@ -16413,6 +18188,11 @@ window.MGA = {
     "gap": "Noninvasive optical methods now reach near-histological detail in living skin, but how multiphoton and reflectance confocal microscopy compare for imaging and measuring the epidermis had yet to be shown.",
     "aim": "To compare image clarity and epidermal thickness between multiphoton and reflectance confocal microscopy at the cheek, volar forearm and back of 56 volunteers, and to grade skin ageing with these tools.",
     "basis": "inferred"
+   },
+   "marks": {
+    "title": "29,33,63;49,60,86;88,96,85",
+    "gap": "43,55,87;73,77,63;87,98,86;115,123,85;173,182,64",
+    "aim": "29,48,71;57,68,86;85,93,85;173,177,63;178,184,46"
    }
   },
   {
@@ -16493,6 +18273,11 @@ window.MGA = {
     "gap": "People with Fitzpatrick skin types I–III photoage quickly and are at risk of skin cancer, and how their skin changes with age and sun exposure needed to be understood.",
     "aim": "To measure 14 histological parameters in sun-protected buttock and sun-exposed forearm skin of young and older women of skin types II–III, including the shape of basal keratinocytes.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "62,66,63;67,73,46;94,105,82",
+    "gap": "12,23,82;41,49,46;77,81,63;82,88,50",
+    "aim": "14,26,87;87,91,63;120,130,82;168,181,80"
    }
   },
   {
@@ -16561,6 +18346,11 @@ window.MGA = {
     "gap": "Collagen is often imaged by atomic force microscopy, but in the dermis it remained largely uncharacterized at the fibril scale, especially with age, and few studies had linked its crosslinks to fibril organization.",
     "aim": "To use AFM-based quantitative nanohistology on dermal collagen from 30 donors to measure its nanoscale properties and show how they reveal the biological age of skin.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "30,35,46;36,42,65;43,51,73",
+    "gap": "0,8,73;28,40,91;64,70,65",
+    "aim": "7,10,91;47,53,65;54,62,73;161,165,63"
    }
   },
   {
@@ -16625,6 +18415,11 @@ window.MGA = {
     "gap": "Measuring changes below the skin surface is hard: ultrasound sees only the dermis, conventional OCT lacks the resolution for the epidermis, and live 3D views of the skin remained to be achieved.",
     "aim": "To identify quantitative markers of facial skin ageing in 100 healthy Caucasian women aged 20–70 with 3D LC- OCT and AI-based quantification at the temple, cheekbone and mandible.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "11,19,85;20,37,84;143,147,63;148,154,46",
+    "gap": "28,32,63;50,60,83;75,81,65;96,99,84;129,138,64",
+    "aim": "43,47,63;48,54,46;70,79,82;109,112,84"
    }
   },
   {
@@ -16673,6 +18468,11 @@ window.MGA = {
     "gap": "Many invasive cosmetic procedures are done blind in the dermis or the fat under the facial skin, yet objective data on skin thickness at each site were scarce.",
     "aim": "To measure skin thickness by ultrasound at eight facial points where procedures are done, and to see how age, sex and body mass index can be used to estimate it.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "0,16,83;36,50,71",
+    "gap": "56,62,65;91,95,63;119,133,71;152,158,48",
+    "aim": "11,25,71;29,39,83"
    }
   },
   {
@@ -16737,6 +18537,11 @@ window.MGA = {
     "gap": "Cancer cells from secondary tumours metastasize more efficiently, partly because harsh conditions select them, but what role damaging mechanical stress plays in this was unclear.",
     "aim": "To push cancer cells through capillary-sized constrictions, collect the survivors, and characterize this mechanically resilient subpopulation by transcriptomics and further assays.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "60,66,50;87,100,38",
+    "gap": "0,6,50;134,151,1",
+    "aim": "8,14,50;145,160,36"
    }
   },
   {
@@ -16773,6 +18578,11 @@ window.MGA = {
     "gap": "Skin biopsies are very stressful for children and their parents, and line-field confocal OCT, which could reduce them, had not been studied in children.",
     "aim": "To test whether LC-OCT can be used in children and to follow the maturation of their skin structures over time with it.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "22,26,63;47,50,84",
+    "gap": "0,4,63;5,13,87;80,88,85;89,92,84",
+    "aim": "19,22,84;85,89,63"
    }
   },
   {
@@ -16821,6 +18631,11 @@ window.MGA = {
     "gap": "High-frequency ultrasound is spreading in dermatology and aesthetic medicine, but it had not been used to assess anti-ageing skin therapy.",
     "aim": "To build a fully automated pipeline that selects good ultrasound images, segments the entry echo layer and estimates dermal parameters, and to use it to assess a TCA peel.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "15,25,83;34,39,46;40,44,63",
+    "gap": "15,25,83;118,124,46;125,129,63",
+    "aim": "54,64,83;117,123,65"
    }
   },
   {
@@ -16853,6 +18668,11 @@ window.MGA = {
     "gap": "It is still unclear whether race or skin pigmentation changes how much of a substance is absorbed through the skin, a knowledge gap that matters for safety assessment.",
     "aim": "To review the data on skin permeation in relation to race and pigmentation, and to point to tools such as reconstructed skin models and in vitro methods that could represent human diversity in absorption studies.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "34,38,63;66,72,65",
+    "gap": "36,40,63",
+    "aim": "22,26,63"
    }
   },
   {
@@ -16905,6 +18725,11 @@ window.MGA = {
     "gap": "Tumour cells respond unevenly to treatment, which limits therapy, and a quantitative marker that finds and describes the treatment-resistant subpopulations was missing.",
     "aim": "To use chromatin organization, imaged cheaply, to identify subpopulations in 3D cancer co-cultures that respond differently to radiotherapy and chemotherapy.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "48,54,50;73,82,21",
+    "gap": "0,6,50",
+    "aim": "7,16,21;80,86,50"
    }
   },
   {
@@ -16949,6 +18774,11 @@ window.MGA = {
     "gap": "Blood-based markers for cancer often rely on costly sequencing and proteomics, are laborious and work mainly at late stages, so new patient-specific markers of tumour type and stage were needed.",
     "aim": "To build an imaging and AI pipeline that characterizes the 3D chromatin of blood mononuclear cells from patients before, during and after proton therapy, for diagnosis and treatment evaluation.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "21,30,21;91,99,87",
+    "gap": "24,30,50",
+    "aim": "62,71,21"
    }
   },
   {
@@ -16985,6 +18815,11 @@ window.MGA = {
     "gap": "Studies of age-related changes in the physical properties of skin disagree, mainly because their methods differ, and the link between age and these properties, and the mechanisms behind it, remained unclear.",
     "aim": "To measure how rough, stiff and hard the collagen of the dermis is in sun-protected hip skin of young and aged adults, 6 of each, by atomic force microscopy and nanoindentation.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "23,29,65;30,38,73;68,72,63",
+    "gap": "61,65,63",
+    "aim": "41,49,73;57,63,65;88,92,63;133,145,91"
    }
   },
   {
@@ -17009,6 +18844,11 @@ window.MGA = {
     "gap": "Genomics has mostly been studied biochemically, although mechanical signals from the tissue also alter the genome and gene expression, and how genes and gene clusters are arranged in 3D in this process was missing from the picture.",
     "aim": "To review briefly how mechanical forces couple to the 3D genome to regulate gene programs, with recent developments and new directions.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "0,17,1;26,35,31",
+    "gap": "57,75,1;118,133,36",
+    "aim": "22,39,1;54,63,31"
    }
   },
   {
@@ -17073,6 +18913,11 @@ window.MGA = {
     "gap": "Therapeutic targets against fibrotic disease and cancer remain hard to identify, and wound healing and tumour progression share the mechanisms that turn fibroblasts into myofibroblasts.",
     "aim": "To compare how TGF-β1 and TGF-β3 drive myofibroblast differentiation, matrix deposition and signalling in normal dermal, cancer-associated and scar-derived fibroblasts.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "26,32,52;47,58,79;98,103,49;116,129,50",
+    "gap": "28,36,48;49,55,50;85,90,49;153,164,79;170,184,47",
+    "aim": "15,21,52;39,52,47;53,68,40;113,119,65;121,127,50;143,147,48;156,167,79"
    }
   },
   {
@@ -17113,6 +18958,11 @@ window.MGA = {
     "gap": "Enzymes in the nucleus transiently link and pass chromatin segments, but whether such activity affects how inclusions such as subnuclear compartments move, and what chromatin remodelling is involved, had not been clarified.",
     "aim": "To simulate a confined polymer model of chromatin with transient-link-and-pass activity and an inclusion, and to sort and explain the modes of the inclusion's motion with an effective model.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "0,9,21",
+    "gap": "15,22,15;49,58,21",
+    "aim": "3,11,97;14,22,3;23,36,100;40,49,21"
    }
   },
   {
@@ -17141,6 +18991,11 @@ window.MGA = {
     "gap": "Clinical scales for skin ageing are subjective, histology is invasive, and despite many thickness studies the exact changes of the ageing skin remain hard to define.",
     "aim": "To review how dermatological ultrasound shows skin ageing and how it can be used to follow anti-ageing treatments.",
     "basis": "inferred"
+   },
+   "marks": {
+    "title": "15,25,83;39,43,63;44,49,46",
+    "gap": "20,24,63;25,31,46;48,57,87",
+    "aim": "29,39,83;46,50,63;51,57,46"
    }
   },
   {
@@ -17177,6 +19032,11 @@ window.MGA = {
     "gap": "Transplanting a patient's own aged cells works poorly because they are senescent and remodel tissue weakly, and implanting induced pluripotent stem cells can lead to tumours.",
     "aim": "To implant aged human dermal fibroblasts, partially reprogrammed by the lab's earlier mechanical method, into in vitro aged skin models and test whether they improve matrix production and wound healing.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "24,36,42;37,48,79;53,64,46;82,87,49",
+    "gap": "30,40,46;71,80,45;131,142,43;143,153,44;166,173,50",
+    "aim": "22,28,65;29,40,79;52,64,42;119,128,46;188,193,49"
    }
   },
   {
@@ -17205,6 +19065,11 @@ window.MGA = {
     "gap": "The old false idea that Black people have thicker skin than White people persists in medical teaching and practice, while studies of racial differences in skin thickness have methodological shortcomings and little robust evidence.",
     "aim": "To trace the history of race-based skin-thickness research and argue that dermatologists should know it, stop using race as a stand-in for biology, and consider race in its social context.",
     "basis": "inferred"
+   },
+   "marks": {
+    "title": "26,30,63",
+    "gap": "50,54,63;155,169,71",
+    "aim": "35,39,63"
    }
   },
   {
@@ -17245,6 +19110,11 @@ window.MGA = {
     "gap": "The gene regulatory mechanisms of ageing are unclear, and little progress had been made in linking changes in transcription to changes in 3D chromatin packing.",
     "aim": "To combine time-course RNA-seq and Hi-C of skin fibroblasts from donors of different ages with protein interaction data, and to find with a time-course prize-collecting Steiner tree algorithm the regulators that drive the changes between life stages.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "0,15,34;47,56,21;88,93,46",
+    "gap": "34,40,46;110,123,34;141,150,21",
+    "aim": "23,30,88;35,39,32;43,47,63;48,59,79"
    }
   },
   {
@@ -17313,6 +19183,11 @@ window.MGA = {
     "gap": "The residual-limb skin of prosthesis users is not made to bear weight and breaks down; treatments to make it more like palm or sole skin are being developed, but normative data and reliable outcome measures were needed first.",
     "aim": "To test whether optical coherence tomography measures epidermal thickness reliably and tells volar from nonvolar skin, on the palm, the posterior thigh and the residual limb of people with limb loss.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "27,44,84;67,86,71;122,126,63",
+    "gap": "18,22,63",
+    "aim": "16,33,84;54,73,71;113,117,63"
    }
   },
   {
@@ -17361,6 +19236,11 @@ window.MGA = {
     "gap": "Nuclear grade, the usual image-based marker of DCIS, varies within patients and was not clearly tied to recurrence or progression to invasive cancer, so a better marker of disease state was needed.",
     "aim": "To image chromatin in 560 tissue samples from 122 patients across disease stages and use unsupervised representation learning to find cell states and tissue features that mark DCIS and its stage.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "40,49,21",
+    "gap": "0,7,15;142,148,50",
+    "aim": "9,18,21"
    }
   },
   {
@@ -17421,6 +19301,11 @@ window.MGA = {
     "gap": "Retinoic acid is the reference treatment for photoaged white skin, and black skin also photoages, with loss of fibrillin-rich microfibrils at the dermal–epidermal junction, but whether topical retinoids repair black skin was little studied.",
     "aim": "To test, with a short in vivo patch-test protocol, whether retinoic acid and retinol at 0.3% and 1% remodel and repair photoaged black skin.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "30,41,46;45,57,87;102,106,63",
+    "gap": "45,54,46;61,65,63;146,152,65;153,162,64",
+    "aim": "119,128,46;135,139,63"
    }
   },
   {
@@ -17481,6 +19366,11 @@ window.MGA = {
     "gap": "Data from high-resolution imaging on how healthy skin ages remained limited, and facial ageing may differ between Asian and Caucasian skin, for example in pigment disorders.",
     "aim": "To measure layer and cell metrics of the temple, cheekbone and mandible in 109 healthy Asian women aged 20 to 70 with LC-OCT and AI, and compare them with an earlier Caucasian cohort.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "21,25,63;26,32,46;44,49,82;105,113,85;114,131,84",
+    "gap": "49,53,63;88,94,46;114,119,82",
+    "aim": "87,92,82;121,124,84"
    }
   },
   {
@@ -17541,6 +19431,11 @@ window.MGA = {
     "gap": "Skin ageing matters both medically and socially, and intrinsic ageing has to be told apart from the effects of external factors, which calls for skin from a body region protected from light.",
     "aim": "To measure by histology and morphometry how skin composition changes with chronological age in periumbilical skin from 25 autopsies in four age groups.",
     "basis": "inferred"
+   },
+   "marks": {
+    "title": "17,21,63;51,56,46;60,70,87",
+    "gap": "0,4,63;5,11,46",
+    "aim": "14,23,87;44,48,63"
    }
   },
   {
@@ -17601,6 +19496,11 @@ window.MGA = {
     "gap": "Line-field confocal OCT shows the papillary dermis in 3D, but its collagen network was not fully described, and no study had predicted individual age from such noninvasive images with machine learning.",
     "aim": "To train a 3D ResNet-18 network that estimates a person's age from LC-OCT images of the facial skin of 100 healthy Caucasian women.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "18,24,65;25,30,46;42,51,82;68,71,84;76,89,98",
+    "gap": "11,19,85;20,23,84;34,43,66;44,50,65;66,74,73;184,200,98",
+    "aim": "70,73,84;95,99,63;115,124,82"
    }
   },
   {
@@ -17645,6 +19545,11 @@ window.MGA = {
     "gap": "Super-resolution imaging, electron microscopy and multiomics had given only indirect views of heterochromatin, and a direct measurement of its mesoscale structure in intact cells was missing.",
     "aim": "To image heterochromatin in intact hydrated human mammary fibroblasts with correlative light and cryo-soft X-ray tomography, measure its domains, perturb it, and describe it with a polymer model.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "65,80,22",
+    "gap": "94,109,22",
+    "aim": "9,24,22;58,69,79;181,194,100"
    }
   },
   {
@@ -17689,6 +19594,11 @@ window.MGA = {
     "gap": "In native cartilage, cell-mediated binding keeps TGF-β activity local and short-lived, which conflicts with tissue engineering, where supplied TGF-β must travel far into constructs or stay for long; whether these reactions limit its delivery had not been examined.",
     "aim": "To measure how TGF-β binds to cell-made matrix and is taken up by receptors in bovine chondrocyte constructs, and to model how these reactions shape its distribution in engineered cartilage.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "31,36,52",
+    "gap": "49,54,52",
+    "aim": "15,20,52"
    }
   },
   {
@@ -17779,6 +19689,11 @@ window.MGA = {
     "gap": "Although skin is easy to reach, its true thickness in living people had not been settled, and objective measurement in vivo remained a challenge.",
     "aim": "To measure the thickness of the epidermis and the stratum corneum at different body sites in 46 healthy volunteers with optical coherence tomography, after calibrating the image pixels against sutures of known diameter.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "17,36,71;93,110,84",
+    "gap": "9,13,63",
+    "aim": "32,41,64;50,65,69;120,137,84"
    }
   },
   {
@@ -17819,6 +19734,11 @@ window.MGA = {
     "gap": "Aged cells can be reset towards a younger state, including by mechanical means, but the epigenetic changes behind such rejuvenation were poorly understood.",
     "aim": "To compare the cytoskeleton, genome-wide chromatin contacts and transcription of young, aged and mechanically rejuvenated fibroblasts with immunofluorescence, RNA sequencing and Hi-C.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "14,26,9;28,37,21;43,58,36;104,110,65;111,122,79",
+    "gap": "0,10,46;88,98,29",
+    "aim": "15,27,9;41,50,21;64,77,34;122,133,79;159,173,88;178,182,32"
    }
   },
   {
@@ -17847,6 +19767,11 @@ window.MGA = {
     "gap": "How collagen, elastic fibres and glycosaminoglycans of the facial dermis vary with age and section orientation was little studied; the matrix of facial skin was underexplored compared with that of body skin.",
     "aim": "To stain and quantify collagen, elastic fibres and glycosaminoglycans in under-eye and forehead skin of 24 cadavers aged 59–87, comparing regions, ages, sexes and vertical and horizontal sections.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "32,40,73;42,49,75;55,73,78;94,100,65",
+    "gap": "4,12,73;14,28,75;33,51,78;66,72,65;152,156,63",
+    "aim": "22,30,73;32,46,75;51,69,78;96,100,63"
    }
   },
   {
@@ -17879,6 +19804,11 @@ window.MGA = {
     "gap": "Studies disagree on whether skin thins with age, and the link between skin thickness and sarcopenia, common in older people, was unknown.",
     "aim": "To measure skin thickness by ultrasound in adults with and without sarcopenia and test whether thinner skin goes with sarcopenia rather than with age itself, also considering sex and body mass index.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "3,7,63;42,47,46",
+    "gap": "28,32,63;70,84,71",
+    "aim": "11,25,71;29,39,83;103,107,63"
    }
   },
   {
@@ -17923,6 +19853,11 @@ window.MGA = {
     "gap": "Therapies aimed at the stromal fibroblasts of tumours have largely failed, partly because the cross-talk between tumour signals such as TNFα and the altered mechanics of the tumour environment was poorly understood and mostly studied in 2D.",
     "aim": "To build a 3D model in which TNFα-releasing cancer spheroids and fibroblasts share a collagen gel, add compressive stress, and follow p65 nuclear translocation and the response of the fibroblasts.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "18,25,15;43,52,21;63,80,1",
+    "gap": "31,42,79;46,53,50",
+    "aim": "44,50,50;65,76,79;85,93,73;103,121,1;138,145,15"
    }
   },
   {
@@ -17955,6 +19890,11 @@ window.MGA = {
     "gap": "The likeness between active forces and shear had been explored for active glasses whose force directions stay fixed, but in living assemblies such as the cytoskeleton and chromatin in the nucleus the directions change over a persistence time, and confinement is expected to matter.",
     "aim": "To simulate dense active glasses with finite persistence times, in bulk and in confinement, and test how their fluidization compares with yielding under cyclic shear.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "54,65,3",
+    "gap": "28,34,1;154,166,9;171,180,21;188,195,15;247,258,3",
+    "aim": "3,11,97;79,90,3"
    }
   },
   {
@@ -18046,7 +19986,12 @@ window.MGA = {
      "caption": "Chromatin decompaction stiffens the nucleus: nuclei deformed on vertical nanopillars, H3K9ac and Lamin A after Trichostatin A, and the stiffness readouts.",
      "caption_source": "own"
     }
-   ]
+   ],
+   "marks": {
+    "title": "6,15,21;42,49,15;84,103,16",
+    "gap": "31,40,21;41,51,24;73,80,15",
+    "aim": "11,30,16;74,83,21"
+   }
   },
   {
    "key": "dilger2025concentration",
@@ -18102,6 +20047,11 @@ window.MGA = {
     "gap": "High levels of TGF-β1 are known to drive fibrosis in many tissues, but how its dose and timing shape the fibrotic phenotype in cell models of arthrofibrosis had not been described.",
     "aim": "To vary the concentration and duration of TGF-β1 treatment of primary knee fibroblasts from knee-replacement patients and measure the fibrotic response against a standard reference dose.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "49,75,52;114,125,79",
+    "gap": "15,21,52;41,49,48;79,83,99",
+    "aim": "42,48,52;75,86,79;134,142,48;181,185,99"
    }
   },
   {
@@ -18142,6 +20092,11 @@ window.MGA = {
     "gap": "Aged fibroblasts show altered mechanotransduction, and how such cells can be activated or rejuvenated, and on what epigenetic basis, was a major open problem.",
     "aim": "To apply sustained compressive force to fibroblasts from a 75-year-old donor in 3D collagen gels and follow their activation, chromatin and histone changes, migration and signalling, also in an aged skin model.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "0,18,1;26,36,29;62,68,65;69,80,79",
+    "gap": "0,16,46;30,49,0;115,125,29",
+    "aim": "19,36,1;40,51,79;83,91,73;126,135,21;140,147,26;157,166,14;194,203,46"
    }
   },
   {
@@ -18182,6 +20137,11 @@ window.MGA = {
     "gap": "Methods linking 3D genome organization to gene regulation used sequencing data but not chromatin images, no map existed between single-cell chromatin images and the regulatory relations of genes, and image-based drug- target prediction was limited to genes perturbed in the same cells.",
     "aim": "To build Image2Reg, a machine-learning method that aligns chromatin images from perturbation screens with gene regulatory programs, so that perturbed genes, and the targets of drugs, can be predicted from chromatin images.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "19,28,21",
+    "gap": "16,25,31;87,96,21;128,139,89",
+    "aim": "58,67,21"
    }
   },
   {
@@ -18226,6 +20186,11 @@ window.MGA = {
     "gap": "Surface imaging methods cannot see the deeper skin, and it was not established how skin thickness measured with very-high-frequency and with conventional high-frequency ultrasound probes compares in healthy adults.",
     "aim": "To compare skin thickness measured with the two kinds of probe in healthy Chinese adults and to analyse how sex, age and body mass index relate to it.",
     "basis": "inferred"
+   },
+   "marks": {
+    "title": "25,39,71;66,76,83",
+    "gap": "46,50,63;83,97,71;169,179,83",
+    "aim": "11,25,71"
    }
   },
   {
@@ -18274,6 +20239,11 @@ window.MGA = {
     "gap": "Skin ageing is mostly graded from surface texture without a common quantitative standard, optical imaging does not reach the deeper dermis, and ultrasound texture analysis has relied on processed grey-scale images rather than raw signals.",
     "aim": "To test whether statistics of the raw high-frequency ultrasound signal (envelope amplitude, small-window entropy and Nakagami parameters) can quantify skin ageing at depths of 1 and 1.5 mm.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "28,38,83;63,67,63;68,73,46",
+    "gap": "0,4,63;5,11,46;132,138,65;144,154,83",
+    "aim": "53,63,83;151,155,63;156,162,46"
    }
   },
   {
@@ -18322,6 +20292,11 @@ window.MGA = {
     "gap": "Fibrotic diseases often end in organ failure while effective treatments remain few, and how the TGF-β1/Smad pathway drives fibrosis, alike or differently across organs, needed to be brought together.",
     "aim": "To review the TGF-β1/Smad signalling pathway and its mechanisms in fibrotic diseases of different organs, compare its actions across them, and discuss treatments that target it, current challenges and future directions.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "20,25,52;26,30,55;42,50,48",
+    "gap": "0,8,48;96,102,52;103,107,55",
+    "aim": "14,20,52;21,25,55;67,75,48"
    }
   },
   {
@@ -18366,6 +20341,11 @@ window.MGA = {
     "gap": "A split-thickness graft from the scalp must be taken at the right depth so that no hair is carried over, so the thickness of the scalp skin has to be known before surgery, yet recent ultrasound studies measuring it are scarce.",
     "aim": "To measure scalp skin thickness by ultrasound in 102 Korean patients before grafting and by histometry in 61 of them, and relate it to age and sex.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "29,43,71;78,93,83",
+    "gap": "135,139,63;183,193,83;219,225,48",
+    "aim": "17,31,71;35,45,83"
    }
   },
   {
@@ -18398,6 +20378,11 @@ window.MGA = {
     "gap": "Menopause changes skin quality, but how hormonal shifts drive these changes and how hormones affect aesthetic treatments was poorly understood, with little clinical guidance or trial evidence for peri- and postmenopausal skin.",
     "aim": "To review what is known about the effects of menopause, of the hormones involved and of hormone replacement on skin quality, and what this means for aesthetic treatment.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "9,19,62;20,24,63",
+    "gap": "0,9,62;18,22,63",
+    "aim": "45,54,62;111,115,63"
    }
   },
   {
@@ -18426,6 +20411,11 @@ window.MGA = {
     "gap": "Skin imaging serves diagnosis and monitoring, but differences in melanin and structure make skin of colour harder to image, and standard protocols and validation studies for it were lacking.",
     "aim": "To review optical, non-optical and hybrid skin imaging and artificial intelligence with a focus on skin of colour, to support equitable care across skin types.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "9,13,63",
+    "gap": "0,4,63;65,72,81",
+    "aim": "42,46,63;148,158,82"
    }
   },
   {
@@ -18482,6 +20472,11 @@ window.MGA = {
     "gap": "Optical methods for imaging dermal fibres trade off resolution, speed and depth, earlier work with line-field confocal OCT measured fibres only in 2D, and fibre differences with age, ethnicity and skincare had been little compared.",
     "aim": "To develop automated 3D segmentation of dermal fibres in line-field confocal OCT images and use it on the cheekbone of Caucasian and Asian women to measure changes with age, ethnicity and an anti-ageing product.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "14,20,65;55,64,82;96,99,84",
+    "gap": "28,34,65;110,118,85;119,122,84;183,192,82",
+    "aim": "40,46,65;68,76,85;77,80,84;119,128,82;196,202,46"
    }
   },
   {
@@ -18534,6 +20529,11 @@ window.MGA = {
     "gap": "Practitioners treating the face need reliable values of regional skin thickness, but studies of the commonly treated facial zones were few and often limited in method, and familiar descriptions lacked quantitative precision.",
     "aim": "To measure facial skin thickness at 38 sites in 45 patients with 75 MHz ultrasound, relate it to age, site and body measures, and build a map of facial skin thickness.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "40,54,71;72,82,83",
+    "gap": "65,79,71",
+    "aim": "18,32,71;68,71,83"
    }
   },
   {
@@ -18600,7 +20600,12 @@ window.MGA = {
      "caption_source": "own",
      "third_party": true
     }
-   ]
+   ],
+   "marks": {
+    "title": "26,41,46",
+    "gap": "7,22,1;36,52,46;121,136,34",
+    "aim": "42,63,35;120,129,14;133,149,46"
+   }
   },
   {
    "key": "ramamurthy2025borders",
@@ -18640,6 +20645,11 @@ window.MGA = {
     "gap": "Radiation affects tissue beyond the irradiated tumour volume, through bystander and other non-targeted effects, which challenges the view of radiotherapy as a local treatment.",
     "aim": "To review the molecular, cellular and clinical evidence on radiation bystander effects, the signals that spread them, their health consequences and possible countermeasures.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "38,47,61",
+    "gap": "47,53,50;70,79,61",
+    "aim": "69,78,61"
    }
   },
   {
@@ -18744,6 +20754,11 @@ window.MGA = {
     "gap": "Afferent lymphatic vessels serve immune defence and drainage, but those of human skin had been little studied.",
     "aim": "To characterize the lymphatic vessels of human skin and subcutaneous fat with single-cell RNA sequencing of lymphatic endothelial cells and 3D light-sheet imaging of cleared skin biopsies.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "0,15,36;93,97,63",
+    "gap": "81,85,63",
+    "aim": "47,51,63;56,68,70;78,89,89;90,104,88;179,187,87"
    }
   },
   {
@@ -18791,7 +20806,12 @@ window.MGA = {
      "caption": "Overview of APOLLO: an autoencoder with shared and modality-specific latent spaces, trained in two steps, for paired measurements of cells.",
      "caption_source": "own"
     }
-   ]
+   ],
+   "marks": {
+    "title": "29,38,98",
+    "gap": "0,11,89",
+    "aim": "89,98,97;200,209,21"
+   }
   },
   {
    "key": "afarani2026pbmc",
@@ -18869,7 +20889,12 @@ window.MGA = {
      "h": 2279,
      "attribution": "Afarani et al., Communications Medicine (2026), Fig. 5, doi:10.1038/s43856-026-01513-w, CC BY 4.0"
     }
-   ]
+   ],
+   "marks": {
+    "title": "10,19,21;70,78,51",
+    "gap": "65,73,51;116,127,89",
+    "aim": "28,37,21;99,107,51"
+   }
   },
   {
    "key": "liao2026chromatin",
@@ -18947,6 +20972,11 @@ window.MGA = {
     "gap": "How ageing changes the way cells combine mechanical and biochemical cues, and why the same cues lead to different outcomes, was not understood.",
     "aim": "To test whether 3D chromatin organization acts as a filter on these signals, by placing young and old human dermal fibroblasts in 3D collagen gels under matrix tension and/or TGF-β and following their chromatin and gene programs.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "0,9,21;48,55,15;56,75,0",
+    "gap": "4,10,46",
+    "aim": "19,28,21;108,114,65;115,126,79;133,141,73;175,180,52"
    }
   },
   {
@@ -18991,6 +21021,11 @@ window.MGA = {
     "gap": "Biopsies are the standard for judging skin ageing but are invasive, and reference values from reflectance confocal microscopy come mostly from Caucasian skin, so they may not hold for Chinese skin.",
     "aim": "To set baseline confocal-microscopy measures of the face and forearm across three adult age groups of Chinese people, relate them to clinical ageing scores and sun exposure, and confirm them by histology.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "0,4,63;24,34,46;102,110,85",
+    "gap": "0,8,87;38,42,63;43,49,46;106,114,85;143,152,82",
+    "aim": "16,24,85;142,148,46;194,203,87"
    }
   },
   {
@@ -19081,7 +21116,12 @@ window.MGA = {
      "h": 2363,
      "attribution": "Karavelioglu et al., Scientific Reports (2026), Fig. 3, doi:10.1038/s41598-026-58794-3, CC BY 4.0"
     }
-   ]
+   ],
+   "marks": {
+    "title": "0,9,21;48,54,50;66,76,61",
+    "gap": "16,22,50",
+    "aim": "36,45,21;91,100,61;156,162,50"
+   }
   },
   {
    "key": "anayaperez2026ultrasound",
@@ -19108,6 +21148,11 @@ window.MGA = {
     "gap": "High-frequency ultrasound is increasingly used to measure ageing skin, but how valid, reproducible and clinically useful it is compared with other methods was unsettled.",
     "aim": "To review systematically the studies that used high-frequency ultrasound to assess skin ageing, summarising what it shows and the limits of the methods used.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "15,25,83;47,51,63;52,58,46",
+    "gap": "15,25,83;58,64,46;65,69,63",
+    "aim": "62,72,83;83,87,63;88,94,46"
    }
   },
   {
@@ -19148,6 +21193,11 @@ window.MGA = {
     "gap": "Adhesion proteins cluster at the membrane to sense the matrix, but whether the genes that encode them are also organized together in the nucleus was not known.",
     "aim": "To map where adhesome genes and the genes of their regulators sit in the 3D genome of fibroblasts, using Hi-C and RNA-seq, and to check their clustering with MERFISH and DNA-FISH.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "17,25,7;42,51,21",
+    "gap": "137,144,15",
+    "aim": "13,21,7;73,82,31;86,97,79;105,109,32;114,121,88"
    }
   },
   {
@@ -19234,7 +21284,12 @@ window.MGA = {
      "h": 2021,
      "attribution": "Schlüter et al., Scientific Reports (2026), Fig. 4, doi:10.1038/s41598-026-74792-x, CC BY 4.0"
     }
-   ]
+   ],
+   "marks": {
+    "title": "0,13,98;51,57,50;85,96,89;102,111,21",
+    "gap": "0,9,21;53,59,50",
+    "aim": "36,42,50;85,94,21"
+   }
   },
   {
    "key": "liang2026chinese",
@@ -19289,7 +21344,12 @@ window.MGA = {
      "caption": "Skin thickness, elasticity and the grades of blood flow compared across five facial regions.",
      "caption_source": "own"
     }
-   ]
+   ],
+   "marks": {
+    "title": "32,36,63;92,102,83",
+    "gap": "7,11,63;123,133,83",
+    "aim": "23,33,83;134,143,2"
+   }
   },
   {
    "key": "vipulaguna2026aging",
@@ -19341,6 +21401,11 @@ window.MGA = {
     "gap": "Skin of colour ages along a different path from lighter skin, with wrinkles appearing later and pigment changes weighing more, yet its ageing is studied less, the evidence mixes phototypes, and clinicians often lack training for it.",
     "aim": "To review, for Fitzpatrick types III–VI, the clinical and histological features, the mechanisms of intrinsic ageing and photoageing, and the options for prevention and treatment, including protection from visible light.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "10,15,46;19,23,63",
+    "gap": "0,4,63;135,141,46",
+    "aim": "15,26,82;58,70,87;109,115,46"
    }
   }
  ],
@@ -25504,6 +27569,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-11-18",
    "kind": "finding",
+   "marks": "123,130,82;615,622,69",
    "pre": []
   },
   {
@@ -25515,6 +27581,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-11-13",
    "kind": "finding",
+   "marks": "18,22,63;47,56,82;174,180,15;188,194,65;1152,1163,79",
    "pre": []
   },
   {
@@ -25526,6 +27593,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "42,49,100;112,123,95;124,133,14",
    "pre": []
   },
   {
@@ -25537,6 +27605,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "method",
+   "marks": "0,19,71;57,66,82;175,179,63;205,213,87;250,259,64;283,289,65",
    "pre": []
   },
   {
@@ -25548,6 +27617,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "finding",
+   "marks": "0,19,71",
    "pre": []
   },
   {
@@ -25559,6 +27629,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "finding",
+   "marks": "31,50,71;229,238,64;508,512,63",
    "pre": []
   },
   {
@@ -25570,6 +27641,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "0,15,69;31,41,82;112,120,87;133,137,63",
    "pre": []
   },
   {
@@ -25581,6 +27653,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "finding",
+   "marks": "7,11,63;12,20,87;150,158,73",
    "pre": []
   },
   {
@@ -25592,6 +27665,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "finding",
+   "marks": "0,8,73;124,128,63",
    "pre": []
   },
   {
@@ -25603,6 +27677,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "124,133,64;273,285,70;365,371,65;465,480,69;529,546,68",
    "pre": []
   },
   {
@@ -25614,6 +27689,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "finding",
+   "marks": "8,12,63;13,21,73;26,42,71",
    "pre": []
   },
   {
@@ -25625,6 +27701,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-11-17",
    "kind": "finding",
+   "marks": "8,12,63;13,21,73;77,85,87;179,188,82;583,597,71",
    "pre": []
   },
   {
@@ -25636,6 +27713,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "0,4,63;5,13,87;169,184,69",
    "pre": []
   },
   {
@@ -25647,6 +27725,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "finding",
+   "marks": "0,19,71;29,33,63;155,158,87",
    "pre": []
   },
   {
@@ -25658,6 +27737,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "finding",
+   "marks": "240,255,72",
    "pre": []
   },
   {
@@ -25669,6 +27749,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "72,81,64",
    "pre": []
   },
   {
@@ -25680,6 +27761,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "3,11,87;213,222,64;328,343,69",
    "pre": []
   },
   {
@@ -25691,6 +27773,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "method",
+   "marks": "0,14,71;90,100,83;303,307,63;401,407,65;408,420,70;472,487,69;489,498,64",
    "pre": []
   },
   {
@@ -25702,6 +27785,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "finding",
+   "marks": "15,19,63;93,107,71",
    "pre": []
   },
   {
@@ -25713,6 +27797,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-11-17",
    "kind": "finding",
+   "marks": "75,79,63;131,139,87;230,239,82;303,312,64;317,332,69;384,390,65;531,540,66;812,820,73",
    "pre": []
   },
   {
@@ -25724,6 +27809,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-11-18",
    "kind": "finding",
+   "marks": "83,92,64;97,112,69;134,143,82;282,288,65;337,346,97;428,432,63",
    "pre": []
   },
   {
@@ -25735,6 +27821,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-11-17",
    "kind": "finding",
+   "marks": "7,17,83;18,32,71;34,43,64;48,54,65",
    "pre": []
   },
   {
@@ -25746,6 +27833,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-11-17",
    "kind": "finding",
+   "marks": "19,33,71;373,383,83;579,585,65",
    "pre": []
   },
   {
@@ -25757,6 +27845,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "review",
+   "marks": "71,75,63;76,84,73",
    "pre": []
   },
   {
@@ -25768,6 +27857,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "21,32,79;63,68,52",
    "pre": []
   },
   {
@@ -25779,6 +27869,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "25,51,52;207,218,79;223,236,80",
    "pre": []
   },
   {
@@ -25790,6 +27881,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "51,56,52;58,67,64;83,93,79;413,419,50",
    "pre": []
   },
   {
@@ -25801,6 +27893,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-11-17",
    "kind": "finding",
+   "marks": "6,10,63;11,19,73;40,46,87;93,107,71;160,170,62",
    "pre": []
   },
   {
@@ -25812,6 +27905,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "22,27,52",
    "pre": []
   },
   {
@@ -25823,6 +27917,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "0,5,52;34,45,77;50,58,73;92,112,76;255,266,79;348,363,34",
    "pre": []
   },
   {
@@ -25834,6 +27929,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "41,46,52;75,79,57;139,151,36;223,238,54",
    "pre": []
   },
   {
@@ -25845,6 +27941,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "14,26,70;27,32,52;71,82,79;101,109,73;258,264,65",
    "pre": []
   },
   {
@@ -25856,6 +27953,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "20,31,79;38,43,52",
    "pre": []
   },
   {
@@ -25867,6 +27965,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "18,23,52;29,41,70;42,50,73;96,105,99",
    "pre": []
   },
   {
@@ -25878,6 +27977,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "finding",
+   "marks": "13,23,62;181,185,63;200,208,87;294,302,73",
    "pre": []
   },
   {
@@ -25889,6 +27989,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "finding",
+   "marks": "28,36,73;51,61,62;237,241,63",
    "pre": []
   },
   {
@@ -25900,6 +28001,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "34,39,52;184,194,79;207,218,57;221,236,36",
    "pre": []
   },
   {
@@ -25911,6 +28013,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "14,29,54;165,180,36;274,279,52",
    "pre": []
   },
   {
@@ -25922,6 +28025,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-11-21",
    "kind": "finding",
+   "marks": "14,29,54;57,68,79;215,228,80;236,242,65",
    "pre": []
   },
   {
@@ -25933,6 +28037,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "finding",
+   "marks": "132,137,52",
    "pre": []
   },
   {
@@ -25944,6 +28049,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-11-17",
    "kind": "finding",
+   "marks": "0,8,73;26,30,63",
    "pre": []
   },
   {
@@ -25955,6 +28061,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "13,19,65;20,31,79;33,38,52;58,66,73;167,178,77",
    "pre": []
   },
   {
@@ -25966,6 +28073,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "25,37,79;85,90,52",
    "pre": []
   },
   {
@@ -25977,6 +28085,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "interpretation",
+   "marks": "29,39,79;90,100,53",
    "pre": []
   },
   {
@@ -25988,6 +28097,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "0,5,52;159,170,79;183,191,73",
    "pre": []
   },
   {
@@ -25999,6 +28109,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "7,20,80;37,42,52;161,176,40;213,228,36",
    "pre": []
   },
   {
@@ -26010,6 +28121,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "12,21,64;38,44,19;58,64,65;392,409,68",
    "pre": []
   },
   {
@@ -26021,6 +28133,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "64,73,64;164,181,68",
    "pre": []
   },
   {
@@ -26032,6 +28145,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "16,27,79;49,54,52",
    "pre": []
   },
   {
@@ -26043,6 +28157,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-11-18",
    "kind": "finding",
+   "marks": "53,57,63;88,97,82;245,251,65;255,274,71;301,315,68;341,350,64;372,383,72;446,455,66;563,577,75;589,600,81;808,813,46",
    "pre": []
   },
   {
@@ -26054,6 +28169,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-11-17",
    "kind": "finding",
+   "marks": "0,14,71;23,33,83",
    "pre": []
   },
   {
@@ -26065,6 +28181,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-11-17",
    "kind": "finding",
+   "marks": "6,20,71;54,64,83;487,491,63",
    "pre": []
   },
   {
@@ -26076,6 +28193,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-11-17",
    "kind": "finding",
+   "marks": "9,19,83;40,46,65;149,158,67;249,263,71;267,280,46;721,730,87;884,893,75;987,995,73",
    "pre": []
   },
   {
@@ -26087,6 +28205,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "173,179,19",
    "pre": []
   },
   {
@@ -26098,6 +28217,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "6,12,65;209,217,73;263,273,78",
    "pre": []
   },
   {
@@ -26109,6 +28229,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-11-17",
    "kind": "finding",
+   "marks": "0,19,71;82,86,63;99,107,87;562,571,64",
    "pre": []
   },
   {
@@ -26120,6 +28241,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-11-17",
    "kind": "finding",
+   "marks": "6,22,71;41,50,67;51,57,65;154,160,87",
    "pre": []
   },
   {
@@ -26131,6 +28253,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-11-17",
    "kind": "finding",
+   "marks": "16,22,65",
    "pre": []
   },
   {
@@ -26142,6 +28265,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-11-17",
    "kind": "finding",
+   "marks": "56,70,71;80,95,69;103,109,65;120,130,83;743,749,46",
    "pre": []
   },
   {
@@ -26153,6 +28277,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "7,19,70;88,92,99",
    "pre": []
   },
   {
@@ -26164,6 +28289,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-11-13",
    "kind": "finding",
+   "marks": "6,12,65;13,24,79;45,60,54",
    "pre": []
   },
   {
@@ -26175,6 +28301,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "4,16,78;31,36,52",
    "pre": []
   },
   {
@@ -26186,6 +28313,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-11-17",
    "kind": "finding",
+   "marks": "0,4,63;485,491,65",
    "pre": []
   },
   {
@@ -26197,6 +28325,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-11-17",
    "kind": "finding",
+   "marks": "10,19,87;73,77,63;104,113,66;114,120,65;199,215,71;241,249,73;387,396,46;472,490,78;605,616,79;693,699,15;824,833,64",
    "pre": []
   },
   {
@@ -26208,6 +28337,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "13,19,65;20,31,79;48,53,52;100,108,73;125,129,99;215,219,36;221,236,34;294,305,77",
    "pre": []
   },
   {
@@ -26219,6 +28349,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "0,6,52;42,55,38;136,147,79",
    "pre": []
   },
   {
@@ -26230,6 +28361,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "finding",
+   "marks": "58,64,52;706,710,63",
    "pre": []
   },
   {
@@ -26241,6 +28373,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "7,13,52;27,36,99",
    "pre": []
   },
   {
@@ -26252,6 +28385,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "31,37,52",
    "pre": []
   },
   {
@@ -26263,6 +28397,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-11-18",
    "kind": "finding",
+   "marks": "491,495,63;559,574,69",
    "pre": []
   },
   {
@@ -26274,6 +28409,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "finding",
+   "marks": "14,19,52;29,37,73;81,101,76;137,148,77",
    "pre": []
   },
   {
@@ -26285,6 +28421,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-11-18",
    "kind": "finding",
+   "marks": "39,47,87;199,205,65;224,228,63;293,302,66;307,316,67;471,482,73;691,702,79;736,750,75;854,863,64",
    "pre": []
   },
   {
@@ -26296,6 +28433,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-11-17",
    "kind": "finding",
+   "marks": "0,8,73;326,332,65;357,366,67",
    "pre": []
   },
   {
@@ -26307,6 +28445,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "18,29,57;117,123,65;124,135,79;162,170,73;178,196,78;326,337,77",
    "pre": []
   },
   {
@@ -26318,6 +28457,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "interpretation",
+   "marks": "14,18,57;90,100,79;178,186,73;191,208,78;526,535,61;569,575,65;576,584,48",
    "pre": []
   },
   {
@@ -26329,6 +28469,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-11-17",
    "kind": "finding",
+   "marks": "0,4,63;5,13,73;68,74,87;545,554,62",
    "pre": []
   },
   {
@@ -26340,6 +28481,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "13,19,52",
    "pre": []
   },
   {
@@ -26351,6 +28493,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "53,61,73;78,84,52;337,345,57",
    "pre": []
   },
   {
@@ -26362,6 +28505,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-11-13",
    "kind": "finding",
+   "marks": "17,28,79;49,54,52",
    "pre": []
   },
   {
@@ -26373,6 +28517,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "0,12,70;13,19,52;71,76,5;88,102,47;139,145,50;283,287,36;322,333,79",
    "pre": []
   },
   {
@@ -26384,6 +28529,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "66,71,52",
    "pre": []
   },
   {
@@ -26395,6 +28541,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "38,43,52;65,75,53;252,272,76",
    "pre": []
   },
   {
@@ -26406,6 +28553,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-11-17",
    "kind": "finding",
+   "marks": "3,6,83;160,174,71;824,828,63",
    "pre": []
   },
   {
@@ -26417,6 +28565,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "6,9,83",
    "pre": []
   },
   {
@@ -26428,6 +28577,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "0,6,65;7,18,79;117,123,52;153,168,74;234,238,99;310,318,73",
    "pre": []
   },
   {
@@ -26439,6 +28589,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "0,4,53;6,12,52;57,77,76;90,101,79;219,223,99",
    "pre": []
   },
   {
@@ -26450,6 +28601,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "finding",
+   "marks": "97,106,62;137,147,83;148,162,71",
    "pre": []
   },
   {
@@ -26461,6 +28613,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "finding",
+   "marks": "0,6,87;38,54,71;72,80,62",
    "pre": []
   },
   {
@@ -26472,6 +28625,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "3,7,63;8,16,87;97,105,73;138,144,65",
    "pre": []
   },
   {
@@ -26483,6 +28637,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-11-18",
    "kind": "finding",
+   "marks": "18,21,83;84,88,63;1457,1466,64;1569,1578,75",
    "pre": []
   },
   {
@@ -26494,6 +28649,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "0,5,52;202,216,60",
    "pre": []
   },
   {
@@ -26505,6 +28661,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "0,10,53;73,80,78",
    "pre": []
   },
   {
@@ -26516,6 +28673,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-11-13",
    "kind": "finding",
+   "marks": "0,6,52;39,46,78;483,493,53",
    "pre": []
   },
   {
@@ -26527,6 +28685,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-11-17",
    "kind": "finding",
+   "marks": "3,6,83;191,205,71",
    "pre": []
   },
   {
@@ -26538,6 +28697,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-11-20",
    "kind": "finding",
+   "marks": "10,16,49;109,115,52;202,213,77;215,223,73;232,242,74;336,344,48;755,775,76",
    "pre": []
   },
   {
@@ -26549,6 +28709,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-11-17",
    "kind": "finding",
+   "marks": "3,6,83;185,199,71;1514,1518,63",
    "pre": []
   },
   {
@@ -26560,6 +28721,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "finding",
+   "marks": "86,89,83;169,175,65;184,193,64;248,262,71;305,309,63;486,495,67;522,531,66",
    "pre": [
     {
      "id": "alexander1979pulsed.1",
@@ -26576,6 +28738,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "interpretation",
+   "marks": "74,80,65;139,148,87;192,206,71;229,239,83;313,317,63",
    "pre": []
   },
   {
@@ -26587,6 +28750,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "13,26,80;86,95,64;97,103,52;104,115,36;120,129,8;221,230,14;238,249,77;337,342,49",
    "pre": []
   },
   {
@@ -26598,6 +28762,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "24,28,63;112,118,65",
    "pre": []
   },
   {
@@ -26609,6 +28774,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "13,19,52",
    "pre": []
   },
   {
@@ -26620,6 +28786,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "3,9,65;10,18,87;35,44,82;118,126,73;128,142,75",
    "pre": []
   },
   {
@@ -26631,6 +28798,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "33,43,53",
    "pre": []
   },
   {
@@ -26642,6 +28810,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "35,46,79;59,64,52;88,97,99",
    "pre": []
   },
   {
@@ -26653,6 +28822,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "6,12,65;13,23,79;34,40,52;100,108,73;175,186,74;187,191,36",
    "pre": []
   },
   {
@@ -26664,6 +28834,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "4,12,73;25,31,52;180,186,65;187,198,79;298,309,74;342,346,36",
    "pre": []
   },
   {
@@ -26675,6 +28846,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "0,6,52",
    "pre": []
   },
   {
@@ -26686,6 +28858,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "13,19,52",
    "pre": []
   },
   {
@@ -26697,6 +28870,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "finding",
+   "marks": "24,28,63;35,45,82;84,90,50;111,126,69;142,150,87;415,424,64",
    "pre": []
   },
   {
@@ -26708,6 +28882,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "finding",
+   "marks": "13,17,63;105,109,99;259,274,69;458,467,64",
    "pre": []
   },
   {
@@ -26719,6 +28894,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "14,26,70;38,44,52;220,224,36;255,266,79;322,330,48",
    "pre": []
   },
   {
@@ -26730,6 +28906,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "40,44,63;87,93,65;94,106,70",
    "pre": []
   },
   {
@@ -26741,6 +28918,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "0,5,55;82,96,60;133,139,52;375,382,15",
    "pre": []
   },
   {
@@ -26752,6 +28930,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "0,5,55;25,39,60;91,97,52;191,206,34;391,398,15",
    "pre": []
   },
   {
@@ -26763,6 +28942,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "16,21,55;22,26,36;69,74,52;160,174,54;194,208,60",
    "pre": []
   },
   {
@@ -26798,6 +28978,7 @@ window.MGA = {
     "system": "λ DNA tethered between a coverslip and a bead grafted to an AFM cantilever, in vitro",
     "readout": "AFM force–extension curve, worm-like chain fit"
    },
+   "marks": "19,22,91;334,349,2",
    "pre": []
   },
   {
@@ -26822,6 +29003,7 @@ window.MGA = {
     "system": "λ DNA tethered between a coverslip and a bead grafted to an AFM cantilever, in vitro",
     "readout": "AFM force–extension curve"
    },
+   "marks": "452,461,2",
    "pre": []
   },
   {
@@ -26841,6 +29023,7 @@ window.MGA = {
     "system": "λ DNA-tethered 3.2 µm latex bead, in vitro",
     "readout": "cantilever deflection (optical deflection, quadrant detector)"
    },
+   "marks": "24,27,91;40,47,92;248,255,100",
    "pre": []
   },
   {
@@ -26860,6 +29043,7 @@ window.MGA = {
     "system": "λ DNA between a coverslip and a 3.2 µm latex bead, 0.1 M PBS, pH 7.4, in vitro",
     "readout": "bead displacement in the trap, by microscopy"
    },
+   "marks": "158,173,94;206,213,92",
    "pre": []
   },
   {
@@ -26871,6 +29055,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "58,64,65;65,76,79;95,100,52",
    "pre": []
   },
   {
@@ -26895,6 +29080,7 @@ window.MGA = {
     "system": "λ DNA tethered between a coverslip and a 3 µm bead in an optical trap, in vitro",
     "readout": "backscattered red laser light on a quadrant detector"
    },
+   "marks": "78,90,92",
    "pre": [
     {
      "id": "shivashankar1997grafting.4",
@@ -26924,6 +29110,7 @@ window.MGA = {
     "system": "single λ DNA-tethered bead with RecA and ATP, 37 °C, in vitro",
     "readout": "force versus extension (optical tweezer, backscattering)"
    },
+   "marks": "12,25,1",
    "pre": []
   },
   {
@@ -26948,6 +29135,7 @@ window.MGA = {
     "system": "single λ DNA molecule with RecA, 37 °C, in vitro",
     "readout": "single-molecule polymerization time"
    },
+   "marks": "190,203,1",
    "pre": []
   },
   {
@@ -26972,6 +29160,7 @@ window.MGA = {
     "system": "λ DNA-tethered bead in an optical trap, theory fitted to experiment",
     "readout": "bead displacement and fluctuation histograms (backscattering)"
    },
+   "marks": "71,83,92;145,159,94",
    "pre": []
   },
   {
@@ -26991,6 +29180,7 @@ window.MGA = {
     "system": "λ DNA-tethered 3 µm polystyrene bead in an optical trap, in vitro",
     "readout": "backscattered 633 nm light on a quadrant detector"
    },
+   "marks": "53,60,92",
    "pre": [
     {
      "id": "shivashankar1997grafting.4",
@@ -27018,6 +29208,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "0,11,79;72,84,70;136,147,77;173,178,5;230,236,52;442,452,74;472,476,36;548,563,47",
    "pre": []
   },
   {
@@ -27029,6 +29220,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "13,17,63;19,23,53;134,143,66;144,150,65",
    "pre": []
   },
   {
@@ -27040,6 +29232,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "method",
+   "marks": "9,13,53;98,108,79",
    "pre": []
   },
   {
@@ -27051,6 +29244,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "finding",
+   "marks": "22,26,63;28,32,53;50,59,66;68,77,67;217,225,85",
    "pre": []
   },
   {
@@ -27062,6 +29256,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "finding",
+   "marks": "3,7,63;35,47,80;60,68,87;112,116,53;168,171,76",
    "pre": []
   },
   {
@@ -27073,6 +29268,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "finding",
+   "marks": "0,10,53;147,151,63;268,277,66;278,284,65;290,296,52",
    "pre": []
   },
   {
@@ -27084,6 +29280,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "finding",
+   "marks": "10,14,63;19,25,52;44,47,53;155,164,66;165,171,65",
    "pre": []
   },
   {
@@ -27095,6 +29292,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "finding",
+   "marks": "175,181,52;197,201,53",
    "pre": []
   },
   {
@@ -27106,6 +29304,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "finding",
+   "marks": "0,10,53;117,121,63;143,149,52;190,199,64;243,255,80",
    "pre": []
   },
   {
@@ -27117,6 +29316,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "finding",
+   "marks": "38,42,63;153,163,53",
    "pre": []
   },
   {
@@ -27128,6 +29328,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "interpretation",
+   "marks": "0,4,53;23,26,76;308,312,63;422,429,75;448,454,65",
    "pre": [
     {
      "id": "raghunath1998ltbp.3",
@@ -27152,6 +29353,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "interpretation",
+   "marks": "8,18,53",
    "pre": [
     {
      "id": "raghunath1998ltbp.4",
@@ -27172,6 +29374,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "interpretation",
+   "marks": "0,10,53;349,353,63",
    "pre": [
     {
      "id": "raghunath1998ltbp.7",
@@ -27188,6 +29391,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "interpretation",
+   "marks": "15,25,53;127,132,52;142,145,76;158,169,79",
    "pre": [
     {
      "id": "taipale1994ltbp.1",
@@ -27208,6 +29412,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "interpretation",
+   "marks": "39,49,53;61,64,76;196,205,14;254,259,99;270,275,52;389,397,8;502,508,65;509,520,79",
    "pre": [
     {
      "id": "raghunath1998ltbp.10",
@@ -27228,6 +29433,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-11-13",
    "kind": "finding",
+   "marks": "23,32,95;444,451,100",
    "pre": []
   },
   {
@@ -27239,6 +29445,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "6,9,83",
    "pre": []
   },
   {
@@ -27250,6 +29457,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-11-17",
    "kind": "finding",
+   "marks": "19,22,83;77,86,82;152,156,63;626,632,65;698,708,70;1066,1074,73",
    "pre": []
   },
   {
@@ -27274,6 +29482,7 @@ window.MGA = {
     "system": "home-built single-molecule apparatus with biotin–streptavidin tethered λ DNA",
     "readout": "selection of a singly tethered bead and grafting to the AFM cantilever"
    },
+   "marks": "37,49,91;73,80,92",
    "pre": [
     {
      "id": "shivashankar1997grafting.3",
@@ -27303,6 +29512,7 @@ window.MGA = {
     "system": "single λ DNA molecules pulled with the AFM",
     "readout": "force-extension curves in the elastic and overstretching regimes"
    },
+   "marks": "7,10,91",
    "pre": []
   },
   {
@@ -27356,6 +29566,7 @@ window.MGA = {
     "system": "individual λ DNA molecules held at 6 picoN in the optical trap",
     "readout": "force-extension curves at 15, 30 and 300 min"
    },
+   "marks": "97,109,92",
    "pre": [
     {
      "id": "shivashankar1999reca.2",
@@ -27396,6 +29607,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "6,17,81;26,34,50;63,69,52",
    "pre": []
   },
   {
@@ -27407,6 +29619,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "0,5,52;65,72,53;130,138,8;276,284,48",
    "pre": []
   },
   {
@@ -27418,6 +29631,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "15,26,79;30,38,73;40,46,52;73,78,47;267,275,8",
    "pre": []
   },
   {
@@ -27471,6 +29685,7 @@ window.MGA = {
     "system": "single RecA–DNA complexes",
     "readout": "time-dependent extension; nucleation-and-growth model"
    },
+   "marks": "11,18,100;171,186,37",
    "pre": []
   },
   {
@@ -27495,6 +29710,7 @@ window.MGA = {
     "system": "RecA–dsDNA complexes (single-molecule context)",
     "readout": "comparison with prior electron-microscopy and the present extension assay"
    },
+   "marks": "145,160,94",
    "pre": []
   },
   {
@@ -27506,6 +29722,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "9,20,79;62,66,63",
    "pre": []
   },
   {
@@ -27517,6 +29734,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "14,26,70;62,67,52;229,237,48;442,446,63",
    "pre": []
   },
   {
@@ -27528,6 +29746,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-11-17",
    "kind": "finding",
+   "marks": "0,8,73;107,111,63;112,120,87;226,235,62",
    "pre": []
   },
   {
@@ -27539,6 +29758,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-11-17",
    "kind": "finding",
+   "marks": "3,6,83;111,125,71",
    "pre": []
   },
   {
@@ -27550,6 +29770,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-11-18",
    "kind": "finding",
+   "marks": "23,33,83;149,155,65;621,630,64",
    "pre": []
   },
   {
@@ -27561,6 +29782,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-11-18",
    "kind": "finding",
+   "marks": "200,214,71;372,381,62;571,575,63;582,591,64;597,603,65",
    "pre": []
   },
   {
@@ -27572,6 +29794,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "0,3,56;49,59,53;94,107,80",
    "pre": []
   },
   {
@@ -27583,6 +29806,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "68,73,52;265,278,38",
    "pre": []
   },
   {
@@ -27594,6 +29818,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "57,63,52;195,204,39;243,247,63;294,307,38;317,330,80",
    "pre": []
   },
   {
@@ -27605,6 +29830,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "6,12,65;13,24,79;41,46,52;55,59,55;184,197,34",
    "pre": []
   },
   {
@@ -27616,6 +29842,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "method",
+   "marks": "104,107,83;156,160,63;186,200,71;263,278,2",
    "pre": []
   },
   {
@@ -27627,6 +29854,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "finding",
+   "marks": "78,92,71;94,100,65;106,115,64",
    "pre": []
   },
   {
@@ -27638,6 +29866,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "0,5,55;68,75,15;107,121,54",
    "pre": []
   },
   {
@@ -27649,6 +29878,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-11-13",
    "kind": "finding",
+   "marks": "41,50,95;190,200,97",
    "pre": []
   },
   {
@@ -27660,6 +29890,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "14,25,79;61,67,52;110,120,45;205,209,36;213,224,77",
    "pre": []
   },
   {
@@ -27671,6 +29902,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "9,17,87;35,39,63;78,86,85;99,108,64",
    "pre": []
   },
   {
@@ -27682,6 +29914,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "finding",
+   "marks": "39,42,83;105,111,65;133,149,71",
    "pre": []
   },
   {
@@ -27693,6 +29926,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "interpretation",
+   "marks": "84,90,65;128,144,71;188,191,83",
    "pre": []
   },
   {
@@ -27704,6 +29938,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "24,37,47;48,61,6;68,79,77;130,136,49;256,263,5;320,333,4",
    "pre": []
   },
   {
@@ -27715,6 +29950,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-11-17",
    "kind": "finding",
+   "marks": "73,76,83;176,191,69;204,210,65;211,221,70;231,240,64",
    "pre": []
   },
   {
@@ -27734,6 +29970,7 @@ window.MGA = {
     "system": "optically trapped beads with micropipette and piezo-stage control",
     "readout": "backscattering position detection; constant-force, -velocity or -position operation"
    },
+   "marks": "11,18,92",
    "pre": [
     {
      "id": "shivashankar1998backscattering.5",
@@ -27769,6 +30006,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "finding",
+   "marks": "7,15,87;42,46,63;89,98,64;104,110,65",
    "pre": []
   },
   {
@@ -27780,6 +30018,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "finding",
+   "marks": "4,13,64;285,289,63",
    "pre": []
   },
   {
@@ -27791,6 +30030,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-11-17",
    "kind": "finding",
+   "marks": "0,3,85;172,187,72;277,281,63;419,438,71;681,696,69;792,801,64;802,808,65",
    "pre": []
   },
   {
@@ -27810,6 +30050,7 @@ window.MGA = {
     "system": "DNA- and protein-based molecular machines (outlook)",
     "readout": "synthesis of single-molecule methods including optical tweezers"
    },
+   "marks": "203,218,94;259,265,1",
    "pre": []
   },
   {
@@ -27834,6 +30075,7 @@ window.MGA = {
     "system": "nanometer-scale biomolecular machines",
     "readout": "qualitative design-principle discussion"
    },
+   "marks": "82,88,1",
    "pre": []
   },
   {
@@ -27845,6 +30087,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-11-18",
    "kind": "finding",
+   "marks": "23,27,63;43,54,82",
    "pre": []
   },
   {
@@ -27856,6 +30099,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "review",
+   "marks": "65,80,69;346,350,63",
    "pre": []
   },
   {
@@ -27867,6 +30111,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "100,114,70;158,167,95;179,183,63;216,225,64",
    "pre": []
   },
   {
@@ -27878,6 +30123,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "21,27,52;39,47,8;213,216,56;281,290,61",
    "pre": []
   },
   {
@@ -27889,6 +30135,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "0,6,65;7,18,79;45,50,52;145,155,74;156,160,36;178,186,73",
    "pre": []
   },
   {
@@ -27900,6 +30147,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "4,10,52;35,45,53;61,70,64;114,120,49;172,178,65;179,190,79;202,210,48;221,230,61;250,261,74;262,266,36;307,315,73",
    "pre": []
   },
   {
@@ -27911,6 +30159,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "22,28,52;72,81,39",
    "pre": []
   },
   {
@@ -27922,6 +30171,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "26,30,63;41,47,52;89,94,54;95,99,36",
    "pre": []
   },
   {
@@ -27944,6 +30194,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "0,4,90;8,18,74;89,95,50;116,124,73;134,144,78;182,191,95",
    "pre": []
   },
   {
@@ -27955,6 +30206,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-11-13",
    "kind": "finding",
+   "marks": "46,55,95;161,169,73",
    "pre": []
   },
   {
@@ -27966,6 +30218,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-11-17",
    "kind": "finding",
+   "marks": "44,52,87;296,315,71;368,377,64;446,454,73;504,508,63;676,683,75",
    "pre": []
   },
   {
@@ -27977,6 +30230,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-11-17",
    "kind": "finding",
+   "marks": "26,45,71;71,80,87;625,629,63",
    "pre": []
   },
   {
@@ -27988,6 +30242,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "review",
+   "marks": "55,59,63;261,266,82",
    "pre": []
   },
   {
@@ -27999,6 +30254,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "review",
+   "marks": "163,167,63",
    "pre": []
   },
   {
@@ -28010,6 +30266,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-11-16",
    "kind": "finding",
+   "marks": "53,59,65;60,71,79;85,89,63;358,364,52",
    "pre": []
   },
   {
@@ -28053,6 +30310,7 @@ window.MGA = {
     "system": "DDAB multilamellar vesicles, 2 µm bead, in vitro",
     "readout": "tubule recoil (video) and bead fluctuations (optical trap)"
    },
+   "marks": "262,270,2",
    "pre": []
   },
   {
@@ -28096,6 +30354,7 @@ window.MGA = {
     "system": "DDAB multilamellar vesicles, 2 µm bead, in vitro",
     "readout": "backscattered 635 nm light on a quadrant photodiode"
    },
+   "marks": "27,39,92",
    "pre": [
     {
      "id": "shivashankar1998backscattering.5",
@@ -28125,6 +30384,7 @@ window.MGA = {
     "system": "DDAB multilamellar vesicles, in vitro",
     "readout": "estimate of the tubule's volume fraction"
    },
+   "marks": "100,106,1",
    "pre": []
   },
   {
@@ -28136,6 +30396,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "104,112,85",
    "pre": []
   },
   {
@@ -28147,6 +30408,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "11,22,79;28,32,63;60,73,47;95,101,52;149,164,40;207,212,55;213,228,60;258,272,7;421,434,6",
    "pre": []
   },
   {
@@ -28158,6 +30420,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-11-17",
    "kind": "finding",
+   "marks": "0,8,73;30,34,63",
    "pre": []
   },
   {
@@ -28169,6 +30432,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "14,23,95;163,171,73;176,188,78",
    "pre": []
   },
   {
@@ -28180,6 +30444,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "4,10,65;11,21,79;106,115,66;116,125,67",
    "pre": []
   },
   {
@@ -28191,6 +30456,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "0,8,87;49,64,69;92,101,64",
    "pre": []
   },
   {
@@ -28202,6 +30468,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-11-17",
    "kind": "finding",
+   "marks": "92,100,87;201,216,69;230,239,64;291,310,71",
    "pre": []
   },
   {
@@ -28213,6 +30480,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-11-13",
    "kind": "finding",
+   "marks": "62,66,99",
    "pre": []
   },
   {
@@ -28224,6 +30492,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "8,19,79;78,91,38;93,106,47;107,122,40;137,145,73;171,176,52",
    "pre": []
   },
   {
@@ -28235,6 +30504,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-11-17",
    "kind": "finding",
+   "marks": "0,17,84;33,41,85;65,69,63;325,340,69;372,391,71;411,419,72;554,560,65;561,570,64;686,694,73;1292,1301,87",
    "pre": []
   },
   {
@@ -28246,6 +30516,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "0,3,86;17,26,67;27,33,65",
    "pre": []
   },
   {
@@ -28257,6 +30528,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "13,17,63;18,29,79;102,110,73;111,126,36;145,150,52;236,241,47;268,272,55;283,296,34",
    "pre": []
   },
   {
@@ -28268,6 +30540,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "168,180,70",
    "pre": []
   },
   {
@@ -28303,6 +30576,7 @@ window.MGA = {
     "system": "multilamellar vesicular membranes",
     "readout": "force-extension curves"
    },
+   "marks": "91,98,92",
    "pre": [
     {
      "id": "roopa2003nanomechanics.1",
@@ -28327,6 +30601,7 @@ window.MGA = {
     "system": "tweezer-anchored membrane nanotubules",
     "readout": "oscillatory force-extension; DNA-assembly traces"
    },
+   "marks": "211,218,92",
    "pre": []
   },
   {
@@ -28338,6 +30613,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "9,23,36;24,29,54;39,43,63;88,99,74;125,136,79;153,168,34;221,226,52;250,255,55",
    "pre": []
   },
   {
@@ -28357,6 +30633,7 @@ window.MGA = {
     "system": "a 6 µm bead in a bath of motile bacteria",
     "readout": "lock-in response of an intensity-modulated optical tweezer (including 10 Hz modulation)"
    },
+   "marks": "31,38,92",
    "pre": []
   },
   {
@@ -28392,6 +30669,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "68,81,3",
    "pre": []
   },
   {
@@ -28411,6 +30689,7 @@ window.MGA = {
     "system": "luciferase expression with antisense DNA oligomers as kinetic barriers",
     "readout": "bioluminescence time courses compared with a numerical gene-expression model"
    },
+   "marks": "18,24,1;41,45,36;319,329,97;409,417,100",
    "pre": []
   },
   {
@@ -28430,6 +30709,7 @@ window.MGA = {
     "system": "in vitro / cellular gene-expression reactions",
     "readout": "kinetic modeling of bioluminescence traces"
    },
+   "marks": "147,153,1;161,176,36",
    "pre": []
   },
   {
@@ -28441,6 +30721,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "6,10,63;11,22,79;91,101,45;126,132,52",
    "pre": []
   },
   {
@@ -28452,6 +30733,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "21,27,50;49,61,70",
    "pre": []
   },
   {
@@ -28463,6 +30745,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "finding",
+   "marks": "25,29,63;30,38,87",
    "pre": []
   },
   {
@@ -28474,6 +30757,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "method",
+   "marks": "309,323,71",
    "pre": []
   },
   {
@@ -28485,6 +30769,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "178,187,39",
    "pre": []
   },
   {
@@ -28496,6 +30781,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "review",
+   "marks": "51,57,46;61,65,63;108,118,83;193,208,69;282,291,64;297,303,65",
    "pre": []
   },
   {
@@ -28507,6 +30793,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "interpretation",
+   "marks": "27,31,63;260,274,71",
    "pre": []
   },
   {
@@ -28518,6 +30805,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-11-18",
    "kind": "finding",
+   "marks": "151,155,63;360,366,46",
    "pre": []
   },
   {
@@ -28529,6 +30817,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "20,32,93;73,77,63;315,321,65",
    "pre": []
   },
   {
@@ -28551,6 +30840,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-11-17",
    "kind": "finding",
+   "marks": "37,41,63;42,50,87;161,172,79;193,199,65;211,217,15;392,401,45",
    "pre": []
   },
   {
@@ -28562,6 +30852,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "method",
+   "marks": "61,69,85;204,208,36",
    "pre": []
   },
   {
@@ -28573,6 +30864,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "review",
+   "marks": "12,18,82;19,23,63;185,192,81;278,284,46",
    "pre": []
   },
   {
@@ -28584,6 +30876,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "review",
+   "marks": "31,45,71;107,114,82;254,269,2;294,298,63",
    "pre": []
   },
   {
@@ -28595,6 +30888,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "12,23,79;59,65,52;77,82,47;126,131,99;169,182,38",
    "pre": []
   },
   {
@@ -28606,6 +30900,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "finding",
+   "marks": "0,6,65;7,18,79;37,41,63;93,104,74;201,209,73;223,232,46",
    "pre": []
   },
   {
@@ -28617,6 +30912,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "interpretation",
+   "marks": "3,9,65;42,52,79;77,85,73;114,118,63;227,249,1;342,348,46",
    "pre": []
   },
   {
@@ -28628,6 +30924,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "18,28,44;39,47,73;391,402,3",
    "pre": []
   },
   {
@@ -28639,6 +30936,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "24,30,4",
    "pre": []
   },
   {
@@ -28650,6 +30948,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "interpretation",
+   "marks": "50,62,42;238,252,40",
    "pre": []
   },
   {
@@ -28661,6 +30960,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "105,108,26;197,206,21;207,217,24;312,319,15;355,366,23;373,388,22",
    "pre": []
   },
   {
@@ -28672,6 +30972,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "173,183,24;280,287,26;395,410,22",
    "pre": []
   },
   {
@@ -28683,6 +30984,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "124,132,26;160,167,15;399,408,95",
    "pre": []
   },
   {
@@ -28694,6 +30996,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "7,14,26;35,44,95;208,217,21;259,271,24;275,284,39;355,371,25",
    "pre": []
   },
   {
@@ -28705,6 +31008,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "32,36,63;99,107,87;238,244,65;394,403,64",
    "pre": []
   },
   {
@@ -28716,6 +31020,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-11-17",
    "kind": "finding",
+   "marks": "0,17,84;67,76,64;104,114,82;408,427,71",
    "pre": []
   },
   {
@@ -28727,6 +31032,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-11-17",
    "kind": "finding",
+   "marks": "81,100,71;149,152,84;183,187,63;485,494,46;509,518,64;760,766,65",
    "pre": []
   },
   {
@@ -28738,6 +31044,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "3,13,82",
    "pre": []
   },
   {
@@ -28762,6 +31069,7 @@ window.MGA = {
     "system": "tethered mammalian chromatin fibers",
     "readout": "optical-trap modulation force spectroscopy"
    },
+   "marks": "0,9,21;131,138,26",
    "pre": [
     {
      "id": "soni2004collective.1",
@@ -28791,6 +31099,7 @@ window.MGA = {
     "system": "tethered chromatin fibers",
     "readout": "fluidity traces before visible decompaction"
    },
+   "marks": "47,56,21",
    "pre": []
   },
   {
@@ -28802,6 +31111,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "10,14,63;16,22,65;23,34,79;167,182,22",
    "pre": []
   },
   {
@@ -28813,6 +31123,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "53,62,95",
    "pre": []
   },
   {
@@ -28824,6 +31135,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-11-21",
    "kind": "finding",
+   "marks": "47,56,95;166,175,99",
    "pre": []
   },
   {
@@ -28835,6 +31147,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "23,34,93;67,71,63",
    "pre": []
   },
   {
@@ -28846,6 +31159,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "finding",
+   "marks": "80,91,79;114,119,99;248,253,48",
    "pre": []
   },
   {
@@ -28857,6 +31171,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "finding",
+   "marks": "7,18,79",
    "pre": []
   },
   {
@@ -28881,6 +31196,7 @@ window.MGA = {
     "system": "individual nucleosome core particles (8 nm height)",
     "readout": "AFM force-extension jump statistics"
    },
+   "marks": "38,45,26",
    "pre": []
   },
   {
@@ -28900,6 +31216,7 @@ window.MGA = {
     "system": "AFM-unfolded nucleosomes",
     "readout": "jump-length and force statistics"
    },
+   "marks": "109,116,26",
    "pre": []
   },
   {
@@ -28911,6 +31228,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "59,66,26;370,385,37",
    "pre": []
   },
   {
@@ -28933,6 +31251,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "3,6,83;64,78,71;80,89,64;95,101,65;263,272,82",
    "pre": []
   },
   {
@@ -28968,6 +31287,7 @@ window.MGA = {
     "system": "living cells with gold-nanoparticle-assisted laser perturbation",
     "readout": "nuclear size after region-specific perturbation"
    },
+   "marks": "75,84,21;137,152,22;186,193,15;209,220,23;269,285,18",
    "pre": []
   },
   {
@@ -28992,6 +31312,7 @@ window.MGA = {
     "system": "living cells under metabolic, apoptotic or epigenetic perturbation",
     "readout": "region-specific nuclear responses to laser perturbation"
    },
+   "marks": "4,11,15;48,57,39;76,83,26;124,139,22;206,218,16",
    "pre": []
   },
   {
@@ -29003,6 +31324,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "model",
+   "marks": "105,112,26",
    "pre": []
   },
   {
@@ -29014,6 +31336,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "24,31,26;69,80,23;146,160,16;173,182,21;183,193,24;272,281,39",
    "pre": []
   },
   {
@@ -29025,6 +31348,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "28,36,26;77,81,90;140,153,34;183,198,60;255,266,27;301,310,21;355,371,25",
    "pre": []
   },
   {
@@ -29036,6 +31360,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "0,11,79;35,39,63;45,53,48;55,68,40;74,88,47;104,110,52;239,247,73;249,253,36;268,273,55;284,299,60",
    "pre": []
   },
   {
@@ -29047,6 +31372,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "6,12,65;13,24,79;36,40,63;118,131,38",
    "pre": []
   },
   {
@@ -29058,6 +31384,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "16,24,73;48,59,79;65,69,99",
    "pre": []
   },
   {
@@ -29069,6 +31396,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "interpretation",
+   "marks": "79,94,60;340,344,63;345,350,49;380,388,48",
    "pre": []
   },
   {
@@ -29080,6 +31408,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "0,13,47;36,42,52;86,106,76;149,162,9;232,241,8;391,404,6;427,437,53;469,475,49;477,482,55",
    "pre": []
   },
   {
@@ -29091,6 +31420,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "14,24,53;31,44,47;81,84,76;213,219,65;233,241,48;251,256,49;463,469,52",
    "pre": []
   },
   {
@@ -29102,6 +31432,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "finding",
+   "marks": "0,17,84;41,45,63;133,152,71",
    "pre": []
   },
   {
@@ -29113,6 +31444,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "finding",
+   "marks": "22,41,71;263,272,82",
    "pre": []
   },
   {
@@ -29124,6 +31456,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "0,6,65",
    "pre": []
   },
   {
@@ -29135,6 +31468,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "review",
+   "marks": "27,36,46;61,67,65;68,76,73;94,112,56;120,131,79",
    "pre": []
   },
   {
@@ -29146,6 +31480,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "review",
+   "marks": "23,29,46;109,119,78;173,181,73;191,202,79",
    "pre": []
   },
   {
@@ -29157,6 +31492,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "27,40,78;63,72,95",
    "pre": []
   },
   {
@@ -29179,6 +31515,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-11-13",
    "kind": "finding",
+   "marks": "15,17,26",
    "pre": []
   },
   {
@@ -29203,6 +31540,7 @@ window.MGA = {
     "system": "nuclei isolated from HeLa cells (H2B-EGFP), in vitro",
     "readout": "confocal time-lapse of nuclear area (H2B-EGFP, FM4-64, EGFP-laminB1)"
    },
+   "marks": "9,16,26;60,69,21;87,93,15;191,207,18;212,217,19",
    "pre": []
   },
   {
@@ -29227,6 +31565,7 @@ window.MGA = {
     "system": "nuclei isolated from HeLa cells, in vitro",
     "readout": "AFM cantilever deflection"
    },
+   "marks": "7,10,91;46,53,15;296,305,21",
    "pre": []
   },
   {
@@ -29251,6 +31590,7 @@ window.MGA = {
     "system": "nuclei isolated from HeLa cells, in vitro",
     "readout": "position fluctuations of an optically trapped bead adhered to the nucleus"
    },
+   "marks": "39,46,15;256,265,21;266,277,24",
    "pre": [
     {
      "id": "roopa2003nanomechanics.4",
@@ -29280,6 +31620,7 @@ window.MGA = {
     "system": "nuclei isolated from HeLa cells (H2B-EGFP), in vitro",
     "readout": "nuclear size by fluorescence imaging, before and after return to normal buffer"
    },
+   "marks": "35,41,15;80,83,26;187,196,21;222,227,19",
    "pre": []
   },
   {
@@ -29304,6 +31645,7 @@ window.MGA = {
     "system": "theory, compared with isolated HeLa nuclei",
     "readout": "estimated swelling time against observed swelling kinetics"
    },
+   "marks": "52,63,13;64,73,21;148,157,95",
    "pre": []
   },
   {
@@ -29328,6 +31670,7 @@ window.MGA = {
     "system": "nuclei isolated from HeLa cells",
     "readout": "swelling, rupture and softening upon enzymatic decondensation"
    },
+   "marks": "30,37,15;96,103,100;139,146,26;209,218,21;219,229,24",
    "pre": []
   },
   {
@@ -29339,6 +31682,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "44,55,79;72,80,73;88,94,65;95,104,64",
    "pre": []
   },
   {
@@ -29361,6 +31705,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "123,133,45;282,292,37;356,361,99;417,428,79;469,475,50",
    "pre": []
   },
   {
@@ -29372,6 +31717,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-11-17",
    "kind": "finding",
+   "marks": "0,9,66;14,23,67;24,35,79;50,54,63;55,63,87",
    "pre": []
   },
   {
@@ -29383,6 +31729,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "40,53,34;128,142,33;197,206,21",
    "pre": []
   },
   {
@@ -29394,6 +31741,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "109,118,95;277,286,21",
    "pre": []
   },
   {
@@ -29405,6 +31753,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "finding",
+   "marks": "0,11,79;38,42,63;63,71,73;82,85,56;160,168,8;312,321,46",
    "pre": [
     {
      "id": "varani2006collagen.2",
@@ -29421,6 +31770,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "interpretation",
+   "marks": "0,11,79;32,40,73;51,54,56;72,80,8;325,329,63;330,336,46",
    "pre": []
   },
   {
@@ -29432,6 +31782,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "13,24,79;152,158,65;211,216,52;267,275,48;283,288,47;319,334,60",
    "pre": []
   },
   {
@@ -29443,6 +31794,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-11-18",
    "kind": "finding",
+   "marks": "30,34,63;72,82,82;189,197,85;396,405,64;478,493,72",
    "pre": []
   },
   {
@@ -29454,6 +31806,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "10,18,85;35,49,19;72,79,15;160,171,79;180,184,90;285,292,26;297,312,22;362,372,29",
    "pre": []
   },
   {
@@ -29465,6 +31818,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "42,50,26;201,216,40;225,229,90;305,314,21",
    "pre": []
   },
   {
@@ -29476,6 +31830,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "32,37,52;86,90,55",
    "pre": []
   },
   {
@@ -29487,6 +31842,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-11-21",
    "kind": "finding",
+   "marks": "6,19,80;57,62,52",
    "pre": []
   },
   {
@@ -29498,6 +31854,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "method",
+   "marks": "17,20,96;219,228,95",
    "pre": []
   },
   {
@@ -29509,6 +31866,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "method",
+   "marks": "12,21,95",
    "pre": []
   },
   {
@@ -29520,6 +31878,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "method",
+   "marks": "18,21,96;47,56,97;266,270,36;280,289,95",
    "pre": []
   },
   {
@@ -29531,6 +31890,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "42,51,61",
    "pre": []
   },
   {
@@ -29542,6 +31902,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-11-05",
    "kind": "finding",
+   "marks": "41,50,61;73,77,63",
    "pre": []
   },
   {
@@ -29553,6 +31914,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-11-18",
    "kind": "finding",
+   "marks": "24,28,63;29,37,87;41,50,82;94,113,71;267,276,64;360,369,66;370,376,65;615,623,73;628,641,75",
    "pre": []
   },
   {
@@ -29572,6 +31934,7 @@ window.MGA = {
     "system": "chromatin sorted from live nuclei",
     "readout": "TIRF dissociation assays at varied salt"
    },
+   "marks": "0,9,21;38,44,15;172,180,26",
    "pre": []
   },
   {
@@ -29596,6 +31959,7 @@ window.MGA = {
     "system": "chromatin from normal and apoptotic HeLa nuclei",
     "readout": "dynamic force spectroscopy"
    },
+   "marks": "36,45,21;75,84,2;239,248,39",
    "pre": []
   },
   {
@@ -29620,6 +31984,7 @@ window.MGA = {
     "system": "sorted chromatin from live cells",
     "readout": "TIRF dissociation and DFS stiffness"
    },
+   "marks": "81,88,26;148,157,21",
    "pre": []
   },
   {
@@ -29631,6 +31996,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-11-17",
    "kind": "finding",
+   "marks": "0,11,86;79,85,65;618,627,66;657,665,73;669,676,75",
    "pre": []
   },
   {
@@ -29642,6 +32008,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "finding",
+   "marks": "51,57,82;155,164,66;165,171,65;182,197,72;207,210,83;237,240,84",
    "pre": []
   },
   {
@@ -29653,6 +32020,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "finding",
+   "marks": "55,61,82;178,181,83;197,200,84;250,264,71;409,418,64;424,433,66;434,440,65",
    "pre": []
   },
   {
@@ -29664,6 +32032,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "finding",
+   "marks": "30,39,64;107,114,82;472,476,63;477,482,46",
    "pre": []
   },
   {
@@ -29675,6 +32044,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "finding",
+   "marks": "78,86,73;128,139,79;188,194,65;195,204,64;311,315,63;344,361,1",
    "pre": []
   },
   {
@@ -29686,6 +32056,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "finding",
+   "marks": "29,37,73;52,63,79;65,80,36;94,102,57;332,343,38;350,357,50;367,375,48",
    "pre": []
   },
   {
@@ -29710,6 +32081,7 @@ window.MGA = {
     "system": "living eukaryotic cells (methods overview)",
     "readout": "synthesis of isolation, force and photobleaching assays"
    },
+   "marks": "43,50,15;70,81,13;116,125,21;173,185,9",
    "pre": [
     {
      "id": "mazumder2008decondensation.1",
@@ -29738,6 +32110,7 @@ window.MGA = {
     "system": "living cells and isolated nuclei",
     "readout": "force, optical trap, photobleaching, swelling, inhibitor and laser-perturbation assays"
    },
+   "marks": "65,74,13;99,105,15;128,137,21;200,216,92;290,302,9",
    "pre": []
   },
   {
@@ -29749,6 +32122,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "finding",
+   "marks": "12,20,85;231,240,66;262,277,69;292,301,64;424,443,71",
    "pre": []
   },
   {
@@ -29760,6 +32134,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "method",
+   "marks": "30,45,69;287,291,63",
    "pre": []
   },
   {
@@ -29771,6 +32146,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "method",
+   "marks": "53,57,90;104,113,21;192,202,24;215,222,15;313,326,34",
    "pre": []
   },
   {
@@ -29782,6 +32158,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "review",
+   "marks": "70,77,15;89,98,21;171,186,40;329,351,30",
    "pre": []
   },
   {
@@ -29793,6 +32170,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "6,12,65;23,29,52;41,45,36;107,111,63;178,189,79;264,275,46;287,298,74",
    "pre": []
   },
   {
@@ -29804,6 +32182,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "6,12,65;13,24,79;43,48,52;130,141,74;287,301,54",
    "pre": []
   },
   {
@@ -29815,6 +32194,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-11-17",
    "kind": "finding",
+   "marks": "105,120,69;138,147,64;158,166,72;251,260,66;413,417,63;587,596,67;597,603,65",
    "pre": []
   },
   {
@@ -29826,6 +32206,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "16,33,68;38,42,90;232,241,95",
    "pre": []
   },
   {
@@ -29837,6 +32218,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-11-18",
    "kind": "finding",
+   "marks": "13,23,83;31,35,63;41,50,64;56,62,65;72,84,70;158,166,51;211,220,82",
    "pre": []
   },
   {
@@ -29861,6 +32243,7 @@ window.MGA = {
     "system": "PMEF cells, fixed after drug treatment",
     "readout": "largest cross-sectional nuclear area (Hoechst, confocal)"
    },
+   "marks": "27,38,79;62,67,5;99,106,15;175,181,4",
    "pre": [
     {
      "id": "mazumder2008decondensation.6",
@@ -29890,6 +32273,7 @@ window.MGA = {
     "system": "live PMEF cells expressing H1e-EGFP or H2B-EGFP",
     "readout": "nuclear area and volume after femtosecond laser ablation (confocal time-lapse)"
    },
+   "marks": "18,33,22;70,77,15;114,124,3;185,190,5;211,217,4",
    "pre": []
   },
   {
@@ -29914,6 +32298,7 @@ window.MGA = {
     "system": "mouse R1 ES cells, differentiated R1 ES cells and PMEF cells",
     "readout": "nuclear volume in cells, isolated and in water; area change after heterochromatin ablation"
    },
+   "marks": "0,7,15;8,17,13;81,96,40;160,175,22",
    "pre": [
     {
      "id": "mazumder2008decondensation.4",
@@ -29943,6 +32328,7 @@ window.MGA = {
     "system": "Drosophila embryos expressing H2B-EGFP, in vivo",
     "readout": "nuclear circularity; nuclear volume before and after laser ablation"
    },
+   "marks": "23,29,15;163,172,13;197,212,22",
    "pre": []
   },
   {
@@ -29967,6 +32353,7 @@ window.MGA = {
     "system": "live PMEF cells",
     "readout": "circularity (4π·area/perimeter²) over time after ablation"
    },
+   "marks": "0,15,22;58,65,15;357,362,5;363,376,6",
    "pre": []
   },
   {
@@ -29991,6 +32378,7 @@ window.MGA = {
     "system": "live PMEF cells expressing H1e-mRFP with actin-EGFP or Tau-EGFP",
     "readout": "ratio of largest nuclear cross-sectional area after and before ablation"
    },
+   "marks": "70,77,15;92,97,5;98,111,6",
    "pre": []
   },
   {
@@ -30002,6 +32390,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "finding",
+   "marks": "98,105,82;193,197,63;388,403,69",
    "pre": []
   },
   {
@@ -30013,6 +32402,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "20,27,82",
    "pre": []
   },
   {
@@ -30024,6 +32414,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "12,29,84;52,56,63;75,87,93",
    "pre": []
   },
   {
@@ -30035,6 +32426,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-11-06",
    "kind": "finding",
+   "marks": "9,20,93;147,151,63",
    "pre": []
   },
   {
@@ -30046,6 +32438,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "16,20,63;24,38,70",
    "pre": []
   },
   {
@@ -30057,6 +32450,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-11-17",
    "kind": "finding",
+   "marks": "0,10,79;36,42,65;59,63,63;216,219,87;289,295,15",
    "pre": []
   },
   {
@@ -30068,6 +32462,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-11-17",
    "kind": "finding",
+   "marks": "39,49,79",
    "pre": []
   },
   {
@@ -30079,6 +32474,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "11,17,52;54,59,49;76,81,48",
    "pre": []
   },
   {
@@ -30090,6 +32486,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "156,165,13",
    "pre": []
   },
   {
@@ -30101,6 +32498,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "interpretation",
+   "marks": "69,75,4;233,241,8;458,470,9",
    "pre": []
   },
   {
@@ -30112,6 +32510,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "14,25,79;44,48,48;84,88,63",
    "pre": []
   },
   {
@@ -30123,6 +32522,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "41,56,74;77,88,79;180,188,73;342,353,77;358,370,36",
    "pre": []
   },
   {
@@ -30134,6 +32534,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "interpretation",
+   "marks": "47,58,79;258,262,48;293,298,49",
    "pre": []
   },
   {
@@ -30145,6 +32546,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "9,22,80;35,40,55;41,56,60;270,275,52",
    "pre": []
   },
   {
@@ -30156,6 +32558,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "0,5,52;23,43,76;107,117,53;189,197,8",
    "pre": []
   },
   {
@@ -30167,6 +32570,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "288,293,52",
    "pre": []
   },
   {
@@ -30191,6 +32595,7 @@ window.MGA = {
     "system": "general eukaryotic cells",
     "readout": "synthesis of nuclear mechanosignaling literature"
    },
+   "marks": "153,160,15;216,231,36;254,269,40;300,314,0;411,422,13",
    "pre": []
   },
   {
@@ -30215,6 +32620,7 @@ window.MGA = {
     "system": "living adherent cells",
     "readout": "synthesis of nuclear-prestress experiments"
    },
+   "marks": "85,97,9;105,112,15;141,152,13;153,173,31;217,235,1;244,253,21;254,266,24",
    "pre": [
     {
      "id": "mazumder2008decondensation.6",
@@ -30248,6 +32654,7 @@ window.MGA = {
     "system": "stem cells versus lineage-committed cells",
     "readout": "synthesis of nuclear-prestress measurements in ES and differentiated cells"
    },
+   "marks": "3,13,44;40,47,15;91,100,13;168,183,40;205,217,9",
    "pre": [
     {
      "id": "mazumder2010prestressed.3",
@@ -30277,6 +32684,7 @@ window.MGA = {
     "system": "eukaryotic nuclei, especially differentiated cells",
     "readout": "synthesis of chromosome-positioning and transcription-factory literature"
    },
+   "marks": "95,108,0;147,160,34;168,175,15;410,416,19;420,434,40",
    "pre": []
   },
   {
@@ -30288,6 +32696,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "16,24,73;25,40,36;82,87,99",
    "pre": []
   },
   {
@@ -30299,6 +32708,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "0,10,83;71,83,70;123,129,65",
    "pre": []
   },
   {
@@ -30310,6 +32720,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-11-18",
    "kind": "finding",
+   "marks": "12,22,83;90,99,64;105,111,65;391,395,63",
    "pre": []
   },
   {
@@ -30321,6 +32732,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-11-17",
    "kind": "finding",
+   "marks": "3,6,83;233,239,65;471,480,64;738,754,71",
    "pre": []
   },
   {
@@ -30332,6 +32744,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "method",
+   "marks": "30,40,97;202,213,89;275,284,95;318,322,96",
    "pre": []
   },
   {
@@ -30343,6 +32756,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "model",
+   "marks": "12,21,95;398,409,97",
    "pre": []
   },
   {
@@ -30354,6 +32768,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "review",
+   "marks": "56,66,97",
    "pre": []
   },
   {
@@ -30376,6 +32791,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "7,19,93;100,106,65",
    "pre": []
   },
   {
@@ -30395,6 +32811,7 @@ window.MGA = {
     "system": "Drosophila embryos at blastoderm and germ-band stages",
     "readout": "time-lapse germ-band front and nuclear imaging"
    },
+   "marks": "53,64,86;161,168,92;304,322,16",
    "pre": []
   },
   {
@@ -30419,6 +32836,7 @@ window.MGA = {
     "system": "Drosophila embryo germ-band",
     "readout": "germ-band length and front tracking; myosin-II localization"
    },
+   "marks": "225,231,4",
    "pre": []
   },
   {
@@ -30443,6 +32861,7 @@ window.MGA = {
     "system": "Drosophila embryo nuclei after cellularization",
     "readout": "nuclear size before, during and after force"
    },
+   "marks": "18,25,92;49,61,16;202,209,15",
    "pre": []
   },
   {
@@ -30467,6 +32886,7 @@ window.MGA = {
     "system": "Drosophila embryos after germ-band stages",
     "readout": "engrailed expression patterns"
    },
+   "marks": "6,30,1;55,70,36;132,150,16;174,187,34",
    "pre": []
   },
   {
@@ -30478,6 +32898,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-11-18",
    "kind": "finding",
+   "marks": "29,37,85;151,166,72;497,506,66",
    "pre": []
   },
   {
@@ -30489,6 +32910,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-11-19",
    "kind": "finding",
+   "marks": "27,42,72;74,83,66;93,97,63",
    "pre": []
   },
   {
@@ -30500,6 +32922,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "241,250,95",
    "pre": []
   },
   {
@@ -30522,6 +32945,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "168,177,95",
    "pre": []
   },
   {
@@ -30533,6 +32957,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-11-21",
    "kind": "finding",
+   "marks": "72,81,95",
    "pre": []
   },
   {
@@ -30544,6 +32969,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-11-17",
    "kind": "finding",
+   "marks": "19,28,45;163,169,65;170,181,79;306,315,64",
    "pre": []
   },
   {
@@ -30555,6 +32981,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-11-17",
    "kind": "finding",
+   "marks": "0,3,85;63,74,82;205,224,71;360,366,65;367,376,64;428,432,63;452,463,72;583,591,73",
    "pre": []
   },
   {
@@ -30566,6 +32993,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "0,8,85;339,346,15;418,421,26",
    "pre": []
   },
   {
@@ -30577,6 +33005,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "77,93,1;189,201,36",
    "pre": []
   },
   {
@@ -30588,6 +33017,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "interpretation",
+   "marks": "74,81,15;236,245,21;294,314,31",
    "pre": []
   },
   {
@@ -30599,6 +33029,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "finding",
+   "marks": "126,139,80;144,155,79;379,384,49",
    "pre": []
   },
   {
@@ -30610,6 +33041,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "finding",
+   "marks": "64,69,49;106,110,99;298,302,63",
    "pre": []
   },
   {
@@ -30621,6 +33053,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "39,52,34;134,148,60;149,163,33",
    "pre": []
   },
   {
@@ -30632,6 +33065,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "51,66,31;117,122,19;172,184,9;235,248,34;379,388,21",
    "pre": []
   },
   {
@@ -30656,6 +33090,7 @@ window.MGA = {
     "system": "live-cell nuclei with injected micron-sized beads",
     "readout": "bead trajectories with and without force"
    },
+   "marks": "43,49,15",
    "pre": []
   },
   {
@@ -30680,6 +33115,7 @@ window.MGA = {
     "system": "live-cell nuclei under threshold force",
     "readout": "bead motion after ATP depletion, remodeler inhibition or lamin-B1 RNAi"
    },
+   "marks": "86,95,21;127,132,19;187,194,15",
    "pre": []
   },
   {
@@ -30704,6 +33140,7 @@ window.MGA = {
     "system": "live-cell nuclei under force",
     "readout": "histone fluorescence anisotropy maps versus bead tracks"
    },
+   "marks": "16,23,26;68,77,21;78,88,24;248,255,15",
    "pre": []
   },
   {
@@ -30728,6 +33165,7 @@ window.MGA = {
     "system": "transcription loci in live-cell nuclei at 250 C versus 370 C",
     "readout": "locus trajectories with and without force"
    },
+   "marks": "9,22,34;199,212,1;336,343,15",
    "pre": []
   },
   {
@@ -30747,6 +33185,7 @@ window.MGA = {
     "system": "HeLa cells with plasma-membrane-adhered magnetic beads",
     "readout": "fluorescence anisotropy imaging; nuclear area"
    },
+   "marks": "0,16,1;399,404,5;406,424,16;429,438,21",
    "pre": []
   },
   {
@@ -30771,6 +33210,7 @@ window.MGA = {
     "system": "HeLa cells under pulsed magnetic force",
     "readout": "EGFP-actin anisotropy; MKL nuclear-to-cytoplasmic ratio"
    },
+   "marks": "5,10,5;195,208,6;210,217,15;267,270,12",
    "pre": []
   },
   {
@@ -30795,6 +33235,7 @@ window.MGA = {
     "system": "MKL-mCherry-labeled HeLa cells",
     "readout": "FRAP recovery time and immobile fraction"
    },
+   "marks": "0,4,90;8,11,12;62,69,15;232,237,5",
    "pre": []
   },
   {
@@ -30819,6 +33260,7 @@ window.MGA = {
     "system": "HeLa cells under pulse or prolonged magnetic force",
     "readout": "projected nuclear area; H2B-EGFP anisotropy; DNKASH and cytochalasin D controls"
    },
+   "marks": "30,42,16;161,173,9;304,313,21;347,350,26",
    "pre": []
   },
   {
@@ -30843,6 +33285,7 @@ window.MGA = {
     "system": "viscoelastic actin–nucleus model fitted to HeLa force experiments",
     "readout": "simulated versus measured actin and nuclear timescales"
    },
+   "marks": "117,122,5;127,134,15;245,254,21;300,313,34",
    "pre": []
   },
   {
@@ -30854,6 +33297,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "method",
+   "marks": "138,144,15;159,170,79;193,213,30",
    "pre": []
   },
   {
@@ -30865,6 +33309,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "14,25,79",
    "pre": []
   },
   {
@@ -30876,6 +33321,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "model",
+   "marks": "121,134,34;264,271,15;472,492,30",
    "pre": []
   },
   {
@@ -30887,6 +33333,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "99,103,36;231,246,34;404,415,79",
    "pre": []
   },
   {
@@ -30898,6 +33345,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "finding",
+   "marks": "3,7,63;8,16,87;53,59,65;60,69,64;82,89,82;186,194,73",
    "pre": []
   },
   {
@@ -30909,6 +33357,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "interpretation",
+   "marks": "0,4,63;28,37,66;38,49,79;60,66,65;86,95,82",
    "pre": []
   },
   {
@@ -30933,6 +33382,7 @@ window.MGA = {
     "system": "naïve T cells activated with surrogate antigens",
     "readout": "nuclear shape; CD69 expression after actin, Erk, NF-κB or microtubule inhibition"
    },
+   "marks": "57,62,5;73,80,15;115,120,59",
    "pre": []
   },
   {
@@ -30957,6 +33407,7 @@ window.MGA = {
     "system": "T cells with immobilized antigen beads; fibroblasts on size-varied micropatterns",
     "readout": "nuclear shape index and target-gene expression"
    },
+   "marks": "63,68,5;112,119,15;155,166,79;177,188,77;189,202,3;223,236,16;297,311,36",
    "pre": []
   },
   {
@@ -30968,6 +33419,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-11-17",
    "kind": "finding",
+   "marks": "24,28,63;29,37,87;102,111,64;264,283,71;533,542,67;543,549,65;564,578,75;645,654,66",
    "pre": []
   },
   {
@@ -30979,6 +33431,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "0,9,21;10,20,24;57,60,26;76,82,15;200,211,79",
    "pre": []
   },
   {
@@ -30990,6 +33443,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "0,12,16;133,139,15",
    "pre": []
   },
   {
@@ -31001,6 +33455,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "39,48,21;49,59,24;197,209,16;399,406,15",
    "pre": []
   },
   {
@@ -31012,6 +33467,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "4,16,9;21,27,19;64,69,5;135,142,15;342,346,90;458,471,6",
    "pre": []
   },
   {
@@ -31023,6 +33479,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "model",
+   "marks": "51,60,21;61,71,24;76,88,16;265,272,26;349,359,44;367,382,40",
    "pre": []
   },
   {
@@ -31034,6 +33491,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-11-17",
    "kind": "finding",
+   "marks": "0,3,85;308,312,63;336,344,73;560,569,66;637,643,65;707,716,67;808,817,87",
    "pre": []
   },
   {
@@ -31045,6 +33503,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "method",
+   "marks": "8,14,50;103,113,97",
    "pre": []
   },
   {
@@ -31056,6 +33515,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "method",
+   "marks": "294,298,96;316,325,95;398,408,97;422,428,50;539,552,38",
    "pre": []
   },
   {
@@ -31100,6 +33560,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "method",
+   "marks": "34,43,95;72,76,63;261,269,85",
    "pre": []
   },
   {
@@ -31111,6 +33572,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "finding",
+   "marks": "101,110,64;143,149,65;237,246,66;254,263,67",
    "pre": []
   },
   {
@@ -31122,6 +33584,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "27,33,52",
    "pre": []
   },
   {
@@ -31133,6 +33596,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "finding",
+   "marks": "18,27,82;66,73,75;99,103,63;340,346,52;381,392,79;403,407,36",
    "pre": []
   },
   {
@@ -31157,6 +33621,7 @@ window.MGA = {
     "system": "NIH 3T3 fibroblasts on fibronectin micropatterns, in vitro",
     "readout": "microarray transcriptome, GO and promoter analysis"
    },
+   "marks": "11,22,79;26,37,77;38,51,3;226,231,5;262,266,12;291,303,36",
    "pre": []
   },
   {
@@ -31181,6 +33646,7 @@ window.MGA = {
     "system": "NIH 3T3 fibroblasts on fibronectin micropatterns, in vitro",
     "readout": "AcH3K9 immunofluorescence and nuclear volume (confocal)"
    },
+   "marks": "16,29,3;43,57,16;69,80,27;84,91,26",
    "pre": [
     {
      "id": "mazumder2010prestressed.1",
@@ -31210,6 +33676,7 @@ window.MGA = {
     "system": "NIH 3T3 fibroblasts, in vitro",
     "readout": "HDAC3-EGFP translocation imaging; HDAC3 and AcH3K9 immunofluorescence"
    },
+   "marks": "11,21,4;42,47,27;76,83,15",
    "pre": []
   },
   {
@@ -31234,6 +33701,7 @@ window.MGA = {
     "system": "NIH 3T3 fibroblasts (and PMEF) on fibronectin micropatterns, in vitro",
     "readout": "F-actin, p-MLC and HDAC3 immunofluorescence"
    },
+   "marks": "47,54,5;63,77,60;78,84,4;132,137,27;145,152,15",
    "pre": []
   },
   {
@@ -31258,6 +33726,7 @@ window.MGA = {
     "system": "NIH 3T3 fibroblasts on fibronectin micropatterns, in vitro",
     "readout": "FCS of MRTF-A-EGFP in the nucleus; SRE-EGFP reporter intensity"
    },
+   "marks": "0,4,12;32,38,15;181,190,21;285,297,3",
    "pre": []
   },
   {
@@ -31282,6 +33751,7 @@ window.MGA = {
     "system": "NIH 3T3 fibroblasts, in vitro",
     "readout": "SRE-EGFP and NF-κB-EGFP reporter intensity; p65 immunofluorescence"
    },
+   "marks": "4,11,15;40,45,59;110,122,3;275,279,12",
    "pre": []
   },
   {
@@ -31293,6 +33763,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "21,30,61;31,41,45;140,144,52;302,308,54;334,349,60;353,358,55",
    "pre": []
   },
   {
@@ -31304,6 +33775,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-11-16",
    "kind": "finding",
+   "marks": "5,9,48;129,139,79;223,227,99",
    "pre": []
   },
   {
@@ -31315,6 +33787,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-11-18",
    "kind": "finding",
+   "marks": "14,31,84;121,140,71;248,263,69;349,358,64",
    "pre": []
   },
   {
@@ -31326,6 +33799,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "6,10,63;109,118,95",
    "pre": []
   },
   {
@@ -31350,6 +33824,7 @@ window.MGA = {
     "system": "T cells contacting antigen-coated beads (theory plus supporting imaging)",
     "readout": "continuum analysis of actin-layer and nuclear-shell deformations"
    },
+   "marks": "101,108,15;132,138,1;191,196,5;360,374,16",
    "pre": [
     {
      "id": "gupta2012deformation.1",
@@ -31379,6 +33854,7 @@ window.MGA = {
     "system": "activated T cells",
     "readout": "model parameters compared with staged actin and nuclear-shape imaging"
    },
+   "marks": "31,36,5;107,121,2;129,136,15",
    "pre": []
   },
   {
@@ -31390,6 +33866,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-11-18",
    "kind": "finding",
+   "marks": "11,21,83;25,29,63;34,46,70;131,139,51;155,169,71;515,521,65;526,535,64",
    "pre": []
   },
   {
@@ -31401,6 +33878,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "48,59,79",
    "pre": []
   },
   {
@@ -31412,6 +33890,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "54,58,52;232,237,55;260,273,54",
    "pre": []
   },
   {
@@ -31423,6 +33902,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "32,41,57;86,93,15;117,126,39;198,205,26",
    "pre": []
   },
   {
@@ -31434,6 +33914,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "interpretation",
+   "marks": "0,2,26;177,186,39",
    "pre": []
   },
   {
@@ -31445,6 +33926,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-11-18",
    "kind": "finding",
+   "marks": "10,20,83;65,73,51;136,150,71;248,260,70",
    "pre": []
   },
   {
@@ -31456,6 +33938,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "finding",
+   "marks": "0,10,83;18,24,65;61,65,63;145,153,51",
    "pre": []
   },
   {
@@ -31467,6 +33950,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "finding",
+   "marks": "20,26,65;299,303,63;380,394,71;518,530,70",
    "pre": []
   },
   {
@@ -31491,6 +33975,7 @@ window.MGA = {
     "system": "single fibroblasts on micropatterns that suppress migration",
     "readout": "nuclear angular motion; hydrodynamic theory"
    },
+   "marks": "0,6,15;17,28,79;35,44,14;63,77,3",
    "pre": []
   },
   {
@@ -31515,6 +34000,7 @@ window.MGA = {
     "system": "micropatterned fibroblasts",
     "readout": "nuclear angular speed and coherence; actin flow fields after blebbistatin"
    },
+   "marks": "9,14,5;15,28,4;128,135,15",
    "pre": []
   },
   {
@@ -31539,6 +34025,7 @@ window.MGA = {
     "system": "NIH3T3 fibroblasts on fibronectin micropatterns",
     "readout": "apical-plane actin imaging; fraction of cells with ASFs"
    },
+   "marks": "3,14,77;15,28,3;76,81,5;147,160,6",
    "pre": []
   },
   {
@@ -31563,6 +34050,7 @@ window.MGA = {
     "system": "NIH3T3 cells on rectangular micropatterns",
     "readout": "nuclear height and 3D actin–nucleus reconstructions"
    },
+   "marks": "57,64,15;220,236,1;325,336,13",
    "pre": [
     {
      "id": "mazumder2008decondensation.6",
@@ -31600,6 +34088,7 @@ window.MGA = {
     "system": "NIH3T3 cells on rectangular versus square micropatterns",
     "readout": "pMLC colocalization; nuclear tracking after blebbistatin"
    },
+   "marks": "0,14,60;15,21,4;122,129,15",
    "pre": []
   },
   {
@@ -31624,6 +34113,7 @@ window.MGA = {
     "system": "PMEFs with Lifeact and H2B-EGFP on micropatterns",
     "readout": "time-lapse apical indentations and centroid tracking of ASFs and HC foci"
    },
+   "marks": "32,35,26;67,74,15;98,113,22;255,268,4;308,317,21;387,402,7",
    "pre": []
   },
   {
@@ -31635,6 +34125,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "30,37,26;71,80,39",
    "pre": []
   },
   {
@@ -31646,6 +34137,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "20,22,26;138,149,39",
    "pre": []
   },
   {
@@ -31670,6 +34162,7 @@ window.MGA = {
     "system": "mouse ES cells on fibronectin micropatterns",
     "readout": "nuclear shape versus substrate geometry; Lamin A/C and H3-acetylation immunostaining"
    },
+   "marks": "16,26,44;37,48,89;49,60,77;61,74,3;108,115,15;276,283,26;287,298,27;310,315,19",
    "pre": []
   },
   {
@@ -31694,6 +34187,7 @@ window.MGA = {
     "system": "mouse ES cells on micropatterns",
     "readout": "Lamin A/C immunofluorescence versus nuclear geometry"
    },
+   "marks": "0,6,15;65,70,19;333,347,16",
    "pre": []
   },
   {
@@ -31718,6 +34212,7 @@ window.MGA = {
     "system": "mouse ES cells with Lamin A/C-EGFP transfection or contractility inhibitors",
     "readout": "residual nuclear-area traces; H3-acetylation immunofluorescence"
    },
+   "marks": "24,29,19;57,63,15;118,136,25;171,183,16;263,273,4;334,341,26;345,356,27;402,411,21",
    "pre": []
   },
   {
@@ -31742,6 +34237,7 @@ window.MGA = {
     "system": "mouse ES cells during early differentiation on micropatterns",
     "readout": "MRTF-A localization; target-gene and Oct4 levels"
    },
+   "marks": "9,14,19;45,51,15;77,81,12;103,123,35;138,150,36;189,194,5;196,204,7;236,251,40;342,346,43;498,513,34",
    "pre": [
     {
      "id": "iyer2012mkl.2",
@@ -31766,6 +34262,7 @@ window.MGA = {
     "system": "HeLa-cell chromatin spreads",
     "readout": "BALM versus TIRFM fiber widths"
    },
+   "marks": "0,9,21",
    "pre": []
   },
   {
@@ -31790,6 +34287,7 @@ window.MGA = {
     "system": "HeLa chromatin spreads",
     "readout": "BALM of DNA and RNA pol II pS5"
    },
+   "marks": "15,24,21;40,51,24;195,209,60;213,227,33",
    "pre": []
   },
   {
@@ -31814,6 +34312,7 @@ window.MGA = {
     "system": "HeLa chromatin spreads",
     "readout": "BALM gap and pol II density; H1 retention"
    },
+   "marks": "40,55,34;129,135,33;229,236,26;252,259,15;421,430,21",
    "pre": []
   },
   {
@@ -31825,6 +34324,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "method",
+   "marks": "44,54,97;142,151,95",
    "pre": []
   },
   {
@@ -31836,6 +34336,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "method",
+   "marks": "319,329,97",
    "pre": []
   },
   {
@@ -31847,6 +34348,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "method",
+   "marks": "261,270,97",
    "pre": []
   },
   {
@@ -31858,6 +34360,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "6,10,63;11,22,79;131,136,52;157,162,54;167,172,55;224,239,74",
    "pre": []
   },
   {
@@ -31882,6 +34385,7 @@ window.MGA = {
     "system": "human cells",
     "readout": "ATR immunofluorescence at nuclear membranes"
    },
+   "marks": "30,46,18;259,265,1",
    "pre": []
   },
   {
@@ -31906,6 +34410,7 @@ window.MGA = {
     "system": "ATR-defective versus wild-type human cells; yeast Mec1/ATR as prior context",
     "readout": "chromatin and nuclear-envelope morphology"
    },
+   "marks": "37,46,21;47,59,24;64,71,15;117,134,1;184,201,18",
    "pre": []
   },
   {
@@ -31930,6 +34435,7 @@ window.MGA = {
     "system": "mechanically stretched human cells",
     "readout": "ATR localization versus applied force"
    },
+   "marks": "39,56,18;73,87,1",
    "pre": []
   },
   {
@@ -31954,6 +34460,7 @@ window.MGA = {
     "system": "HeLa cells released from a G2 arrest into mitosis",
     "readout": "live GFP-H2B and RFP-lamin A timing"
    },
+   "marks": "57,66,21;67,79,24;133,140,15;164,169,19",
    "pre": []
   },
   {
@@ -31965,6 +34472,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-11-17",
    "kind": "finding",
+   "marks": "0,9,87;17,26,66;86,90,63;351,357,65;412,420,73;445,454,67;1028,1038,83",
    "pre": []
   },
   {
@@ -31976,6 +34484,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-11-17",
    "kind": "finding",
+   "marks": "0,9,67;10,26,71;28,37,87;63,67,63",
    "pre": []
   },
   {
@@ -31987,6 +34496,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-11-17",
    "kind": "finding",
+   "marks": "26,34,73;50,59,66;60,66,65",
    "pre": []
   },
   {
@@ -31998,6 +34508,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-11-17",
    "kind": "finding",
+   "marks": "26,34,73;50,59,67;60,66,65",
    "pre": []
   },
   {
@@ -32009,6 +34520,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-11-17",
    "kind": "finding",
+   "marks": "13,21,73;87,96,66;97,103,65;257,266,67",
    "pre": []
   },
   {
@@ -32033,6 +34545,7 @@ window.MGA = {
     "system": "cells and tissues during organ growth (review)",
     "readout": "synthesis of Hippo–YAP/TAZ mechanobiology literature"
    },
+   "marks": "21,24,11;38,45,15;69,74,50;188,196,2;198,211,3;263,268,5;269,281,9",
    "pre": []
   },
   {
@@ -32057,6 +34570,7 @@ window.MGA = {
     "system": "tumors and regenerating organs (review)",
     "readout": "conceptual implications of YAP/TAZ mechanosensing"
    },
+   "marks": "89,92,11;136,142,50",
    "pre": []
   },
   {
@@ -32068,6 +34582,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "42,51,67;52,58,65;167,178,79;368,375,70",
    "pre": []
   },
   {
@@ -32079,6 +34594,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-11-21",
    "kind": "finding",
+   "marks": "38,47,67;48,54,65;77,89,70;191,205,87",
    "pre": []
   },
   {
@@ -32090,6 +34606,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-11-06",
    "kind": "finding",
+   "marks": "0,11,79;20,25,52;111,117,65;176,190,47",
    "pre": []
   },
   {
@@ -32101,6 +34618,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "351,360,2;383,390,15",
    "pre": []
   },
   {
@@ -32112,6 +34630,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "56,63,15;242,254,38",
    "pre": []
   },
   {
@@ -32131,6 +34650,7 @@ window.MGA = {
     "system": "live cells",
     "readout": "fluorescence anisotropy imaging validated against epigenetic marks"
    },
+   "marks": "139,147,26;176,185,21;214,224,24;263,273,29",
    "pre": []
   },
   {
@@ -32155,6 +34675,7 @@ window.MGA = {
     "system": "live cells under geometric constraints or in distinct differentiation states",
     "readout": "time-lapse FAI and image-correlation analysis"
    },
+   "marks": "76,91,22;99,110,23;168,186,25;203,213,24;224,233,21;264,279,40",
    "pre": [
     {
      "id": "jain2013modular.2",
@@ -32171,6 +34692,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "model",
+   "marks": "29,35,52;47,57,74;446,454,73",
    "pre": []
   },
   {
@@ -32182,6 +34704,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "13,25,93;84,88,63",
    "pre": []
   },
   {
@@ -32225,6 +34748,7 @@ window.MGA = {
     "system": "cells in 2D and 3D tissue environments (review of the themed issue)",
     "readout": "editorial synthesis"
    },
+   "marks": "75,87,9;106,115,21;136,143,15;144,163,0;176,185,2;208,223,40;323,329,50",
    "pre": [
     {
      "id": "shivashankar2011mechanosignaling.1",
@@ -32249,6 +34773,7 @@ window.MGA = {
     "system": "NIH3T3 fibroblasts on micropatterns",
     "readout": "two-component FCS"
    },
+   "marks": "7,18,79;22,36,3;93,98,5;124,138,19;143,152,21;245,254,95",
    "pre": []
   },
   {
@@ -32273,6 +34798,7 @@ window.MGA = {
     "system": "NIH3T3 cells on micropatterns",
     "readout": "lamin A FCS interaction times and FRAP"
    },
+   "marks": "29,34,5;78,83,19;91,100,21;172,179,15;199,203,90",
    "pre": []
   },
   {
@@ -32297,6 +34823,7 @@ window.MGA = {
     "system": "NIH3T3 fibroblasts on geometric substrates",
     "readout": "FCS bound fractions and times; HP1α immunofluorescence"
    },
+   "marks": "27,32,5;72,79,26;88,103,22;177,186,95;430,436,19;469,485,25",
    "pre": []
   },
   {
@@ -32308,6 +34835,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "123,129,65",
    "pre": []
   },
   {
@@ -32319,6 +34847,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-11-21",
    "kind": "finding",
+   "marks": "107,119,70",
    "pre": []
   },
   {
@@ -32354,6 +34883,7 @@ window.MGA = {
     "system": "Drosophila cultured cells",
     "readout": "nuclear projected area and shape index; lamin Dm0 reconstructions"
    },
+   "marks": "63,68,5;123,141,16;268,275,15;454,460,19",
    "pre": []
   },
   {
@@ -32373,6 +34903,7 @@ window.MGA = {
     "system": "Drosophila cells, OpenBiosystems v1 RNAi library",
     "readout": "log mean fold ratio of morphometric distribution tails"
    },
+   "marks": "18,30,9;70,77,15;366,371,5",
    "pre": []
   },
   {
@@ -32397,6 +34928,7 @@ window.MGA = {
     "system": "Drosophila cells",
     "readout": "HP1α immunostaining along nuclear height; chromatin-boundary time traces"
    },
+   "marks": "0,12,9;41,55,19;68,83,22;108,117,21;151,157,15",
    "pre": []
   },
   {
@@ -32421,6 +34953,7 @@ window.MGA = {
     "system": "Drosophila cells",
     "readout": "core-histone mobility; gene-expression assays"
    },
+   "marks": "5,12,26;34,49,36;77,82,5;215,233,16;235,253,25;316,334,1;342,354,9",
    "pre": [
     {
      "id": "li2014coupling.2",
@@ -32441,6 +34974,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-11-17",
    "kind": "finding",
+   "marks": "0,3,85;141,156,72",
    "pre": []
   },
   {
@@ -32452,6 +34986,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "28,36,48;50,57,70;116,122,65;188,193,52;231,246,40;281,292,44;307,321,47",
    "pre": []
   },
   {
@@ -32476,6 +35011,7 @@ window.MGA = {
     "system": "fibroblasts on micropillar arrays",
     "readout": "simultaneous pillar deflection and chromatin imaging"
    },
+   "marks": "0,11,79;95,104,21;242,249,15;254,269,22",
    "pre": []
   },
   {
@@ -32500,6 +35036,7 @@ window.MGA = {
     "system": "fibroblasts on micropillars",
     "readout": "autocorrelation of pillar and nuclear centroid traces"
    },
+   "marks": "73,80,15;131,141,79",
    "pre": []
   },
   {
@@ -32524,6 +35061,7 @@ window.MGA = {
     "system": "cultured cells stimulated with a microneedle at the periphery",
     "readout": "live F-actin intensity around the nucleus"
    },
+   "marks": "6,28,1;80,85,5",
    "pre": []
   },
   {
@@ -32548,6 +35086,7 @@ window.MGA = {
     "system": "cells under local mechanical stimulation",
     "readout": "perinuclear F-actin after EGTA, A23187, thapsigargin or FAK inhibition"
    },
+   "marks": "225,230,5",
    "pre": []
   },
   {
@@ -32572,6 +35111,7 @@ window.MGA = {
     "system": "mechanically stimulated cells",
     "readout": "perinuclear actin structure and proposed nuclear coupling"
    },
+   "marks": "94,99,5;139,157,1;161,168,15",
    "pre": []
   },
   {
@@ -32596,6 +35136,7 @@ window.MGA = {
     "system": "cells after INF2 knockdown",
     "readout": "Western blot of INF2; perinuclear actin after siRNA"
    },
+   "marks": "126,131,5",
    "pre": []
   },
   {
@@ -32607,6 +35148,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-11-18",
    "kind": "finding",
+   "marks": "70,81,82;149,153,63;154,160,87;189,205,71;279,283,48;532,538,65",
    "pre": []
   },
   {
@@ -32618,6 +35160,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "20,31,82",
    "pre": []
   },
   {
@@ -32629,6 +35172,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-11-18",
    "kind": "finding",
+   "marks": "13,23,83;123,137,71",
    "pre": []
   },
   {
@@ -32653,6 +35197,7 @@ window.MGA = {
     "system": "polarized fibroblasts on micropatterns",
     "readout": "nuclear morphometrics after geometric or actomyosin perturbation"
    },
+   "marks": "44,57,3;71,81,4;111,129,16;144,155,79;219,226,15;293,312,1;331,336,5;337,350,6;369,384,7",
    "pre": [
     {
      "id": "ramdas2015cytoskeletal.1",
@@ -32686,6 +35231,7 @@ window.MGA = {
     "system": "Drosophila S2R+ cells and polarized fibroblasts",
     "readout": "nuclear morphometrics after genetic ablation"
    },
+   "marks": "100,107,15;129,139,4;173,191,16;364,379,36",
    "pre": []
   },
   {
@@ -32697,6 +35243,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "review",
+   "marks": "10,13,83;37,40,87;54,58,63;74,83,64;119,125,65;299,307,73",
    "pre": []
   },
   {
@@ -32708,6 +35255,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "review",
+   "marks": "36,40,63;107,116,64;125,131,65;186,195,75;214,223,66",
    "pre": []
   },
   {
@@ -32719,6 +35267,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-11-17",
    "kind": "finding",
+   "marks": "11,14,84;41,52,82;146,155,66;156,162,65;216,219,68;271,280,67",
    "pre": []
   },
   {
@@ -32730,6 +35279,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "0,4,90;32,36,63;45,51,65;148,157,66;162,171,67;180,189,64",
    "pre": []
   },
   {
@@ -32741,6 +35291,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "6,14,87;74,93,71;157,163,65",
    "pre": []
   },
   {
@@ -32752,6 +35303,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-11-18",
    "kind": "finding",
+   "marks": "13,22,87;76,85,82;178,197,71;766,775,64;832,836,63",
    "pre": []
   },
   {
@@ -32763,6 +35315,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "58,74,18;106,113,15;460,474,33",
    "pre": []
   },
   {
@@ -32774,6 +35327,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "4,11,15",
    "pre": []
   },
   {
@@ -32785,6 +35339,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "57,62,5;150,157,15",
    "pre": []
   },
   {
@@ -32809,6 +35364,7 @@ window.MGA = {
     "system": "adherent cells under matrix or geometric constraints (review)",
     "readout": "synthesis of LINC, contractility and nuclear-mechanics studies"
    },
+   "marks": "75,95,76;193,197,20;222,234,9;274,281,15;282,301,0;345,355,4",
    "pre": [
     {
      "id": "shivashankar2011mechanosignaling.2",
@@ -32838,6 +35394,7 @@ window.MGA = {
     "system": "geometrically constrained cells; diseased tissues with altered matrix signals",
     "readout": "synthesis of geometry–chromosome–expression studies"
    },
+   "marks": "9,27,1;52,59,15;89,107,25;113,123,29;230,245,36;353,361,48;366,372,50;389,408,0",
    "pre": [
     {
      "id": "jain2013modular.1",
@@ -32854,6 +35411,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "54,59,52;279,289,53",
    "pre": []
   },
   {
@@ -32865,6 +35423,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-11-21",
    "kind": "finding",
+   "marks": "7,13,52",
    "pre": []
   },
   {
@@ -32876,6 +35435,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "review",
+   "marks": "0,6,65;13,20,70;206,219,47;309,317,48;393,397,63",
    "pre": []
   },
   {
@@ -32887,6 +35447,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "review",
+   "marks": "89,101,70",
    "pre": []
   },
   {
@@ -32911,6 +35472,7 @@ window.MGA = {
     "system": "mouse fibroblasts on fibronectin micropatterns",
     "readout": "PNAF time series"
    },
+   "marks": "6,17,79;35,46,77;47,60,3;183,188,5;189,202,6;224,230,15",
    "pre": []
   },
   {
@@ -32935,6 +35497,7 @@ window.MGA = {
     "system": "micropatterned mouse fibroblasts",
     "readout": "PNAF after actin, myosin or microtubule drugs"
    },
+   "marks": "0,21,16;35,47,9;91,96,5;97,110,6;225,231,4;319,328,13;337,354,17",
    "pre": []
   },
   {
@@ -32959,6 +35522,7 @@ window.MGA = {
     "system": "mouse fibroblasts on micropatterns",
     "readout": "tracked heterochromatin and telomere trajectories"
    },
+   "marks": "83,98,22;193,205,9;214,227,3;247,268,16;289,298,21",
    "pre": []
   },
   {
@@ -32983,6 +35547,7 @@ window.MGA = {
     "system": "mouse fibroblasts on CI versus LP patterns; lamin A/C knockout MEFs",
     "readout": "qRT-PCR of lamin A/C; nuclear-fluctuation assays in knockout cells"
    },
+   "marks": "60,65,19;70,74,36;162,169,15",
    "pre": []
   },
   {
@@ -33002,6 +35567,7 @@ window.MGA = {
     "system": "cells on biomimetic micro- and nano-environments (review)",
     "readout": "synthesis of soft-lithography and bio-functionalized-substrate studies"
    },
+   "marks": "363,378,94",
    "pre": []
   },
   {
@@ -33026,6 +35592,7 @@ window.MGA = {
     "system": "in-vitro culture on engineered substrates",
     "readout": "review of successful substrate-engineering case studies"
    },
+   "marks": "172,181,14",
    "pre": []
   },
   {
@@ -33037,6 +35604,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "finding",
+   "marks": "6,12,65;13,24,79;41,49,73;77,93,1;107,121,36;122,127,54;185,190,52;209,214,55;234,249,74;251,262,77;340,344,63",
    "pre": []
   },
   {
@@ -33048,6 +35616,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "0,6,52;19,27,48;37,43,49",
    "pre": []
   },
   {
@@ -33059,6 +35628,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-11-18",
    "kind": "finding",
+   "marks": "78,86,85;142,157,69;284,293,64;487,502,72;719,725,65",
    "pre": []
   },
   {
@@ -33081,6 +35651,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "41,45,63;184,188,99",
    "pre": []
   },
   {
@@ -33092,6 +35663,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "method",
+   "marks": "45,54,95;283,296,96",
    "pre": []
   },
   {
@@ -33114,6 +35686,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "review",
+   "marks": "96,105,95",
    "pre": []
   },
   {
@@ -33125,6 +35698,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "method",
+   "marks": "28,37,95",
    "pre": []
   },
   {
@@ -33136,6 +35710,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "method",
+   "marks": "114,123,95",
    "pre": []
   },
   {
@@ -33147,6 +35722,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "method",
+   "marks": "61,70,95",
    "pre": []
   },
   {
@@ -33158,6 +35734,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "method",
+   "marks": "47,56,95",
    "pre": []
   },
   {
@@ -33177,6 +35754,7 @@ window.MGA = {
     "system": "cells treated with LMB on various matrix coatings",
     "readout": "immunofluorescence and live YFP–paxillin NTIR"
    },
+   "marks": "0,7,15;8,16,7;360,371,77;382,390,73",
    "pre": []
   },
   {
@@ -33201,6 +35779,7 @@ window.MGA = {
     "system": "cells on fibronectin micropatterns",
     "readout": "paxillin NTIR; adhesion-turnover assays"
    },
+   "marks": "71,82,77;161,168,15;182,190,7",
    "pre": []
   },
   {
@@ -33225,6 +35804,7 @@ window.MGA = {
     "system": "FAK- or vinculin-knockout cells and FAT-domain rescues",
     "readout": "paxillin NTIR; FRAP immobile fraction at adhesions"
    },
+   "marks": "26,34,7;45,52,15;308,312,90",
    "pre": []
   },
   {
@@ -33249,6 +35829,7 @@ window.MGA = {
     "system": "cells expressing the FAK FAT domain versus controls, on 1600 µm² islands",
     "readout": "FRAP immobile fraction of YFP–paxillin at focal adhesions"
    },
+   "marks": "0,4,90;12,20,7;227,234,15;347,360,3",
    "pre": []
   },
   {
@@ -33273,6 +35854,7 @@ window.MGA = {
     "system": "mouse ES cells on PDL and NIH3T3 fibroblasts",
     "readout": "3D-FISH; Ivol normalized to nuclear volume"
    },
+   "marks": "148,154,15;156,168,3;197,211,40;219,230,79;365,379,16",
    "pre": []
   },
   {
@@ -33297,6 +35879,7 @@ window.MGA = {
     "system": "NIH3T3 versus ES cells",
     "readout": "microarray IADSKL matrices versus 3D-FISH Ivol; Pearson correlation"
    },
+   "marks": "80,95,34",
    "pre": []
   },
   {
@@ -33321,6 +35904,7 @@ window.MGA = {
     "system": "differentiated NIH3T3 nuclei",
     "readout": "immunofluorescence of RNAPII, H3K9Ac, H3K4Me3, SRF, H3K9Me3 and macroH2A.2 at 3D-FISH overlaps"
    },
+   "marks": "73,87,40;107,121,33;154,161,26;169,175,27;177,184,28;191,194,12;238,245,22;362,375,34",
    "pre": []
   },
   {
@@ -33345,6 +35929,7 @@ window.MGA = {
     "system": "mouse ES cells, early differentiating ES cells, and NIH3T3 cells",
     "readout": "3D-FISH radial distances (normalized) and Ivol; nuclear aspect ratio"
    },
+   "marks": "353,368,40;377,391,16;469,482,34",
    "pre": []
   },
   {
@@ -33369,6 +35954,7 @@ window.MGA = {
     "system": "cells in geometrically defined microenvironments (synthesis of prior experiments and models)",
     "readout": "combined imaging, genomics and geometric models"
    },
+   "marks": "29,42,3;65,80,36;350,363,42",
    "pre": []
   },
   {
@@ -33393,6 +35979,7 @@ window.MGA = {
     "system": "eukaryotic nuclei",
     "readout": "contact maps and geometric models"
    },
+   "marks": "173,191,16;243,258,34",
    "pre": []
   },
   {
@@ -33404,6 +35991,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "84,90,65;194,203,64",
    "pre": []
   },
   {
@@ -33415,6 +36003,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-11-18",
    "kind": "finding",
+   "marks": "27,31,63;32,38,46;711,721,82",
    "pre": []
   },
   {
@@ -33426,6 +36015,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-11-06",
    "kind": "finding",
+   "marks": "93,97,99",
    "pre": []
   },
   {
@@ -33450,6 +36040,7 @@ window.MGA = {
     "system": "HFF cells on 8.78 to 75.3 kPa ACA gels",
     "readout": "FHL2-GFP or immunostaining from adhesion to nuclear sections (n > 30)"
    },
+   "marks": "15,26,79;80,89,2;176,191,7;201,208,15",
    "pre": []
   },
   {
@@ -33474,6 +36065,7 @@ window.MGA = {
     "system": "HFF cells",
     "readout": "FHL2-GFP localization"
    },
+   "marks": "11,21,4;79,86,15;151,159,2;170,187,0",
    "pre": []
   },
   {
@@ -33498,6 +36090,7 @@ window.MGA = {
     "system": "HFF cells on soft gels",
     "readout": "p21 expression"
    },
+   "marks": "0,7,15;32,44,36",
    "pre": []
   },
   {
@@ -33509,6 +36102,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-11-18",
    "kind": "finding",
+   "marks": "26,36,83;103,111,51;154,168,71;264,276,70;470,474,63;559,565,82",
    "pre": []
   },
   {
@@ -33533,6 +36127,7 @@ window.MGA = {
     "system": "cells on rectangular versus square micropatterns",
     "readout": "3D imaging, FRAP, FCCS and FRET"
    },
+   "marks": "39,46,20;93,98,5;99,112,6;120,127,15;129,133,90;197,207,3",
    "pre": []
   },
   {
@@ -33557,6 +36152,7 @@ window.MGA = {
     "system": "cells over-expressing DNKASH",
     "readout": "nuclear height"
    },
+   "marks": "71,76,5;80,87,15;158,165,20;196,214,16;320,339,0",
    "pre": []
   },
   {
@@ -33568,6 +36164,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "67,70,83;130,136,65;302,316,71",
    "pre": []
   },
   {
@@ -33587,6 +36184,7 @@ window.MGA = {
     "system": "isolated nuclei, serum-plus and serum-minus cells",
     "readout": "super-resolution imaging of chromatin spreads"
    },
+   "marks": "5,14,21;51,57,15",
    "pre": [
     {
      "id": "wang2014superresolution.1",
@@ -33616,6 +36214,7 @@ window.MGA = {
     "system": "chromatin spreads from cells in distinct mechanical or cytokine states",
     "readout": "super-resolution cluster imaging; ChIP qPCR for the cognate TFs"
    },
+   "marks": "41,62,35;63,66,11;71,74,12;131,136,59",
    "pre": []
   },
   {
@@ -33627,6 +36226,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "finding",
+   "marks": "18,28,83;74,88,71",
    "pre": []
   },
   {
@@ -33638,6 +36238,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "finding",
+   "marks": "241,247,65",
    "pre": [
     {
      "id": "derraik2014thickness.2",
@@ -33667,6 +36268,7 @@ window.MGA = {
     "system": "OPCs on ECM ligands under tensile strain",
     "readout": "proliferation/differentiation assays; nuclear shape, chromatin and Hdac11/HDAC dependence"
    },
+   "marks": "61,71,44;83,96,38;110,125,40;262,275,16;280,289,21;316,323,26;365,369,36;377,387,29;416,420,27",
    "pre": []
   },
   {
@@ -33691,6 +36293,7 @@ window.MGA = {
     "system": "strained OPCs",
     "readout": "RNA-seq"
    },
+   "marks": "0,7,88;127,142,40;236,257,35;343,360,1;387,394,15",
    "pre": []
   },
   {
@@ -33702,6 +36305,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "0,8,57;9,18,95",
    "pre": []
   },
   {
@@ -33721,6 +36325,7 @@ window.MGA = {
     "system": "NIH 3T3 fibroblasts on fibronectin micropatterns",
     "readout": "phalloidin and DAPI; subsequent NF-κB and MKL imaging"
    },
+   "marks": "8,19,79;75,87,3;125,136,77;298,303,5;308,329,31;337,345,57",
    "pre": [
     {
      "id": "jain2013modular.1",
@@ -33754,6 +36359,7 @@ window.MGA = {
     "system": "NIH 3T3 fibroblasts on micropatterns",
     "readout": "p65 N/T; IκB and phospho-IκB intensities"
    },
+   "marks": "32,37,5;89,96,15",
    "pre": []
   },
   {
@@ -33778,6 +36384,7 @@ window.MGA = {
     "system": "NIH 3T3 fibroblasts on micropatterns",
     "readout": "MKL localization; p65 overlap with RNAPII"
    },
+   "marks": "28,33,5;49,56,15;65,68,12;135,143,57;221,231,3",
    "pre": []
   },
   {
@@ -33802,6 +36409,7 @@ window.MGA = {
     "system": "NIH 3T3 fibroblasts",
     "readout": "transcriptome profiles; proliferation assays"
    },
+   "marks": "7,20,34;95,110,36;124,137,3;160,173,38;201,212,79;233,241,57",
    "pre": []
   },
   {
@@ -33826,6 +36434,7 @@ window.MGA = {
     "system": "micropatterned cells in two extreme geometries",
     "readout": "nuclear tracking and a microrheological model"
    },
+   "marks": "4,11,15;93,101,3;223,235,9;250,255,5;275,291,17;318,327,95",
    "pre": []
   },
   {
@@ -33845,6 +36454,7 @@ window.MGA = {
     "system": "single cells",
     "readout": "nuclear tracking"
    },
+   "marks": "33,40,15;92,103,89",
    "pre": []
   },
   {
@@ -33869,6 +36479,7 @@ window.MGA = {
     "system": "micropatterned cells of two extreme geometries",
     "readout": "live nuclear tracking and a two-timescale corralled-diffusion model"
    },
+   "marks": "29,36,15;46,54,3;55,64,95;217,231,19;379,388,57;407,412,5;413,425,9",
    "pre": []
   },
   {
@@ -33880,6 +36491,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "38,55,68;112,117,52",
    "pre": []
   },
   {
@@ -33904,6 +36516,7 @@ window.MGA = {
     "system": "differentiating stem cells (review)",
     "readout": "synthesis of biophysical and expression studies"
    },
+   "marks": "74,91,17;93,102,21;103,113,24;115,137,30;191,206,40;237,252,36;312,319,15;372,390,25",
    "pre": [
     {
      "id": "maharana2016intermingling.2",
@@ -33933,6 +36546,7 @@ window.MGA = {
     "system": "differentiating stem cells",
     "readout": "review of imaging, genomics and computational methods"
    },
+   "marks": "102,115,34;188,208,31;282,304,30;330,345,40",
    "pre": [
     {
      "id": "wang2017contacts.1",
@@ -33966,6 +36580,7 @@ window.MGA = {
     "system": "micropatterned fibroblasts",
     "readout": "3D FISH; ellipsoid packing models"
    },
+   "marks": "0,14,3;15,26,79;92,114,30;252,270,0;306,313,15",
    "pre": [
     {
      "id": "jain2013modular.1",
@@ -33999,6 +36614,7 @@ window.MGA = {
     "system": "micropatterned fibroblasts",
     "readout": "3D FISH intermingling versus radial position after transcription inhibition"
    },
+   "marks": "0,13,34;66,90,30;262,277,36",
    "pre": [
     {
      "id": "maharana2016intermingling.2",
@@ -34028,6 +36644,7 @@ window.MGA = {
     "system": "fibroblasts",
     "readout": "combined FISH, packing models and expression maps"
    },
+   "marks": "26,39,3;125,140,36",
    "pre": []
   },
   {
@@ -34047,6 +36664,7 @@ window.MGA = {
     "system": "Hi-C and genomic-feature maps (conference abstract)",
     "readout": "large-average-submatrix domains, weighted correlation clustering, FISH"
    },
+   "marks": "99,114,36;121,125,32",
    "pre": [
     {
      "id": "belyaeva2017hotspots.1",
@@ -34076,6 +36694,7 @@ window.MGA = {
     "system": "Hi-C, epigenomic features and FISH",
     "readout": "cluster enrichments"
    },
+   "marks": "156,170,33;178,185,22;249,262,34",
    "pre": [
     {
      "id": "belyaeva2017hotspots.2",
@@ -34092,6 +36711,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "finding",
+   "marks": "0,8,85;40,46,65",
    "pre": []
   },
   {
@@ -34114,6 +36734,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-11-21",
    "kind": "finding",
+   "marks": "29,38,95;244,253,99",
    "pre": []
   },
   {
@@ -34125,6 +36746,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-11-18",
    "kind": "finding",
+   "marks": "40,47,82;234,242,87;319,323,63;451,457,65;458,467,64;878,886,73;1002,1012,74;1028,1037,66;1242,1258,71",
    "pre": []
   },
   {
@@ -34149,6 +36771,7 @@ window.MGA = {
     "system": "eukaryotic nuclei (review of prior experiments)",
     "readout": "microscopy, genomics and geometric models of intermingling"
    },
+   "marks": "19,43,30;135,142,15;294,309,36;371,392,35;397,411,33",
    "pre": [
     {
      "id": "maharana2016intermingling.2",
@@ -34178,6 +36801,7 @@ window.MGA = {
     "system": "cells under changing microenvironment",
     "readout": "synthesis of geometric models, microscopy and genomics"
    },
+   "marks": "169,182,42",
    "pre": []
   },
   {
@@ -34197,6 +36821,7 @@ window.MGA = {
     "system": "Hi-C and epigenomic datasets",
     "readout": "weighted correlation clustering on a 250-kb Hi-C network"
    },
+   "marks": "74,78,32;192,202,29",
    "pre": []
   },
   {
@@ -34221,6 +36846,7 @@ window.MGA = {
     "system": "cells analyzed by Hi-C, epigenomics and 3D FISH",
     "readout": "cluster enrichment; FISH for RNAPII"
    },
+   "marks": "98,112,33;119,126,22;176,189,34",
    "pre": [
     {
      "id": "maharana2016intermingling.2",
@@ -34237,6 +36863,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-11-13",
    "kind": "finding",
+   "marks": "30,43,47;60,66,52;95,101,65;102,113,79;252,263,77;268,278,74",
    "pre": []
   },
   {
@@ -34248,6 +36875,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "97,110,34;143,157,33;213,226,37",
    "pre": []
   },
   {
@@ -34259,6 +36887,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "92,106,33",
    "pre": []
   },
   {
@@ -34278,6 +36907,7 @@ window.MGA = {
     "system": "breast cell lines and tissue slices",
     "readout": "deep-learning classification of fluorescence nuclear images"
    },
+   "marks": "70,76,15;118,124,50",
    "pre": []
   },
   {
@@ -34302,6 +36932,7 @@ window.MGA = {
     "system": "otherwise normal cells under controlled perturbations",
     "readout": "CNN features and classification"
    },
+   "marks": "34,41,15;131,136,50",
    "pre": []
   },
   {
@@ -34321,6 +36952,7 @@ window.MGA = {
     "system": "NIH/3T3, BJ and human breast normal and cancer cell lines",
     "readout": "neural-model validation accuracy"
    },
+   "marks": "102,108,50;182,188,15",
    "pre": []
   },
   {
@@ -34340,6 +36972,7 @@ window.MGA = {
     "system": "NIH/3T3, BJ, MCF10A, MCF7 and MDA-MB-231 nuclei (DAPI)",
     "readout": "regularized logistic regression with feature ablation"
    },
+   "marks": "128,139,79;165,171,50;253,259,15",
    "pre": []
   },
   {
@@ -34364,6 +36997,7 @@ window.MGA = {
     "system": "NIH/3T3, BJ and MCF10A nuclei, CENP-A staining in BJ",
     "readout": "PatchNet patch classification, CENP-A versus non-CENP-A patches"
    },
+   "marks": "18,25,15;172,187,22;234,245,23;408,418,98;464,470,50",
    "pre": []
   },
   {
@@ -34388,6 +37022,7 @@ window.MGA = {
     "system": "DAPI-stained human breast tissue slices (100x)",
     "readout": "HC/EC ratio and neural classification of cropped nuclei"
    },
+   "marks": "0,6,15;59,74,22;78,89,23;168,174,50;366,373,70",
    "pre": []
   },
   {
@@ -34412,6 +37047,7 @@ window.MGA = {
     "system": "BJ fibroblasts under load, then recovery",
     "readout": "HC/EC ratio and neural classification of control, load and recovered nuclei"
    },
+   "marks": "6,17,79;19,35,1;111,120,21;121,131,24;307,317,98;350,356,15",
    "pre": []
   },
   {
@@ -34436,6 +37072,7 @@ window.MGA = {
     "system": "BJ fibroblasts",
     "readout": "neural classification of control versus TNF-α nuclei and patches"
    },
+   "marks": "74,80,15;286,295,21",
    "pre": []
   },
   {
@@ -34460,6 +37097,7 @@ window.MGA = {
     "system": "cells in mechanically active tissues (review)",
     "readout": "synthesis of imaging, genomics and 3D modelling"
    },
+   "marks": "24,39,1;86,93,15;108,125,17;127,146,31;151,164,34;258,265,88;408,417,21",
    "pre": [
     {
      "id": "shivashankar2011mechanosignaling.2",
@@ -34489,6 +37127,7 @@ window.MGA = {
     "system": "cells under shear, tension or compression in tissues",
     "readout": "review of nuclear-mechanics and genome-organization studies"
    },
+   "marks": "73,80,15;191,208,17;216,225,21;262,275,34",
    "pre": []
   },
   {
@@ -34500,6 +37139,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "39,49,37;169,176,15",
    "pre": []
   },
   {
@@ -34511,6 +37151,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "41,48,15;87,102,60;169,174,5",
    "pre": []
   },
   {
@@ -34522,6 +37163,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-11-18",
    "kind": "finding",
+   "marks": "16,25,87;33,37,63;154,165,82;214,228,71;334,343,64;403,409,65;465,473,73;481,490,67",
    "pre": []
   },
   {
@@ -34541,6 +37183,7 @@ window.MGA = {
     "system": "living cells (methods/review chapter)",
     "readout": "nuclear tracking and shape-fluctuation analysis"
    },
+   "marks": "36,43,15;183,188,5;221,231,4;269,275,1",
    "pre": [
     {
      "id": "kumar2014rotation.1",
@@ -34574,6 +37217,7 @@ window.MGA = {
     "system": "geometrically confined cells",
     "readout": "synthesis of nuclear-dynamics experiments"
    },
+   "marks": "36,49,3;59,66,15;150,159,14;184,189,49;217,232,40",
    "pre": []
   },
   {
@@ -34593,6 +37237,7 @@ window.MGA = {
     "system": "living cells on Fe-coated polymeric micropillar arrays",
     "readout": "controlled pillar deflections under external magnetic fields"
    },
+   "marks": "165,183,1",
    "pre": []
   },
   {
@@ -34617,6 +37262,7 @@ window.MGA = {
     "system": "NIH3T3 cells on magnetic micropillars",
     "readout": "actin, nuclear morphology, H2B dynamics and MKL localization"
    },
+   "marks": "34,56,1;70,75,5;76,88,9;90,108,16;110,113,26;119,135,25;140,147,15;184,187,12;188,201,34",
    "pre": [
     {
      "id": "iyer2012mkl.3",
@@ -34646,6 +37292,7 @@ window.MGA = {
     "system": "NIH3T3 cells on magnetic micropillars",
     "readout": "nuclear morphology and H2B/MKL imaging under 0.1 Hz stimulation"
    },
+   "marks": "10,21,79;119,137,16;192,199,26;218,225,15;258,261,12",
    "pre": []
   },
   {
@@ -34657,6 +37304,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "review",
+   "marks": "10,18,73;32,38,50;64,79,74;120,129,2",
    "pre": []
   },
   {
@@ -34668,6 +37316,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "0,4,52;42,55,37;67,73,50;140,153,34;281,291,45;310,318,57",
    "pre": []
   },
   {
@@ -34679,6 +37328,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "interpretation",
+   "marks": "0,7,50;15,19,52;20,35,36",
    "pre": []
   },
   {
@@ -34690,6 +37340,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "finding",
+   "marks": "41,46,52;47,51,99",
    "pre": []
   },
   {
@@ -34701,6 +37352,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "method",
+   "marks": "54,63,97;206,215,95;279,288,39",
    "pre": []
   },
   {
@@ -34712,6 +37364,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "method",
+   "marks": "128,138,97",
    "pre": []
   },
   {
@@ -34723,6 +37376,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "method",
+   "marks": "46,55,95;134,140,50;430,434,96",
    "pre": []
   },
   {
@@ -34734,6 +37388,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "review",
+   "marks": "154,157,96;313,324,97;536,545,39",
    "pre": []
   },
   {
@@ -34745,6 +37400,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "method",
+   "marks": "95,104,95;199,205,50;733,744,97",
    "pre": []
   },
   {
@@ -34769,6 +37425,7 @@ window.MGA = {
     "system": "OPCs in the first 48 h of differentiation",
     "readout": "nuclear fluctuation tracking, migration, microtubule imaging"
    },
+   "marks": "4,23,0;49,64,40;102,109,15;120,132,9;155,164,14",
    "pre": [
     {
      "id": "jagielska2017oligodendrocyte.1",
@@ -34798,6 +37455,7 @@ window.MGA = {
     "system": "OPCs after differentiation induction",
     "readout": "nuclear dynamics, migration and microtubules over hours to days"
    },
+   "marks": "26,43,1;83,98,40;102,113,44",
    "pre": []
   },
   {
@@ -34846,6 +37504,7 @@ window.MGA = {
     "system": "cell nucleus treated as a confined inclusion; comparison with prior experiments",
     "readout": "predicted fluctuation-versus-activity curve"
    },
+   "marks": "36,43,15;224,236,9",
    "pre": [
     {
      "id": "makhija2016telomere.1",
@@ -34870,6 +37529,7 @@ window.MGA = {
     "system": "one-dimensional confined active gel (theory; arXiv preprint)",
     "readout": "Langevin theory and exact steady-state distributions"
    },
+   "marks": "62,70,3",
    "pre": []
   },
   {
@@ -34894,6 +37554,7 @@ window.MGA = {
     "system": "theoretical confined active gel",
     "readout": "exact steady-state probability distributions"
    },
+   "marks": "424,430,15",
    "pre": []
   },
   {
@@ -34918,6 +37579,7 @@ window.MGA = {
     "system": "cells in tissues, with emphasis on cancer",
     "readout": "synthesis of nuclear-mechanics and chromatin-organization literature"
    },
+   "marks": "64,82,16;211,218,15;223,232,21;300,306,50;329,348,0",
    "pre": [
     {
      "id": "uhler2017mechanotransduction.1",
@@ -34946,6 +37608,7 @@ window.MGA = {
     "system": "clinical and experimental cancer samples (review)",
     "readout": "digital nuclear morphometrics"
    },
+   "marks": "49,56,15;94,105,89;136,142,50",
    "pre": []
   },
   {
@@ -34957,6 +37620,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "finding",
+   "marks": "57,76,71;120,130,83",
    "pre": []
   },
   {
@@ -34968,6 +37632,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "interpretation",
+   "marks": "17,31,71;239,249,83",
    "pre": []
   },
   {
@@ -34992,6 +37657,7 @@ window.MGA = {
     "system": "NIH 3T3 mouse fibroblasts, in vitro",
     "readout": "spheroid formation, alkaline phosphatase staining, Lamin A immunofluorescence, nuclear area fluctuations"
    },
+   "marks": "14,25,79;58,69,3;85,96,77;159,172,42;364,370,15;434,439,19;467,479,16",
    "pre": [
     {
      "id": "jain2013modular.1",
@@ -35021,6 +37687,7 @@ window.MGA = {
     "system": "NIH 3T3 mouse fibroblasts (and mouse ES cells for comparison), in vitro",
     "readout": "ChIP-qPCR (84 promoters), H3K4me3/H3K27me3/Nanog/F-actin immunostaining, chromosome FISH"
    },
+   "marks": "37,45,3;109,115,27;215,228,38;245,258,42;298,303,58;305,310,52;337,344,28;373,397,30;407,414,15;494,504,44;563,570,5",
    "pre": [
     {
      "id": "jain2013modular.2",
@@ -35050,6 +37717,7 @@ window.MGA = {
     "system": "NIH 3T3 mouse fibroblasts, in vitro",
     "readout": "time-course RNA-seq, chromosomal copy-number and TF/pathway analysis"
    },
+   "marks": "12,19,88;86,101,36;148,151,43;269,274,5;275,288,4;321,326,55;412,415,58;508,525,34",
    "pre": []
   },
   {
@@ -35074,6 +37742,7 @@ window.MGA = {
     "system": "isolated 10-day NIH 3T3 reprogrammed spheroids, in vitro",
     "readout": "colony morphology, qPCR (Sox17, Foxa2, Twist1, Acta2, Snai1, Lamin A, Actb) and immunostaining (Nestin, β-III-tubulin, tyrosine hydroxylase)"
    },
+   "marks": "110,121,77;156,167,79;199,203,47;213,218,19;282,297,40;337,349,36",
    "pre": []
   },
   {
@@ -35098,6 +37767,7 @@ window.MGA = {
     "system": "human MCF-7 breast cancer cells, in vitro",
     "readout": "alkaline phosphatase and ALDH1 assays, qPCR and flow cytometry (CD44/CD24)"
    },
+   "marks": "19,25,50;68,79,3;186,198,36;211,215,43",
    "pre": []
   },
   {
@@ -35122,6 +37792,7 @@ window.MGA = {
     "system": "single NIH 3T3 fibroblasts or MCF-7 cells on PDMS-stamped fibronectin islands, in vitro",
     "readout": "phase-contrast imaging, transfer assay and brief-trypsinization spheroid isolation"
    },
+   "marks": "87,98,77;119,131,3;238,241,43;274,286,42;416,431,40",
    "pre": [
     {
      "id": "jain2013modular.1",
@@ -35151,6 +37822,7 @@ window.MGA = {
     "system": "dividing somatic or cancer cells under lateral or interstitial confinement",
     "readout": "integrative time-course epigenetic, transcriptomic and mechanical analysis"
    },
+   "marks": "72,83,3;105,110,19;126,133,15;142,166,30;178,185,26;235,238,58;247,251,55;313,320,49;378,391,42;415,421,50",
    "pre": [
     {
      "id": "talwar2013fluctuations.3",
@@ -35180,6 +37852,7 @@ window.MGA = {
     "system": "cells receiving physical or chemical extracellular stimuli",
     "readout": "telomere tracking"
    },
+   "marks": "26,31,5;32,44,9;232,238,1;246,253,15",
    "pre": []
   },
   {
@@ -35204,6 +37877,7 @@ window.MGA = {
     "system": "cells with intact versus disrupted LINC/lamina components",
     "readout": "telomere correlation and binding dynamics"
    },
+   "marks": "88,95,20;103,108,19;176,195,0",
    "pre": [
     {
      "id": "kumar2016nesprin.1",
@@ -35233,6 +37907,7 @@ window.MGA = {
     "system": "micropatterned cells; CytoD and lamin A/C over-expression",
     "readout": "FRAP of TRF-1 at telomeres"
    },
+   "marks": "0,4,90;121,126,5;127,140,6;267,272,19",
    "pre": []
   },
   {
@@ -35257,6 +37932,7 @@ window.MGA = {
     "system": "mouse fibroblasts on 1800 µm² rectangles or 500 µm² circles",
     "readout": "heterochromatin fraction; transcriptome"
    },
+   "marks": "0,17,1;110,121,79;147,158,77;159,172,3;238,248,4;277,292,22;307,319,24;399,416,34;463,476,36",
    "pre": []
   },
   {
@@ -35281,6 +37957,7 @@ window.MGA = {
     "system": "micropatterned mouse fibroblasts",
     "readout": "HDAC3 N/T; H3 acetylation and heterochromatin marks; TSA and HDAC3-knockdown rescue"
    },
+   "marks": "12,17,27;27,34,15;228,243,22;336,345,21;346,358,24",
    "pre": [
     {
      "id": "jain2013modular.3",
@@ -35310,6 +37987,7 @@ window.MGA = {
     "system": "micropatterned mouse fibroblasts after load and recovery",
     "readout": "heterochromatin after CF washout; contractility–condensation model"
    },
+   "marks": "39,48,21;49,61,24;143,153,4;203,218,34",
    "pre": []
   },
   {
@@ -35334,6 +38012,7 @@ window.MGA = {
     "system": "micropatterned mouse fibroblasts with HDAC3 siRNA",
     "readout": "heterochromatin-condensation percentages after CF versus control siRNA"
    },
+   "marks": "13,18,27;56,65,21;66,78,24",
    "pre": []
   },
   {
@@ -35345,6 +38024,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "method",
+   "marks": "59,66,88;76,82,65;83,94,79;435,440,46",
    "pre": []
   },
   {
@@ -35356,6 +38036,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "14,18,63;51,57,65;84,93,64",
    "pre": []
   },
   {
@@ -35367,6 +38048,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-11-13",
    "kind": "finding",
+   "marks": "21,27,65;190,199,67;326,335,64;528,537,95;564,568,63",
    "pre": []
   },
   {
@@ -35378,6 +38060,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "finding",
+   "marks": "6,10,63;78,81,84;93,102,64;132,147,69",
    "pre": []
   },
   {
@@ -35389,6 +38072,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "finding",
+   "marks": "4,23,71;100,103,84;203,218,69;330,339,64",
    "pre": []
   },
   {
@@ -35400,6 +38084,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "method",
+   "marks": "8,11,84;42,61,71;73,77,63;215,224,64;346,361,69",
    "pre": []
   },
   {
@@ -35411,6 +38096,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "model",
+   "marks": "26,30,63;92,98,65;103,112,64;264,278,71;378,387,97",
    "pre": []
   },
   {
@@ -35422,6 +38108,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-11-17",
    "kind": "finding",
+   "marks": "107,113,65;114,124,79;378,387,67;486,495,66;526,534,73",
    "pre": []
   },
   {
@@ -35433,6 +38120,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "review",
+   "marks": "0,4,63",
    "pre": []
   },
   {
@@ -35457,6 +38145,7 @@ window.MGA = {
     "system": "somatic cells in tissues and in culture (review)",
     "readout": "synthesis of architecture–genome–expression studies"
    },
+   "marks": "44,56,42;107,128,35;158,174,41;185,198,40;383,402,31;407,414,15;505,520,36",
    "pre": [
     {
      "id": "roy2018confined.1",
@@ -35490,6 +38179,7 @@ window.MGA = {
     "system": "cells undergoing mechanically influenced reprogramming (review)",
     "readout": "synthesis of recent biophysical and molecular studies"
    },
+   "marks": "65,84,31;177,184,15;185,198,42",
    "pre": []
   },
   {
@@ -35501,6 +38191,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-11-18",
    "kind": "finding",
+   "marks": "28,35,82;172,180,87;266,285,71;512,518,65;519,528,64;768,773,46;777,781,63;814,825,72",
    "pre": []
   },
   {
@@ -35525,6 +38216,7 @@ window.MGA = {
     "system": "modeled adherent cells",
     "readout": "3D chemomechanical simulations"
    },
+   "marks": "97,109,9;118,125,15;133,149,1;162,165,76;202,220,16;222,227,19;243,250,26;321,331,4;355,365,29",
    "pre": [
     {
      "id": "jain2013modular.3",
@@ -35554,6 +38246,7 @@ window.MGA = {
     "system": "simulated cells and fibroblasts on micropatterns",
     "readout": "model phase diagram; nuclear properties on patterned substrates"
    },
+   "marks": "52,68,1;88,100,9;110,117,15;137,143,19;155,164,21;241,255,16;329,342,4;414,435,35;450,462,24;509,520,79;524,537,3",
    "pre": [
     {
      "id": "jain2013modular.2",
@@ -35579,6 +38272,7 @@ window.MGA = {
     "readout": "classification from nuclear and chromatin features"
    },
    "caveat": "CAVEAT (abstract versus Results). The paper says (abstract, PDF p. 1): nuclear morphometric and chromatin-texture features from the mobile microscope \"discriminated normal from cancer cells with similar accuracy\" to wide-field microscopy. What is wrong: the Results give no accuracy value for either microscope. The comparison is a PCA separation of three cell lines (BJ, HME1 and MCF7) on both microscopes, with about 83% (wide-field) and about 75% (mobile) of the variance in three components (claims .4 and .5), not a normal-versus-cancer classifier with a stated accuracy. Correct reading: similar separation by PCA, not a measured classification accuracy. The claim keeps the abstract’s wording.",
+   "marks": "93,100,15;105,114,21;222,228,50",
    "pre": [
     {
      "id": "radhakrishnan2017machinelearning.1",
@@ -35608,6 +38302,7 @@ window.MGA = {
     "system": "cultured cells under controlled perturbations",
     "readout": "portable-microscope nuclear and chromatin features"
    },
+   "marks": "52,59,15;64,73,21;105,123,1;125,137,9;155,163,57;263,275,24",
    "pre": [
     {
      "id": "damodaran2018condensation.1",
@@ -35632,6 +38327,7 @@ window.MGA = {
     "system": "DAPI-stained nuclei of BJ, HME1 and MCF7 cells",
     "readout": "calibrated mobile fluorescence images (pixel size about 0.04 µm)"
    },
+   "marks": "364,373,21;416,422,15",
    "pre": []
   },
   {
@@ -35656,6 +38352,7 @@ window.MGA = {
     "system": "BJ, HME1 and MCF7 nuclei on a wide-field microscope",
     "readout": "PCA of nine features with loading coefficients on PC1"
    },
+   "marks": "5,12,15;30,39,21;76,88,3;285,296,79;346,356,50",
    "pre": []
   },
   {
@@ -35680,6 +38377,7 @@ window.MGA = {
     "system": "BJ, HME1 and MCF7 nuclei on the mobile microscope",
     "readout": "PCA of nine features with loading coefficients on PC1"
    },
+   "marks": "31,37,15",
    "pre": []
   },
   {
@@ -35704,6 +38402,7 @@ window.MGA = {
     "system": "BJ and MCF7 cells on the mobile microscope",
     "readout": "PCA separation of treated and control nuclei and PC1 loading coefficients"
    },
+   "marks": "109,125,1;309,315,15;510,522,3",
    "pre": []
   },
   {
@@ -35715,6 +38414,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "review",
+   "marks": "12,18,46;22,31,82;75,79,63;161,168,81;255,269,71",
    "pre": []
   },
   {
@@ -35726,6 +38426,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "review",
+   "marks": "23,35,87;36,50,71",
    "pre": [
     {
      "id": "vitral2018neonatal.1",
@@ -35742,6 +38443,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "finding",
+   "marks": "0,17,84;84,95,82;118,133,69",
    "pre": []
   },
   {
@@ -35753,6 +38455,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "finding",
+   "marks": "80,95,69;135,144,64;296,302,65",
    "pre": []
   },
   {
@@ -35764,6 +38467,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-11-07",
    "kind": "finding",
+   "marks": "9,15,65",
    "pre": []
   },
   {
@@ -35775,6 +38479,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-11-17",
    "kind": "finding",
+   "marks": "90,94,63",
    "pre": []
   },
   {
@@ -35786,6 +38491,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "finding",
+   "marks": "57,61,63;65,74,82;130,143,16;281,290,64;296,302,65",
    "pre": []
   },
   {
@@ -35797,6 +38503,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "interpretation",
+   "marks": "3,13,82;50,59,64;277,292,72",
    "pre": []
   },
   {
@@ -35808,6 +38515,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "method",
+   "marks": "22,27,82;28,32,63;150,159,64;164,170,65;178,190,70",
    "pre": []
   },
   {
@@ -35819,6 +38527,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "finding",
+   "marks": "34,43,64;58,64,82;99,105,65",
    "pre": []
   },
   {
@@ -35830,6 +38539,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-11-17",
    "kind": "finding",
+   "marks": "0,11,89;12,26,88;36,40,63;181,192,79;372,381,66;410,419,67;469,484,34;610,623,80;631,637,65;638,647,64;721,727,46",
    "pre": []
   },
   {
@@ -35849,6 +38559,7 @@ window.MGA = {
     "system": "3D fibroblast–tumor coculture",
     "readout": "multivariate imaging of nuclear morphology, chromatin and activation markers"
    },
+   "marks": "20,30,79;31,36,50;112,130,16;135,144,21;224,231,15;259,262,12;312,316,47;410,429,0",
    "pre": [
     {
      "id": "jain2013modular.1",
@@ -35882,6 +38593,7 @@ window.MGA = {
     "system": "3D coculture and micropatterned or rigidity-tuned fibroblasts",
     "readout": "nuclear MKL and αSMA in primed versus non-primed geometries"
    },
+   "marks": "119,125,50;200,208,2;215,230,3;253,263,79",
    "pre": []
   },
   {
@@ -35906,6 +38618,7 @@ window.MGA = {
     "system": "NIH3T3 fibroblasts in 3D collagen, with or without MCF7 spheroids, after 72 h",
     "readout": "nuclear MKL and αSMA immunostaining"
    },
+   "marks": "74,85,79;90,94,47;108,115,15;116,119,12",
    "pre": []
   },
   {
@@ -35930,6 +38643,7 @@ window.MGA = {
     "system": "NIH3T3 fibroblasts on micropatterns",
     "readout": "PCA and linear discriminant analysis of nuclear and heterochromatin-node parameters"
    },
+   "marks": "9,16,15;32,41,21;187,198,79;225,237,3;422,440,16",
    "pre": []
   },
   {
@@ -35954,6 +38668,7 @@ window.MGA = {
     "system": "NIH3T3 fibroblasts in 3D collagen",
     "readout": "decile subpopulations of nuclear MKL separated by LDA"
    },
+   "marks": "10,18,73;24,34,79;35,41,15;77,80,12;231,252,16;308,321,3",
    "pre": []
   },
   {
@@ -35978,6 +38693,7 @@ window.MGA = {
     "system": "NIH3T3 fibroblasts in 3D coculture with MCF7 spheroids or conditioned medium",
     "readout": "LD1 (CMI) versus nuclear MKL slope in control and coculture"
    },
+   "marks": "102,109,15;110,113,12;185,196,79;244,250,50;350,354,47;465,480,22",
    "pre": []
   },
   {
@@ -35997,6 +38713,7 @@ window.MGA = {
     "system": "time-labeled single-cell image datasets",
     "readout": "autoencoder embeddings plus optimal transport"
    },
+   "marks": "131,142,89",
    "pre": []
   },
   {
@@ -36021,6 +38738,7 @@ window.MGA = {
     "system": "3D fibroblast–tumor tissues; breast cancer lines and tissue",
     "readout": "ImageAEOT lineages and feature analysis"
    },
+   "marks": "27,34,15;39,48,21;63,73,79;88,93,50;230,242,24",
    "pre": [
     {
      "id": "venkatachalapathy2020primed.1",
@@ -36037,6 +38755,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-11-17",
    "kind": "finding",
+   "marks": "11,14,84;43,52,82;207,213,65;339,348,64;482,485,68",
    "pre": []
   },
   {
@@ -36048,6 +38767,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-11-17",
    "kind": "finding",
+   "marks": "28,32,63;61,64,87;105,108,84;238,241,68;446,455,66;456,462,65",
    "pre": []
   },
   {
@@ -36072,6 +38792,7 @@ window.MGA = {
     "system": "6-day partially reprogrammed NIH 3T3 spheroids and control fibroblast clumps in 3D collagen-I, in vitro",
     "readout": "sprouting length, phalloidin F-actin, EdU incorporation, cytochalasin D and blebbistatin perturbations"
    },
+   "marks": "21,33,42;85,96,77;97,110,3;132,140,73;250,257,5;276,289,38;358,368,79",
    "pre": [
     {
      "id": "roy2018confined.1",
@@ -36105,6 +38826,7 @@ window.MGA = {
     "system": "NIH 3T3 fibroblasts (parental, clump, 6-day partially reprogrammed and redifferentiated), in vitro",
     "readout": "bulk RNA-seq, qPCR and Follistatin immunostaining"
    },
+   "marks": "0,7,88;57,68,3;98,110,79;126,139,36;223,231,73;388,401,4;406,415,14;443,448,46",
    "pre": [
     {
      "id": "roy2018confined.3",
@@ -36134,6 +38856,7 @@ window.MGA = {
     "system": "redifferentiated vs control NIH 3T3 fibroblasts on 2D hydrogels and in 3D collagen-I, in vitro",
     "readout": "gel contraction, 2D/3D traction force microscopy, SHG/confocal collagen bundling, fibronectin immunostaining and ECM qPCR"
    },
+   "marks": "25,36,79;51,59,73;122,129,5;172,187,10;354,365,77;372,381,14;443,447,36",
    "pre": []
   },
   {
@@ -36158,6 +38881,7 @@ window.MGA = {
     "system": "wild-type and Lmna−/− mouse fibroblasts in 3D collagen-I, in vitro",
     "readout": "γH2AX foci, Lamin A, F-actin and pMLC immunostaining; Lmna qPCR"
    },
+   "marks": "10,22,42;52,63,79;92,97,37;118,125,15;182,186,36;199,204,19;330,337,5;431,440,14",
    "pre": []
   },
   {
@@ -36182,6 +38906,7 @@ window.MGA = {
     "system": "NIH 3T3 partially reprogrammed spheroids and TSA-treated fibroblast clumps in 3D collagen-I, in vitro",
     "readout": "time-lapse nuclear image decorrelation, H3K9ac and pMLC immunofluorescence"
    },
+   "marks": "10,22,42;58,76,16;102,109,15;110,116,27;151,161,79;262,270,73;395,404,21;433,444,4",
    "pre": []
   },
   {
@@ -36206,6 +38931,7 @@ window.MGA = {
     "system": "primary human dermal fibroblasts (75-year-old GM08401 vs 11-year-old GM01652) and BJ foreskin fibroblasts, in vitro",
     "readout": "Oct4, F-actin, pMLC, Lamin A and γH2AX immunostaining; 5-day 3D collagen gel contraction"
    },
+   "marks": "14,20,65;21,32,79;101,112,3;145,156,77;179,183,43;249,257,73;377,384,5;408,418,46;549,554,19;567,572,37",
    "pre": [
     {
      "id": "roy2018confined.6",
@@ -36235,6 +38961,7 @@ window.MGA = {
     "system": "mouse and aged primary human dermal fibroblasts, in vitro",
     "readout": "transcriptomic, epigenetic, nuclear-lamina and 3D matrix-remodelling assays"
    },
+   "marks": "45,62,41;78,90,42;97,106,21;170,178,73;209,219,79;247,259,43;312,317,19;343,354,4",
    "pre": [
     {
      "id": "roy2018confined.7",
@@ -36251,6 +38978,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "10,22,42;58,66,73;79,90,79;105,117,9;118,133,36;138,148,4;208,219,77;325,335,37;378,385,15;386,391,19",
    "pre": []
   },
   {
@@ -36262,6 +38990,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "review",
+   "marks": "23,29,46;39,50,79;56,69,4;130,139,2;156,168,42",
    "pre": []
   },
   {
@@ -36286,6 +39015,7 @@ window.MGA = {
     "system": "ageing respiratory tissue; coronaviruses including SARS-CoV-2",
     "readout": "synthesis of mechano-genomics and coronavirus literature"
    },
+   "marks": "77,89,9;116,125,31;291,297,46",
    "pre": []
   },
   {
@@ -36310,6 +39040,7 @@ window.MGA = {
     "system": "coronavirus-infected host cells",
     "readout": "synthesis of coronavirus signalling studies"
    },
+   "marks": "95,100,59",
    "pre": []
   },
   {
@@ -36334,6 +39065,7 @@ window.MGA = {
     "system": "fibroblasts; hypothesized aged respiratory tissue",
     "readout": "synthesis of nuclear-mechanotransduction studies"
    },
+   "marks": "4,10,46;53,63,79;139,148,2;224,233,21;257,262,59;263,270,15;308,318,36",
    "pre": [
     {
      "id": "jain2013modular.1",
@@ -36363,6 +39095,7 @@ window.MGA = {
     "system": "cells in distinct mechanical states; proposed aged-lung and organoid models",
     "readout": "published DEG overlap; proposed imaging, scRNA-seq and causal-graph analysis"
    },
+   "marks": "0,16,1;36,42,46;89,102,34;117,125,57;145,150,59;214,233,31;467,479,9;481,490,21",
    "pre": [
     {
      "id": "mitra2017tnfa.4",
@@ -36387,6 +39120,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "finding",
+   "marks": "48,52,99;90,96,65",
    "pre": []
   },
   {
@@ -36398,6 +39132,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "finding",
+   "marks": "62,66,99",
    "pre": []
   },
   {
@@ -36409,6 +39144,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "23,34,93;194,198,63",
    "pre": []
   },
   {
@@ -36428,6 +39164,7 @@ window.MGA = {
     "system": "young-to-old human dermal fibroblasts",
     "readout": "WGCNA of RNA-seq; STRING functional networks"
    },
+   "marks": "56,63,88;88,94,65;95,106,79;208,214,46;328,343,34",
    "pre": [
     {
      "id": "fleischer2018transcriptome.1",
@@ -36457,6 +39194,7 @@ window.MGA = {
     "system": "young versus aged human dermal fibroblasts",
     "readout": "RT-qPCR of selected WGCNA candidates"
    },
+   "marks": "73,84,79;116,119,76;130,147,17;169,175,46",
    "pre": []
   },
   {
@@ -36481,6 +39219,7 @@ window.MGA = {
     "system": "young versus aged human dermal fibroblasts; HGPS fibroblasts",
     "readout": "RT-qPCR and WGCNA module membership"
    },
+   "marks": "34,40,65;41,52,79;88,95,15;278,284,46;323,333,4;352,355,76",
    "pre": []
   },
   {
@@ -36492,6 +39231,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "finding",
+   "marks": "120,124,63;238,244,46;267,270,76;282,295,78;300,308,73",
    "pre": []
   },
   {
@@ -36503,6 +39243,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "finding",
+   "marks": "10,16,46;30,43,75;252,256,63",
    "pre": []
   },
   {
@@ -36514,6 +39255,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-11-17",
    "kind": "finding",
+   "marks": "11,19,85;20,23,84;164,183,71;236,244,72;359,365,65;366,375,64;575,579,63",
    "pre": []
   },
   {
@@ -36525,6 +39267,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "finding",
+   "marks": "5,9,63;96,111,69;152,161,64;210,219,66;220,226,65;250,259,67",
    "pre": []
   },
   {
@@ -36555,6 +39298,7 @@ window.MGA = {
     "system": "single-cell imaging and RNA-seq datasets",
     "readout": "autoencoders trained to a joint latent space"
    },
+   "marks": "79,90,89",
    "pre": []
   },
   {
@@ -36579,6 +39323,7 @@ window.MGA = {
     "system": "human naive CD4+ T cells",
     "readout": "integrated RNA-seq and chromatin-image autoencoder"
    },
+   "marks": "42,53,89;54,61,88;66,75,21",
    "pre": []
   },
   {
@@ -36590,6 +39335,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "17,24,88;75,80,46;202,216,36",
    "pre": []
   },
   {
@@ -36601,6 +39347,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "method",
+   "marks": "41,56,34;81,88,88;269,274,46",
    "pre": []
   },
   {
@@ -36625,6 +39372,7 @@ window.MGA = {
     "system": "ageing human lung epithelium (opinion)",
     "readout": "synthesis of tissue-stiffness, EMT and coronavirus literature"
    },
+   "marks": "268,274,46;352,361,2",
    "pre": [
     {
      "id": "uhler2020coronavirus.1",
@@ -36654,6 +39402,7 @@ window.MGA = {
     "system": "ageing lung tissue (opinion)",
     "readout": "synthesis of matrix-stiffness, EMT and coronavirus literature"
    },
+   "marks": "29,35,46;44,54,79;103,106,56;144,153,2;427,432,59",
    "pre": [
     {
      "id": "uhler2020coronavirus.3",
@@ -36670,6 +39419,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-11-17",
    "kind": "finding",
+   "marks": "0,11,89;34,38,63;138,146,73;156,175,71;180,186,65;187,196,64;317,331,36;424,435,79",
    "pre": []
   },
   {
@@ -36689,6 +39439,7 @@ window.MGA = {
     "system": "embryonic stem-cell nuclei",
     "readout": "confocal fluctuation spectra and correlation functions at 10 s resolution"
    },
+   "marks": "39,45,15;71,79,85",
    "pre": []
   },
   {
@@ -36713,6 +39464,7 @@ window.MGA = {
     "system": "embryonic stem-cell nuclei",
     "readout": "Langevin modelling of measured time correlations"
    },
+   "marks": "184,189,19;203,220,34;238,245,15",
    "pre": []
   },
   {
@@ -36724,6 +39476,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "14,20,65;72,83,79;85,90,52",
    "pre": []
   },
   {
@@ -36735,6 +39488,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "121,132,93;157,169,70;215,219,99",
    "pre": []
   },
   {
@@ -36746,6 +39500,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "review",
+   "marks": "76,80,63;97,103,82",
    "pre": []
   },
   {
@@ -36757,6 +39512,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "review",
+   "marks": "27,37,83;49,53,63;54,60,46;99,108,82;255,271,71",
    "pre": []
   },
   {
@@ -36768,6 +39524,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-11-06",
    "kind": "finding",
+   "marks": "15,24,66;25,31,65;87,96,64",
    "pre": []
   },
   {
@@ -36779,6 +39536,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "method",
+   "marks": "4,13,66;14,20,65",
    "pre": []
   },
   {
@@ -36798,6 +39556,7 @@ window.MGA = {
     "system": "patient-derived breast-tissue biopsies",
     "readout": "nuclear/chromatin image features and a pseudo-time model"
    },
+   "marks": "38,44,15;80,88,87;100,106,50;131,140,21;361,372,89",
    "pre": [
     {
      "id": "damodaran2019morphometrics.1",
@@ -36827,6 +39586,7 @@ window.MGA = {
     "system": "breast-tissue biopsies",
     "readout": "nuclear-orientation neighbourhoods plus the mechano-genomic score"
    },
+   "marks": "0,7,15;98,104,50;171,182,89;240,249,21",
    "pre": []
   },
   {
@@ -36838,6 +39598,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "11,22,79",
    "pre": []
   },
   {
@@ -36849,6 +39610,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "finding",
+   "marks": "55,61,50;73,83,83;84,100,71",
    "pre": []
   },
   {
@@ -36860,6 +39622,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "finding",
+   "marks": "27,31,63;287,296,66;305,314,67;315,321,65",
    "pre": []
   },
   {
@@ -36871,6 +39634,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "interpretation",
+   "marks": "11,15,63;72,81,66;82,88,65;108,117,67;159,167,73",
    "pre": []
   },
   {
@@ -36882,6 +39646,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "finding",
+   "marks": "13,17,63;138,147,87;180,189,67;190,196,65;378,390,70",
    "pre": []
   },
   {
@@ -36893,6 +39658,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "interpretation",
+   "marks": "43,52,64;60,64,63;217,229,70;250,256,65",
    "pre": []
   },
   {
@@ -36904,6 +39670,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "review",
+   "marks": "21,32,89;254,270,98",
    "pre": []
   },
   {
@@ -36915,6 +39682,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "review",
+   "marks": "96,111,36;142,149,15;396,412,98",
    "pre": [
     {
      "id": "belyaeva2017hotspots.2",
@@ -36931,6 +39699,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "review",
+   "marks": "46,59,3;81,96,36;275,282,15",
    "pre": [
     {
      "id": "jain2013modular.1",
@@ -36951,6 +39720,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "review",
+   "marks": "56,68,24",
    "pre": []
   },
   {
@@ -36962,6 +39732,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "review",
+   "marks": "219,223,32",
    "pre": []
   },
   {
@@ -36973,6 +39744,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "review",
+   "marks": "195,207,24;255,266,89;267,274,88",
    "pre": [
     {
      "id": "yang2021translation.2",
@@ -36997,6 +39769,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "review",
+   "marks": "56,62,50",
    "pre": [
     {
      "id": "yang2020lineages.2",
@@ -37033,6 +39806,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "finding",
+   "marks": "23,33,62;126,135,64;181,196,69",
    "pre": []
   },
   {
@@ -37044,6 +39818,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "interpretation",
+   "marks": "33,37,63;62,72,62;278,287,64;296,303,69",
    "pre": []
   },
   {
@@ -37055,6 +39830,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-11-17",
    "kind": "finding",
+   "marks": "60,79,71;196,200,63;263,266,84;322,332,83;342,353,86;424,439,69;448,463,68;806,821,72;866,875,87;1262,1271,64;1300,1306,46",
    "pre": []
   },
   {
@@ -37066,6 +39842,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-11-17",
    "kind": "finding",
+   "marks": "31,50,71;66,70,63;83,92,87;94,97,84;940,949,64",
    "pre": []
   },
   {
@@ -37077,6 +39854,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-11-18",
    "kind": "finding",
+   "marks": "31,50,71;69,79,83",
    "pre": []
   },
   {
@@ -37088,6 +39866,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-11-18",
    "kind": "finding",
+   "marks": "31,50,71;54,60,82;82,91,87;93,96,84",
    "pre": []
   },
   {
@@ -37099,6 +39878,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "finding",
+   "marks": "8,19,86;82,88,46;96,105,64;133,139,65;170,179,75;257,264,81;403,411,73",
    "pre": []
   },
   {
@@ -37123,6 +39903,7 @@ window.MGA = {
     "system": "fibroblasts on micropatterns versus unpatterned 10-day controls",
     "readout": "colony morphology, lineage transcripts, AP activity, Oct4/Nanog"
    },
+   "marks": "31,39,3;40,50,79;164,177,34",
    "pre": [
     {
      "id": "roy2018confined.1",
@@ -37152,6 +39933,7 @@ window.MGA = {
     "system": "laterally confined fibroblast colonies treated with Y-27632 before the bifurcation",
     "readout": "diffusion-map branch membership; Oct4 on the success branch"
    },
+   "marks": "16,25,95;192,205,42;218,228,4;289,306,41;370,374,43",
    "pre": []
   },
   {
@@ -37176,6 +39958,7 @@ window.MGA = {
     "system": "single-cell confined-growth platform",
     "readout": "morphology trajectories and reprogramming markers"
    },
+   "marks": "67,77,4",
    "pre": []
   },
   {
@@ -37195,6 +39978,7 @@ window.MGA = {
     "system": "breast and liver cancer cells on nanopillar arrays",
     "readout": "quantified subnuclear pattern metrics"
    },
+   "marks": "228,235,15;300,306,50",
    "pre": []
   },
   {
@@ -37219,6 +40003,7 @@ window.MGA = {
     "system": "tumor cells on nanopillar arrays",
     "readout": "changes in guided subnuclear features after treatment"
    },
+   "marks": "164,171,15;186,197,89;264,270,50",
    "pre": []
   },
   {
@@ -37243,6 +40028,7 @@ window.MGA = {
     "system": "fibroblasts on fibronectin micropatterns",
     "readout": "time-lapse RNA-seq and network optimization"
    },
+   "marks": "11,18,88;22,33,79;50,58,3;82,95,36;388,392,58",
    "pre": [
     {
      "id": "roy2018confined.1",
@@ -37276,6 +40062,7 @@ window.MGA = {
     "system": "confined-growth fibroblasts with Lef1 siRNA",
     "readout": "Lef1/Oct4 mRNA and nuclear intensity; promoter occupancy"
    },
+   "marks": "0,4,58;15,29,36;30,40,79;41,59,41;66,73,15;108,112,43;209,222,42",
    "pre": []
   },
   {
@@ -37300,6 +40087,7 @@ window.MGA = {
     "system": "laterally confined fibroblasts",
     "readout": "pathway perturbations and Lef1 activity"
    },
+   "marks": "31,35,58;37,42,55;50,55,59;173,192,0;249,260,3;269,279,79;280,298,41",
    "pre": []
   },
   {
@@ -37324,6 +40112,7 @@ window.MGA = {
     "system": "fibroblasts on fibronectin micropatterns",
     "readout": "Oct4 and Lef1 nuclear intensity over days 4–10"
    },
+   "marks": "7,15,3;23,41,41;59,65,15;76,80,43;278,282,58",
    "pre": []
   },
   {
@@ -37335,6 +40124,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "finding",
+   "marks": "73,83,83;84,100,71;116,125,2;152,156,63",
    "pre": []
   },
   {
@@ -37346,6 +40136,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "model",
+   "marks": "2,9,100;134,143,21;187,196,97;408,423,22",
    "pre": []
   },
   {
@@ -37357,6 +40148,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "model",
+   "marks": "297,308,23;313,328,22;490,499,21",
    "pre": []
   },
   {
@@ -37368,6 +40160,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-11-17",
    "kind": "finding",
+   "marks": "14,17,83;36,45,64;50,56,65;454,470,71",
    "pre": []
   },
   {
@@ -37379,6 +40172,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-11-06",
    "kind": "finding",
+   "marks": "84,95,93;210,223,3",
    "pre": []
   },
   {
@@ -37398,6 +40192,7 @@ window.MGA = {
     "system": "spatial transcriptomic tissue sections with chromatin imaging",
     "readout": "over-parameterized graph autoencoders (STACI)"
    },
+   "marks": "59,73,36;84,93,21;260,267,15",
    "pre": [
     {
      "id": "yang2021translation.1",
@@ -37427,6 +40222,7 @@ window.MGA = {
     "system": "mouse brain spatial transcriptomic and chromatin-imaging data",
     "readout": "STACI joint embeddings and predicted expression"
    },
+   "marks": "70,85,36;105,114,21",
    "pre": []
   },
   {
@@ -37451,6 +40247,7 @@ window.MGA = {
     "system": "fibroblasts under laterally confined growth, with Lef1, Atf2 and Smad4 siRNA",
     "readout": "time-lapse RNA-seq network analysis and qPCR of Oct4 after single versus triple knockdown"
    },
+   "marks": "10,18,3;29,40,79;51,68,41;98,118,35;119,123,58;172,179,88;221,226,55;327,331,43;332,336,36",
    "pre": [
     {
      "id": "roy2018confined.1",
@@ -37480,6 +40277,7 @@ window.MGA = {
     "system": "fibroblast colonies under lateral confinement",
     "readout": "dead-cell fractions and Oct4-high nuclear fractions over days 4–10"
    },
+   "marks": "56,64,3;238,244,15;255,259,43",
    "pre": []
   },
   {
@@ -37504,6 +40302,7 @@ window.MGA = {
     "system": "mouse embryonic fibroblast spheroids after 6 days of lateral confinement, then collagen embedding",
     "readout": "invasion morphology and RNA-seq versus confined, clump, and clump-in-gel controls"
    },
+   "marks": "16,28,42;51,59,73;251,258,88;271,283,43;335,346,36;354,362,3;384,393,98;440,452,79;478,490,9;513,526,4",
    "pre": [
     {
      "id": "roy2018confined.1",
@@ -37533,6 +40332,7 @@ window.MGA = {
     "system": "young, old, and mechanically reprogrammed fibroblasts",
     "readout": "LDA classification accuracy (70%; 63–67% on test sets)"
    },
+   "marks": "32,39,15;208,217,21;292,304,42;374,379,49",
    "pre": []
   },
   {
@@ -37557,6 +40357,7 @@ window.MGA = {
     "system": "Phenion reconstructed aged skin, 10 days after implantation",
     "readout": "immunohistology of collagen I in implanted versus control-old-fibroblast regions"
    },
+   "marks": "8,12,63;13,24,79;75,86,3;90,101,77;145,157,42;208,217,46;269,279,74",
    "pre": [
     {
      "id": "roy2018confined.1",
@@ -37577,6 +40378,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "76,79,83;108,114,65;178,187,64;235,251,71",
    "pre": []
   },
   {
@@ -37588,6 +40390,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-11-17",
    "kind": "finding",
+   "marks": "211,214,83;237,253,71",
    "pre": []
   },
   {
@@ -37599,6 +40402,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-11-17",
    "kind": "finding",
+   "marks": "22,31,64",
    "pre": []
   },
   {
@@ -37610,6 +40414,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "review",
+   "marks": "93,108,83;253,262,64;299,308,66;309,315,65;373,377,63;378,384,46",
    "pre": []
   },
   {
@@ -37621,6 +40426,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "review",
+   "marks": "36,40,63;41,47,46;148,162,71;215,223,73;238,247,66;248,254,65;280,287,75;292,310,78",
    "pre": []
   },
   {
@@ -37632,6 +40438,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "finding",
+   "marks": "78,86,85;102,113,86;130,139,64;256,275,71",
    "pre": []
   },
   {
@@ -37643,6 +40450,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "finding",
+   "marks": "4,19,86;40,46,46;60,66,65",
    "pre": []
   },
   {
@@ -37654,6 +40462,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "finding",
+   "marks": "99,105,46;113,124,82;164,173,64;278,297,71;313,319,65;384,395,72;450,454,63",
    "pre": []
   },
   {
@@ -37665,6 +40474,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "method",
+   "marks": "65,69,63;85,94,82;388,397,66;409,418,67;419,425,65",
    "pre": []
   },
   {
@@ -37676,6 +40486,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "interpretation",
+   "marks": "30,36,46;192,198,65;199,207,73",
    "pre": [
     {
      "id": "lynch2022mechanics.2",
@@ -37692,6 +40503,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "29,34,82;127,135,85;136,139,84;162,171,64",
    "pre": []
   },
   {
@@ -37703,6 +40515,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-11-17",
    "kind": "finding",
+   "marks": "12,22,83;154,158,63;177,183,65;269,285,71",
    "pre": []
   },
   {
@@ -37714,6 +40527,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "32,43,82",
    "pre": []
   },
   {
@@ -37733,6 +40547,7 @@ window.MGA = {
     "system": "H1650, MCF7 and MDA-MB-231-Luc cells",
     "readout": "live/dead survival after sequential microfluidic passes"
    },
+   "marks": "44,50,50",
    "pre": []
   },
   {
@@ -37781,6 +40596,7 @@ window.MGA = {
     "system": "rupturing versus non-rupturing cancer cell lines",
     "readout": "cell-loss counts; nuclear lamina and DNA imaging"
    },
+   "marks": "315,321,15;417,422,19",
    "pre": []
   },
   {
@@ -37805,6 +40621,7 @@ window.MGA = {
     "system": "ORI and S1 MCF7 cells",
     "readout": "lamin B1 intensity percentiles; knockdown and overexpression survival"
    },
+   "marks": "0,5,19;318,325,15",
    "pre": []
   },
   {
@@ -37829,6 +40646,7 @@ window.MGA = {
     "system": "S1 versus ORI MCF7; TCGA BRCA paired tumors",
     "readout": "EdU and growth tracking; MTT and γH2AX after doxorubicin; DEG meta-analysis"
    },
+   "marks": "23,35,38;230,235,37;456,466,50",
    "pre": []
   },
   {
@@ -37840,6 +40658,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-11-17",
    "kind": "finding",
+   "marks": "3,6,84;21,25,63;226,245,71;405,414,64;419,434,69",
    "pre": []
   },
   {
@@ -37851,6 +40670,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "finding",
+   "marks": "157,166,64;221,227,65;250,260,83;336,347,46",
    "pre": [
     {
      "id": "vergilio2021ultrasound.1",
@@ -37867,6 +40687,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "review",
+   "marks": "12,16,63;267,278,81;342,348,65",
    "pre": [
     {
      "id": "alexis2021ethnic.1",
@@ -37891,6 +40712,7 @@ window.MGA = {
     "system": "A431 and A431/CCKBR spheroids with GM09503 fibroblasts in collagen-1",
     "readout": "internalized [177Lu]Lu-PP-F11N radioactivity; actin spreading"
    },
+   "marks": "35,44,50;108,114,65;115,126,79;140,148,73;223,228,5",
    "pre": []
   },
   {
@@ -37915,6 +40737,7 @@ window.MGA = {
     "system": "A431/CCKBR and mixed A431:A431/CCKBR spheroids with fibroblasts",
     "readout": "γH2AX, DRAQ7 and Ki67; mixed-spheroid cell-type fractions"
    },
+   "marks": "32,37,37;421,427,15",
    "pre": []
   },
   {
@@ -37939,6 +40762,7 @@ window.MGA = {
     "system": "A431/CCKBR 3D co-culture spheroids",
     "readout": "fivefold Random Forest balanced accuracy; nuclear area and DAPI condensation"
    },
+   "marks": "12,21,21;58,63,37;188,201,98;224,237,16;390,396,15;504,515,24",
    "pre": []
   },
   {
@@ -37963,6 +40787,7 @@ window.MGA = {
     "system": "treated and untreated A431/CCKBR spheroids",
     "readout": "classifier-assigned subtypes versus Ki67"
    },
+   "marks": "9,18,21;27,37,98;164,177,38",
    "pre": []
   },
   {
@@ -37987,6 +40812,7 @@ window.MGA = {
     "system": "A431/CCKBR 3D co-cultures",
     "readout": "nuclear area, γH2AX, DRAQ7/apoptosis"
    },
+   "marks": "22,26,27;48,59,24;60,69,21;156,165,39;210,222,16;279,285,15;366,376,37",
    "pre": []
   },
   {
@@ -38006,6 +40832,7 @@ window.MGA = {
     "system": "10 healthy controls and 40 tumor patients, including proton-therapy cohorts",
     "readout": "confocal chromatin and protein images; RandomForest classifiers"
    },
+   "marks": "87,95,87;146,151,50;296,301,37;303,308,19;382,400,16;405,414,21;448,456,85",
    "pre": [
     {
      "id": "radhakrishnan2017machinelearning.2",
@@ -38051,6 +40878,7 @@ window.MGA = {
     "system": "10 healthy and 10 pan-tumor patients",
     "readout": "leave-one-patient-out RandomForest; patient-level majority vote"
    },
+   "marks": "78,83,50;94,103,21;147,153,15;219,229,98;293,304,89",
    "pre": []
   },
   {
@@ -38075,6 +40903,7 @@ window.MGA = {
     "system": "PBMCs from 10 control and 10 pan-tumor donors",
     "readout": "chrometric features; Lamin A/C and γH2AX intensity"
    },
+   "marks": "12,26,16;38,53,22;117,122,50;130,135,19;170,175,37",
    "pre": []
   },
   {
@@ -38099,6 +40928,7 @@ window.MGA = {
     "system": "proton-therapy tumor patients (20 used for the three-group patient-level score)",
     "readout": "leave-one-patient-out RandomForest; patient-level majority vote"
    },
+   "marks": "62,67,50;291,302,89",
    "pre": []
   },
   {
@@ -38123,6 +40953,7 @@ window.MGA = {
     "system": "meningioma, glioma and head-and-neck patients on proton therapy",
     "readout": "time-stratified RandomForest accuracy versus chance"
    },
+   "marks": "0,5,50;32,41,21;96,106,98",
    "pre": []
   },
   {
@@ -38147,6 +40978,7 @@ window.MGA = {
     "system": "PBMCs of meningioma, glioma and head-and-neck patients before, during and at the end of proton therapy",
     "readout": "chrometric features and RandomForest time-point classification"
    },
+   "marks": "86,95,21;412,426,16;428,443,22;475,482,15;570,575,19;635,640,50",
    "pre": []
   },
   {
@@ -38158,6 +40990,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "finding",
+   "marks": "0,5,50;168,177,21;264,269,19;278,283,37;483,492,61",
    "pre": []
   },
   {
@@ -38169,6 +41002,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "finding",
+   "marks": "0,12,91;47,53,65;54,62,73;86,90,63;250,261,46;271,280,67;328,337,66",
    "pre": [
     {
      "id": "lynch2022mechanics.1",
@@ -38185,6 +41019,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "interpretation",
+   "marks": "34,42,73;70,73,56",
    "pre": []
   },
   {
@@ -38209,6 +41044,7 @@ window.MGA = {
     "system": "general animal cells in tissues",
     "readout": "synthesis of the nuclear mechanotransduction and 3D-genome literature"
    },
+   "marks": "50,68,1;134,149,40;161,170,14;174,183,39;198,205,15;365,374,31",
    "pre": []
   },
   {
@@ -38233,6 +41069,7 @@ window.MGA = {
     "system": "adherent cells",
     "readout": "literature on adhesions, cytoskeletal force balance and nuclear mechanotransduction"
    },
+   "marks": "0,14,0;56,65,8;105,112,15;114,129,7;162,165,76;180,186,1;194,204,4;205,217,9;245,254,2;256,261,5;460,469,21;474,487,34",
    "pre": [
     {
      "id": "ramdas2015cytoskeletal.1",
@@ -38262,6 +41099,7 @@ window.MGA = {
     "system": "adherent cells under geometric constraints",
     "readout": "synthesis of Jain et al. 2013 and related work"
    },
+   "marks": "0,12,9;13,18,5;63,72,21;93,98,27;151,157,4;185,192,15",
    "pre": [
     {
      "id": "jain2013modular.3",
@@ -38291,6 +41129,7 @@ window.MGA = {
     "system": "cells on micropatterned or stiffness-defined substrates",
     "readout": "synthesis of chromosome-imaging and nuclear-signaling studies"
    },
+   "marks": "49,62,34;334,337,76;389,394,59;463,467,12;468,475,15",
    "pre": [
     {
      "id": "maharana2016intermingling.2",
@@ -38315,6 +41154,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "11,17,50;33,37,48;46,57,79;59,65,52",
    "pre": []
   },
   {
@@ -38326,6 +41166,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "model",
+   "marks": "0,11,97;92,101,21",
    "pre": [
     {
      "id": "das2022enzymatic.1",
@@ -38342,6 +41183,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "review",
+   "marks": "12,22,83;44,58,71;104,110,65;157,161,63;162,168,46;213,222,64;310,323,78;344,353,66",
    "pre": [
     {
      "id": "alexander1979pulsed.1",
@@ -38371,6 +41213,7 @@ window.MGA = {
     "system": "Phenion FT AGED reconstructed full-thickness human skin models implanted with 40,000 cells/site for 10 days, in vitro",
     "readout": "immunofluorescence and histological quantification of collagen I, elastin and fibronectin"
    },
+   "marks": "10,22,42;64,70,65;71,82,79;117,128,77;129,142,3;238,242,63;306,316,74;426,433,75;465,481,46",
    "pre": [
     {
      "id": "roy2018confined.6",
@@ -38404,6 +41247,7 @@ window.MGA = {
     "system": "intact Phenion FT AGED human skin equivalents, 10 days post-implantation, in vitro",
     "readout": "vimentin and αSMA immunostaining and qPCR; internuclear pairwise distance (IPD) distribution"
    },
+   "marks": "13,22,46;65,77,42;126,130,36;150,161,79;184,188,47;232,238,65",
    "pre": [
     {
      "id": "iyer2012transcription.1",
@@ -38433,6 +41277,7 @@ window.MGA = {
     "system": "V-shaped excisional wounds (1.5 mm wide, 2 mm deep) in Phenion FT AGED human skin models, day 10, in vitro",
     "readout": "macroscopic wound imaging, ECM and αSMA immunostaining, collagen I fibre orientation distribution"
    },
+   "marks": "71,77,49;84,93,46;112,124,42;259,269,74;271,278,75;283,294,77;296,308,36;309,313,47",
    "pre": []
   },
   {
@@ -38457,6 +41302,7 @@ window.MGA = {
     "system": "intact and wounded Phenion FT AGED human skin models, day 10, in vitro",
     "readout": "linear discriminant analysis (LDA) on single-cell nuclear/chromatin features, DBSCAN spatial clustering and pairwise nuclear angle differences"
    },
+   "marks": "22,32,98;44,55,89;64,82,16;87,96,21;148,160,42;239,246,49;250,259,46;301,307,15",
    "pre": []
   },
   {
@@ -38481,6 +41327,7 @@ window.MGA = {
     "system": "dissected day-10 wound tissue from Phenion FT AGED human skin models, in vitro",
     "readout": "bulk RNA-seq, differential expression (FC >2, FDR <0.1), pathway enrichment and PCA against in vivo wound-healing datasets"
    },
+   "marks": "0,7,88;28,33,49;70,82,36;200,220,76;253,258,56;260,265,52;268,280,9;281,294,4",
    "pre": [
     {
      "id": "roy2020rejuvenation.2",
@@ -38510,6 +41357,7 @@ window.MGA = {
     "system": "intact and wounded Phenion FT AGED human skin models, in vitro",
     "readout": "comparative ECM and αSMA immunostaining across direct PR vs redifferentiated implants and division cycles"
    },
+   "marks": "43,55,42;87,98,79;130,138,73;153,156,76;290,294,47;319,324,49;356,365,46",
    "pre": [
     {
      "id": "roy2020rejuvenation.6",
@@ -38539,6 +41387,7 @@ window.MGA = {
     "system": "reconstructed aged human skin equivalents (noting absence of immune and other native cell types)",
     "readout": "synthesis of ECM regeneration, spatial dispersion, chromatin state and transcriptomic wound-healing data"
    },
+   "marks": "47,53,65;54,65,79;99,111,42;126,137,3;170,174,63;192,197,49",
    "pre": [
     {
      "id": "roy2018confined.1",
@@ -38559,6 +41408,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "review",
+   "marks": "30,36,46;98,108,45;173,185,42",
    "pre": []
   },
   {
@@ -38570,6 +41420,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "method",
+   "marks": "162,166,63;308,314,65",
    "pre": []
   },
   {
@@ -38581,6 +41432,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "method",
+   "marks": "33,37,63;146,155,45;156,167,79;190,193,76;211,219,73;224,231,75;253,271,56;395,407,42;434,445,77;446,459,3",
    "pre": []
   },
   {
@@ -38592,6 +41444,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "20,32,42;60,70,79;108,116,48;128,132,47;156,161,49;242,247,52;363,366,76",
    "pre": []
   },
   {
@@ -38603,6 +41456,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "review",
+   "marks": "41,45,63;319,338,71",
    "pre": []
   },
   {
@@ -38622,6 +41476,7 @@ window.MGA = {
     "system": "cultured human skin fibroblasts from 133 donors (Fleischer et al., 2018)",
     "readout": "bulk RNA-seq, LASSO (λ = 1), hierarchical clustering"
    },
+   "marks": "5,12,88;16,20,63;21,32,79",
    "pre": [
     {
      "id": "fleischer2018transcriptome.1",
@@ -38651,6 +41506,7 @@ window.MGA = {
     "system": "cultured human skin fibroblasts, Fleischer et al. 2018 RNA-seq",
     "readout": "DE-gene analysis with FDR and subsampling; GO; transcript length (Welch t tests)"
    },
+   "marks": "455,468,38;500,513,36",
    "pre": []
   },
   {
@@ -38675,6 +41531,7 @@ window.MGA = {
     "system": "Fleischer fibroblast RNA-seq plus STRING and hTFtarget",
     "readout": "prize-collecting Steiner trees on networks N1–N3"
    },
+   "marks": "131,152,35",
    "pre": [
     {
      "id": "yuan2022lef1.1",
@@ -38704,6 +41561,7 @@ window.MGA = {
     "system": "Steiner networks built from fibroblast aging RNA-seq",
     "readout": "regulatory-network density, self-targeting rates, hypergeometric target enrichment (FWER 0.05)"
    },
+   "marks": "12,33,35;524,534,45",
    "pre": []
   },
   {
@@ -38728,6 +41586,7 @@ window.MGA = {
     "system": "GM09503 and GM08401 fibroblasts, in situ Hi-C",
     "readout": "250 kb Hi-C; LAS submatrices; cis distance decay and insulation scores"
    },
+   "marks": "0,4,32;113,117,63;118,129,79;452,468,31",
    "pre": []
   },
   {
@@ -38752,6 +41611,7 @@ window.MGA = {
     "system": "Fleischer age-group RNA-seq plus GM09503/GM08401 Hi-C",
     "readout": "LAS intermingling difference maps; bridge-TF target enrichment (Welch t tests)"
    },
+   "marks": "232,245,36",
    "pre": []
   },
   {
@@ -38763,6 +41623,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "interpretation",
+   "marks": "5,19,36;24,28,32;43,47,63;48,59,79;289,310,35;326,335,21;373,379,46",
    "pre": []
   },
   {
@@ -38774,6 +41635,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "finding",
+   "marks": "0,17,84;128,147,71;158,162,63",
    "pre": []
   },
   {
@@ -38785,6 +41647,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "finding",
+   "marks": "338,342,63;380,386,65;387,396,64",
    "pre": []
   },
   {
@@ -38804,6 +41667,7 @@ window.MGA = {
     "system": "122 female patients, 557 analyzed TMA samples",
     "readout": "StarDist nuclear masks, cytokeratin duct masks, sparse protein co-stains"
    },
+   "marks": "20,29,21;239,248,50;327,333,15;512,520,73;533,538,37",
    "pre": []
   },
   {
@@ -38828,6 +41692,7 @@ window.MGA = {
     "system": "breast TMA cores (non-tumor, DCIS, IDC)",
     "readout": "VAE latent clustering; protein-marker profiles including γH2AX"
    },
+   "marks": "55,66,89;67,76,21;436,441,50;506,511,37",
    "pre": []
   },
   {
@@ -38852,6 +41717,7 @@ window.MGA = {
     "system": "breast TMA chromatin images",
     "readout": "subcluster-indistinguishability classifier; PAGA graph"
    },
+   "marks": "82,92,98;206,211,50",
    "pre": []
   },
   {
@@ -38876,6 +41742,7 @@ window.MGA = {
     "system": "breast TMA chromatin images",
     "readout": "feature classifiers; 117 significant NMCO features (corrected p < 0.01)"
    },
+   "marks": "2,12,98;41,48,15;66,75,21;303,317,16",
    "pre": []
   },
   {
@@ -38900,6 +41767,7 @@ window.MGA = {
     "system": "557 breast TMA samples from 122 patients",
     "readout": "leave-one-patient-out neural-network classifier on 8×8 co-localization plus density"
    },
+   "marks": "19,24,50",
    "pre": []
   },
   {
@@ -38911,6 +41779,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "finding",
+   "marks": "3,12,46;62,66,63;197,205,87;262,274,80;275,288,38;310,319,64;320,327,81;382,388,65",
    "pre": []
   },
   {
@@ -38922,6 +41791,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "interpretation",
+   "marks": "50,59,46;66,70,63;105,114,64;119,125,65",
    "pre": []
   },
   {
@@ -38933,6 +41803,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "11,19,85;20,23,84;48,53,82;135,144,64;262,277,69",
    "pre": []
   },
   {
@@ -38944,6 +41815,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "0,5,82;494,500,65;501,510,64",
    "pre": []
   },
   {
@@ -38955,6 +41827,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "18,22,63;65,74,66;75,81,65;210,219,67",
    "pre": []
   },
   {
@@ -38966,6 +41839,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-11-06",
    "kind": "finding",
+   "marks": "82,91,66;92,98,65;124,133,67",
    "pre": []
   },
   {
@@ -38977,6 +41851,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "finding",
+   "marks": "44,48,63;81,90,66;91,97,65;116,125,67",
    "pre": []
   },
   {
@@ -38999,6 +41874,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "method",
+   "marks": "178,187,66;355,361,65;513,521,72",
    "pre": []
   },
   {
@@ -39010,6 +41886,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "finding",
+   "marks": "45,53,85;54,57,84;65,74,66;75,81,65;123,132,64;185,194,82",
    "pre": []
   },
   {
@@ -39029,6 +41906,7 @@ window.MGA = {
     "system": "adherent HMF3A human mammary fibroblasts, cryo-fixed on grids",
     "readout": "correlative HP1α/TRF1 fluorescence and cryo-SXT LAC tomograms"
    },
+   "marks": "123,134,79;136,140,22",
    "pre": [
     {
      "id": "jain2013modular.1",
@@ -39053,6 +41931,7 @@ window.MGA = {
     "system": "HMF3A fibroblasts, intact hydrated nuclei",
     "readout": "cryo-SXT LAC distributions and segmented domain geometry"
    },
+   "marks": "16,31,22;85,96,23",
    "pre": [
     {
      "id": "damodaran2018condensation.1",
@@ -39082,6 +41961,7 @@ window.MGA = {
     "system": "HMF3A fibroblasts, cryo-CLXT after drug perturbations",
     "readout": "LAC tomograms, domain size and compaction-length distributions"
    },
+   "marks": "16,20,27;65,80,22;169,179,24;199,206,26;303,314,23;444,450,15",
    "pre": []
   },
   {
@@ -39106,6 +41986,7 @@ window.MGA = {
     "system": "HMF3A fibroblasts",
     "readout": "LDA of handcrafted heterochromatin-wide and domain-level features"
    },
+   "marks": "32,47,22",
    "pre": []
   },
   {
@@ -39130,6 +42011,7 @@ window.MGA = {
     "system": "coarse-grained polymer chain in a confined spherical volume",
     "readout": "simulated cluster sizes, mean-squared displacements, comparison with CLXT perturbations"
    },
+   "marks": "0,7,100;8,19,97;25,33,3;34,43,21;98,113,22;434,445,23",
    "pre": []
   },
   {
@@ -39141,6 +42023,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-11-30",
    "kind": "finding",
+   "marks": "31,36,52;145,150,99",
    "pre": []
   },
   {
@@ -39152,6 +42035,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "method",
+   "marks": "8,11,84",
    "pre": []
   },
   {
@@ -39163,6 +42047,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "finding",
+   "marks": "0,3,84;56,75,71;244,259,69",
    "pre": []
   },
   {
@@ -39187,6 +42072,7 @@ window.MGA = {
     "system": "human dermal fibroblasts GM08401 (75 y) and GM09503 (10 y), in vitro",
     "readout": "pMLC, actin, microtubule, HP1a and TRF2 immunofluorescence"
    },
+   "marks": "11,17,65;18,29,79;68,80,42;107,118,77;119,132,3;189,199,74;410,417,15;428,433,46;467,482,22",
    "pre": [
     {
      "id": "roy2018confined.1",
@@ -39220,6 +42106,7 @@ window.MGA = {
     "system": "young, old and mechanically rejuvenated human dermal fibroblasts",
     "readout": "DAPI nuclear morphometrics (LDA) and HP1a/TRF2 colocalization with actin and microtubules"
    },
+   "marks": "32,39,15;57,66,21;293,308,22",
    "pre": []
   },
   {
@@ -39244,6 +42131,7 @@ window.MGA = {
     "system": "young, old and rejuvenated human dermal fibroblasts, 2D collagen-coated culture",
     "readout": "bulk RNA-seq (GSE237269), GO enrichment, qPCR"
    },
+   "marks": "0,7,88;136,149,36;381,384,56;389,397,73",
    "pre": []
   },
   {
@@ -39268,6 +42156,7 @@ window.MGA = {
     "system": "human dermal fibroblasts, Hi-C (GSE237268)",
     "readout": "LAS interchromosomal submatrices compared across cell states"
    },
+   "marks": "0,16,31;33,37,32;324,341,34;391,403,36;515,539,30;547,552,46",
    "pre": [
     {
      "id": "roy2020rejuvenation.2",
@@ -39297,6 +42186,7 @@ window.MGA = {
     "system": "human dermal fibroblasts, Hi-C combined with published Lamin B1 DamID",
     "readout": "LAD contact strength (DESeq2 differential-contact loci) and RNA-seq of those regions"
    },
+   "marks": "16,21,19;268,280,36;326,335,14;337,349,9;396,401,52;425,446,35",
    "pre": []
   },
   {
@@ -39321,6 +42211,7 @@ window.MGA = {
     "system": "rejuvenated GM08401 fibroblasts over three passages, in vitro",
     "readout": "pMLC immunofluorescence and qPCR of activation and aging markers"
    },
+   "marks": "30,41,79;107,112,49;233,238,46",
    "pre": []
   },
   {
@@ -39332,6 +42223,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "finding",
+   "marks": "3,7,63;85,93,73;107,121,75;139,157,78",
    "pre": []
   },
   {
@@ -39343,6 +42235,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "interpretation",
+   "marks": "138,146,73;148,162,75;167,185,78;200,206,65",
    "pre": []
   },
   {
@@ -39354,6 +42247,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "finding",
+   "marks": "66,75,64;81,87,65;89,103,71;116,126,83",
    "pre": []
   },
   {
@@ -39373,6 +42267,7 @@ window.MGA = {
     "system": "HMF3A fibroblasts and HEK293 spheroids in 1 mg/ml collagen gels, in vitro",
     "readout": "YFP fluorescence, p65 immunofluorescence"
    },
+   "marks": "147,155,73;195,206,79;293,298,50",
    "pre": []
   },
   {
@@ -39397,6 +42292,7 @@ window.MGA = {
     "system": "HMF3A fibroblasts, 2D plates or 3D collagen gels, in vitro",
     "readout": "p65 and IκB immunofluorescence (nuclear/cytoplasmic intensity)"
    },
+   "marks": "89,96,15;143,151,73",
    "pre": []
   },
   {
@@ -39421,6 +42317,7 @@ window.MGA = {
     "system": "HMF3A fibroblasts with HEK293 spheroids or added TNFα, 3D collagen gels, in vitro",
     "readout": "p65 nuclear/cytoplasmic immunofluorescence intensity"
    },
+   "marks": "2,18,1;117,124,15;465,473,57",
    "pre": []
   },
   {
@@ -39445,6 +42342,7 @@ window.MGA = {
     "system": "HMF3A fibroblasts in 3D collagen gels, in vitro",
     "readout": "qRT-PCR; actin and MKL 1 immunofluorescence"
    },
+   "marks": "73,78,5;105,112,15;129,132,12;197,209,3;294,299,59;308,311,57",
    "pre": [
     {
      "id": "damodaran2018condensation.2",
@@ -39478,6 +42376,7 @@ window.MGA = {
     "system": "HMF3A fibroblasts in 3D collagen gels, in vitro",
     "readout": "4-layer FNN on fluorescence images; t-SNE of a 32-dimensional output"
    },
+   "marks": "26,33,15;49,58,21;119,133,98;154,165,89;199,209,79",
    "pre": []
   },
   {
@@ -39502,6 +42401,7 @@ window.MGA = {
     "system": "HMF3A fibroblasts in 3D collagen gels, in vitro",
     "readout": "handcrafted chromatin features, t-SNE clusters, p65 nuclear/cytoplasmic ratio"
    },
+   "marks": "50,65,22;70,81,23;339,348,21;428,435,15",
    "pre": []
   },
   {
@@ -39513,6 +42413,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "model",
+   "marks": "0,11,97;477,486,95",
    "pre": []
   },
   {
@@ -39524,6 +42425,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "interpretation",
+   "marks": "81,92,3;188,198,29;223,235,9;245,252,15",
    "pre": []
   },
   {
@@ -39548,6 +42450,7 @@ window.MGA = {
     "system": "HeLa cells on nanopillar arrays or coverslips, in vitro",
     "readout": "H3K9ac and Lamin A imaging, TEM, nanopillar deformation depth, expansion microscopy, AFM, transwell migration"
    },
+   "marks": "61,67,27;69,81,16;114,129,22;137,153,18;305,320,2;324,327,91;363,372,14",
    "pre": []
   },
   {
@@ -39572,6 +42475,7 @@ window.MGA = {
     "system": "HeLa cells on nanopillars, in vitro",
     "readout": "H3K9ac density, nucleus volume, nanopillar deformation depth, AFM Young’s modulus, live imaging"
    },
+   "marks": "80,87,15;128,134,27;337,340,91;341,356,2;549,558,39",
    "pre": []
   },
   {
@@ -39596,6 +42500,7 @@ window.MGA = {
     "system": "HeLa cells, siAKTIP versus siControl, in vitro",
     "readout": "H3K9ac, nanopillar deformation depth, AFM, transwell migration"
    },
+   "marks": "50,59,21;68,74,27;89,96,15;153,156,91;157,172,2;196,205,14",
    "pre": []
   },
   {
@@ -39620,6 +42525,7 @@ window.MGA = {
     "system": "HeLa cells, with or without GFP–Lamin A/C overexpression, in vitro",
     "readout": "Western blot; Lamin A/B1 intensity and periphery-versus-nucleoplasm profiles; nanopillar deformability"
    },
+   "marks": "30,35,19;149,156,15",
    "pre": []
   },
   {
@@ -39644,6 +42550,7 @@ window.MGA = {
     "system": "HeLa cells on nanopillars, in vitro",
     "readout": "nucleus volume, nanopillar deformation depth, 41 kDa diffusive-GFP N/C ratio"
    },
+   "marks": "73,80,15;240,246,27;308,317,95;545,554,2",
    "pre": [
     {
      "id": "mazumder2008decondensation.1",
@@ -39673,6 +42580,7 @@ window.MGA = {
     "system": "HeLa, MCF7, MDA-MB-231, PEO1, HEYA8, A549 and HT1080 cells, in vitro",
     "readout": "H3K9ac and H3K27me3 density and foci area, nucleus volume, nanopillar deformation, AFM, transwell migration"
    },
+   "marks": "176,183,15;202,211,14;245,251,27;264,272,28",
    "pre": []
   },
   {
@@ -39684,6 +42592,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "finding",
+   "marks": "22,33,79;120,126,52;147,155,73;240,245,47;266,271,55;272,287,60;334,338,36;339,352,34;379,387,48",
    "pre": []
   },
   {
@@ -39703,6 +42612,7 @@ window.MGA = {
     "system": "GM08401 and GM09503 human dermal fibroblasts, 1 mg/mL collagen gels, in vitro",
     "readout": "spheroid diameter and cell number, strain of the gel"
    },
+   "marks": "83,89,65;90,101,79;113,121,73;207,218,77;226,239,3;291,308,1;357,372,2",
    "pre": [
     {
      "id": "roy2018confined.1",
@@ -39732,6 +42642,7 @@ window.MGA = {
     "system": "aged and young human dermal fibroblasts in 3D collagen, in vitro",
     "readout": "immunofluorescence, beta-galactosidase staining, migration, nuclear morphometry"
    },
+   "marks": "14,18,47;34,45,89;80,87,5;243,252,14;448,455,15",
    "pre": []
   },
   {
@@ -39756,6 +42667,7 @@ window.MGA = {
     "system": "human dermal fibroblasts in 3D collagen, in vitro",
     "readout": "α-tubulin, lamin and histone immunofluorescence; DAPI nuclear/chromatin features"
    },
+   "marks": "0,16,1;113,118,19;159,166,22;190,197,28;345,364,24;397,408,23",
    "pre": [
     {
      "id": "damodaran2018condensation.1",
@@ -39785,6 +42697,7 @@ window.MGA = {
     "system": "human dermal fibroblast spheroids in 3D collagen, in vitro",
     "readout": "spheroid spreading area and migration speed; inhibitor panel"
    },
+   "marks": "5,14,14;46,63,1;141,151,46;440,445,5",
    "pre": []
   },
   {
@@ -39809,6 +42722,7 @@ window.MGA = {
     "system": "aged HDF spheroids in 3D collagen, in vitro",
     "readout": "pERK, histone, Lamin B and γH2AX immunofluorescence; αSMA"
    },
+   "marks": "0,17,1;18,32,60;68,75,15;114,121,22;126,133,28;147,152,19;169,174,37;313,322,14;357,361,47;447,456,21",
    "pre": []
   },
   {
@@ -39833,6 +42747,7 @@ window.MGA = {
     "system": "aged HDF spheroids in 3D collagen, in vitro",
     "readout": "bulk RNA-seq (DE-seq), GO/KEGG, qRT-PCR of a migration-gene subset"
    },
+   "marks": "0,7,88;25,36,36;268,277,14;279,299,76",
    "pre": []
   },
   {
@@ -39857,6 +42772,7 @@ window.MGA = {
     "system": "Phenion FT AGED reconstructed human skin, injected GM08401 fibroblasts, in vitro",
     "readout": "collagen I, elastin and αSMA immunofluorescence"
    },
+   "marks": "72,76,63;93,102,2;131,135,47;140,150,74;203,220,1;298,309,89;317,324,75;339,350,36",
    "pre": []
   },
   {
@@ -39881,6 +42797,7 @@ window.MGA = {
     "system": "U2OS cells; overexpression, CRISPR knockout and JUMP-CP compound screens",
     "readout": "CNN image embeddings, graph-convolutional regulatory embeddings, neural tangent kernel map"
    },
+   "marks": "25,35,98;42,51,21;186,197,89",
    "pre": [
     {
      "id": "yang2021translation.1",
@@ -39922,6 +42839,7 @@ window.MGA = {
     "system": "U2OS cells, overexpression imaging screen (dataset of ref. 13)",
     "readout": "CNN classification accuracy (four runs) and penultimate-layer image embeddings"
    },
+   "marks": "43,52,21;185,198,34;292,299,15;544,554,98",
    "pre": []
   },
   {
@@ -39941,6 +42859,7 @@ window.MGA = {
     "system": "U2OS transcriptomic data plus a protein-protein interactome",
     "readout": "prize-collecting Steiner tree; graph convolutional autoencoder; GO enrichment"
    },
+   "marks": "191,202,89;203,210,88;265,274,21;474,483,98",
    "pre": []
   },
   {
@@ -39965,6 +42884,7 @@ window.MGA = {
     "system": "U2OS overexpression images, including JUMP-CP",
     "readout": "leave-one-out and JUMP-CP nearest-neighbor / top-ten accuracy versus random and GCAE-mean baselines"
    },
+   "marks": "36,45,21;52,61,98;370,375,52",
    "pre": []
   },
   {
@@ -39989,6 +42909,7 @@ window.MGA = {
     "system": "U2OS JUMP-CP knockout and compound images",
     "readout": "top-10 nearest-neighbor target accuracy, including an AURKA-excluded control"
    },
+   "marks": "58,67,21;236,246,98",
    "pre": []
   },
   {
@@ -40008,6 +42929,7 @@ window.MGA = {
     "system": "U2OS cells, overexpression imaging screen",
     "readout": "classification sensitivity across 190 overexpression conditions"
    },
+   "marks": "36,50,98;60,69,21;292,299,15",
    "pre": []
   },
   {
@@ -40032,6 +42954,7 @@ window.MGA = {
     "system": "U2OS cells, 41 overexpressed genes",
     "readout": "hierarchical clustering of CNN image embeddings, GO enrichment, overlap with CMap clusters"
    },
+   "marks": "43,52,98;487,502,36",
    "pre": []
   },
   {
@@ -40056,6 +42979,7 @@ window.MGA = {
     "system": "U2OS cells, JUMP-CP knockout images of 97 genes",
     "readout": "hierarchical clustering of image embeddings and GO enrichment"
    },
+   "marks": "25,34,21;72,82,98;167,182,34;251,256,52",
    "pre": []
   },
   {
@@ -40075,6 +42999,7 @@ window.MGA = {
     "system": "U2OS cells, leave-one-perturbation-out training",
     "readout": "prediction accuracy against cluster-preserving versus plain GCAE objectives"
    },
+   "marks": "201,211,98",
    "pre": []
   },
   {
@@ -40086,6 +43011,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "interpretation",
+   "marks": "106,115,21",
    "pre": []
   },
   {
@@ -40097,6 +43023,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-11-06",
    "kind": "finding",
+   "marks": "3,6,83;50,59,64;80,86,65;122,126,63",
    "pre": []
   },
   {
@@ -40108,6 +43035,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-11-10",
    "kind": "finding",
+   "marks": "6,9,83;62,78,71;534,543,64;616,622,65",
    "pre": []
   },
   {
@@ -40130,6 +43058,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "29,35,65;97,101,63",
    "pre": []
   },
   {
@@ -40141,6 +43070,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "finding",
+   "marks": "14,18,63;49,59,83",
    "pre": []
   },
   {
@@ -40152,6 +43082,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "review",
+   "marks": "21,26,52;27,31,55;51,59,48;164,174,79;230,233,76;240,248,73;439,443,63",
    "pre": []
   },
   {
@@ -40163,6 +43094,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "review",
+   "marks": "8,13,55;129,144,34;270,285,60",
    "pre": []
   },
   {
@@ -40174,6 +43106,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "finding",
+   "marks": "42,46,63;103,113,83;210,216,87",
    "pre": []
   },
   {
@@ -40185,6 +43118,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "review",
+   "marks": "12,21,62;36,40,63;96,104,73;247,253,46",
    "pre": [
     {
      "id": "maheux1994estrogens.1",
@@ -40205,6 +43139,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "review",
+   "marks": "66,76,62;201,205,63",
    "pre": []
   },
   {
@@ -40216,6 +43151,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "review",
+   "marks": "22,26,63;78,85,81",
    "pre": []
   },
   {
@@ -40227,6 +43163,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "finding",
+   "marks": "29,37,85;38,41,84;92,98,65;150,159,82;177,183,46;248,252,63",
    "pre": []
   },
   {
@@ -40238,6 +43175,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "finding",
+   "marks": "5,11,46",
    "pre": []
   },
   {
@@ -40249,6 +43187,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-11-17",
    "kind": "finding",
+   "marks": "18,21,83;170,184,71;252,256,63",
    "pre": []
   },
   {
@@ -40268,6 +43207,7 @@ window.MGA = {
     "system": "GM08401 (75-year-old) human dermal fibroblast spheroids under 2× compressive load, in vitro",
     "readout": "RNA-seq DEG intersection; spheroid migration and DAPI chromatin features"
    },
+   "marks": "134,142,73;264,275,36;374,395,35;501,510,14;515,530,22",
    "pre": [
     {
      "id": "liu2025compressive.2",
@@ -40301,6 +43241,7 @@ window.MGA = {
     "system": "GM08401 HDF spheroids, 2× load versus unload or PD98059, in vitro",
     "readout": "Prize-Collecting Steiner Tree and iRegulon on RNA-seq DEGs"
    },
+   "marks": "167,188,35",
    "pre": []
   },
   {
@@ -40325,6 +43266,7 @@ window.MGA = {
     "system": "GM08401 HDF spheroids in 3D collagen under 2× load, in vitro",
     "readout": "spheroid spread area (n = 10 per condition) and cytoskeleton area ratio"
    },
+   "marks": "116,121,55;163,168,27;271,280,14;332,344,9",
    "pre": [
     {
      "id": "jain2013modular.1",
@@ -40358,6 +43300,7 @@ window.MGA = {
     "system": "GM08401 HDF spheroids in 3D collagen, in vitro",
     "readout": "DAPI Otsu heterochromatin foci and i80/i20 intensity ratio"
    },
+   "marks": "22,37,22;66,82,18;98,114,1;533,542,14",
    "pre": []
   },
   {
@@ -40382,6 +43325,7 @@ window.MGA = {
     "system": "GM08401 HDF spheroids under 2× compressive load, in vitro",
     "readout": "migration area and heterochromatin distribution after selective TF/pathway inhibition"
    },
+   "marks": "35,44,14;49,58,21;163,178,46",
    "pre": []
   },
   {
@@ -40393,6 +43337,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "0,9,61;53,62,57",
    "pre": []
   },
   {
@@ -40404,6 +43349,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
+   "marks": "27,31,63;36,48,70;68,79,89;80,94,88;130,136,65",
    "pre": []
   },
   {
@@ -40415,6 +43361,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-11-21",
    "kind": "finding",
+   "marks": "6,10,63;15,27,70",
    "pre": []
   },
   {
@@ -40426,6 +43373,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "method",
+   "marks": "240,249,97;271,282,89",
    "pre": []
   },
   {
@@ -40456,6 +43404,7 @@ window.MGA = {
     "system": "live PBMCs from 57 donors (healthy, prediabetic, diabetic), in vitro microfluidic imaging",
     "readout": "confocal Hoechst imaging in a 12 μm microchannel; nuclear segmentation"
    },
+   "marks": "100,108,51;267,273,15;301,314,16",
    "pre": [
     {
      "id": "challa2023liquidbiopsy.2",
@@ -40485,6 +43434,7 @@ window.MGA = {
     "system": "live PBMCs from the 57-donor T2DM cohort, in vitro",
     "readout": "VAE latent features, consensus Leiden clustering, GINI feature importance"
    },
+   "marks": "74,80,15;93,102,21;212,220,51;371,386,22",
    "pre": [
     {
      "id": "zhang2024representation.2",
@@ -40526,6 +43476,7 @@ window.MGA = {
     "system": "PBMCs from 14 diabetic, 18 healthy and 21 prediabetic donors",
     "readout": "leave-one-patient-out random forest, balanced accuracy and AROC"
    },
+   "marks": "28,39,98;106,110,51",
    "pre": []
   },
   {
@@ -40550,6 +43501,7 @@ window.MGA = {
     "system": "PBMCs from the T2DM cohort, independent train/test split",
     "readout": "balanced accuracy, sensitivity and specificity"
    },
+   "marks": "73,83,98;139,147,51",
    "pre": []
   },
   {
@@ -40574,6 +43526,7 @@ window.MGA = {
     "system": "live PBMCs from healthy, prediabetic and diabetic donors, in vitro",
     "readout": "DRAQ7 viability, projected area and mean Hoechst intensity"
    },
+   "marks": "131,137,15;145,154,21;155,167,24;230,238,51;260,279,16",
    "pre": []
   },
   {
@@ -40599,6 +43552,7 @@ window.MGA = {
     "readout": "Lamin A/C, CD25 and H3K9me3 immunofluorescence"
    },
    "caveat": "The text reports a heterogeneous increase of the CD25-positive fraction, but the increase is not significant (Mann–Whitney p = 0.7, Fig. 5C–F); the Lamin A/C and H3K9me3 comparisons were tested across single cells of the same three individuals per group, so they carry the usual limits of pooled single-cell tests.",
+   "marks": "57,65,51;100,105,19;245,249,57;304,311,15;312,319,22",
    "pre": [
     {
      "id": "gupta2012packaging.3",
@@ -40628,6 +43582,7 @@ window.MGA = {
     "system": "human PBMCs from a single 57-donor T2DM cohort",
     "readout": "microfluidic chromatin imaging and representation learning"
    },
+   "marks": "26,35,21;79,87,87;151,155,51;239,250,98;398,406,57",
    "pre": []
   },
   {
@@ -40652,6 +43607,7 @@ window.MGA = {
     "system": "human dermal fibroblasts (10 y and 75 y), 3D collagen gels, in vitro",
     "readout": "pMLC and histone immunofluorescence, DRAQ7, Ki67, LDA of nuclear features"
    },
+   "marks": "6,12,65;13,24,79;84,92,73;112,119,22;121,129,28;241,248,27;363,370,26;403,416,4;448,455,15",
    "pre": [
     {
      "id": "jain2013modular.1",
@@ -40681,6 +43637,7 @@ window.MGA = {
     "system": "human dermal fibroblasts (10 y and 75 y), 3D collagen gels, in vitro",
     "readout": "bulk RNA-seq, pathway enrichment"
    },
+   "marks": "5,12,88;204,217,38;255,264,14;320,331,79",
    "pre": []
   },
   {
@@ -40705,6 +43662,7 @@ window.MGA = {
     "system": "human dermal fibroblasts (10 y and 75 y), 3D collagen gels, in vitro",
     "readout": "pSmad2/3, aSMA, F-actin, COL1A1, FN1 immunofluorescence; bulk RNA-seq"
    },
+   "marks": "0,5,52;13,20,15;72,79,5;81,87,74",
    "pre": [],
    "background": [
     {
@@ -40743,6 +43701,7 @@ window.MGA = {
     "system": "human dermal fibroblasts (10 y and 75 y), tensed 3D collagen gels, in vitro",
     "readout": "bulk RNA-seq, pathway-enrichment network"
    },
+   "marks": "22,27,52;28,39,36;356,362,74;369,374,56;386,391,53",
    "pre": [],
    "background": [
     {
@@ -40773,6 +43732,7 @@ window.MGA = {
     "system": "human dermal fibroblasts (10 y and 75 y), tensed 3D collagen gels, in vitro",
     "readout": "ATAC-seq, correlation with RNA-seq"
    },
+   "marks": "12,23,79;50,59,21;103,108,52;179,192,34",
    "pre": []
   },
   {
@@ -40797,6 +43757,7 @@ window.MGA = {
     "system": "human dermal fibroblasts (10 y and 75 y), tensed 3D collagen gels, in vitro",
     "readout": "ATAC-seq motif enrichment, gene-motif weight scores, diffTF regulatory network"
    },
+   "marks": "192,197,52;427,430,76",
    "pre": []
   },
   {
@@ -40821,6 +43782,7 @@ window.MGA = {
     "system": "young and old human dermal fibroblasts in tensed 3D collagen gels, in vitro",
     "readout": "JUNB/JUND/HOXB13 colocalization with RNA Pol II Ser5; aSMA and COL1A1 after siRNA or inhibitors"
    },
+   "marks": "6,11,52;45,59,60;60,74,33;329,333,47;338,344,74;403,418,34",
    "pre": []
   },
   {
@@ -40845,6 +43807,7 @@ window.MGA = {
     "system": "human dermal fibroblasts (10 y and 75 y), 3D collagen gels, in vitro",
     "readout": "combined RNA-seq, ATAC-seq and AP-1 perturbation"
    },
+   "marks": "49,54,52;90,105,36;115,121,65;122,133,79;216,221,46;278,287,21;354,375,35",
    "pre": [
     {
      "id": "roy2020rejuvenation.2",
@@ -40874,6 +43837,7 @@ window.MGA = {
     "system": "young and old human dermal fibroblasts in 3D collagen gels",
     "readout": "upregulated-gene counts and overlaps for YRT vs YRC, ORT vs ORC, YNT vs YNC, and ONT vs ONC"
    },
+   "marks": "22,27,52;28,39,36;61,72,79",
    "pre": []
   },
   {
@@ -40898,6 +43862,7 @@ window.MGA = {
     "system": "young and old human dermal fibroblasts after TGF-β, with kinase or AP-1 inhibitors",
     "readout": "JUNB costaining with RNA pol II s5"
    },
+   "marks": "95,102,15;132,146,60;147,161,33",
    "pre": []
   },
   {
@@ -40909,6 +43874,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "method",
+   "marks": "0,11,79;47,55,73;275,280,52",
    "pre": []
   },
   {
@@ -40920,6 +43886,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "interpretation",
+   "marks": "13,18,52;19,30,36;96,107,79",
    "pre": []
   },
   {
@@ -40931,6 +43898,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "finding",
+   "marks": "97,105,85;169,178,64;257,276,71",
    "pre": [
     {
      "id": "chen2023multiphoton.1",
@@ -40947,6 +43915,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "interpretation",
+   "marks": "127,133,46;143,151,73;158,167,66;215,224,87;241,249,85",
    "pre": []
   },
   {
@@ -40966,6 +43935,7 @@ window.MGA = {
     "system": "T cells and human stromal fibroblasts treated with secretome from 3 healthy and 3 prostate-cancer donors, in vitro",
     "readout": "220-feature random-forest classification of Hoechst chromatin images"
    },
+   "marks": "20,31,79;62,71,61;141,147,50;210,217,15;231,240,21;285,295,98;450,458,87",
    "pre": [
     {
      "id": "afarani2026pbmc.7",
@@ -41003,6 +43973,7 @@ window.MGA = {
     "system": "T cells treated with donor secretome, in vitro",
     "readout": "CD25 intensity, proliferation, 220-feature random-forest accuracy"
    },
+   "marks": "19,25,50;37,46,61;108,121,38;164,173,21;413,421,73",
    "pre": []
   },
   {
@@ -41028,6 +43999,7 @@ window.MGA = {
     "readout": "random-forest accuracy, nuclear minor-axis length, α-SMA and actin immunofluorescence"
    },
    "caveat": "CAVEAT (Fig. 3d). The paper says: the caption of Fig. 3 (PDF p. 7) describes panel d as \"Quantification of the mean α-SMA intensity in the cytoplasm for young (top) and aged (bottom) fibroblasts\". What is wrong: the printed panels (PDF p. 6, checked at 300 dpi) are titled \"mean_Asma_cyto by condition\" (top) and \"mean_Actin_cyto by condition\" (bottom), each with the conditions CTRL, Healthy and ProstateStage4, and have no young/aged split; the Results text agrees with the panels (\"Fig. 3c and d-top\" for α-SMA, \"Fig. 3d, bottom\" for actin). Correct reading: top = cytoplasmic α-SMA, bottom = cytoplasmic actin, both in young-donor fibroblasts (as in panel c); the caption’s \"young (top) and aged (bottom)\" is a caption error. This claim follows the panels and the text.",
+   "marks": "12,23,79;105,111,50;123,132,61;272,277,47;282,287,5;374,384,98",
    "pre": []
   },
   {
@@ -41052,6 +44024,7 @@ window.MGA = {
     "system": "aged versus young human stromal fibroblasts, in vitro",
     "readout": "random-forest accuracy, i80_i20, H3K9ac intensity distributions"
    },
+   "marks": "0,11,79;17,28,46;85,91,50;136,145,21;286,295,61;325,332,15;333,339,27",
    "pre": []
   },
   {
@@ -41071,6 +44044,7 @@ window.MGA = {
     "system": "1:9 diluted whole blood from 3 healthy and 2 prostate-cancer donors, microfluidic chip",
     "readout": "gap-wise cell clearance, StarDist cell counts, viability (live/dead)"
    },
+   "marks": "35,44,61;258,269,79;380,386,50",
    "pre": []
   },
   {
@@ -41095,6 +44069,7 @@ window.MGA = {
     "system": "aged fibroblasts on the secretome-isolation chip",
     "readout": "random-forest accuracy and cross-validated ROC AUC on Hoechst images"
    },
+   "marks": "0,16,46;36,45,61;84,90,50;345,360,22;361,372,23",
    "pre": []
   },
   {
@@ -41119,6 +44094,7 @@ window.MGA = {
     "system": "young and aged primary fibroblasts exposed to secretome of healthy donors or prostate-cancer patients",
     "readout": "H3K9ac immunofluorescence features added to the chromatin classifier"
    },
+   "marks": "12,23,27;110,126,46;209,215,50;245,254,61",
    "pre": []
   },
   {
@@ -41130,6 +44106,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "interpretation",
+   "marks": "68,77,61;126,132,50;225,235,29;270,279,21;289,305,46;497,507,79",
    "pre": []
   },
   {
@@ -41142,6 +44119,7 @@ window.MGA = {
    "checked": "2026-12-03",
    "kind": "review",
    "caveat": "CAVEAT (prior cohorts, claim kept as the paper states it). The paper says: ref. 21 (Challa et al. 2023, challa2023liquidbiopsy) had 150 patients for cancer detection and ref. 22 (Afarani et al. 2026, afarani2026pbmc) 60 patients for metabolic disorders (Discussion, PDF p. 10, digits checked on a 300 dpi crop). What is wrong: Challa et al. studied 10 healthy controls and 40 patients (10 healthy and 10 pan-tumor patients for the control-versus-tumor step, and 30 proton-therapy patients; challa2023liquidbiopsy claims .1 and .2); no cohort of 150 appears in that paper. A cohort of 150 cancer patients and 50 healthy volunteers is that of Schlüter et al. 2026 (schluter2026trajectories claim .1), which this paper does not cite (it is not in the reference list), so no pre edge to it is possible. Ref. 22 has 57 people (afarani2026pbmc claim .1), so \"60\" looks like rounding. Correct statement: previous PBMC cohorts were 50 people (10 controls, 40 patients) in ref. 21 and 57 in ref. 22.",
+   "marks": "54,63,21;103,109,50;280,290,61",
    "pre": []
   },
   {
@@ -41153,6 +44131,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "review",
+   "marks": "52,62,83;66,70,63;71,77,46;110,129,71;189,195,65",
    "pre": [
     {
      "id": "waller2005aging.1",
@@ -41181,6 +44160,7 @@ window.MGA = {
     "system": "IMR-90 human fetal lung fibroblasts (public RNA-seq and cistromic data)",
     "readout": "hierarchical clustering of regulatory profiles and RNA-seq expression"
    },
+   "marks": "7,15,7;52,63,79;306,313,88",
    "pre": [
     {
      "id": "roy2018confined.1",
@@ -41214,6 +44194,7 @@ window.MGA = {
     "system": "IMR-90 cells, public Hi-C",
     "readout": "interchromosomal Hi-C contact frequencies and TAD-level contacts"
    },
+   "marks": "0,16,31;17,21,32;44,52,7",
    "pre": []
   },
   {
@@ -41238,6 +44219,7 @@ window.MGA = {
     "system": "IMR-90 cells",
     "readout": "Pearson correlation of 48 regulatory features versus scaled Hi-C contacts"
    },
+   "marks": "45,52,88;148,156,7;263,267,32",
    "pre": []
   },
   {
@@ -41262,6 +44244,7 @@ window.MGA = {
     "system": "IMR-90 and other human lung fibroblast TR-target data (hTFtarget)",
     "readout": "hypergeometric enrichment of TR targets and interchromosomal Hi-C"
    },
+   "marks": "29,39,79;63,76,34;117,125,7;361,377,31;378,382,32",
    "pre": []
   },
   {
@@ -41281,6 +44264,7 @@ window.MGA = {
     "system": "IMR-90 interchromosomal Hi-C",
     "readout": "LAS submatrices pruned by regulatory correlation; pathway enrichment"
    },
+   "marks": "36,44,7;65,81,31;222,226,32",
    "pre": [
     {
      "id": "belyaeva2017hotspots.1",
@@ -41310,6 +44294,7 @@ window.MGA = {
     "system": "IMR-90 DNA-MERFISH (public dataset)",
     "readout": "cell-normalized Euclidean distances between probes"
    },
+   "marks": "34,42,7;305,309,32;325,341,31",
    "pre": []
   },
   {
@@ -41334,6 +44319,7 @@ window.MGA = {
     "system": "human dermal fibroblasts (GM09503), in vitro",
     "readout": "DNA-FISH and pRNA Pol II immunofluorescence"
    },
+   "marks": "20,28,7;42,59,34;98,104,65;105,116,79;231,245,60;246,260,33",
    "pre": []
   },
   {
@@ -41358,6 +44344,7 @@ window.MGA = {
     "system": "IMR-90 and GM12878 cells",
     "readout": "RNA-seq activity of adhesome genes"
    },
+   "marks": "62,70,7;117,128,79",
    "pre": []
   },
   {
@@ -41382,6 +44369,7 @@ window.MGA = {
     "system": "IMR-90, A549, HepG2, HEK293 and GM12878 cells",
     "readout": "ChIP-seq targets of regulators at adhesome genes"
    },
+   "marks": "15,28,34;59,67,7;82,93,79",
    "pre": []
   },
   {
@@ -41406,6 +44394,7 @@ window.MGA = {
     "system": "IMR-90 MERFISH chromatin tracing data",
     "readout": "3D distances between probes of predicted gene pairs"
    },
+   "marks": "48,56,7",
    "pre": []
   },
   {
@@ -41417,6 +44406,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "interpretation",
+   "marks": "43,51,7;94,107,34;135,147,24;151,165,33",
    "pre": []
   },
   {
@@ -41437,6 +44427,7 @@ window.MGA = {
     "readout": "confocal DNA-stained nuclear crops on 16 imaging plates"
    },
    "caveat": "CAVEAT (version). The PDF in the repository is the Article-in-Press version (PDF p. 1: \"Article in Press\", early release): page and figure numbers in the `where` fields of this paper refer to it and may change in the final version; the text of the claims follows this version.",
+   "marks": "7,15,87;425,432,15;504,510,50",
    "pre": [
     {
      "id": "challa2023liquidbiopsy.2",
@@ -41478,6 +44469,7 @@ window.MGA = {
     "system": "PBMCs from the longitudinal radiation-therapy cohort",
     "readout": "ResNet-18 cell-level classifiers evaluated on held-out plates, balanced accuracy"
    },
+   "marks": "11,22,98;75,81,15;118,124,50",
    "pre": []
   },
   {
@@ -41502,6 +44494,7 @@ window.MGA = {
     "system": "PBMCs from cancer patients and healthy volunteers",
     "readout": "attention-based MIL, macro-F1 and balanced accuracy"
    },
+   "marks": "83,89,15;90,100,98;126,132,50;774,785,23",
    "pre": []
   },
   {
@@ -41521,6 +44514,7 @@ window.MGA = {
     "system": "cancer patients on plates 2–14",
     "readout": "similarity-to-healthy score from held-out cell-level classifiers"
    },
+   "marks": "436,442,50",
    "pre": []
   },
   {
@@ -41569,6 +44563,7 @@ window.MGA = {
     "system": "head-and-neck cancer patients in the longitudinal cohort",
     "readout": "leave-one-patient-out attention-based MIL"
    },
+   "marks": "123,129,50",
    "pre": []
   },
   {
@@ -41591,6 +44586,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "interpretation",
+   "marks": "100,109,21;286,292,50",
    "pre": []
   },
   {
@@ -41602,6 +44598,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-11-18",
    "kind": "finding",
+   "marks": "15,18,83;156,170,71",
    "pre": []
   },
   {
@@ -41613,6 +44610,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "review",
+   "marks": "41,47,46;51,55,63;67,78,82;137,146,64;147,154,81",
    "pre": []
   }
  ],
@@ -41722,6 +44720,2740 @@ window.MGA = {
     "label": "Review (a summary of earlier work)"
    }
   ]
+ },
+ "glossary": {
+  "categories": [
+   {
+    "id": "mechanobiology",
+    "label": "Mechanobiology"
+   },
+   {
+    "id": "chromatin-nucleus",
+    "label": "Chromatin and nucleus"
+   },
+   {
+    "id": "cell-state",
+    "label": "Cell state"
+   },
+   {
+    "id": "signalling",
+    "label": "Signalling"
+   },
+   {
+    "id": "skin-matrix",
+    "label": "Skin and matrix"
+   },
+   {
+    "id": "methods",
+    "label": "Methods and readouts"
+   },
+   {
+    "id": "modelling",
+    "label": "Modelling"
+   }
+  ],
+  "terms": [
+   {
+    "id": "mechanotransduction",
+    "label": "mechanotransduction",
+    "category": "mechanobiology",
+    "definition": "How cells sense a mechanical cue and turn it into a biochemical or genomic response.",
+    "aliases": [
+     "mechanosensing",
+     "mechanosignalling",
+     "mechano-transduction"
+    ],
+    "levels": [
+     "cytoskeleton",
+     "nucleus",
+     "chromatin",
+     "transcription"
+    ],
+    "xref": {
+     "go": [
+      {
+       "id": "GO:0071260",
+       "label": "cellular response to mechanical stimulus",
+       "match": "broader"
+      }
+     ],
+     "mesh": [
+      {
+       "id": "D040542",
+       "label": "Mechanotransduction, Cellular",
+       "match": "exact"
+      }
+     ]
+    }
+   },
+   {
+    "id": "mechanical-force",
+    "label": "mechanical force",
+    "category": "mechanobiology",
+    "definition": "A push, pull or stretch applied to or generated by a cell or tissue.",
+    "aliases": [
+     "force",
+     "mechanical stress",
+     "mechanical load",
+     "strain"
+    ],
+    "levels": [
+     "environment"
+    ],
+    "xref": {
+     "go": [
+      {
+       "id": "GO:0009612",
+       "label": "response to mechanical stimulus",
+       "match": "related"
+      }
+     ],
+     "mesh": [
+      {
+       "id": "D013314",
+       "label": "Stress, Mechanical",
+       "match": "close"
+      }
+     ]
+    }
+   },
+   {
+    "id": "substrate-stiffness",
+    "label": "substrate stiffness",
+    "category": "mechanobiology",
+    "definition": "How resistant the surface or matrix under a cell is to being deformed.",
+    "aliases": [
+     "stiffness",
+     "rigidity",
+     "Young's modulus",
+     "elastic modulus"
+    ],
+    "levels": [
+     "environment"
+    ],
+    "xref": {
+     "mesh": [
+      {
+       "id": "D055119",
+       "label": "Elastic Modulus",
+       "match": "close"
+      }
+     ]
+    }
+   },
+   {
+    "id": "cell-geometry",
+    "label": "cell shape and confinement",
+    "category": "mechanobiology",
+    "definition": "The shape a cell is forced into, for example by a printed adhesive pattern or lateral confinement.",
+    "aliases": [
+     "cell geometry",
+     "micropattern",
+     "lateral confinement",
+     "aspect ratio"
+    ],
+    "levels": [
+     "environment"
+    ],
+    "xref": {
+     "go": [
+      {
+       "id": "GO:0008360",
+       "label": "regulation of cell shape",
+       "match": "close"
+      }
+     ],
+     "mesh": [
+      {
+       "id": "D048430",
+       "label": "Cell Shape",
+       "match": "close"
+      }
+     ]
+    }
+   },
+   {
+    "id": "contractility",
+    "label": "contractility",
+    "category": "mechanobiology",
+    "definition": "The pulling force a cell makes with actin and myosin.",
+    "aliases": [
+     "actomyosin contractility",
+     "myosin II",
+     "cell contraction"
+    ],
+    "levels": [
+     "cytoskeleton"
+    ],
+    "xref": {
+     "go": [
+      {
+       "id": "GO:0042641",
+       "label": "actomyosin",
+       "match": "close"
+      }
+     ],
+     "mesh": [
+      {
+       "id": "D000205",
+       "label": "Actomyosin",
+       "match": "close"
+      }
+     ]
+    }
+   },
+   {
+    "id": "actin-cytoskeleton",
+    "label": "actin cytoskeleton",
+    "category": "mechanobiology",
+    "definition": "The network of actin filaments that gives a cell its shape and generates force.",
+    "aliases": [
+     "F-actin",
+     "actin filaments",
+     "actin"
+    ],
+    "broader": [
+     "cytoskeleton"
+    ],
+    "levels": [
+     "cytoskeleton"
+    ],
+    "xref": {
+     "go": [
+      {
+       "id": "GO:0015629",
+       "label": "actin cytoskeleton",
+       "match": "exact"
+      }
+     ],
+     "mesh": [
+      {
+       "id": "D008841",
+       "label": "Actin Cytoskeleton",
+       "match": "exact"
+      }
+     ]
+    }
+   },
+   {
+    "id": "stress-fibre",
+    "label": "stress fibre",
+    "category": "mechanobiology",
+    "definition": "A bundle of actin and myosin that spans a cell and carries tension.",
+    "aliases": [
+     "stress fiber"
+    ],
+    "broader": [
+     "actin-cytoskeleton"
+    ],
+    "levels": [
+     "cytoskeleton"
+    ],
+    "xref": {
+     "go": [
+      {
+       "id": "GO:0001725",
+       "label": "stress fiber",
+       "match": "exact"
+      }
+     ],
+     "mesh": [
+      {
+       "id": "D022502",
+       "label": "Stress Fibers",
+       "match": "exact"
+      }
+     ]
+    }
+   },
+   {
+    "id": "focal-adhesion",
+    "label": "focal adhesion",
+    "category": "mechanobiology",
+    "definition": "A protein cluster where a cell anchors to the matrix and force is passed in and out.",
+    "aliases": [
+     "adhesome",
+     "FA"
+    ],
+    "levels": [
+     "cytoskeleton"
+    ],
+    "xref": {
+     "go": [
+      {
+       "id": "GO:0005925",
+       "label": "focal adhesion",
+       "match": "exact"
+      }
+     ],
+     "mesh": [
+      {
+       "id": "D022001",
+       "label": "Focal Adhesions",
+       "match": "exact"
+      }
+     ]
+    }
+   },
+   {
+    "id": "integrin",
+    "label": "integrin",
+    "category": "mechanobiology",
+    "definition": "A receptor that binds the matrix outside and the cytoskeleton inside the cell.",
+    "aliases": [
+     "integrins"
+    ],
+    "levels": [
+     "cytoskeleton"
+    ],
+    "xref": {
+     "go": [
+      {
+       "id": "GO:0008305",
+       "label": "integrin complex",
+       "match": "exact"
+      }
+     ],
+     "mesh": [
+      {
+       "id": "D016023",
+       "label": "Integrins",
+       "match": "exact"
+      }
+     ]
+    }
+   },
+   {
+    "id": "cytoskeleton",
+    "label": "cytoskeleton",
+    "category": "mechanobiology",
+    "definition": "The internal scaffold of actin, microtubules and intermediate filaments.",
+    "aliases": [
+     "cytoskeletal"
+    ],
+    "levels": [
+     "cytoskeleton"
+    ],
+    "xref": {
+     "go": [
+      {
+       "id": "GO:0005856",
+       "label": "cytoskeleton",
+       "match": "exact"
+      }
+     ],
+     "mesh": [
+      {
+       "id": "D003599",
+       "label": "Cytoskeleton",
+       "match": "exact"
+      }
+     ]
+    }
+   },
+   {
+    "id": "traction-force",
+    "label": "traction force",
+    "category": "mechanobiology",
+    "definition": "The force a cell exerts on the surface under it, often measured by how it moves embedded beads.",
+    "aliases": [
+     "traction",
+     "traction force microscopy"
+    ],
+    "levels": [
+     "cytoskeleton"
+    ],
+    "xref_note": "No GO term or MeSH descriptor for cell traction force (MeSH Traction is orthopaedic traction)."
+   },
+   {
+    "id": "yap-taz",
+    "label": "YAP/TAZ (Hippo pathway)",
+    "category": "mechanobiology",
+    "definition": "Two transcription co-regulators that move into the nucleus when a cell is stretched or stiffly anchored.",
+    "aliases": [
+     "YAP",
+     "TAZ",
+     "Hippo signalling"
+    ],
+    "levels": [
+     "cytoskeleton"
+    ],
+    "xref": {
+     "go": [
+      {
+       "id": "GO:0035329",
+       "label": "hippo signaling",
+       "match": "exact"
+      }
+     ],
+     "mesh": [
+      {
+       "id": "D000090683",
+       "label": "Hippo Signaling Pathway",
+       "match": "exact"
+      },
+      {
+       "id": "D000091102",
+       "label": "YAP-Signaling Proteins",
+       "match": "exact"
+      }
+     ]
+    }
+   },
+   {
+    "id": "mrtf-srf",
+    "label": "MRTF–SRF (MKL1)",
+    "category": "mechanobiology",
+    "definition": "An actin-sensing pair: MKL1/MRTF enters the nucleus when actin polymerises and switches on SRF genes.",
+    "aliases": [
+     "MKL1",
+     "MRTF-A",
+     "SRF"
+    ],
+    "levels": [
+     "cytoskeleton"
+    ],
+    "xref": {
+     "mesh": [
+      {
+       "id": "D026362",
+       "label": "Serum Response Factor",
+       "match": "related"
+      }
+     ]
+    }
+   },
+   {
+    "id": "prestress",
+    "label": "prestress",
+    "category": "mechanobiology",
+    "definition": "A standing tension in the cytoskeleton and nucleus that exists before any outside load is added.",
+    "aliases": [
+     "pre-stress",
+     "tensegrity"
+    ],
+    "levels": [
+     "cytoskeleton"
+    ],
+    "xref_note": "No GO term or MeSH descriptor for cellular prestress or tensegrity."
+   },
+   {
+    "id": "cell-migration",
+    "label": "cell migration",
+    "category": "mechanobiology",
+    "definition": "Directed movement of a cell across a surface or through tissue.",
+    "aliases": [
+     "migration",
+     "cell movement"
+    ],
+    "levels": [
+     "cell-state"
+    ],
+    "xref": {
+     "go": [
+      {
+       "id": "GO:0016477",
+       "label": "cell migration",
+       "match": "exact"
+      }
+     ],
+     "mesh": [
+      {
+       "id": "D002465",
+       "label": "Cell Movement",
+       "match": "exact"
+      }
+     ]
+    }
+   },
+   {
+    "id": "nucleus",
+    "label": "cell nucleus",
+    "category": "chromatin-nucleus",
+    "definition": "The membrane-bound compartment that holds the chromosomes.",
+    "aliases": [
+     "nucleus",
+     "nuclear",
+     "nuclei"
+    ],
+    "levels": [
+     "nucleus"
+    ],
+    "xref": {
+     "go": [
+      {
+       "id": "GO:0005634",
+       "label": "nucleus",
+       "match": "exact"
+      }
+     ],
+     "mesh": [
+      {
+       "id": "D002467",
+       "label": "Cell Nucleus",
+       "match": "exact"
+      }
+     ]
+    }
+   },
+   {
+    "id": "nuclear-shape",
+    "label": "nuclear shape and size",
+    "category": "chromatin-nucleus",
+    "definition": "The outline, area and volume of the nucleus, used as a readout of force and chromatin state.",
+    "aliases": [
+     "nuclear morphology",
+     "nuclear area",
+     "nuclear aspect ratio"
+    ],
+    "broader": [
+     "nucleus"
+    ],
+    "levels": [
+     "nucleus"
+    ],
+    "xref": {
+     "go": [
+      {
+       "id": "GO:0097298",
+       "label": "regulation of nucleus size",
+       "match": "close"
+      }
+     ],
+     "mesh": [
+      {
+       "id": "D053144",
+       "label": "Cell Nucleus Shape",
+       "match": "exact"
+      }
+     ]
+    }
+   },
+   {
+    "id": "nuclear-mechanics",
+    "label": "nuclear mechanics",
+    "category": "chromatin-nucleus",
+    "definition": "How stiff, viscous or tense the nucleus is.",
+    "aliases": [
+     "nuclear stiffness",
+     "nuclear tension"
+    ],
+    "levels": [
+     "nucleus"
+    ],
+    "xref_note": "No GO term or MeSH descriptor for the mechanics of the nucleus."
+   },
+   {
+    "id": "nuclear-envelope",
+    "label": "nuclear envelope",
+    "category": "chromatin-nucleus",
+    "definition": "The double membrane around the nucleus, with the lamina and pores.",
+    "aliases": [
+     "nuclear membrane"
+    ],
+    "broader": [
+     "nucleus"
+    ],
+    "levels": [
+     "envelope"
+    ],
+    "xref": {
+     "go": [
+      {
+       "id": "GO:0005635",
+       "label": "nuclear envelope",
+       "match": "exact"
+      }
+     ],
+     "mesh": [
+      {
+       "id": "D009685",
+       "label": "Nuclear Envelope",
+       "match": "exact"
+      }
+     ]
+    }
+   },
+   {
+    "id": "lamina",
+    "label": "nuclear lamina and lamins",
+    "category": "chromatin-nucleus",
+    "definition": "A protein mesh under the nuclear envelope (lamin A/C, B) that sets nuclear stiffness and anchors chromatin.",
+    "aliases": [
+     "lamin A/C",
+     "lamin",
+     "LMNA"
+    ],
+    "broader": [
+     "nuclear-envelope"
+    ],
+    "levels": [
+     "envelope"
+    ],
+    "xref": {
+     "go": [
+      {
+       "id": "GO:0005652",
+       "label": "nuclear lamina",
+       "match": "exact"
+      }
+     ],
+     "mesh": [
+      {
+       "id": "D034881",
+       "label": "Nuclear Lamina",
+       "match": "exact"
+      },
+      {
+       "id": "D034904",
+       "label": "Lamin Type A",
+       "match": "exact"
+      }
+     ]
+    }
+   },
+   {
+    "id": "linc",
+    "label": "LINC complex",
+    "category": "chromatin-nucleus",
+    "definition": "The protein bridge (nesprin and SUN) that links the cytoskeleton to the nuclear lamina and passes force into the nucleus.",
+    "aliases": [
+     "nesprin",
+     "SUN domain",
+     "LINC"
+    ],
+    "broader": [
+     "nuclear-envelope"
+    ],
+    "levels": [
+     "envelope"
+    ],
+    "xref_note": "No MeSH descriptor; GO has no term for the LINC complex of somatic cells (GO:0034993 is a meiotic complex)."
+   },
+   {
+    "id": "chromatin",
+    "label": "chromatin",
+    "category": "chromatin-nucleus",
+    "definition": "DNA together with its histones and other proteins, as packed in the nucleus.",
+    "aliases": [
+     "chromatin state"
+    ],
+    "levels": [
+     "chromatin"
+    ],
+    "xref": {
+     "go": [
+      {
+       "id": "GO:0000785",
+       "label": "chromatin",
+       "match": "exact"
+      }
+     ],
+     "mesh": [
+      {
+       "id": "D002843",
+       "label": "Chromatin",
+       "match": "exact"
+      }
+     ]
+    }
+   },
+   {
+    "id": "heterochromatin",
+    "label": "heterochromatin",
+    "category": "chromatin-nucleus",
+    "definition": "Tightly packed, mostly silent chromatin, marked by H3K9me3 and HP1.",
+    "aliases": [
+     "H3K9me3 chromatin",
+     "HP1"
+    ],
+    "broader": [
+     "chromatin"
+    ],
+    "levels": [
+     "chromatin"
+    ],
+    "xref": {
+     "go": [
+      {
+       "id": "GO:0000792",
+       "label": "heterochromatin",
+       "match": "exact"
+      }
+     ],
+     "mesh": [
+      {
+       "id": "D006570",
+       "label": "Heterochromatin",
+       "match": "exact"
+      }
+     ]
+    }
+   },
+   {
+    "id": "euchromatin",
+    "label": "euchromatin",
+    "category": "chromatin-nucleus",
+    "definition": "Loosely packed, mostly active chromatin.",
+    "aliases": [
+     "open chromatin"
+    ],
+    "broader": [
+     "chromatin"
+    ],
+    "levels": [
+     "chromatin"
+    ],
+    "xref": {
+     "go": [
+      {
+       "id": "GO:0000791",
+       "label": "euchromatin",
+       "match": "exact"
+      }
+     ],
+     "mesh": [
+      {
+       "id": "D022041",
+       "label": "Euchromatin",
+       "match": "exact"
+      }
+     ]
+    }
+   },
+   {
+    "id": "chromatin-compaction",
+    "label": "chromatin compaction",
+    "category": "chromatin-nucleus",
+    "definition": "How densely the chromatin is packed, from condensed to decondensed.",
+    "aliases": [
+     "condensation",
+     "decondensation"
+    ],
+    "broader": [
+     "chromatin"
+    ],
+    "levels": [
+     "chromatin"
+    ],
+    "xref": {
+     "go": [
+      {
+       "id": "GO:0030261",
+       "label": "chromosome condensation",
+       "match": "close"
+      }
+     ],
+     "mesh": [
+      {
+       "id": "D042002",
+       "label": "Chromatin Assembly and Disassembly",
+       "match": "broader"
+      }
+     ]
+    }
+   },
+   {
+    "id": "chromatin-dynamics",
+    "label": "chromatin dynamics",
+    "category": "chromatin-nucleus",
+    "definition": "How fast chromatin and its proteins move and exchange in a living nucleus.",
+    "aliases": [
+     "chromatin mobility",
+     "chromatin motion"
+    ],
+    "levels": [
+     "chromatin"
+    ],
+    "xref_note": "No GO term or MeSH descriptor for the movement of chromatin in the nucleus."
+   },
+   {
+    "id": "histone",
+    "label": "histone",
+    "category": "chromatin-nucleus",
+    "definition": "The proteins DNA is wrapped around in a nucleosome.",
+    "aliases": [
+     "histones",
+     "H2B"
+    ],
+    "levels": [
+     "chromatin"
+    ],
+    "xref": {
+     "go": [
+      {
+       "id": "GO:0000786",
+       "label": "nucleosome",
+       "match": "related"
+      }
+     ],
+     "mesh": [
+      {
+       "id": "D006657",
+       "label": "Histones",
+       "match": "exact"
+      }
+     ]
+    }
+   },
+   {
+    "id": "histone-acetylation",
+    "label": "histone acetylation",
+    "category": "chromatin-nucleus",
+    "definition": "Acetyl groups on histone tails, usually linked to open, active chromatin.",
+    "aliases": [
+     "HDAC",
+     "HAT",
+     "H3K9ac",
+     "H3K27ac"
+    ],
+    "broader": [
+     "histone"
+    ],
+    "levels": [
+     "chromatin"
+    ],
+    "xref": {
+     "mesh": [
+      {
+       "id": "D000107",
+       "label": "Acetylation",
+       "match": "broader"
+      }
+     ]
+    }
+   },
+   {
+    "id": "histone-methylation",
+    "label": "histone methylation",
+    "category": "chromatin-nucleus",
+    "definition": "Methyl groups on histone tails such as H3K9me3 and H3K27me3; can silence or activate.",
+    "aliases": [
+     "H3K27me3",
+     "H3K4me3",
+     "EZH2",
+     "polycomb"
+    ],
+    "broader": [
+     "histone"
+    ],
+    "levels": [
+     "chromatin"
+    ],
+    "xref": {
+     "mesh": [
+      {
+       "id": "D008745",
+       "label": "Methylation",
+       "match": "broader"
+      }
+     ]
+    }
+   },
+   {
+    "id": "epigenetic",
+    "label": "epigenetic regulation",
+    "category": "chromatin-nucleus",
+    "definition": "Heritable control of gene activity that does not change the DNA sequence.",
+    "aliases": [
+     "epigenetics",
+     "epigenome",
+     "epigenetic state"
+    ],
+    "levels": [
+     "chromatin"
+    ],
+    "xref": {
+     "go": [
+      {
+       "id": "GO:0040029",
+       "label": "epigenetic regulation of gene expression",
+       "match": "exact"
+      }
+     ],
+     "mesh": [
+      {
+       "id": "D044127",
+       "label": "Epigenesis, Genetic",
+       "match": "exact"
+      }
+     ]
+    }
+   },
+   {
+    "id": "chromosome-territory",
+    "label": "chromosome territory",
+    "category": "chromatin-nucleus",
+    "definition": "The region of the nucleus one chromosome occupies, and where it sits.",
+    "aliases": [
+     "chromosome positioning",
+     "chromosome position"
+    ],
+    "levels": [
+     "genome"
+    ],
+    "xref": {
+     "mesh": [
+      {
+       "id": "D045584",
+       "label": "Chromosome Positioning",
+       "match": "close"
+      }
+     ]
+    }
+   },
+   {
+    "id": "genome-3d",
+    "label": "3D genome organisation",
+    "category": "chromatin-nucleus",
+    "definition": "How the genome is folded in space and which regions touch.",
+    "aliases": [
+     "genome architecture",
+     "nuclear organisation",
+     "interchromosomal contacts"
+    ],
+    "levels": [
+     "genome"
+    ],
+    "xref_note": "No MeSH descriptor or GO term for 3D genome organisation as a whole."
+   },
+   {
+    "id": "hi-c",
+    "label": "Hi-C",
+    "category": "chromatin-nucleus",
+    "definition": "A sequencing method that maps which DNA regions are close together in the nucleus.",
+    "aliases": [
+     "chromosome conformation capture",
+     "3C"
+    ],
+    "levels": [
+     "genome"
+    ],
+    "xref_note": "No MeSH descriptor or GO term for Hi-C."
+   },
+   {
+    "id": "rna-pol-ii",
+    "label": "RNA polymerase II",
+    "category": "chromatin-nucleus",
+    "definition": "The enzyme that transcribes protein-coding genes.",
+    "aliases": [
+     "Pol II",
+     "RNAPII"
+    ],
+    "levels": [
+     "transcription"
+    ],
+    "xref": {
+     "go": [
+      {
+       "id": "GO:0005665",
+       "label": "RNA polymerase II, core complex",
+       "match": "exact"
+      }
+     ],
+     "mesh": [
+      {
+       "id": "D012319",
+       "label": "RNA Polymerase II",
+       "match": "exact"
+      }
+     ]
+    }
+   },
+   {
+    "id": "transcription",
+    "label": "transcription",
+    "category": "chromatin-nucleus",
+    "definition": "Copying a gene into RNA.",
+    "aliases": [
+     "transcriptional",
+     "transcriptional response"
+    ],
+    "levels": [
+     "transcription"
+    ],
+    "xref": {
+     "go": [
+      {
+       "id": "GO:0006351",
+       "label": "DNA-templated transcription",
+       "match": "exact"
+      }
+     ],
+     "mesh": [
+      {
+       "id": "D014158",
+       "label": "Transcription, Genetic",
+       "match": "exact"
+      }
+     ]
+    }
+   },
+   {
+    "id": "transcription-factor",
+    "label": "transcription factor",
+    "category": "chromatin-nucleus",
+    "definition": "A protein that binds DNA and turns genes on or off.",
+    "aliases": [
+     "TF",
+     "transcription factors"
+    ],
+    "levels": [
+     "transcription"
+    ],
+    "xref": {
+     "go": [
+      {
+       "id": "GO:0003700",
+       "label": "DNA-binding transcription factor activity",
+       "match": "close"
+      }
+     ],
+     "mesh": [
+      {
+       "id": "D014157",
+       "label": "Transcription Factors",
+       "match": "exact"
+      }
+     ]
+    }
+   },
+   {
+    "id": "gene-expression",
+    "label": "gene expression",
+    "category": "chromatin-nucleus",
+    "definition": "How strongly a gene is read out into RNA and protein.",
+    "aliases": [
+     "mRNA level",
+     "up-regulation",
+     "down-regulation",
+     "transcriptome"
+    ],
+    "levels": [
+     "transcription"
+    ],
+    "xref": {
+     "go": [
+      {
+       "id": "GO:0010467",
+       "label": "gene expression",
+       "match": "exact"
+      }
+     ],
+     "mesh": [
+      {
+       "id": "D015870",
+       "label": "Gene Expression",
+       "match": "exact"
+      }
+     ]
+    }
+   },
+   {
+    "id": "dna-damage",
+    "label": "DNA damage",
+    "category": "chromatin-nucleus",
+    "definition": "Breaks or lesions in DNA, often read out as γH2AX foci.",
+    "aliases": [
+     "double-strand breaks",
+     "γH2AX"
+    ],
+    "levels": [
+     "chromatin"
+    ],
+    "xref": {
+     "go": [
+      {
+       "id": "GO:0006974",
+       "label": "DNA damage response",
+       "match": "close"
+      }
+     ],
+     "mesh": [
+      {
+       "id": "D004249",
+       "label": "DNA Damage",
+       "match": "exact"
+      }
+     ]
+    }
+   },
+   {
+    "id": "cell-proliferation",
+    "label": "cell proliferation",
+    "category": "cell-state",
+    "definition": "Growth in cell number by division.",
+    "aliases": [
+     "proliferation",
+     "cell division"
+    ],
+    "levels": [
+     "cell-state"
+    ],
+    "xref": {
+     "go": [
+      {
+       "id": "GO:0008283",
+       "label": "cell population proliferation",
+       "match": "exact"
+      }
+     ],
+     "mesh": [
+      {
+       "id": "D049109",
+       "label": "Cell Proliferation",
+       "match": "exact"
+      }
+     ]
+    }
+   },
+   {
+    "id": "apoptosis",
+    "label": "apoptosis",
+    "category": "cell-state",
+    "definition": "Programmed cell death.",
+    "aliases": [
+     "apoptotic"
+    ],
+    "levels": [
+     "cell-state"
+    ],
+    "xref": {
+     "go": [
+      {
+       "id": "GO:0006915",
+       "label": "apoptotic process",
+       "match": "exact"
+      }
+     ],
+     "mesh": [
+      {
+       "id": "D017209",
+       "label": "Apoptosis",
+       "match": "exact"
+      }
+     ]
+    }
+   },
+   {
+    "id": "differentiation",
+    "label": "cell differentiation",
+    "category": "cell-state",
+    "definition": "A cell taking on a specialised identity.",
+    "aliases": [
+     "differentiated state"
+    ],
+    "levels": [
+     "cell-state"
+    ],
+    "xref": {
+     "go": [
+      {
+       "id": "GO:0030154",
+       "label": "cell differentiation",
+       "match": "exact"
+      }
+     ],
+     "mesh": [
+      {
+       "id": "D002454",
+       "label": "Cell Differentiation",
+       "match": "exact"
+      }
+     ]
+    }
+   },
+   {
+    "id": "dedifferentiation",
+    "label": "dedifferentiation",
+    "category": "cell-state",
+    "definition": "A specialised cell losing its identity and moving back toward a more primitive state.",
+    "aliases": [
+     "de-differentiation"
+    ],
+    "levels": [
+     "cell-state"
+    ],
+    "xref": {
+     "go": [
+      {
+       "id": "GO:0043697",
+       "label": "cell dedifferentiation",
+       "match": "exact"
+      }
+     ],
+     "mesh": [
+      {
+       "id": "D054337",
+       "label": "Cell Dedifferentiation",
+       "match": "exact"
+      }
+     ]
+    }
+   },
+   {
+    "id": "reprogramming",
+    "label": "cellular reprogramming",
+    "category": "cell-state",
+    "definition": "Forcing a cell to a different state, for example to pluripotency.",
+    "aliases": [
+     "reprogramming",
+     "reprogrammed"
+    ],
+    "levels": [
+     "cell-state"
+    ],
+    "xref": {
+     "mesh": [
+      {
+       "id": "D065150",
+       "label": "Cellular Reprogramming",
+       "match": "exact"
+      }
+     ]
+    }
+   },
+   {
+    "id": "ipsc",
+    "label": "pluripotency (iPSC)",
+    "category": "cell-state",
+    "definition": "The ability of a cell to become any cell type; iPSCs are adult cells reprogrammed to it.",
+    "aliases": [
+     "iPSC",
+     "ESC",
+     "Oct4"
+    ],
+    "levels": [
+     "cell-state"
+    ],
+    "xref": {
+     "mesh": [
+      {
+       "id": "D057026",
+       "label": "Induced Pluripotent Stem Cells",
+       "match": "exact"
+      }
+     ],
+     "cl": [
+      {
+       "id": "CL:0002248",
+       "label": "pluripotent stem cell",
+       "match": "close"
+      }
+     ]
+    }
+   },
+   {
+    "id": "stem-cell",
+    "label": "stem cell",
+    "category": "cell-state",
+    "definition": "A cell that can renew itself and give rise to specialised cells.",
+    "aliases": [
+     "progenitor"
+    ],
+    "levels": [
+     "cell-state"
+    ],
+    "xref": {
+     "go": [
+      {
+       "id": "GO:0019827",
+       "label": "stem cell population maintenance",
+       "match": "related"
+      }
+     ],
+     "mesh": [
+      {
+       "id": "D013234",
+       "label": "Stem Cells",
+       "match": "exact"
+      }
+     ],
+     "cl": [
+      {
+       "id": "CL:0000034",
+       "label": "stem cell",
+       "match": "exact"
+      }
+     ]
+    }
+   },
+   {
+    "id": "senescence",
+    "label": "cellular senescence",
+    "category": "cell-state",
+    "definition": "A stable stop of cell division, with an altered secretion programme.",
+    "aliases": [
+     "senescent"
+    ],
+    "levels": [
+     "cell-state"
+    ],
+    "xref": {
+     "go": [
+      {
+       "id": "GO:0090398",
+       "label": "cellular senescence",
+       "match": "exact"
+      }
+     ],
+     "mesh": [
+      {
+       "id": "D016922",
+       "label": "Cellular Senescence",
+       "match": "exact"
+      }
+     ]
+    }
+   },
+   {
+    "id": "ageing",
+    "label": "ageing",
+    "category": "cell-state",
+    "definition": "Progressive decline with age, of the organism, a tissue (skin) or a cell.",
+    "aliases": [
+     "aging",
+     "aged",
+     "skin ageing",
+     "photoageing"
+    ],
+    "levels": [
+     "cell-state",
+     "tissue"
+    ],
+    "xref": {
+     "mesh": [
+      {
+       "id": "D000375",
+       "label": "Aging",
+       "match": "exact"
+      },
+      {
+       "id": "D015595",
+       "label": "Skin Aging",
+       "match": "close"
+      }
+     ]
+    }
+   },
+   {
+    "id": "myofibroblast",
+    "label": "myofibroblast",
+    "category": "cell-state",
+    "definition": "A contractile, matrix-making fibroblast found in wounds and fibrosis; marked by α-SMA.",
+    "aliases": [
+     "α-SMA cell",
+     "activated fibroblast"
+    ],
+    "levels": [
+     "cell-state"
+    ],
+    "xref": {
+     "mesh": [
+      {
+       "id": "D058628",
+       "label": "Myofibroblasts",
+       "match": "exact"
+      }
+     ],
+     "cl": [
+      {
+       "id": "CL:0000186",
+       "label": "myofibroblast cell",
+       "match": "exact"
+      }
+     ]
+    }
+   },
+   {
+    "id": "fibrosis",
+    "label": "fibrosis",
+    "category": "cell-state",
+    "definition": "Excess scar-like matrix that stiffens a tissue.",
+    "aliases": [
+     "fibrotic",
+     "scarring"
+    ],
+    "levels": [
+     "cell-state",
+     "tissue"
+    ],
+    "xref": {
+     "mesh": [
+      {
+       "id": "D005355",
+       "label": "Fibrosis",
+       "match": "exact"
+      }
+     ]
+    }
+   },
+   {
+    "id": "wound-healing",
+    "label": "wound healing",
+    "category": "cell-state",
+    "definition": "The repair of tissue after injury.",
+    "aliases": [
+     "wound repair"
+    ],
+    "levels": [
+     "cell-state",
+     "tissue"
+    ],
+    "xref": {
+     "go": [
+      {
+       "id": "GO:0042060",
+       "label": "wound healing",
+       "match": "exact"
+      }
+     ],
+     "mesh": [
+      {
+       "id": "D014945",
+       "label": "Wound Healing",
+       "match": "exact"
+      }
+     ]
+    }
+   },
+   {
+    "id": "cancer",
+    "label": "cancer",
+    "category": "cell-state",
+    "definition": "Disease of uncontrolled growth; tumour, carcinoma, metastasis.",
+    "aliases": [
+     "tumour",
+     "neoplasm",
+     "carcinoma",
+     "metastasis"
+    ],
+    "levels": [
+     "cell-state",
+     "tissue"
+    ],
+    "xref": {
+     "mesh": [
+      {
+       "id": "D009369",
+       "label": "Neoplasms",
+       "match": "exact"
+      }
+     ]
+    }
+   },
+   {
+    "id": "diabetes",
+    "label": "diabetes",
+    "category": "cell-state",
+    "definition": "A disease of high blood glucose; here type 2 diabetes (T2DM).",
+    "aliases": [
+     "T2DM",
+     "diabetic"
+    ],
+    "levels": [
+     "cell-state",
+     "tissue"
+    ],
+    "xref": {
+     "mesh": [
+      {
+       "id": "D003920",
+       "label": "Diabetes Mellitus",
+       "match": "exact"
+      }
+     ]
+    }
+   },
+   {
+    "id": "tgf-beta",
+    "label": "TGF-β",
+    "category": "signalling",
+    "definition": "A signalling protein family that drives matrix production, fibroblast activation and cell state change.",
+    "aliases": [
+     "TGF-beta",
+     "TGFB1",
+     "transforming growth factor beta"
+    ],
+    "levels": [
+     "molecule",
+     "environment"
+    ],
+    "xref": {
+     "go": [
+      {
+       "id": "GO:0007179",
+       "label": "transforming growth factor beta receptor signaling pathway",
+       "match": "related"
+      }
+     ],
+     "mesh": [
+      {
+       "id": "D016212",
+       "label": "Transforming Growth Factor beta",
+       "match": "exact"
+      }
+     ]
+    }
+   },
+   {
+    "id": "latent-tgfb",
+    "label": "latent TGF-β",
+    "category": "signalling",
+    "definition": "TGF-β held inactive by its propeptide (LAP) and LTBP; force or protease release makes it active.",
+    "aliases": [
+     "LAP",
+     "LTBP",
+     "TGF-β activation"
+    ],
+    "broader": [
+     "tgf-beta"
+    ],
+    "levels": [
+     "molecule",
+     "environment"
+    ],
+    "xref": {
+     "go": [
+      {
+       "id": "GO:0050431",
+       "label": "transforming growth factor beta binding",
+       "match": "related"
+      }
+     ],
+     "mesh": [
+      {
+       "id": "D053779",
+       "label": "Latent TGF-beta Binding Proteins",
+       "match": "exact"
+      }
+     ]
+    }
+   },
+   {
+    "id": "tgfb-receptor",
+    "label": "TGF-β receptor",
+    "category": "signalling",
+    "definition": "The cell-surface receptor pair (TβRI/ALK5 and TβRII) that TGF-β binds.",
+    "aliases": [
+     "TβRI",
+     "TβRII",
+     "ALK5",
+     "TGFBR"
+    ],
+    "broader": [
+     "tgf-beta"
+    ],
+    "levels": [
+     "molecule"
+    ],
+    "xref": {
+     "go": [
+      {
+       "id": "GO:0070021",
+       "label": "transforming growth factor beta ligand-receptor complex",
+       "match": "related"
+      }
+     ],
+     "mesh": [
+      {
+       "id": "D018125",
+       "label": "Receptors, Transforming Growth Factor beta",
+       "match": "exact"
+      }
+     ]
+    }
+   },
+   {
+    "id": "smad",
+    "label": "SMAD proteins",
+    "category": "signalling",
+    "definition": "The intracellular messengers that carry the TGF-β signal to the nucleus.",
+    "aliases": [
+     "Smad2",
+     "Smad3",
+     "Smad4"
+    ],
+    "levels": [
+     "molecule"
+    ],
+    "xref": {
+     "go": [
+      {
+       "id": "GO:0060395",
+       "label": "SMAD protein signal transduction",
+       "match": "related"
+      }
+     ],
+     "mesh": [
+      {
+       "id": "D051785",
+       "label": "Smad Proteins",
+       "match": "exact"
+      }
+     ]
+    }
+   },
+   {
+    "id": "mmp",
+    "label": "matrix metalloproteinase",
+    "category": "signalling",
+    "definition": "An enzyme family that cuts matrix proteins and releases growth factors.",
+    "aliases": [
+     "MMP",
+     "MMP-9"
+    ],
+    "levels": [
+     "molecule",
+     "environment"
+    ],
+    "xref": {
+     "go": [
+      {
+       "id": "GO:0004222",
+       "label": "metalloendopeptidase activity",
+       "match": "broader"
+      }
+     ],
+     "mesh": [
+      {
+       "id": "D020782",
+       "label": "Matrix Metalloproteinases",
+       "match": "exact"
+      }
+     ]
+    }
+   },
+   {
+    "id": "cytokine",
+    "label": "cytokine",
+    "category": "signalling",
+    "definition": "A small secreted signalling protein, for example an interleukin.",
+    "aliases": [
+     "interleukin",
+     "IL-6"
+    ],
+    "levels": [
+     "molecule",
+     "environment"
+    ],
+    "xref": {
+     "go": [
+      {
+       "id": "GO:0005125",
+       "label": "cytokine activity",
+       "match": "exact"
+      }
+     ],
+     "mesh": [
+      {
+       "id": "D016207",
+       "label": "Cytokines",
+       "match": "exact"
+      }
+     ]
+    }
+   },
+   {
+    "id": "wnt",
+    "label": "Wnt/β-catenin (Lef1)",
+    "category": "signalling",
+    "definition": "A signalling pathway whose effector β-catenin works with Lef1 in the nucleus.",
+    "aliases": [
+     "β-catenin",
+     "Lef1"
+    ],
+    "levels": [
+     "molecule"
+    ],
+    "xref": {
+     "go": [
+      {
+       "id": "GO:0016055",
+       "label": "Wnt signaling pathway",
+       "match": "exact"
+      }
+     ],
+     "mesh": [
+      {
+       "id": "D060449",
+       "label": "Wnt Signaling Pathway",
+       "match": "exact"
+      },
+      {
+       "id": "D051176",
+       "label": "beta Catenin",
+       "match": "related"
+      }
+     ]
+    }
+   },
+   {
+    "id": "nf-kb",
+    "label": "NF-κB",
+    "category": "signalling",
+    "definition": "A transcription factor family that responds to stress and inflammation.",
+    "aliases": [
+     "NF-kB"
+    ],
+    "levels": [
+     "molecule"
+    ],
+    "xref": {
+     "mesh": [
+      {
+       "id": "D016328",
+       "label": "NF-kappa B",
+       "match": "exact"
+      }
+     ]
+    }
+   },
+   {
+    "id": "phosphorylation",
+    "label": "phosphorylation",
+    "category": "signalling",
+    "definition": "Adding a phosphate group to a protein to change its activity.",
+    "aliases": [
+     "phosphorylated"
+    ],
+    "levels": [
+     "molecule"
+    ],
+    "xref": {
+     "go": [
+      {
+       "id": "GO:0006468",
+       "label": "protein phosphorylation",
+       "match": "close"
+      }
+     ],
+     "mesh": [
+      {
+       "id": "D010766",
+       "label": "Phosphorylation",
+       "match": "exact"
+      }
+     ]
+    }
+   },
+   {
+    "id": "paracrine",
+    "label": "paracrine and bystander signalling",
+    "category": "signalling",
+    "definition": "Cells signalling to neighbours by secreted factors, including to cells not directly hit.",
+    "aliases": [
+     "bystander signalling",
+     "secretome"
+    ],
+    "levels": [
+     "environment"
+    ],
+    "xref": {
+     "go": [
+      {
+       "id": "GO:0038001",
+       "label": "paracrine signaling",
+       "match": "exact"
+      }
+     ],
+     "mesh": [
+      {
+       "id": "D019899",
+       "label": "Paracrine Communication",
+       "match": "exact"
+      },
+      {
+       "id": "D024201",
+       "label": "Bystander Effect",
+       "match": "related"
+      }
+     ]
+    }
+   },
+   {
+    "id": "oestrogen",
+    "label": "oestrogen",
+    "category": "signalling",
+    "definition": "Female sex hormone; its fall at menopause thins skin.",
+    "aliases": [
+     "estrogen",
+     "oestradiol",
+     "HRT"
+    ],
+    "levels": [
+     "molecule",
+     "environment"
+    ],
+    "xref": {
+     "go": [
+      {
+       "id": "GO:0043627",
+       "label": "response to estrogen",
+       "match": "related"
+      }
+     ],
+     "mesh": [
+      {
+       "id": "D004967",
+       "label": "Estrogens",
+       "match": "exact"
+      }
+     ]
+    }
+   },
+   {
+    "id": "skin",
+    "label": "skin",
+    "category": "skin-matrix",
+    "definition": "The outer organ: epidermis, dermis and subcutis.",
+    "aliases": [
+     "cutaneous"
+    ],
+    "levels": [
+     "tissue"
+    ],
+    "xref": {
+     "mesh": [
+      {
+       "id": "D012867",
+       "label": "Skin",
+       "match": "exact"
+      }
+     ],
+     "uberon": [
+      {
+       "id": "UBERON:0002097",
+       "label": "skin of body",
+       "match": "exact"
+      }
+     ]
+    }
+   },
+   {
+    "id": "epidermis",
+    "label": "epidermis",
+    "category": "skin-matrix",
+    "definition": "The outermost skin layer, mostly keratinocytes.",
+    "aliases": [
+     "epidermal"
+    ],
+    "broader": [
+     "skin"
+    ],
+    "levels": [
+     "tissue"
+    ],
+    "xref": {
+     "go": [
+      {
+       "id": "GO:0008544",
+       "label": "epidermis development",
+       "match": "related"
+      }
+     ],
+     "mesh": [
+      {
+       "id": "D004817",
+       "label": "Epidermis",
+       "match": "exact"
+      }
+     ],
+     "uberon": [
+      {
+       "id": "UBERON:0001003",
+       "label": "skin epidermis",
+       "match": "exact"
+      }
+     ]
+    }
+   },
+   {
+    "id": "dermis",
+    "label": "dermis",
+    "category": "skin-matrix",
+    "definition": "The connective-tissue skin layer under the epidermis, rich in collagen and fibroblasts.",
+    "aliases": [
+     "dermal"
+    ],
+    "broader": [
+     "skin"
+    ],
+    "levels": [
+     "tissue"
+    ],
+    "xref": {
+     "mesh": [
+      {
+       "id": "D020405",
+       "label": "Dermis",
+       "match": "exact"
+      }
+     ],
+     "uberon": [
+      {
+       "id": "UBERON:0002067",
+       "label": "dermis",
+       "match": "exact"
+      }
+     ]
+    }
+   },
+   {
+    "id": "papillary-dermis",
+    "label": "papillary dermis",
+    "category": "skin-matrix",
+    "definition": "The thin upper dermal layer with loose collagen, touching the epidermis.",
+    "aliases": [
+     "papillary layer"
+    ],
+    "broader": [
+     "dermis"
+    ],
+    "levels": [
+     "tissue"
+    ],
+    "xref": {
+     "uberon": [
+      {
+       "id": "UBERON:0001992",
+       "label": "papillary layer of dermis",
+       "match": "exact"
+      }
+     ]
+    }
+   },
+   {
+    "id": "reticular-dermis",
+    "label": "reticular dermis",
+    "category": "skin-matrix",
+    "definition": "The thick lower dermal layer with dense collagen bundles.",
+    "aliases": [
+     "reticular layer"
+    ],
+    "broader": [
+     "dermis"
+    ],
+    "levels": [
+     "tissue"
+    ],
+    "xref": {
+     "uberon": [
+      {
+       "id": "UBERON:0001993",
+       "label": "reticular layer of dermis",
+       "match": "exact"
+      }
+     ]
+    }
+   },
+   {
+    "id": "dej",
+    "label": "dermal–epidermal junction",
+    "category": "skin-matrix",
+    "definition": "The wavy boundary and basement membrane between epidermis and dermis.",
+    "aliases": [
+     "DEJ",
+     "basement membrane zone"
+    ],
+    "levels": [
+     "tissue"
+    ],
+    "xref": {
+     "go": [
+      {
+       "id": "GO:0005604",
+       "label": "basement membrane",
+       "match": "broader"
+      }
+     ],
+     "mesh": [
+      {
+       "id": "D001485",
+       "label": "Basement Membrane",
+       "match": "broader"
+      }
+     ],
+     "uberon": [
+      {
+       "id": "UBERON:0008877",
+       "label": "epidermal-dermal junction",
+       "match": "exact"
+      }
+     ]
+    }
+   },
+   {
+    "id": "stratum-corneum",
+    "label": "stratum corneum",
+    "category": "skin-matrix",
+    "definition": "The dead, flattened outermost layer of the epidermis.",
+    "aliases": [
+     "corneum"
+    ],
+    "broader": [
+     "epidermis"
+    ],
+    "levels": [
+     "tissue"
+    ],
+    "xref": {
+     "go": [
+      {
+       "id": "GO:0001533",
+       "label": "cornified envelope",
+       "match": "related"
+      }
+     ],
+     "uberon": [
+      {
+       "id": "UBERON:0002027",
+       "label": "stratum corneum of epidermis",
+       "match": "exact"
+      }
+     ]
+    }
+   },
+   {
+    "id": "subcutis",
+    "label": "subcutis",
+    "category": "skin-matrix",
+    "definition": "The fat layer under the dermis.",
+    "aliases": [
+     "hypodermis",
+     "subcutaneous fat"
+    ],
+    "broader": [
+     "skin"
+    ],
+    "levels": [
+     "tissue"
+    ],
+    "xref": {
+     "mesh": [
+      {
+       "id": "D050151",
+       "label": "Subcutaneous Fat",
+       "match": "exact"
+      }
+     ],
+     "uberon": [
+      {
+       "id": "UBERON:0002072",
+       "label": "hypodermis",
+       "match": "exact"
+      }
+     ]
+    }
+   },
+   {
+    "id": "skin-thickness",
+    "label": "skin thickness",
+    "category": "skin-matrix",
+    "definition": "The depth of the whole skin or one layer, measured for example by ultrasound.",
+    "aliases": [
+     "epidermal thickness",
+     "dermal thickness"
+    ],
+    "levels": [
+     "tissue"
+    ],
+    "xref_note": "No MeSH descriptor for skin thickness."
+   },
+   {
+    "id": "dermal-papillae",
+    "label": "dermal papillae and rete ridges",
+    "category": "skin-matrix",
+    "definition": "The finger-like dermal bumps and the matching epidermal ridges that interlock at the junction.",
+    "aliases": [
+     "rete ridges",
+     "papillae"
+    ],
+    "levels": [
+     "tissue"
+    ],
+    "xref": {
+     "uberon": [
+      {
+       "id": "UBERON:0000412",
+       "label": "dermal papilla",
+       "match": "close"
+      }
+     ]
+    }
+   },
+   {
+    "id": "collagen",
+    "label": "collagen",
+    "category": "skin-matrix",
+    "definition": "The main structural protein of the dermis and other connective tissue.",
+    "aliases": [
+     "collagen fibres"
+    ],
+    "levels": [
+     "molecule",
+     "environment"
+    ],
+    "xref": {
+     "go": [
+      {
+       "id": "GO:0005581",
+       "label": "collagen trimer",
+       "match": "close"
+      }
+     ],
+     "mesh": [
+      {
+       "id": "D003094",
+       "label": "Collagen",
+       "match": "exact"
+      }
+     ]
+    }
+   },
+   {
+    "id": "collagen-i",
+    "label": "type I collagen",
+    "category": "skin-matrix",
+    "definition": "The most abundant collagen of the dermis.",
+    "aliases": [
+     "COL1A1",
+     "procollagen I"
+    ],
+    "broader": [
+     "collagen"
+    ],
+    "levels": [
+     "molecule",
+     "environment"
+    ],
+    "xref": {
+     "go": [
+      {
+       "id": "GO:0005584",
+       "label": "collagen type I trimer",
+       "match": "exact"
+      }
+     ],
+     "mesh": [
+      {
+       "id": "D024042",
+       "label": "Collagen Type I",
+       "match": "exact"
+      }
+     ]
+    }
+   },
+   {
+    "id": "elastin",
+    "label": "elastin and elastic fibres",
+    "category": "skin-matrix",
+    "definition": "The stretchy matrix protein that lets skin recoil.",
+    "aliases": [
+     "elastic fibres",
+     "elastosis"
+    ],
+    "levels": [
+     "molecule",
+     "environment"
+    ],
+    "xref": {
+     "go": [
+      {
+       "id": "GO:0071953",
+       "label": "elastic fiber",
+       "match": "exact"
+      }
+     ],
+     "mesh": [
+      {
+       "id": "D004549",
+       "label": "Elastin",
+       "match": "exact"
+      }
+     ]
+    }
+   },
+   {
+    "id": "ecm",
+    "label": "extracellular matrix",
+    "category": "skin-matrix",
+    "definition": "The protein and sugar network outside cells that gives tissue its structure.",
+    "aliases": [
+     "ECM",
+     "matrix"
+    ],
+    "levels": [
+     "environment"
+    ],
+    "xref": {
+     "go": [
+      {
+       "id": "GO:0031012",
+       "label": "extracellular matrix",
+       "match": "exact"
+      }
+     ],
+     "mesh": [
+      {
+       "id": "D005109",
+       "label": "Extracellular Matrix",
+       "match": "exact"
+      }
+     ]
+    }
+   },
+   {
+    "id": "fibronectin",
+    "label": "fibronectin",
+    "category": "skin-matrix",
+    "definition": "A matrix protein cells adhere to; used to coat culture surfaces.",
+    "aliases": [
+     "FN"
+    ],
+    "levels": [
+     "molecule",
+     "environment"
+    ],
+    "xref": {
+     "go": [
+      {
+       "id": "GO:0001968",
+       "label": "fibronectin binding",
+       "match": "related"
+      }
+     ],
+     "mesh": [
+      {
+       "id": "D005353",
+       "label": "Fibronectins",
+       "match": "exact"
+      }
+     ]
+    }
+   },
+   {
+    "id": "decorin-pg",
+    "label": "decorin and proteoglycans",
+    "category": "skin-matrix",
+    "definition": "Matrix molecules with sugar chains that organise collagen and hold water.",
+    "aliases": [
+     "GAG",
+     "glycosaminoglycan",
+     "hyaluronan"
+    ],
+    "levels": [
+     "molecule",
+     "environment"
+    ],
+    "xref": {
+     "mesh": [
+      {
+       "id": "D058575",
+       "label": "Decorin",
+       "match": "exact"
+      },
+      {
+       "id": "D011509",
+       "label": "Proteoglycans",
+       "match": "exact"
+      }
+     ]
+    }
+   },
+   {
+    "id": "fibroblast",
+    "label": "fibroblast",
+    "category": "skin-matrix",
+    "definition": "The main cell of connective tissue; makes collagen and other matrix.",
+    "aliases": [
+     "dermal fibroblast",
+     "HDF"
+    ],
+    "levels": [
+     "cell-state"
+    ],
+    "xref": {
+     "mesh": [
+      {
+       "id": "D005347",
+       "label": "Fibroblasts",
+       "match": "exact"
+      }
+     ],
+     "cl": [
+      {
+       "id": "CL:0000057",
+       "label": "fibroblast",
+       "match": "exact"
+      }
+     ]
+    }
+   },
+   {
+    "id": "keratinocyte",
+    "label": "keratinocyte",
+    "category": "skin-matrix",
+    "definition": "The main cell type of the epidermis.",
+    "aliases": [
+     "epidermal cell"
+    ],
+    "levels": [
+     "cell-state"
+    ],
+    "xref": {
+     "mesh": [
+      {
+       "id": "D015603",
+       "label": "Keratinocytes",
+       "match": "exact"
+      }
+     ],
+     "cl": [
+      {
+       "id": "CL:0000312",
+       "label": "keratinocyte",
+       "match": "exact"
+      }
+     ]
+    }
+   },
+   {
+    "id": "melanocyte",
+    "label": "melanocyte",
+    "category": "skin-matrix",
+    "definition": "The pigment-producing cell of the epidermis.",
+    "aliases": [
+     "pigment cell"
+    ],
+    "levels": [
+     "cell-state"
+    ],
+    "xref": {
+     "mesh": [
+      {
+       "id": "D008544",
+       "label": "Melanocytes",
+       "match": "exact"
+      }
+     ],
+     "cl": [
+      {
+       "id": "CL:0000148",
+       "label": "melanocyte",
+       "match": "exact"
+      }
+     ]
+    }
+   },
+   {
+    "id": "skin-type",
+    "label": "skin type and ancestry",
+    "category": "skin-matrix",
+    "definition": "Fitzpatrick skin type and the ethnic or ancestry group of a study cohort.",
+    "aliases": [
+     "Fitzpatrick",
+     "ethnicity"
+    ],
+    "levels": [
+     "tissue"
+    ],
+    "xref": {
+     "mesh": [
+      {
+       "id": "D012880",
+       "label": "Skin Pigmentation",
+       "match": "related"
+      }
+     ]
+    }
+   },
+   {
+    "id": "ultrasound",
+    "label": "high-frequency ultrasound",
+    "category": "methods",
+    "definition": "Ultrasound at about 20 MHz and above, used to measure skin layer thickness.",
+    "aliases": [
+     "HFUS",
+     "20 MHz ultrasound"
+    ],
+    "xref": {
+     "mesh": [
+      {
+       "id": "D014463",
+       "label": "Ultrasonography",
+       "match": "broader"
+      }
+     ]
+    }
+   },
+   {
+    "id": "oct",
+    "label": "optical coherence tomography",
+    "category": "methods",
+    "definition": "Light-based depth imaging of tissue, used for skin and dermal structure.",
+    "aliases": [
+     "OCT",
+     "LC-OCT"
+    ],
+    "xref": {
+     "mesh": [
+      {
+       "id": "D041623",
+       "label": "Tomography, Optical Coherence",
+       "match": "exact"
+      }
+     ]
+    }
+   },
+   {
+    "id": "confocal",
+    "label": "confocal microscopy",
+    "category": "methods",
+    "definition": "Optical sectioning microscopy; in skin, reflectance confocal microscopy (RCM).",
+    "aliases": [
+     "RCM"
+    ],
+    "xref": {
+     "mesh": [
+      {
+       "id": "D018613",
+       "label": "Microscopy, Confocal",
+       "match": "exact"
+      }
+     ]
+    }
+   },
+   {
+    "id": "multiphoton",
+    "label": "multiphoton and SHG microscopy",
+    "category": "methods",
+    "definition": "Deep-tissue imaging that also shows collagen directly by second-harmonic generation.",
+    "aliases": [
+     "SHG",
+     "two-photon"
+    ],
+    "xref": {
+     "mesh": [
+      {
+       "id": "D036641",
+       "label": "Microscopy, Fluorescence, Multiphoton",
+       "match": "exact"
+      },
+      {
+       "id": "D000073798",
+       "label": "Second Harmonic Generation Microscopy",
+       "match": "exact"
+      }
+     ]
+    }
+   },
+   {
+    "id": "histology",
+    "label": "histology and biopsy",
+    "category": "methods",
+    "definition": "Tissue taken and stained, then measured under a microscope.",
+    "aliases": [
+     "H&E",
+     "biopsy"
+    ],
+    "xref": {
+     "mesh": [
+      {
+       "id": "D006652",
+       "label": "Histological Techniques",
+       "match": "exact"
+      },
+      {
+       "id": "D001706",
+       "label": "Biopsy",
+       "match": "exact"
+      }
+     ]
+    }
+   },
+   {
+    "id": "rna-seq",
+    "label": "RNA-seq",
+    "category": "methods",
+    "definition": "Sequencing of the RNA in a sample to measure gene expression.",
+    "aliases": [
+     "RNA sequencing"
+    ],
+    "xref": {
+     "mesh": [
+      {
+       "id": "D000081246",
+       "label": "RNA-Seq",
+       "match": "exact"
+      }
+     ]
+    }
+   },
+   {
+    "id": "single-cell",
+    "label": "single-cell analysis",
+    "category": "methods",
+    "definition": "Measurements made on individual cells rather than averages.",
+    "aliases": [
+     "scRNA-seq"
+    ],
+    "xref": {
+     "mesh": [
+      {
+       "id": "D059010",
+       "label": "Single-Cell Analysis",
+       "match": "exact"
+      }
+     ]
+    }
+   },
+   {
+    "id": "frap",
+    "label": "FRAP",
+    "category": "methods",
+    "definition": "Fluorescence recovery after photobleaching: how fast labelled molecules move back into a bleached spot.",
+    "aliases": [
+     "photobleaching"
+    ],
+    "xref": {
+     "mesh": [
+      {
+       "id": "D036681",
+       "label": "Fluorescence Recovery After Photobleaching",
+       "match": "exact"
+      }
+     ]
+    }
+   },
+   {
+    "id": "afm",
+    "label": "atomic force microscopy",
+    "category": "methods",
+    "definition": "A probe that indents or scans a surface to measure its stiffness or shape.",
+    "aliases": [
+     "AFM",
+     "indentation"
+    ],
+    "xref": {
+     "mesh": [
+      {
+       "id": "D018625",
+       "label": "Microscopy, Atomic Force",
+       "match": "exact"
+      }
+     ]
+    }
+   },
+   {
+    "id": "optical-tweezers",
+    "label": "optical tweezers",
+    "category": "methods",
+    "definition": "A focused laser that holds and pulls on a bead or molecule.",
+    "aliases": [
+     "optical trap"
+    ],
+    "xref": {
+     "mesh": [
+      {
+       "id": "D052898",
+       "label": "Optical Tweezers",
+       "match": "exact"
+      }
+     ]
+    }
+   },
+   {
+    "id": "microneedle",
+    "label": "microneedling",
+    "category": "methods",
+    "definition": "Arrays of fine needles that pierce the skin, to deliver agents or trigger repair.",
+    "aliases": [
+     "microneedles",
+     "microneedle array"
+    ],
+    "xref": {
+     "mesh": [
+      {
+       "id": "D009339",
+       "label": "Needles",
+       "match": "broader"
+      }
+     ]
+    }
+   },
+   {
+    "id": "single-molecule",
+    "label": "single-molecule methods",
+    "category": "methods",
+    "definition": "Experiments that act on or watch one DNA or protein molecule at a time.",
+    "aliases": [
+     "single molecule"
+    ],
+    "xref": {
+     "mesh": [
+      {
+       "id": "D000072760",
+       "label": "Single Molecule Imaging",
+       "match": "close"
+      }
+     ]
+    }
+   },
+   {
+    "id": "diffusion",
+    "label": "diffusion",
+    "category": "modelling",
+    "definition": "Spreading of molecules from high to low concentration.",
+    "aliases": [
+     "diffusive transport"
+    ],
+    "xref": {
+     "mesh": [
+      {
+       "id": "D004058",
+       "label": "Diffusion",
+       "match": "exact"
+      }
+     ]
+    }
+   },
+   {
+    "id": "reaction-diffusion",
+    "label": "reaction–diffusion model",
+    "category": "modelling",
+    "definition": "Equations (PDEs) for molecules that react and spread in space.",
+    "aliases": [
+     "PDE",
+     "ODE",
+     "finite-volume"
+    ],
+    "xref_note": "No MeSH descriptor for reaction-diffusion models."
+   },
+   {
+    "id": "simulation",
+    "label": "simulation",
+    "category": "modelling",
+    "definition": "Running a computer model to predict behaviour.",
+    "aliases": [
+     "computer simulation"
+    ],
+    "xref": {
+     "mesh": [
+      {
+       "id": "D003198",
+       "label": "Computer Simulation",
+       "match": "exact"
+      }
+     ]
+    }
+   },
+   {
+    "id": "ml",
+    "label": "machine learning",
+    "category": "modelling",
+    "definition": "Models that learn patterns from data, including neural networks and classifiers.",
+    "aliases": [
+     "neural network",
+     "classifier",
+     "embedding"
+    ],
+    "xref": {
+     "mesh": [
+      {
+       "id": "D000069550",
+       "label": "Machine Learning",
+       "match": "exact"
+      }
+     ]
+    }
+   },
+   {
+    "id": "dose-response",
+    "label": "dose–response",
+    "category": "modelling",
+    "definition": "How the size of an effect depends on the dose or concentration given.",
+    "aliases": [
+     "dose",
+     "pharmacokinetics"
+    ],
+    "xref": {
+     "mesh": [
+      {
+       "id": "D004305",
+       "label": "Dose-Response Relationship, Drug",
+       "match": "exact"
+      }
+     ]
+    }
+   },
+   {
+    "id": "polymer-md",
+    "label": "polymer and molecular-dynamics models",
+    "category": "modelling",
+    "definition": "Simulations of chromatin or molecules as chains of beads.",
+    "aliases": [
+     "coarse-grained",
+     "molecular dynamics"
+    ],
+    "xref": {
+     "mesh": [
+      {
+       "id": "D056004",
+       "label": "Molecular Dynamics Simulation",
+       "match": "close"
+      }
+     ]
+    }
+   }
+  ],
+  "sources": {
+   "go": {
+    "name": "Gene Ontology",
+    "licence": "CC BY 4.0",
+    "url": "https://geneontology.org",
+    "cite": [
+     "Ashburner et al. 2000, Nat Genet 25:25 (doi:10.1038/75556)",
+     "The Gene Ontology Consortium, The Gene Ontology knowledgebase in 2026, Nucleic Acids Res 2025 (doi:10.1093/nar/gkaf1292)"
+    ],
+    "release": "2026-07-26",
+    "archive": "2026-08-05",
+    "doi": "10.5281/zenodo.21844811",
+    "from": "https://current.geneontology.org/ontology/go-basic.obo",
+    "checked": "2026-12-03"
+   },
+   "mesh": {
+    "name": "Medical Subject Headings (MeSH)",
+    "licence": "NLM Terms and Conditions",
+    "url": "https://www.nlm.nih.gov/mesh/",
+    "note": "Source: U.S. National Library of Medicine. The atlas is not endorsed by the NLM.",
+    "from": "NCBI E-utilities, db=mesh (the MeSH of PubMed)",
+    "checked": "2026-12-03"
+   },
+   "uberon": {
+    "name": "Uberon anatomy ontology",
+    "licence": "CC BY 3.0",
+    "url": "https://obophenotype.github.io/uberon/",
+    "cite": [
+     "Mungall et al. 2012, Genome Biol 13:R5 (doi:10.1186/gb-2012-13-1-r5)"
+    ],
+    "release": "2026-11-05",
+    "from": "EBI OLS4",
+    "checked": "2026-12-03"
+   },
+   "cl": {
+    "name": "Cell Ontology",
+    "licence": "CC BY 4.0",
+    "url": "https://obophenotype.github.io/cell-ontology/",
+    "cite": [
+     "Diehl et al. 2016, J Biomed Semantics 7:44 (doi:10.1186/s13326-016-0088-7)"
+    ],
+    "release": "2026-11-13",
+    "from": "EBI OLS4",
+    "checked": "2026-12-03"
+   }
+  },
+  "reviewed": null
  },
  "start": "mechano-genomics"
 };

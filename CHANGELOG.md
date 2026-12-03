@@ -2,6 +2,12 @@
 
 Newest version first. Each entry says what you can do or see differently.
 
+## 0.10.8 — 2026-12-03
+
+Data:
+
+- **Gap and aim for 2010 to 2012.** The 40 papers from 2010 to 2012 now show their *Gap and aim*: nuclear prestress, chromatin and transcription dynamics, forces on the nucleus in cells and embryos, morphogen and TGF-β signalling, simulation software, skin ageing, ethnicity and thickness measured by imaging, microneedles, and scar and ulcer trials. 34 state their gap and aim themselves; for 6 the gap is read from the paper and marked *inferred*.
+
 ## 0.10.7 — 2026-12-03
 
 Data:
