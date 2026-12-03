@@ -423,6 +423,65 @@ kbd{font:11.5px ui-monospace,Menlo,monospace;border:1px solid var(--rule);border
   .hback{display:inline-flex}
   .hbar .kbd{display:none}
 }
+/* glossary: marks, the card, chips, the term in the panel, the dialog */
+button.term{font:inherit;color:inherit;background:none;border:0;padding:0;margin:0;cursor:help;text-align:inherit;line-height:inherit;letter-spacing:inherit;
+  text-decoration:underline dotted var(--accent);text-decoration-thickness:1.5px;text-underline-offset:3px;border-radius:2px}
+button.term:hover,button.term[aria-expanded=true]{background:var(--accent-2)}
+#termsbtn .aa{font-weight:650;font-size:13px;text-decoration:underline dotted;text-underline-offset:3px}
+#termsbtn[aria-pressed=false] .aa{text-decoration:none;opacity:.5}
+#termcard{position:fixed;z-index:60;left:8px;top:60px;width:min(340px,calc(100vw - 16px));background:var(--card);color:var(--ink);border:1px solid var(--rule);
+  border-radius:10px;box-shadow:var(--shadow);padding:9px 12px 10px;font-size:13.5px}
+#termcard.sheet{left:0!important;right:0;top:auto!important;bottom:0;width:auto;border-radius:14px 14px 0 0;padding-bottom:max(14px,env(safe-area-inset-bottom))}
+#termcard .tch{display:flex;align-items:center;gap:8px}
+#termcard .tch b{font-size:14.5px}
+#termcard .tcat{color:var(--soft);font-size:12px;margin-right:auto}
+#termcard .tcx{width:28px;height:28px}
+#termcard .tdef{margin:4px 0 6px}
+#termcard .tal{margin:0 0 8px;color:var(--soft);font-size:12.5px}
+#termcard .tfoot{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center}
+#termcard .tfoot a{font-size:12.5px}
+.tchips{display:flex;flex-wrap:wrap;align-items:center;gap:4px 6px;margin:4px 0 10px}
+.tchips .w{font-size:12px;color:var(--soft);margin-right:2px}
+.tchip{border:1px dotted var(--soft);background:var(--card);border-radius:999px;padding:1px 9px;font-size:12px;cursor:pointer;color:var(--ink);line-height:1.5}
+.tchip:hover{border-color:var(--accent);color:var(--accent)}
+.tchip.tag{border-style:solid;border-color:var(--accent)}
+.tchip[aria-pressed=true]{background:var(--accent-2);border-style:solid;border-color:var(--accent);font-weight:600}
+.gtag{font-size:11px;border-radius:999px;padding:1px 8px;white-space:nowrap;border:1px dotted var(--accent);color:var(--accent)}
+.tsym{display:inline-block;min-width:18px;font-size:10.5px;font-weight:700;color:var(--accent);text-decoration:underline dotted;text-underline-offset:2px}
+#results .rbrowse{color:var(--accent);font-size:13px}
+.xrefs{list-style:none;margin:0 0 8px;padding:0}
+.xrefs li{margin:3px 0}
+.xrefs .xsrc{display:inline-block;min-width:58px;font-size:11.5px;font-weight:600;color:var(--soft)}
+.twide{font-size:13px;color:var(--soft);cursor:pointer}
+.credits{padding-left:18px}
+.credits li{margin:4px 0}
+#gloss{width:min(760px,94vw);height:min(720px,90vh);border:1px solid var(--rule);border-radius:14px;padding:0;background:var(--panel);color:var(--ink);box-shadow:var(--shadow)}
+#gloss::backdrop{background:rgba(10,15,18,.45)}
+#gloss[open]{display:flex;flex-direction:column}
+.gfilter{display:flex;flex-direction:column;gap:6px;padding:8px 12px;border-bottom:1px solid var(--rule)}
+#gcats{display:flex;flex-wrap:wrap;gap:4px 6px}
+#gaz{display:flex;flex-wrap:wrap;gap:2px}
+#gaz button{border:0;background:none;min-width:22px;padding:2px 3px;border-radius:5px;cursor:pointer;font-size:12.5px;font-weight:600;color:var(--accent)}
+#gaz button:disabled{color:var(--faint);cursor:default;font-weight:400}
+#gaz button:not(:disabled):hover{background:var(--accent-2)}
+#glist{flex:1;overflow:auto;padding:4px 12px 16px}
+#glist h3{font-size:13px;margin:12px 0 4px;color:var(--soft)}
+#glist ul{list-style:none;margin:0;padding:0}
+#glist li button{display:grid;grid-template-columns:1fr auto;gap:0 10px;width:100%;text-align:left;border:0;background:none;padding:6px 8px;border-radius:8px;cursor:pointer;color:var(--ink)}
+#glist li button:hover{background:var(--accent-2)}
+#glist .gc{font-size:11.5px;color:var(--soft)}
+#glist .gd{grid-column:1;color:var(--soft);font-size:12.5px}
+#glist .n{grid-column:2;grid-row:1/span 2;align-self:center;color:var(--soft);font-size:12px;font-variant-numeric:tabular-nums}
+#glist .gcred p,#glist .gcred li{font-size:12.5px;color:var(--soft)}
+@media (max-width:560px),(max-height:500px){#termsbtn,#glossbtn{display:none}}
+@media (min-width:701px) and (min-height:501px){.search{flex-basis:140px}}     /* room in one line for the two glossary buttons */     /* a narrow header: the glossary from the search, a term's panel or the help; Aa in the glossary */
+#gmarks[aria-pressed=false] .aa{text-decoration:none;opacity:.5}
+#gmarks .aa{font-weight:650;text-decoration:underline dotted;text-underline-offset:3px}
+@media (max-width:700px),(max-height:500px){
+  #gloss{width:100vw;height:100dvh;max-width:none;max-height:none;margin:0;border-radius:0;border:0;padding-top:env(safe-area-inset-top)}
+  #gloss .kbd{display:none}
+  button.term{padding:1px 0}
+}
 </style>
 </head>
 <body data-sheet="peek">
@@ -446,6 +505,10 @@ kbd{font:11.5px ui-monospace,Menlo,monospace;border:1px solid var(--rule);border
     <div class="seg" role="group" aria-label="Map or list">
       <button type="button" data-show="map" aria-pressed="true">Map</button><button type="button" data-show="list" aria-pressed="false">List</button>
     </div>
+    <button type="button" id="termsbtn" class="ib" aria-pressed="true" title="Glossary terms are underlined: click to turn it off" aria-label="Underline the glossary terms"><span class="aa" aria-hidden="true">Aa</span></button>
+    <button type="button" id="glossbtn" class="ib" title="Glossary (G)" aria-label="Glossary">
+      <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 3.2A1.7 1.7 0 014.7 1.5H13v10.3H4.7A1.7 1.7 0 003 13.5zM3 13.5a1.7 1.7 0 001.7 1.7H13v-3.4M6 4.6h4.4M6 7h3" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/></svg>
+    </button>
     <button type="button" id="linkbtn" class="ib" title="Copy a link to this view" aria-label="Copy a link to this view">
       <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M6.5 9.5l3-3M7 4.5l1.3-1.3a3 3 0 014.2 4.2L11.2 8.7M9 11.5l-1.3 1.3a3 3 0 01-4.2-4.2L4.8 7.3" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
     </button>
@@ -517,6 +580,20 @@ kbd{font:11.5px ui-monospace,Menlo,monospace;border:1px solid var(--rule);border
   </div>
 </dialog>
 
+<div id="termcard" data-tcard="" role="dialog" aria-labelledby="tclabel" hidden></div>
+
+<dialog id="gloss" aria-label="Glossary">
+  <div class="hbar">
+    <h2>Glossary</h2>
+    <input id="gsearch" type="search" placeholder="Search the terms" aria-label="Search the terms" autocomplete="off">
+    <span class="kbd" id="gcount"></span>
+    <button type="button" class="btn" id="gmarks" aria-pressed="true" title="Underline the glossary terms in the texts"><span class="aa" aria-hidden="true">Aa</span> Underline</button>
+    <button type="button" class="ib" id="gclose" aria-label="Close the glossary">×</button>
+  </div>
+  <div class="gfilter"><div id="gcats" role="group" aria-label="Categories"></div><nav id="gaz" aria-label="A to Z"></nav></div>
+  <div id="glist"></div>
+</dialog>
+
 <dialog id="lightbox" aria-label="Figure, full size">
   <div class="lbbar">
     <span id="lbtitle"></span>
@@ -531,7 +608,7 @@ kbd{font:11.5px ui-monospace,Menlo,monospace;border:1px solid var(--rule);border
 <script src="data/atlas.js"></script>
 <script>
 "use strict";
-const VERSION = "0.10.9";
+const VERSION = "0.11.0";
 
 // >>> layout
 // Pure functions: the same data and view give the same picture (tests/layout.mjs runs this block).
@@ -906,7 +983,7 @@ const mainField = fid => { const p = fieldPath(fid), i = START ? p.indexOf(START
 const S = {
   view: { root: null, focus: null }, mode: "papers", list: false, sortDir: "desc", sel: null, ext: null, level: null, cur: null, hover: null, depth: 1,
   z: { k: 1, px: 0, py: 0 }, layout: null, frame: null, anim: null, s0: 1, cx: 0, cy: 0, W: 0, H: 0,
-  sort: "date", hist: 0, links: true, theme: null,
+  sort: "date", hist: 0, links: true, theme: null, term: null, termWide: false, termAll: false, marks: true,
 };
 
 // ---------- map geometry ----------
@@ -1449,6 +1526,7 @@ function go(view, o = {}) {
   // the selection: given, or kept from before in a field view, or the newly centred paper
   S.sel = "sel" in view && L.focus ? (view.sel && shown(view.sel, L) ? view.sel : null) : L.focus || L.sel || null;
   S.ext = o.ext && X.has(o.ext) ? o.ext : null;          // an entry outside the atlas, open in the panel (only a step back to one keeps it)
+  S.term = !S.ext && o.term && TERM.has(o.term) ? o.term : null;     // a glossary term in the panel, the same way
   S.layout = L;
   S.hover = null;
   $("hovercard").hidden = true;
@@ -1502,9 +1580,10 @@ function select(id, o = {}) {
   } else if (S.starOnly && S.sel && S.sel !== id && !STARS.has(S.sel) && !S.view.focus) {
     go({ root: S.view.root, focus: null, sel: id }, { keepZoom: true, push: !!o.push });   // the unstarred one before leaves the map
   } else {
-    const step = o.push && (id !== S.sel || S.ext);     // a step made in the panel: its own history entry, to come back to
+    const step = o.push && (id !== S.sel || S.ext || S.term);     // a step made in the panel: its own history entry, to come back to
     S.sel = id;
     S.ext = null;
+    S.term = null;
     computeHighlights();
     draw();
     if (step) pushUrl(); else syncUrl();
@@ -1522,6 +1601,7 @@ function openDetails() {
 function unselect() {
   if (!S.sel) return;
   S.ext = null;
+  S.term = null;
   if (S.layout.outside || S.starOnly) return go({ root: S.view.root, focus: null, sel: null }, { keepZoom: true, say: "Nothing selected." });
   S.sel = null;
   computeHighlights();
@@ -1732,7 +1812,8 @@ function claimCard(c, o = {}) {
   return `<article class="claim${c.id === S.sel ? " on" : ""}">
     <header><button type="button" class="cid" data-act="select" data-id="${esc(c.id)}">${esc(o.title || clabel(c.id))}</button>${statusBadge(c)}
       <a class="kind" href="#help/claims/kinds" data-help="claims/kinds">${esc(c.kind)}</a></header>
-    <p class="ct">${esc(c.text)}</p>
+    <p class="ct">${marked(c.text, c.marks)}</p>
+    ${o.chips ? claimChips(c) : ""}
     ${o.compact ? "" : `<div class="model">${modelSvg(c)}</div>${mw}`}
     <p class="where">Read in ${esc(c.where)} · checked ${esc(c.checked || "")}</p>
     ${c.caveat ? `<p class="note caveat"><b>Caveat:</b> ${esc(c.caveat)}</p>` : ""}
@@ -1896,7 +1977,7 @@ function gapHtml(key) {
   if (!g) return "";
   const inf = g.basis === "inferred" ? ` <span class="inf" title="The paper names no gap or aim of its own: read from the paper as a whole">inferred</span>` : "";
   return `<section class="gapaim" aria-label="Gap and aim"><h3>Gap and aim${inf} <a class="hl" href="#help/papers/gap" data-help="papers/gap">ⓘ</a></h3>` +
-    `<p><b>Gap.</b> ${esc(g.gap)}</p><p><b>Aim.</b> ${esc(g.aim)}</p></section>`;
+    `<p><b>Gap.</b> ${marked(g.gap, (P.get(key).marks || {}).gap)}</p><p><b>Aim.</b> ${marked(g.aim, (P.get(key).marks || {}).aim)}</p></section>`;
 }
 // ---------- figures ----------
 // A paper's figures (papers from 2020 on): `img` only where the licence allows it on this site (CC BY, CC BY-SA,
@@ -2017,10 +2098,11 @@ function paperPanel(key) {
     p.pmid && `<a href="https://pubmed.ncbi.nlm.nih.gov/${esc(p.pmid)}/" target="_blank" rel="noopener">PubMed ↗</a>`,
     p.openalex && `<a href="https://openalex.org/${esc(p.openalex)}" target="_blank" rel="noopener">OpenAlex ↗</a>`].filter(Boolean).join("");
   return `${focusHead(p.field, plabel(key), p.title, key)}
-    <h2>${esc(p.title)}</h2>
+    <h2>${marked(p.title, (p.marks || {}).title)}</h2>
     <p class="au" data-authors="${esc(au.join(", "))}">${auHtml}</p>
     <p class="meta"><i>${esc(p.venue)}</i> · ${esc(pdate(p))}</p>
     <div class="links">${links}</div>
+    ${paperChips(key)}
     ${gapHtml(key)}
     ${topFigure(key, seen)}
     <h3>Claims (${cs.length}) <a class="hl" href="#help/claims/what" data-help="claims/what">ⓘ</a></h3>
@@ -2039,14 +2121,14 @@ function claimPanel(id) {
   return `${focusHead(p.field, clabel(id), c.text, id)}
     <h2>Claim ${esc(clabel(id))}</h2>
     <p class="meta">of <button type="button" class="cid" data-act="select" data-id="${esc(c.paper)}">${esc(plabel(c.paper))}</button>, <i>${esc(p.title)}</i></p>
-    ${claimCard(c)}
+    ${claimCard(c, { chips: true })}
     ${sideBySide}
     ${buildsHtml(id)}`;
 }
 const xClaimCard = c => `<article class="claim xclaim${c.id === S.ext ? " on" : ""}">
     <header><button type="button" class="cid" data-act="ext" data-id="${esc(c.id)}">${esc(xlabel(c.id))}</button>${statusBadge(c)}
       <a class="kind" href="#help/claims/kinds" data-help="claims/kinds">${esc(c.kind)}</a><span class="xtag" title="Not a dot on the map">outside the atlas</span></header>
-    <p class="ct">${esc(c.text)}</p>
+    <p class="ct">${marked(c.text, c.marks)}</p>
     <p class="where">Read in ${esc(c.where)} · checked ${esc(c.checked || "")}</p>
     ${c.caveat ? `<p class="note caveat"><b>Caveat:</b> ${esc(c.caveat)}</p>` : ""}
   </article>`;
@@ -2089,6 +2171,7 @@ function externalPanel(id) {
 function showExternal(id) {
   if (!X.has(id) || id === S.ext) return;
   S.ext = id;
+  S.term = null;
   pushUrl();
   refreshUi();
   say(`${xlabel(id)}: outside the atlas, shown in the panel only.`);
@@ -2129,15 +2212,16 @@ function overviewPanel() {
 function renderPanel() {
   const body = $("pbody");
   const id = S.sel || S.view.focus;     // with nothing selected, a centred paper's own details
-  if (id && !S.ext) noteViewed(id);
-  body.innerHTML = backLink() + (S.ext ? externalPanel(S.ext) : !id ? overviewPanel() : isClaim(id) ? claimPanel(id) : paperPanel(id));
+  if (S.term) noteViewed("term:" + S.term);
+  else if (id && !S.ext) noteViewed(id);
+  body.innerHTML = backLink() + (S.term ? termPanel(S.term) : S.ext ? externalPanel(S.ext) : !id ? overviewPanel() : isClaim(id) ? claimPanel(id) : paperPanel(id));
   body.scrollTop = 0;
 }
 // back to the paper or claim the panel came from, where the step was made in the panel
 function backLink() {
   const st = history.state, f = st && typeof st.from === "string" ? st.from : null;
   if (f === null) return "";
-  const name = P.has(f) ? plabel(f) : C.has(f) ? `claim ${clabel(f)}` : XC.has(f) ? `claim ${xlabel(f)}` : X.has(f) ? xlabel(f) : "";
+  const name = P.has(f) ? plabel(f) : C.has(f) ? `claim ${clabel(f)}` : XC.has(f) ? `claim ${xlabel(f)}` : X.has(f) ? xlabel(f) : isTermId(f) ? TERM.get(f.slice(5)).label : "";
   return `<button type="button" class="pback" data-act="back" title="${name ? `Back to ${esc(name)}` : "Back"} (or the browser's back)">‹ ${name ? esc(name) : "Back"}</button>`;
 }
 $("pbody").addEventListener("click", e => {
@@ -2148,12 +2232,17 @@ $("pbody").addEventListener("click", e => {
   if (act === "back") return history.back();
   if (act === "star") return toggleStar(t.getAttribute("data-id"));
   if (act === "xclose") return closeExternal();
-  if (act === "select" || act === "focus" || act === "drill" || act === "ext") {
+  if (act === "tclose") return closeTerm();
+  if (act === "glossary") return openGlossary();
+  if (act === "twide") { S.termWide = !S.termWide; S.termAll = false; const y = $("pbody").scrollTop; renderPanel(); $("pbody").scrollTop = y; return; }
+  if (act === "tall") { S.termAll = true; const y = $("pbody").scrollTop; renderPanel(); $("pbody").scrollTop = y; return; }
+  if (act === "select" || act === "focus" || act === "drill" || act === "ext" || act === "term") {
     // the step this click leaves, for the panel's back link, and how far the panel was scrolled there
     history.replaceState({ ...(history.state || {}), scroll: $("pbody").scrollTop }, "");
-    panelFrom = S.ext || S.sel || S.view.focus || "";
+    panelFrom = S.term ? "term:" + S.term : S.ext || S.sel || S.view.focus || "";
     try {
       if (act === "ext") showExternal(t.getAttribute("data-id"));
+      else if (act === "term") showTerm(t.getAttribute("data-id"));
       else if (act === "select") select(t.getAttribute("data-id"), { push: true });
       else if (act === "focus") focus(t.getAttribute("data-id"));
       else drill(t.getAttribute("data-field"));
@@ -2230,7 +2319,8 @@ $("upbtn").addEventListener("click", () => up());
 // list's start order, no level and no search; the settings kept in this browser (view, map or list, order, depth and
 // light or dark) are cleared, so the theme follows the system again.
 function resetAll() {
-  for (const k of ["mga_mode", "mga_list", "mga_sort", "mga_depth", "mga_theme"]) store.remove(k);
+  for (const k of ["mga_mode", "mga_list", "mga_sort", "mga_depth", "mga_theme", "mga_terms"]) store.remove(k);
+  S.marks = true; updateTermsBtn(); closeCard(); closeGlossary();
   S.theme = null;
   applyTheme();
   const wasList = S.list;
@@ -2242,7 +2332,7 @@ function resetAll() {
   $("q").value = ""; $("results").hidden = true; $("q").setAttribute("aria-expanded", "false");
   closeHelp();
   if (wasList) fit();
-  const same = !S.sel && !S.ext && !S.view.focus && (S.view.root || null) === START && S.mode === "papers" && !wasList && !wasStar;
+  const same = !S.sel && !S.ext && !S.term && !S.view.focus && (S.view.root || null) === START && S.mode === "papers" && !wasList && !wasStar;
   S.mode = "papers";
   if (same) { computeHighlights(); animateTo(S.layout, { k: 1, px: 0, py: 0 }); syncUrl(); refreshUi(); say("Back at the start."); return; }
   go({ root: START, focus: null }, { push: true, mode: "papers", say: "Back at the start." });
@@ -2453,6 +2543,7 @@ const INDEX = [
 function searchAll(q, max = 12) {
   const toks = fold(q).split(/\s+/).filter(Boolean);
   if (!toks.length) return [];
+  const syn = synonymsOf(q);        // terms the query names: their papers and claims match by any name of the term
   const out = [];
   for (const it of INDEX) {
     let score = 0, ok = true;
@@ -2461,6 +2552,7 @@ function searchAll(q, max = 12) {
       else if (it.hay.includes(t)) score += 1;
       else { ok = false; break; }
     }
+    if (!ok && syn.size && [...((it.kind === "claim" ? claimTerms : titleTerms).get(it.id) || [])].some(x => syn.has(x))) { ok = true; score = 1; }
     if (ok) out.push({ ...it, score: score + (it.kind === "paper" ? 0.5 : 0) });
   }
   out.sort((a, b) => b.score - a.score || (a.kind === b.kind ? ORDER.indexOf(paperOf(a.id)) - ORDER.indexOf(paperOf(b.id)) : a.kind === "paper" ? -1 : 1));
@@ -2481,14 +2573,14 @@ function loadRecent() {
   for (const r of Array.isArray(a) ? a : []) {
     if (!r || typeof r.id !== "string" || !Number.isFinite(+r.t)) continue;
     const id = SAME.get(r.id) || r.id;
-    if ((P.has(id) || C.has(id)) && !RECENT.some(x => x.id === id)) RECENT.push({ id, t: +r.t });
+    if ((P.has(id) || C.has(id) || isTermId(id)) && !RECENT.some(x => x.id === id)) RECENT.push({ id, t: +r.t });
   }
   RECENT.sort((x, y) => y.t - x.t);
   RECENT = RECENT.slice(0, RECENT_MAX);
   return RECENT;
 }
 function noteViewed(id) {
-  if (!P.has(id) && !C.has(id)) return;
+  if (!P.has(id) && !C.has(id) && !isTermId(id)) return;
   const t = Date.now();
   if (RECENT[0] && RECENT[0].id === id && t - RECENT[0].t < 60000) return;   // the same one, again within the minute
   RECENT = [{ id, t }, ...RECENT.filter(r => r.id !== id)].slice(0, RECENT_MAX);
@@ -2501,15 +2593,20 @@ function ago(t, now = Date.now()) {
 }
 function showRecent() {
   const box = $("results");
-  const rows = RECENT.filter(r => P.has(r.id) || C.has(r.id)).map(r => {
+  const rows = RECENT.filter(r => P.has(r.id) || C.has(r.id) || isTermId(r.id)).map(r => {
+    if (isTermId(r.id)) {
+      const t = TERM.get(r.id.slice(5));
+      return `<button type="button" role="option" data-id="${esc(r.id)}" aria-selected="false"><span class="tsym" aria-hidden="true">Aa</span> ` +
+        `<span class="rago" title="${esc(new Date(r.t).toLocaleString())}">${esc(ago(r.t))}</span><span class="rk">${esc(t.label)}</span><span class="sr">, term</span><span class="rt">${esc(t.definition)}</span></button>`;
+    }
     const claim = isClaim(r.id), fld = P.get(claim ? C.get(r.id).paper : r.id).field;
     const when = `<span class="rago" title="${esc(new Date(r.t).toLocaleString())}">${esc(ago(r.t))}</span>`;
     return `<button type="button" role="option" data-id="${esc(r.id)}" aria-selected="false"><span class="sw${claim ? " dia" : ""}" style="--c:${colour(fld)}" aria-hidden="true"></span> ` +
       `${when}<span class="rk">${esc(claim ? clabel(r.id) : plabel(r.id))}</span>${favMark(r.id)}<span class="sr">${claim ? ", claim" : ", paper"}</span><span class="rt">${esc(claim ? C.get(r.id).text : P.get(r.id).title)}</span></button>`;
   });
   resIdx = -1;
-  box.innerHTML = rows.length ? `<div class="rhead" role="presentation">Recently viewed</div>` + rows.join("")
-    : `<div class="none">Nothing viewed yet: the papers and claims you open appear here.</div>`;
+  box.innerHTML = (rows.length ? `<div class="rhead" role="presentation">Recently viewed</div>` + rows.join("")
+    : `<div class="none">Nothing viewed yet: the papers, claims and terms you open appear here.</div>`) + browseOption();
   box.hidden = false;
   $("q").setAttribute("aria-expanded", "true");
 }
@@ -2517,18 +2614,24 @@ function showResults() {
   const q = $("q").value.trim(), box = $("results");
   if (S.list) renderList();
   if (!q) { box.hidden = true; $("q").setAttribute("aria-expanded", "false"); return; }
-  const res = searchAll(q);
-  resIdx = res.length ? 0 : -1;
-  box.innerHTML = res.length ? res.map((r, i) => {
-    if (r.kind === "paper") { const p = P.get(r.id); return `<button type="button" role="option" data-id="${esc(r.id)}" aria-selected="${i === 0}"><span class="sw" style="--c:${colour(p.field)}"></span> <span class="rk">${esc(plabel(r.id))}</span><span class="rt">${esc(p.title)}</span></button>`; }
-    const c = C.get(r.id); return `<button type="button" role="option" data-id="${esc(r.id)}" aria-selected="${i === 0}">◆ <span class="rk">${esc(clabel(r.id))}</span><span class="rt">${esc(c.text)}</span></button>`;
-  }).join("") : `<div class="none">Nothing found.</div>`;
+  const res = searchAll(q), terms = searchTerms(q);
+  resIdx = res.length || terms.length ? 0 : -1;
+  const items = res.map((r, i) => {
+    const first = !terms.length && i === 0;
+    if (r.kind === "paper") { const p = P.get(r.id); return `<button type="button" role="option" data-id="${esc(r.id)}" aria-selected="${first}"><span class="sw" style="--c:${colour(p.field)}"></span> <span class="rk">${esc(plabel(r.id))}</span><span class="rt">${esc(p.title)}</span></button>`; }
+    const c = C.get(r.id); return `<button type="button" role="option" data-id="${esc(r.id)}" aria-selected="${first}">◆ <span class="rk">${esc(clabel(r.id))}</span><span class="rt">${esc(c.text)}</span></button>`;
+  }).join("");
+  const termRows = terms.length ? `<div class="rhead" role="presentation">Terms</div>` + terms.map((r, i) => termOption(r, i === 0)).join("") + browseOption() : "";
+  box.innerHTML = res.length || terms.length ? termRows + (terms.length && res.length ? `<div class="rhead" role="presentation">Papers and claims</div>` : "") + items
+    : `<div class="none">Nothing found.</div>`;
   box.hidden = false;
   $("q").setAttribute("aria-expanded", "true");
 }
 function pickResult(id) {
   $("results").hidden = true;
   $("q").setAttribute("aria-expanded", "false");
+  if (id === "glossary:") return openGlossary();
+  if (isTermId(id)) return showTerm(id.slice(5));
   select(id);
 }
 $("q").addEventListener("input", () => { showResults(); if (!$("q").value.trim()) showRecent(); });   // typing: results; cleared: recent again
@@ -2566,6 +2669,7 @@ function stateQuery(all) {
   }
   if (S.level) q.set("lv", S.level);
   if (S.ext) q.set("x", S.ext);                              // an entry outside the atlas open in the panel
+  if (S.term) q.set("g", S.term);                            // a glossary term open in the panel
   q.set("v", S.mode);
   q.set("m", S.list ? "list" : "map");
   q.set("d", String(S.depth));
@@ -2602,7 +2706,8 @@ function readUrl() {
   const bare = location.search === "";                       // a fresh visit: the start field; any state in the address is explicit
   const view = { root: !focus && f && F.has(f) ? f : !focus && bare ? START : null, focus };
   if (!focus || q.has("s")) view.sel = ok(s);
-  return { view, mode: claims ? "claims" : "papers", ext: x && X.has(x) ? x : null,
+  const g = q.get("g");
+  return { view, mode: claims ? "claims" : "papers", ext: x && X.has(x) ? x : null, term: g && TERM.has(g) ? g : null,
            level: lv && LEVEL.has(lv) ? lv : null,
            list: m === "list" || m === "map" ? m === "list" : store.get("mga_list") === "list",
            depth: d >= 1 ? Math.min(d, DEPTH_MAX) : null,       // depth and theme: read on opening, not on back and forward
@@ -2620,7 +2725,8 @@ window.addEventListener("popstate", () => {
   $("list").hidden = !S.list;
   // back to another selection in the same view keeps the zoom; another view starts from the whole disc
   const same = (st.view.root || null) === (S.view.root || null) && (st.view.focus || null) === (S.view.focus || null) && st.mode === S.mode;
-  go(st.view, { mode: st.mode, keepZoom: same, ext: st.ext });
+  closeCard();
+  go(st.view, { mode: st.mode, keepZoom: same, ext: st.ext, term: st.term });
   // the panel as it was left: scrolled to the same place
   const y = history.state && history.state.scroll;
   if (typeof y === "number") $("pbody").scrollTop = y;
@@ -2656,9 +2762,9 @@ const HELP = [
       <p>A <b>paper</b> is centred when you click it a second time, once selected (or use <b>⊙ Centre it</b> in the panel): it moves to the centre, and the map shows all later work that builds on it, directly or through other papers, in every field, each in its own field's sector; older than it only what it depends on directly, the papers it cites, in the band marked <i>earlier</i> (${hl("map/across", "building on it")}, ${hl("map/earlier", "earlier")}). The movement is smooth, not a cut. In the claims view a claim is centred the same way. The centred paper is selected at first; click the background inside the disc (or the path's ×) to unselect it, and it stays at the centre without its lines.</p>
       <p>The path at the top says where you are: <b>Atlas</b> › field › sub-field, then the centred paper (and claim). <b>Atlas</b> shows every top-level field side by side; the logo and the title at the top left are a link back to the start (${hl("start/home", "back to the start")}). Click a field in it to see that field: the paper stays selected there, on its rings if it belongs to the field, otherwise in the band near the centre marked <i>outside the field</i>; a click on it again (or its name in the path) centres it again, the × beside it unselects it. A click outside the disc does the same as the arrow ↑ and keeps the selection. The arrow <b>↑</b> (key <kbd>U</kbd>) goes up one step (claim → paper → field → parent field), <b>‹</b> at the left of the header (or the browser's back, or <kbd>Backspace</kbd>) returns to the view before; with a figure open, it closes the figure.</p>
       <p>The <b>☆</b> in the header of a paper's or a claim's details stars it (and unstars it again), kept in this browser. On the map a starred paper or claim keeps its dot or diamond and gets a thin golden ring and a ★ after its name; <b>★ Starred only</b>, in the lower left of the map, shows only the starred, with the paper of each starred claim.</p>`],
-    ["search", "Search", () => `<p>The search box finds papers by author (any author's family name), words of the title, the journal, the year or the key, and claims by their text.
+    ["search", "Search", () => `<p>The search box finds papers by author (any author's family name), words of the title, the journal, the year or the key, claims by their text, and the terms of the glossary by their names (${hl("glossary/search", "terms in the search")}).
       <kbd>/</kbd> puts the cursor there; arrow keys and <kbd>Enter</kbd> pick a result, which is then selected (and comes into view: in a field in the band near the centre, from a centred paper in the whole atlas). In the list, the search filters the rows.</p>
-      <p>With the box empty, a click in it (or <kbd>/</kbd>) shows <b>Recently viewed</b>: the last ten papers and claims you opened, newest first, each with its symbol (a dot for a paper, a diamond for a claim, ★ if starred) and when you looked at it (the exact time on hover). Pick one as you would a result. The list is kept in this browser only (not in private mode); typing switches to the search results, clearing the box brings it back.</p>`],
+      <p>With the box empty, a click in it (or <kbd>/</kbd>) shows <b>Recently viewed</b>: the last ten papers, claims and glossary terms you opened, newest first, each with its symbol (a dot for a paper, a diamond for a claim, <span class="tsym">Aa</span> for a term, ★ if starred) and when you looked at it (the exact time on hover). Pick one as you would a result. The list is kept in this browser only (not in private mode); typing switches to the search results, clearing the box brings it back.</p>`],
     ["list", "The list", () => `<p><b>List</b> shows the papers of the current view (or its claims, in the claims view) as a table, sorted by date, author or field. By date it starts newest first, by author A to Z, by field in the order of the map; the arrow beside them (or a second click on the same one) turns the order round. Your order is kept in this browser and in the address while the list is shown (<code>o=date-desc</code>). It is the way into the atlas without the map, by keyboard or with a screen reader; a row selects that paper (or claim).</p>`],
     ["share", "Share a view", () => `<p>The address always holds the view, so a link opens the same view for anyone:</p>
       <table><tr><th>In the address</th><th>Means</th></tr>
@@ -2671,6 +2777,7 @@ const HELP = [
       <tr><td><code>o=date-desc</code></td><td>the order of the list: <code>date</code>, <code>author</code> or <code>field</code>, <code>asc</code> or <code>desc</code> (with the list only)</td></tr>
       <tr><td><code>d=2</code></td><td>the link depth: how many steps of lines</td></tr>
       <tr><td><code>t=dark</code>, <code>t=light</code></td><td>dark or light</td></tr>
+      <tr><td><code>g=chromatin</code></td><td>a term of the glossary open in the panel</td></tr>
       <tr><td><code>#help/topic/entry</code></td><td>this help, open at an entry</td></tr></table>
       <p>Papers or claims, map or list, the list's order, the link depth and light or dark are settings. Each is kept in this browser as you last set it, and the address overrides it: a link with <code>d=3</code> opens with three steps of lines, one without uses what you set last. The address always carries the first three, and light or dark once you have chosen; the link button in the header copies it with all four, so the link opens the same view for anyone.</p>`],
     ["picture", "Copy a picture", () => `<p>The camera button above the zoom buttons copies a picture of the map as you see it, so you can paste it into slides, a document or a chat: a PNG image at twice the sharpness of the screen or more, with the papers or claims, their names and lines, zoomed and centred as they are, in light or dark as you have it. The name above the disc stays; the buttons over the map are left out. A line at the foot names the atlas and its version, the view, the address and the date, so the picture says where it comes from.</p>
@@ -2682,7 +2789,8 @@ const HELP = [
       <tr><td><kbd>U</kbd></td><td>up one step: claim → paper → field → parent field</td></tr><tr><td><kbd>Backspace</kbd></td><td>back</td></tr>
       <tr><td><kbd>+</kbd> <kbd>−</kbd> <kbd>0</kbd></td><td>zoom in, out, reset the view</td></tr>
       <tr><td><kbd>V</kbd></td><td>papers or claims</td></tr><tr><td><kbd>L</kbd></td><td>map or list</td></tr>
-      <tr><td><kbd>Esc</kbd></td><td>close the help or the results; on a phone, bring the details back to a line; unselect; from a centred paper back to its field</td></tr></table>`],
+      <tr><td><kbd>G</kbd></td><td>the glossary</td></tr>
+      <tr><td><kbd>Esc</kbd></td><td>close a term's card, the help or the results; on a phone, bring the details back to a line; unselect; from a centred paper back to its field</td></tr></table>`],
   ] },
   { topic: "map", title: "Reading the map", entries: [
     ["rings", "Rings: time", () => `<p>The distance from the centre is the publication date: the year and month as Crossref records them (the middle of the year where it gives no month), on a straight scale from the oldest paper shown (or the centred paper) to the end of the latest year (${n("lastYear")}).
@@ -2739,6 +2847,18 @@ const HELP = [
     ["compare", "Comparing claims", () => `<p>For each claim, the atlas is to say in a few words what is new against the claims it builds on, what they share, and what contradicts. These comparisons are not written yet. Until they are, the panel shows the texts of the claim and of its prerequisites side by side, unchanged.</p>
       <p>When they come, each comparison will say whether it was written by hand or generated by a model, and whether it was checked; a contradiction will be shown only where a paper states it, with the place, or marked as our own reading.</p>`],
   ] },
+  { topic: "glossary", title: "Glossary", entries: [
+    ["terms", "Terms in the texts", () => `<p>The atlas has a glossary of the terms its claims, titles and gaps are written in: ${n("terms")} terms in ${n("termCats")} groups, from mechanobiology and the nucleus to the skin, signalling, methods and models. In the details panel, the first place each term appears in a claim, a title, a gap or an aim is underlined with dots.</p>
+      <p>Hover over an underlined word (or move to it with <kbd>Tab</kbd>, or tap it) to see the term's card: what it means in a sentence, its other names, how many claims and papers name it, and links to the Gene Ontology (GO) and the Medical Subject Headings (MeSH) where they have it. The card stays while the pointer is on it; <kbd>Esc</kbd>, its <b>×</b> or a click elsewhere closes it.</p>
+      <p>Under a claim's text, and under a paper's links, the chips name its terms: for a paper the five it is most about. A chip with a solid border is a term checked by hand for that claim; a dotted one is found in its text.</p>
+      <p>The <b>Aa</b> button in the header turns the underlining off (and on again); your choice is kept in this browser. The chips stay.</p>`],
+    ["view", "A term in the panel", () => `<p>The button at the foot of a card, a chip or a term in the search opens the term in the panel: its definition, its other names, the levels of the chain it belongs to, its wider and narrower terms, the same concept in other vocabularies, and every claim of the atlas that names it, newest first, then the papers with it in their title. A tick box adds the claims of its narrower terms (for <b>chromatin</b>: heterochromatin, euchromatin and chromatin compaction).</p>
+      <p>The map and the selection stay as they were. Click a claim or a paper to select it; the link at the top of the panel (‹ and the name), the <b>×</b> and the browser's back return.</p>`],
+    ["list", "The glossary", () => `<p>The book button in the header (or the key <kbd>G</kbd>) opens the glossary: every term from A to Z with its definition and the number of claims that name it. Filter it by group, jump to a letter, or search its names and definitions; a term picked opens in the panel. The row <b>Browse all terms</b> in the search's dropdown and the tag <b>glossary term</b> at the top of a term's panel open it too: on a phone, where the header has no room for the book button, these are the ways in, and the glossary's <b>Aa Underline</b> button turns the underlining off and on.</p>`],
+    ["search", "Terms in the search", () => `<p>The search box finds terms by their name or another of their names, shown first under <b>Terms</b>. A query that is the name of a term also finds the papers and claims that name the term in other words: <i>rigidity</i> finds the claims on substrate stiffness, <i>aging</i> those on ageing. Narrower terms are not added there: the term's panel adds them on request.</p>
+      <p>The terms you open appear in <b>Recently viewed</b>, with the papers and claims. Terms are not starred.</p>`],
+    ["sources", "Definitions and sources", () => `<p>The terms and their definitions are the atlas's own; the other vocabularies are pointers: each match says whether their term is the same concept, a close match, a wider or a narrower one, or related. Terms without a match say why.</p>${glossaryCredits()}`],
+  ] },
   { topic: "views", title: "Views", entries: [
     ["toggle", "Papers or claims", () => `<p><b>Papers</b> shows each paper as a dot. <b>Claims</b> shows each checked claim as a small diamond, at its paper's date and in its paper's field, spread over the sector; the papers stay as faint dots for orientation. A field shows all claims of its papers; a centred claim shows the claims that build on it (key <kbd>V</kbd> switches; a centred paper shows the claims of the papers that build on it).</p>`],
     ["screens", "On a phone, a tablet, a desktop", () => `<p>On a large screen the details sit beside the map. On a tablet, a short window or a phone on its side they slide in over the map from the right; the button with three lines opens the overview. On a phone held upright they are a sheet from the bottom with two heights: compact, a line with the chosen paper and its buttons, so the map stays free; and expanded, up to the header, with all the details. <b>Details ▴</b> or the handle expands it; <b>▾ Back to the map</b> on the handle (or <kbd>Esc</kbd>) brings it back to compact.</p><p>On a tablet or a short window, the path and <b>Links</b> at the top and the zoom buttons move aside when the details slide in, so they stay in reach.</p>`],
@@ -2748,7 +2868,7 @@ const HELP = [
   { topic: "about", title: "About", entries: [
     ["project", "The project", () => `<p>Part of the work of Bernhard Buss in the group of Prof. G.V. Shivashankar (ETH Zurich / Paul Scherrer Institute). The code is public at <a href="https://github.com/bernhard-buss/mechano-genomics-atlas" target="_blank" rel="noopener">github.com/bernhard-buss/mechano-genomics-atlas</a>, under the MIT licence.</p>`],
     ["privacy", "Privacy", () => `<p>The page is a single file without a server: it loads nothing from elsewhere, tracks no one and uploads nothing. It asks search engines not to index it; it is still open to anyone with the address.
-      It keeps a few small things in your browser's storage: which version you last saw, the last help topic, your settings (papers or claims, map or list, the list's order, the link depth, and light or dark once you have chosen).</p>`],
+      It keeps a few small things in your browser's storage: which version you last saw, the last help topic, your settings (papers or claims, map or list, the list's order, the link depth, light or dark once you have chosen, and whether the glossary terms are underlined).</p>`],
     ["data", "Public values only", () => `<p>The page carries published bibliographic data and claims checked against published papers, nothing else: no lab data, no papers' files. It is generated from a private source and never edited by hand.</p>`],
   ] },
 ];
@@ -2778,6 +2898,8 @@ function computeNumbers() {
   N.mainFields = mains.length;
   N.subFields = D.fields.filter(f => f.parent && f.parent !== START && mains.some(m => within(f.id, m.id))).length;
   N.depthMax = DEPTH_MAX;
+  N.terms = TERMS.length;
+  N.termCats = (GL.categories || []).length;
   N.claimsReach = N.claimPapers === N.papers ? `all ${N.papers}` : `${N.claimPapers} of its ${N.papers}`;
 }
 function fillHelpNumbers() {
@@ -2874,6 +2996,310 @@ function loadChangelog() {
     .catch(() => { CHANGELOG.text = null; done([["error", "Could not load", () => `<p>The changelog could not be loaded. It is on <a href="https://github.com/bernhard-buss/mechano-genomics-atlas/blob/main/CHANGELOG.md" target="_blank" rel="noopener">GitHub</a>.</p>`]]); });
 }
 
+// ---------- glossary ----------
+// The terms the texts are written in (`glossary` in the data, from atlas/glossary.yaml of the private source): each
+// with a definition in our own words, its other names, wider and narrower terms and pointers to GO, MeSH, UBERON
+// and CL. A claim, a title, a gap or an aim carries `marks` ("start,end,term;…": the first place of each term, as
+// found by the source's patterns); the panel underlines them unless the reader turns that off (Aa, kept as
+// mga_terms). A term opens as a card (hover, focus or tap) and in the panel (its claims and papers); the glossary
+// dialog lists them all. Terms are not starred; they are in Recently viewed as "term:<id>".
+const GL = D.glossary || { categories: [], terms: [], sources: {} };
+const TERMS = GL.terms || [];
+const TERM = new Map(TERMS.map(t => [t.id, t]));
+const TCAT = new Map((GL.categories || []).map(c => [c.id, c.label]));
+const isTermId = id => typeof id === "string" && id.startsWith("term:") && TERM.has(id.slice(5));
+const parseMarks = s => !s ? [] : String(s).split(";").map(x => x.split(",").map(Number))
+  .filter(m => m.length === 3 && m.every(Number.isInteger) && TERMS[m[2]]).map(([a, b, i]) => ({ a, b, id: TERMS[i].id }));
+const narrowerOf = new Map();
+for (const t of TERMS) for (const b of t.broader || []) { if (!narrowerOf.has(b)) narrowerOf.set(b, []); narrowerOf.get(b).push(t.id); }
+const belowOf = id => { const out = [], q = [...(narrowerOf.get(id) || [])]; while (q.length) { const x = q.shift(); if (!out.includes(x)) { out.push(x); q.push(...(narrowerOf.get(x) || [])); } } return out; };
+// where each term is: the claims that name it (marked in the text, tagged by hand or in a slot of the model) and the
+// papers (by those claims, or by the title, the gap or the aim)
+const termClaims = new Map(TERMS.map(t => [t.id, new Set()])), termPapers = new Map(TERMS.map(t => [t.id, new Set()]));
+const claimTerms = new Map(), titleTerms = new Map(), paperOwnTerms = new Map();
+for (const c of D.claims) {
+  const ids = new Set([...(c.terms || []).filter(x => TERM.has(x)), ...parseMarks(c.marks).map(m => m.id)]);
+  if (c.model) for (const k of ["from", "to", "measures"]) { const x = c.model[k] && c.model[k].term; if (x && TERM.has(x)) ids.add(x); }
+  claimTerms.set(c.id, ids);
+  for (const x of ids) { termClaims.get(x).add(c.id); termPapers.get(x).add(c.paper); }
+}
+for (const p of D.papers) {
+  const m = p.marks || {};
+  titleTerms.set(p.key, new Set(parseMarks(m.title).map(x => x.id)));
+  const own = new Set([...parseMarks(m.title), ...parseMarks(m.gap), ...parseMarks(m.aim)].map(x => x.id));
+  paperOwnTerms.set(p.key, own);
+  for (const x of own) termPapers.get(x).add(p.key);
+}
+const XNAME = { go: "GO", mesh: "MeSH", uberon: "UBERON", cl: "CL" };
+const XURL = { go: id => `https://amigo.geneontology.org/amigo/term/${id}`, mesh: id => `https://meshb.nlm.nih.gov/record/ui?ui=${id}`,
+  uberon: id => `https://purl.obolibrary.org/obo/${id.replace(":", "_")}`, cl: id => `https://purl.obolibrary.org/obo/${id.replace(":", "_")}` };
+const XMATCH = { exact: "the same concept", close: "a close match", broader: "a wider concept", narrower: "a narrower concept", related: "a related concept" };
+const plural = (n, w) => `${n} ${w}${n === 1 ? "" : "s"}`;
+// a text with its glossary terms as buttons (or plain, with the underlining off)
+function marked(text, ms) {
+  const s = String(text == null ? "" : text);
+  const list = S.marks ? parseMarks(ms) : [];
+  if (!list.length) return esc(s);
+  let out = "", at = 0;
+  for (const m of list) {
+    if (m.a < at || m.b > s.length || m.a >= m.b) continue;
+    out += esc(s.slice(at, m.a)) + `<button type="button" class="term" data-term="${esc(m.id)}" aria-haspopup="dialog" aria-expanded="false">${esc(s.slice(m.a, m.b))}</button>`;
+    at = m.b;
+  }
+  return out + esc(s.slice(at));
+}
+const termChip = (id, cls = "") => `<button type="button" class="tchip${cls}" data-act="term" data-id="${esc(id)}">${esc(TERM.get(id).label)}</button>`;
+// the terms of a claim: the hand-checked ones first (a solid border), then those marked in the text
+function claimChips(c) {
+  const tags = (c.terms || []).filter(x => TERM.has(x)), rest = [...(claimTerms.get(c.id) || [])].filter(x => !tags.includes(x));
+  if (!tags.length && !rest.length) return "";
+  return `<p class="tchips"><span class="w">Terms <a class="hl" href="#help/glossary/terms" data-help="glossary/terms">ⓘ</a></span>${tags.map(x => termChip(x, " tag")).join("")}${rest.slice(0, 8).map(x => termChip(x)).join("")}</p>`;
+}
+// the five terms a paper is most about: in most of its claims, its title counting twice
+function paperChips(key) {
+  const n = new Map();
+  for (const x of paperOwnTerms.get(key) || []) n.set(x, (n.get(x) || 0) + ((titleTerms.get(key) || new Set()).has(x) ? 2 : 1));
+  for (const c of claimsOf.get(key) || []) for (const x of claimTerms.get(c.id) || []) n.set(x, (n.get(x) || 0) + 1);
+  const top = [...n].sort((a, b) => b[1] - a[1] || TERMS.indexOf(TERM.get(a[0])) - TERMS.indexOf(TERM.get(b[0]))).slice(0, 5).map(x => x[0]);
+  return top.length ? `<p class="tchips"><span class="w">Terms <a class="hl" href="#help/glossary/terms" data-help="glossary/terms">ⓘ</a></span>${top.map(x => termChip(x)).join("")}</p>` : "";
+}
+function setMarks(on) {
+  S.marks = !!on;
+  store.set("mga_terms", S.marks ? "on" : "off");
+  updateTermsBtn();
+  closeCard();
+  const y = $("pbody").scrollTop;
+  renderPanel();
+  $("pbody").scrollTop = y;
+  say(S.marks ? "Glossary terms underlined." : "Glossary terms not underlined.");
+}
+function updateTermsBtn() {
+  const b = $("termsbtn");
+  b.setAttribute("aria-pressed", String(S.marks));
+  b.setAttribute("title", S.marks ? "Glossary terms are underlined: click to turn it off" : "Underline the glossary terms in the texts");
+  b.hidden = !TERMS.length;
+  $("glossbtn").hidden = !TERMS.length;
+  $("gmarks").setAttribute("aria-pressed", String(S.marks));
+}
+$("termsbtn").addEventListener("click", () => setMarks(!S.marks));
+$("gmarks").addEventListener("click", () => setMarks(!S.marks));
+
+// the card of a term: on hover (a mouse), on focus, or pinned by a click or a tap (on a phone a sheet from the
+// bottom); it stays while the pointer is over it (WCAG 1.4.13) and closes with Esc, its × or a click elsewhere
+const TC = { id: null, from: null, pinned: false, t: null };
+function cardHtml(id) {
+  const t = TERM.get(id), n = termClaims.get(id).size, np = termPapers.get(id).size;
+  let xs = [];
+  for (const src of ["go", "mesh"]) for (const r of ((t.xref || {})[src] || []).slice(0, 1)) xs.push([src, r]);
+  if (!xs.length) for (const src of ["uberon", "cl"]) for (const r of ((t.xref || {})[src] || []).slice(0, 1)) xs.push([src, r]);
+  return `<div class="tch"><b id="tclabel">${esc(t.label)}</b><span class="tcat">${esc(TCAT.get(t.category) || "")}</span>
+      <button type="button" class="ib tcx" data-tc="close" aria-label="Close the card" title="Close (Esc)">×</button></div>
+    <p class="tdef">${esc(t.definition)}</p>
+    ${(t.aliases || []).length ? `<p class="tal">Also: ${t.aliases.map(esc).join(", ")}</p>` : ""}
+    <div class="tfoot"><button type="button" class="btn" data-tc="open">${plural(n, "claim")} in ${plural(np, "paper")} →</button>
+      ${xs.map(([src, r]) => `<a href="${esc(XURL[src](r.id))}" target="_blank" rel="noopener" title="${esc(r.label)}: ${esc(XMATCH[r.match] || r.match)}">${XNAME[src]} ↗</a>`).join("")}</div>`;
+}
+function openCard(id, anchor, pinned) {
+  if (!TERM.has(id)) return;
+  clearTimeout(TC.t);
+  const el = $("termcard");
+  if (TC.from && TC.from !== anchor) TC.from.setAttribute("aria-expanded", "false");
+  TC.id = id; TC.from = anchor || null; TC.pinned = !!pinned;
+  el.innerHTML = cardHtml(id);
+  el.classList.toggle("sheet", PHONE.matches);
+  el.hidden = false;
+  if (anchor) anchor.setAttribute("aria-expanded", "true");
+  placeCard(anchor);
+}
+function placeCard(anchor) {
+  const el = $("termcard");
+  if (PHONE.matches || !anchor || !anchor.getBoundingClientRect) { el.style.removeProperty("left"); el.style.removeProperty("top"); return; }
+  const r = anchor.getBoundingClientRect(), W = window.innerWidth, H = window.innerHeight;
+  const w = Math.min(340, W - 16), h = el.offsetHeight || 170;
+  const x = Math.max(8, Math.min(r.left, W - w - 8));
+  let y = r.bottom + 6;
+  if (y + h > H - 8) y = Math.max(8, r.top - h - 6);
+  el.style.setProperty("left", Math.round(x) + "px");
+  el.style.setProperty("top", Math.round(y) + "px");
+}
+function closeCard(refocus) {
+  const el = $("termcard");
+  clearTimeout(TC.t);
+  if (el.hidden) return;
+  el.hidden = true;
+  const from = TC.from;
+  TC.id = null; TC.from = null; TC.pinned = false;
+  if (from) { from.setAttribute("aria-expanded", "false"); if (refocus && from.focus) from.focus(); }
+}
+const markOf = e => e.target && e.target.closest ? e.target.closest("[data-term]") : null;
+$("pbody").addEventListener("click", e => {
+  const m = markOf(e);
+  if (!m) return;
+  e.preventDefault && e.preventDefault();
+  if (TC.pinned && TC.from === m) return closeCard();
+  openCard(m.getAttribute("data-term"), m, true);
+  if (e.detail === 0) { const b = $("termcard").querySelector("[data-tc=open]"); if (b && b.focus) b.focus(); }   // by keyboard: into the card
+});
+$("pbody").addEventListener("pointerover", e => {
+  const m = markOf(e);
+  if (!m || (e.pointerType && e.pointerType !== "mouse") || TC.pinned) return;
+  clearTimeout(TC.t);
+  if (TC.from !== m) TC.t = setTimeout(() => openCard(m.getAttribute("data-term"), m, false), 250);
+});
+$("pbody").addEventListener("pointerout", e => {
+  const m = markOf(e);
+  if (!m || TC.pinned) return;
+  clearTimeout(TC.t);
+  TC.t = setTimeout(() => closeCard(), 300);
+});
+$("pbody").addEventListener("focusin", e => { const m = markOf(e); if (m && !TC.pinned && TC.from !== m) openCard(m.getAttribute("data-term"), m, false); });
+$("pbody").addEventListener("focusout", e => {
+  const m = markOf(e);
+  if (!m || TC.pinned) return;
+  clearTimeout(TC.t);
+  TC.t = setTimeout(() => { const a = document.activeElement; if (!(a && a.closest && a.closest("[data-tcard]"))) closeCard(); }, 150);
+});
+$("pbody").addEventListener("scroll", () => { if (!$("termcard").hidden && !PHONE.matches) closeCard(); });
+$("termcard").addEventListener("pointerover", () => clearTimeout(TC.t));
+$("termcard").addEventListener("pointerout", () => { if (!TC.pinned) { clearTimeout(TC.t); TC.t = setTimeout(() => closeCard(), 300); } });
+$("termcard").addEventListener("click", e => {
+  const b = e.target.closest && e.target.closest("[data-tc]");
+  if (!b) return;
+  const id = TC.id;
+  if (b.getAttribute("data-tc") === "close") return closeCard(true);
+  closeCard();
+  history.replaceState({ ...(history.state || {}), scroll: $("pbody").scrollTop }, "");
+  panelFrom = S.term ? "term:" + S.term : S.ext || S.sel || S.view.focus || "";
+  try { showTerm(id); } finally { panelFrom = null; }
+});
+document.addEventListener("pointerdown", e => {
+  if ($("termcard").hidden || !e.target || !e.target.closest) return;
+  if (!e.target.closest("[data-tcard]") && !e.target.closest("[data-term]")) closeCard();
+});
+
+// a term in the panel: its definition, wider and narrower terms, the other vocabularies, its claims and papers; the
+// map and the selection stay as they were (as for an entry outside the atlas)
+function showTerm(id) {
+  if (!TERM.has(id) || (S.term === id && !S.ext)) return;
+  closeCard();
+  S.term = id; S.ext = null; S.termWide = false; S.termAll = false;
+  pushUrl();
+  refreshUi();
+  say(`${TERM.get(id).label}: a term of the glossary, shown in the panel.`);
+  if (PHONE.matches) setSheet("full");
+  else if (!DESK.matches) openPanel("open");
+}
+function closeTerm() {
+  if (!S.term) return;
+  if (history.state && typeof history.state.from === "string") return history.back();
+  S.term = null;
+  syncUrl();
+  refreshUi();
+}
+const TERM_ROWS = 40;          // claims listed before "Show all"
+function termPanel(id) {
+  const t = TERM.get(id), below = belowOf(id);
+  const close = `<button type="button" class="ib xclose" data-act="tclose" aria-label="Close this term" title="Close this term">×</button>`;
+  const head = `<div class="ph"><span class="fpath"><button type="button" class="gtag" data-act="glossary" title="Every term: the glossary (G)">glossary term</button> ${esc(TCAT.get(t.category) || "")}</span>${close}</div>
+    <div class="peekline"><div class="pt"><b>${esc(t.label)}</b> · ${esc(t.definition)}</div>
+      <div class="pa"><button type="button" class="btn primary" data-act="expand">Details ▴</button><button type="button" class="ib" data-act="tclose" aria-label="Close this term">×</button></div></div>`;
+  const ids = new Set(termClaims.get(id));
+  if (S.termWide) for (const x of below) for (const c of termClaims.get(x)) ids.add(c);
+  const cs = [...ids].sort(newestFirst);
+  const shownCs = S.termAll ? cs : cs.slice(0, TERM_ROWS);
+  const row = cid => {
+    const c = C.get(cid), tagged = (c.terms || []).includes(id);
+    return `<li><button type="button" data-act="select" data-id="${esc(cid)}"><span class="sw dia" style="--c:${colour(P.get(c.paper).field)}"></span><span class="t"><b>${esc(clabel(cid))}</b> · ${esc(c.text)}${tagged ? `<span class="xnote">a checked term of this claim</span>` : ""}</span></button></li>`;
+  };
+  const titled = ORDER.filter(k => (titleTerms.get(k) || new Set()).has(id)).sort(newestFirst);
+  const rel = [["Wider", t.broader || []], ["Narrower", narrowerOf.get(id) || []], ["Related", t.related || []]].filter(x => x[1].some(y => TERM.has(y)));
+  const xr = Object.entries(t.xref || {}).flatMap(([src, refs]) => refs.map(r =>
+    `<li><span class="xsrc">${XNAME[src] || esc(src)}</span> <a href="${esc((XURL[src] || (() => "#"))(r.id))}" target="_blank" rel="noopener">${esc(r.id)} ↗</a> ${esc(r.label)} <span class="w">· ${esc(XMATCH[r.match] || r.match)}</span></li>`));
+  const lv = t.levels || [];
+  return `${head}
+    <h2>${esc(t.label)}</h2>
+    <p class="lead">${esc(t.definition)}</p>
+    ${(t.aliases || []).length ? `<p class="meta">Also: ${t.aliases.map(esc).join(", ")}</p>` : ""}
+    ${lv.length ? `<p class="meta">On the chain: ${lv.map(esc).join(", ")} <a class="hl" href="#help/claims/model" data-help="claims/model">ⓘ</a></p>` : ""}
+    ${rel.map(([w, xs]) => `<p class="tchips"><span class="w">${w}</span>${xs.filter(y => TERM.has(y)).map(y => termChip(y)).join("")}</p>`).join("")}
+    <h3>In other vocabularies <a class="hl" href="#help/glossary/sources" data-help="glossary/sources">ⓘ</a></h3>
+    ${xr.length ? `<ul class="xrefs">${xr.join("")}</ul>` : `<p class="note">No external id. ${esc(t.xref_note || "")}</p>`}
+    <h3>Claims (${cs.length})</h3>
+    ${below.length ? `<p class="lead"><label class="twide"><input type="checkbox" data-act="twide"${S.termWide ? " checked" : ""}> with the narrower terms (${below.map(y => esc(TERM.get(y).label)).join(", ")})</label></p>` : ""}
+    ${cs.length ? `<ul class="plist">${shownCs.map(row).join("")}</ul>${cs.length > shownCs.length ? `<p><button type="button" class="btn" data-act="tall">Show all ${cs.length}</button></p>` : ""}`
+      : `<p class="lead">No claim of the atlas names it yet.</p>`}
+    ${titled.length ? `<h3>Papers with it in the title (${titled.length})</h3><ul class="plist">${titled.map(k => `<li><button type="button" data-act="select" data-id="${esc(k)}"><span class="sw" style="--c:${colour(P.get(k).field)}"></span><span class="t">${esc(plabel(k))} · ${esc(P.get(k).title)}</span></button></li>`).join("")}</ul>` : ""}`;
+}
+
+// the glossary: every term, A to Z, by category, searchable; a term picked opens in the panel
+const GD = { cat: null };
+const letterOf = t => { const c = fold(t.label).charAt(0).toUpperCase(); return /[A-Z]/.test(c) ? c : "#"; };
+function glossaryCredits() {
+  const src = GL.sources || {};
+  const rows = ["go", "mesh", "uberon", "cl"].filter(k => src[k]).map(k => {
+    const s = src[k];
+    return `<li><b>${esc(s.name)}</b>${s.release ? `, release ${esc(s.release)}` : ""}${s.doi ? ` (data release ${esc(s.archive || "")}, <a href="https://doi.org/${esc(s.doi)}" target="_blank" rel="noopener">doi:${esc(s.doi)}</a>)` : ""}${s.checked ? `, ids checked ${esc(s.checked)}` : ""}.
+      Licence: ${esc(s.licence)}.${s.note ? ` ${esc(s.note)}` : ""}${(s.cite || []).length ? ` Cite: ${s.cite.map(esc).join("; ")}.` : ""}
+      <a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(String(s.url).replace(/^https?:\/\//, "").replace(/\/$/, ""))} ↗</a></li>`;
+  });
+  return `<p>The definitions are written for the atlas, in our own words${GL.reviewed ? ` (reviewed ${esc(GL.reviewed)})` : "; they are a first draft, still to be reviewed"}. Only the ids and names of the other vocabularies are used, with links to them:</p><ul class="credits">${rows.join("")}</ul>`;
+}
+function renderGlossary() {
+  const q = fold($("gsearch").value.trim());
+  const ts = TERMS.filter(t => (!GD.cat || t.category === GD.cat) && (!q || [t.label, ...(t.aliases || []), t.definition].some(s => fold(s).includes(q))))
+    .sort((a, b) => fold(a.label) < fold(b.label) ? -1 : fold(a.label) > fold(b.label) ? 1 : 0);
+  const by = new Map();
+  for (const t of ts) { const L = letterOf(t); if (!by.has(L)) by.set(L, []); by.get(L).push(t); }
+  $("gcats").innerHTML = [["", "All"], ...(GL.categories || []).map(c => [c.id, c.label])].map(([id, label]) =>
+    `<button type="button" class="tchip" data-cat="${esc(id)}" aria-pressed="${String((GD.cat || "") === id)}">${esc(label)}</button>`).join("");
+  $("gaz").innerHTML = [..."#ABCDEFGHIJKLMNOPQRSTUVWXYZ"].map(L => `<button type="button" data-az="${L}"${by.has(L) ? "" : " disabled"} aria-label="Terms under ${L === "#" ? "a digit" : L}">${L}</button>`).join("");
+  $("glist").innerHTML = (ts.length ? [...by].map(([L, xs]) => `<section class="gl" id="gl-${L === "#" ? "0" : L}"><h3>${L}</h3><ul>${xs.map(t => {
+    const n = termClaims.get(t.id).size;
+    return `<li><button type="button" data-pick="${esc(t.id)}"><span class="gt"><b>${esc(t.label)}</b> <span class="gc">${esc(TCAT.get(t.category) || "")}</span></span><span class="gd">${esc(t.definition)}</span><span class="n" title="Claims that name it">${n}</span></button></li>`;
+  }).join("")}</ul></section>`).join("") : `<p class="lead">No term found.</p>`) +
+    `<section class="gl gcred"><h3>Sources and licences</h3>${glossaryCredits()}</section>`;
+  $("gcount").textContent = q || GD.cat ? `${ts.length} of ${TERMS.length} terms` : `${TERMS.length} terms`;
+}
+function openGlossary() {
+  closeCard();
+  $("results").hidden = true;
+  const d = $("gloss");
+  renderGlossary();
+  if (!d.open) { if (d.showModal) d.showModal(); else d.setAttribute("open", ""); }
+  if ($("gsearch").focus) $("gsearch").focus();
+}
+function closeGlossary() { const d = $("gloss"); if (d.open) { if (d.close) d.close(); else d.removeAttribute("open"); } }
+$("glossbtn").addEventListener("click", openGlossary);
+$("gclose").addEventListener("click", closeGlossary);
+$("gloss").addEventListener("click", e => {
+  if (e.target === $("gloss")) return closeGlossary();
+  const t = e.target.closest ? e.target : null;
+  if (!t) return;
+  const pick = t.closest("[data-pick]"), cat = t.closest("[data-cat]"), az = t.closest("[data-az]");
+  if (pick) { closeGlossary(); showTerm(pick.getAttribute("data-pick")); }
+  else if (cat) { GD.cat = cat.getAttribute("data-cat") || null; renderGlossary(); }
+  else if (az) { const s = document.getElementById("gl-" + (az.getAttribute("data-az") === "#" ? "0" : az.getAttribute("data-az"))); if (s && s.scrollIntoView) s.scrollIntoView({ block: "start" }); }
+});
+$("gsearch").addEventListener("input", renderGlossary);
+
+// the search: terms by their name or another name (a group of their own, first), and the papers and claims that
+// name a term the query names exactly, whichever of its names they use (narrower terms only in the term's panel)
+const TINDEX = TERMS.map(t => ({ id: "term:" + t.id, kind: "term", names: [t.label, ...(t.aliases || [])].map(fold) }));
+function searchTerms(q, max = 4) {
+  const f = fold(String(q || "").trim());
+  if (f.length < 2) return [];
+  const out = [];
+  for (const it of TINDEX) {
+    let score = 0;
+    for (const n of it.names) score = Math.max(score, n === f ? 3 : n.startsWith(f) ? 2 : f.length >= 3 && n.includes(f) ? 1 : 0);
+    if (score) out.push({ ...it, score });
+  }
+  return out.sort((a, b) => b.score - a.score || (a.names[0] < b.names[0] ? -1 : 1)).slice(0, max);
+}
+const synonymsOf = q => { const f = fold(String(q || "").trim()); return new Set(f.length < 2 ? [] : TINDEX.filter(it => it.names.includes(f)).map(it => it.id.slice(5))); };
+const termOption = (r, sel) => { const t = TERM.get(r.id.slice(5)); return `<button type="button" role="option" data-id="${esc(r.id)}" aria-selected="${sel}"><span class="tsym" aria-hidden="true">Aa</span> <span class="rk">${esc(t.label)}</span><span class="sr">, term</span><span class="rt">${esc(t.definition)}</span></button>`; };
+const browseOption = () => TERMS.length ? `<button type="button" role="option" data-id="glossary:" aria-selected="false" class="rbrowse"><span class="tsym" aria-hidden="true">Aa</span> Browse all ${TERMS.length} terms →</button>` : "";
+
 // ---------- keys ----------
 document.addEventListener("keydown", e => {
   const tag = (e.target.tagName || "").toUpperCase();
@@ -2886,17 +3312,20 @@ document.addEventListener("keydown", e => {
     return;
   }
   if (e.key === "Escape") {
-    if ($("help").open) return;
+    if (!$("termcard").hidden) { e.preventDefault && e.preventDefault(); return closeCard(true); }
+    if ($("help").open || $("gloss").open) return;
     if (!$("results").hidden) { $("results").hidden = true; return; }
     if (PHONE.matches && document.body.dataset.sheet === "full") return setSheet("peek");
     if (S.ext) return closeExternal();
+    if (S.term) return closeTerm();
     if (S.sel) unselect(); else if (S.view.focus) up(); else closePanel();
     return;
   }
   if (typing || e.metaKey || e.ctrlKey || e.altKey) return;
   if (e.key === "?") { e.preventDefault(); openHelp(""); }
   else if (e.key === "/") { e.preventDefault(); $("q").focus(); }
-  else if ($("help").open) return;
+  else if ($("help").open || $("gloss").open) return;
+  else if ((e.key === "g" || e.key === "G") && TERMS.length) { e.preventDefault && e.preventDefault(); openGlossary(); }
   else if (e.key === "+" || e.key === "=") zoomButton(1.5);
   else if (e.key === "-" || e.key === "_") zoomButton(1 / 1.5);
   else if (e.key === "0") animateTo(S.layout, { k: 1, px: 0, py: 0 });
@@ -2926,6 +3355,8 @@ DARK.addEventListener && DARK.addEventListener("change", applyTheme);     // fol
 (function boot() {
   computeNumbers();
   loadStars();
+  S.marks = store.get("mga_terms") !== "off";
+  updateTermsBtn();
   loadRecent();
   updateStarBar();
   $("ver").textContent = "v" + VERSION;
@@ -2947,8 +3378,8 @@ DARK.addEventListener && DARK.addEventListener("change", applyTheme);     // fol
   $("starbar").hidden = $("zoombar").hidden = $("depthbar").hidden = S.list;
   if (!history.state || typeof history.state.mga !== "number") history.replaceState({ mga: 0 }, "", location.href);
   const hash0 = location.hash;                              // the address's #fig/<id>, before the view rewrites the address
-  go(st.view, { ext: st.ext });
-  if ((S.sel || S.ext) && !DESK.matches && !PHONE.matches) openPanel("open");
+  go(st.view, { ext: st.ext, term: st.term });
+  if ((S.sel || S.ext || S.term) && !DESK.matches && !PHONE.matches) openPanel("open");
   openFromHash();
   figFromHash(hash0);
 })();
@@ -2956,8 +3387,10 @@ DARK.addEventListener && DARK.addEventListener("change", applyTheme);     // fol
 // test hook
 window.__mga = {
   version: VERSION, data: D, layout: (v, m) => LAYOUT.layout(D, v, m || S.mode),
-  state: () => ({ view: { ...S.view }, mode: S.mode, sel: S.sel, ext: S.ext, level: S.level, list: S.list, order: `${S.sort}-${S.sortDir}`, depth: S.depth, depthMax: DEPTH_MAX, z: { ...S.z }, query: stateQuery() }),
+  state: () => ({ view: { ...S.view }, mode: S.mode, sel: S.sel, ext: S.ext, term: S.term, level: S.level, list: S.list, order: `${S.sort}-${S.sortDir}`, depth: S.depth, depthMax: DEPTH_MAX, z: { ...S.z }, query: stateQuery() }),
   frame: () => S.frame, resetAll, showExternal, closeExternal, select, focus, drill, up, fullAtlas, setMode, setList, setLevel, moveCursor, setHover, setDepth, setSort, pictureSvg, pictureName, pictureCaption, disc: () => ({ x: S.cx + S.z.px, y: S.cy + S.z.py, r: R * sc() }), search: searchAll,
+  showTerm, closeTerm, openGlossary, closeGlossary, setMarks, openCard, closeCard, searchTerms, searchAll, marks: () => S.marks,
+  card: () => ({ id: TC.id, pinned: TC.pinned, open: !$("termcard").hidden }), termClaims: id => [...(termClaims.get(id) || [])],
   openHelp, closeHelp, helpTargets, toggleStar, setStarOnly, loadStars, stars: () => [...STARS], starOnly: () => !!S.starOnly, recent: () => RECENT.map(r => ({ ...r })), loadRecent, showRecent, ago,
   fav: id => { const d = pool.dot.get(id) || pool.cdot.get(id), ch = pool.chip.get(id); return { ring: !!d && d.ring.getAttribute("display") !== "none", dot: d ? d.dot.getAttribute("class") : null, chip: ch && ch.g.getAttribute("display") !== "none" ? ch.g.getAttribute("class") : null, star: !!ch && ch.st.getAttribute("display") !== "none" && ch.st.textContent === "★", width: ch ? +ch.rect.getAttribute("width") : 0, name: ch ? ch.nm.textContent : "" }; }, openFig, closeFig, stepFig, figure: () => ({ id: LB.id, fit: LB.fit, open: $("lightbox").open, list: [...LB.list] }), paperPanel, claimPanel, stateQuery, readUrl, labels: () => [...pool.chip].filter(([, e]) => e.g.getAttribute("display") !== "none").map(([id]) => id),
 };

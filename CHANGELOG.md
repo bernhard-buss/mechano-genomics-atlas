@@ -2,6 +2,18 @@
 
 Newest version first. Each entry says what you can do or see differently.
 
+## 0.11.0 — 2026-12-03
+
+Glossary:
+
+- **Terms explained where you read them.** The atlas now has a glossary of about a hundred terms its claims are written in, from mechanotransduction, the nuclear lamina and heterochromatin to the dermis, TGF-β and the methods and models used. In the details panel, the first place each term appears in a claim, a paper's title or its gap and aim is underlined with dots. Hover over it, move to it with Tab, or tap it, and a card says in one sentence what it means, gives its other names, how many claims and papers name it, and links to the Gene Ontology and MeSH where they have it. Esc, the card's × or a click elsewhere closes it. The **Aa** button in the header turns the underlining off and on; your choice is kept.
+- **A term in the panel.** From the card, a chip or the search, a term opens in the panel without changing the map: its definition, its other names, its wider and narrower terms, the same concept in other vocabularies (GO, MeSH, Uberon, Cell Ontology), and every claim that names it, newest first, then the papers with it in their title. A tick box adds the claims of its narrower terms. Under a claim's text and under a paper's links, chips name its terms.
+- **The whole glossary.** The book button in the header, or the key G, lists every term from A to Z with its definition and how many claims name it; filter it by group, jump to a letter or search it, and pick a term to open it. It ends with the sources and their licences. The definitions are our own words and still a first draft, to be reviewed.
+
+Search:
+
+- **Terms first, and their other names.** The search now shows matching terms first, under *Terms*, with a row to browse them all; that row is in *Recently viewed* too, which now also keeps the terms you opened. Searching for a term's name also finds the papers and claims that call it something else: *rigidity* finds those on substrate stiffness, *aging* those on ageing.
+
 ## 0.10.9 — 2026-12-03
 
 Data:

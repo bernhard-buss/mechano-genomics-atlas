@@ -901,6 +901,68 @@ function run(screen, opts = {}) {
       if (M.ago(t0 - 5 * 60000, t0) !== "5 min ago" || M.ago(t0 - 10000, t0) !== "just now" || M.ago(t0 - 3 * 3600000, t0) !== "3 h ago" || M.ago(t0 - 86400000, t0) !== "yesterday") fail(`${screen}: relative times`);
       M.select(null); await drain();
     }
+    // the glossary: marks and chips in the panel, the card (click, hover, Esc), a term in the panel and back, the
+    // underlining off and on, every term's panel, narrower terms, the search (terms first, other names), the dialog
+    {
+      const G = D.glossary, q = byId.get("q"), box = byId.get("results"), pb = byId.get("pbody"), card = byId.get("termcard");
+      if (!G || G.terms.length < 100) fail(`${screen}: no glossary in the data`);
+      const c = D.claims.find(x => x.marks), tid = G.terms[+c.marks.split(";")[0].split(",")[2]].id;
+      M.select(c.id); await drain();
+      if (!pb.innerHTML.includes(`data-term="${tid}"`)) fail(`${screen}: the claim's first term (${tid}) is not marked in the panel`);
+      if (!/class="tchips"/.test(pb.innerHTML)) fail(`${screen}: the claim has no term chips`);
+      const mark = document.createElement("button"); mark.setAttribute("data-term", tid); mark.parentNode = pb;
+      pb.fire("click", { target: mark }); await drain();
+      if (!M.card().open || M.card().id !== tid || !M.card().pinned || !/data-tc="open"/.test(card.innerHTML)) fail(`${screen}: a click on a term does not pin its card (${JSON.stringify(M.card())})`);
+      if (phone !== card.classList.contains("sheet")) fail(`${screen}: the card is ${phone ? "not " : ""}a sheet`);
+      document.fire("keydown", { key: "Escape" }); await drain();
+      if (M.card().open || st().sel !== c.id) fail(`${screen}: Esc does not close the card alone (sel ${st().sel})`);
+      pb.fire("pointerover", { target: mark, pointerType: "mouse" }); await drain();
+      if (!M.card().open || M.card().pinned) fail(`${screen}: hovering a term does not show its card`);
+      pb.fire("pointerout", { target: mark, pointerType: "mouse" }); await drain();
+      if (M.card().open) fail(`${screen}: leaving the term does not close its card`);
+      pb.fire("click", { target: mark }); await drain();
+      const go = document.createElement("button"); go.setAttribute("data-tc", "open");
+      card.fire("click", { target: go }); await drain();
+      if (st().term !== tid || M.card().open || !/glossary term/.test(pb.innerHTML) || !st().query.includes(`g=${tid}`)) fail(`${screen}: the card's button does not open the term in the panel (${st().term}, ${st().query})`);
+      if (!/class="pback"/.test(pb.innerHTML)) fail(`${screen}: the term's panel has no link back to the claim`);
+      if (!M.recent().some(r => r.id === "term:" + tid)) fail(`${screen}: the term is not in recently viewed`);
+      M.closeTerm(); await drain();
+      if (st().term || st().sel !== c.id) fail(`${screen}: closing the term does not go back to the claim (${st().term}, ${st().sel})`);
+      M.setMarks(false); await drain();
+      if (pb.innerHTML.includes("data-term=") || store.get("mga_terms") !== "off" || byId.get("termsbtn").attrs.get("aria-pressed") !== "false") fail(`${screen}: Aa off still underlines or is not kept`);
+      M.setMarks(true); await drain();
+      if (!pb.innerHTML.includes(`data-term="${tid}"`)) fail(`${screen}: Aa on does not underline again`);
+      for (const t of G.terms) {
+        M.showTerm(t.id); await drain();
+        if (st().term !== t.id || !pb.innerHTML.includes("Claims (") || !pb.innerHTML.includes("In other vocabularies")) { fail(`${screen}: the panel of the term ${t.id}`); break; }
+      }
+      const wide = G.terms.find(t => G.terms.some(u => (u.broader || []).includes(t.id)));
+      M.showTerm(wide.id); await drain();
+      const n0 = +(pb.innerHTML.match(/Claims \((\d+)\)/) || [])[1];
+      const tick = document.createElement("input"); tick.setAttribute("data-act", "twide");
+      pb.fire("click", { target: tick }); await drain();
+      const n1 = +(pb.innerHTML.match(/Claims \((\d+)\)/) || [])[1];
+      if (!(n1 > n0)) fail(`${screen}: the narrower terms of ${wide.id} add no claims (${n0} → ${n1})`);
+      M.closeTerm(); await drain();
+      q.value = "rigidity"; q.fire("input"); await drain();
+      if (!/>Terms</.test(box.innerHTML) || !box.innerHTML.includes('data-id="term:substrate-stiffness"') || !box.innerHTML.includes('data-id="glossary:"')) fail(`${screen}: the search shows no Terms group for "rigidity"`);
+      const syn = M.searchAll("rigidity", 2000).filter(x => x.kind === "claim");
+      if (!syn.some(x => !/rigidity/i.test(D.claims.find(cc => cc.id === x.id).text))) fail(`${screen}: "rigidity" does not find the claims on substrate stiffness that use another name`);
+      const pick = document.createElement("button"); pick.setAttribute("data-id", "term:substrate-stiffness");
+      box.fire("click", { target: pick }); await drain();
+      if (st().term !== "substrate-stiffness" || !box.hidden) fail(`${screen}: picking a term in the search does not open it`);
+      q.value = "";
+      document.fire("keydown", { key: "g" }); await drain();
+      const gl = byId.get("glist"), gs = byId.get("gsearch");
+      if (!byId.get("gloss").open || (gl.innerHTML.match(/data-pick=/g) || []).length !== G.terms.length || !/Sources and licences/.test(gl.innerHTML)) fail(`${screen}: G does not open the glossary with every term and the sources`);
+      gs.value = "lamin"; gs.fire("input");
+      if (!/data-pick="lamina"/.test(gl.innerHTML) || /data-pick="skin"/.test(gl.innerHTML)) fail(`${screen}: the glossary's search does not filter`);
+      const gp = document.createElement("button"); gp.setAttribute("data-pick", "lamina");
+      byId.get("gloss").fire("click", { target: gp }); await drain();
+      if (byId.get("gloss").open || st().term !== "lamina") fail(`${screen}: a term picked in the glossary does not open in the panel`);
+      gs.value = "";
+      M.closeTerm(); await drain(); M.select(null); await drain();
+    }
     for (const pp of D.papers) M.focus(pp.key);
     for (const c of D.claims) M.focus(c.id);
     await drain();

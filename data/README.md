@@ -40,3 +40,16 @@ A figure whose licence allows it here (CC BY, CC BY-SA, CC0, not third-party mat
 (files in `data/figures/`: the original as published and an 800 px WebP preview), `w`, `h` and `attribution`; any other
 figure has no image (optional `third_party: true`), and the viewer links to it at the publisher. `data/figures/` holds
 only the images that figures name.
+
+Optional top-level `glossary` (additive, `schema` stays 1): `{categories: [{id, label}], terms, sources, reviewed}`.
+Each term is `{id, label, category, definition, aliases?, levels?, broader?, xref?, xref_note?}`: the definition in
+our own words; `levels` the chain levels of `vocab.levels` where the term sits on the model's chain; `broader` the ids
+of wider terms; `xref` the same concept in other vocabularies, `{go | mesh | uberon | cl: [{id, label, match}]}` with
+`match` one of `exact`, `close`, `broader`, `related`, each id checked against the release named in `sources`;
+`xref_note` why a term has no or only a loose match. `sources` gives each vocabulary's name, licence, url, the credit
+to show (`cite` or `note`), the release where it has one and the date it was checked; `reviewed` is the date the
+definitions were reviewed, null while they are a first draft. Optional per claim: `terms`, the ids of the terms it
+is about (hand-checked, at most 5), and `marks`; per paper: `marks: {title?, gap?, aim?}`. A `marks` string is
+`start,end,index;…`: where a term's first mention in that text begins and ends (UTF-16 offsets, as JavaScript
+counts) and the term's index in `glossary.terms`. Optional in a claim's `model`: `from.term` and `to.term`, the term
+of that slot. The patterns the export finds the marks with stay private.

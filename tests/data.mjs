@@ -181,7 +181,52 @@ for (const c of D.claims) if (c.figures) fail(`claim ${c.id}: figures belong to 
 const onDisk = existsSync(join(root, "data", "figures")) ? readdirSync(join(root, "data", "figures")) : [];
 for (const n of onDisk) if (!figFiles.has(n)) fail(`data/figures/${n}: no figure shows it (an image is never stored for a link)`);
 
+// the glossary (additive): terms with unique kebab-case ids in known categories, a definition of one sentence,
+// wider terms that exist, external ids in their formats; marks ("start,end,term;…") inside their texts, in order,
+// one per term; a claim's checked terms and the terms of its model's slots exist
+let nMarks = 0;
+const G = D.glossary;
+if (G) {
+  const cats = new Set((G.categories || []).map(c => c.id));
+  const terms = new Map((G.terms || []).map(t => [t.id, t]));
+  if (terms.size !== G.terms.length) fail("glossary: duplicate term ids");
+  const FMT = { go: /^GO:\d{7}$/, mesh: /^D\d{6}(\d{3})?$/, uberon: /^UBERON:\d{7}$/, cl: /^CL:\d{7}$/ };
+  for (const t of G.terms) {
+    if (!/^[a-z0-9]+(-[a-z0-9]+)*$/.test(t.id)) fail(`glossary: id ${t.id}`);
+    if (!cats.has(t.category)) fail(`glossary ${t.id}: category ${t.category}`);
+    if (!t.label || !t.definition || t.definition.length > 200 || !t.definition.endsWith(".")) fail(`glossary ${t.id}: label and a definition of one sentence`);
+    for (const b of [...(t.broader || []), ...(t.related || [])]) if (!terms.has(b)) fail(`glossary ${t.id}: ${b} is no term`);
+    for (const [src, refs] of Object.entries(t.xref || {})) for (const r of refs) if (!(FMT[src] && FMT[src].test(r.id) && r.label && r.match)) fail(`glossary ${t.id}: xref ${src} ${r.id}`);
+    if (!t.xref && !t.xref_note) fail(`glossary ${t.id}: no external id and no note why`);
+    if ("match" in t) fail(`glossary ${t.id}: the patterns stay in the source`);
+  }
+  for (const s of ["go", "mesh", "uberon", "cl"]) if (!(G.sources || {})[s] || !G.sources[s].licence) fail(`glossary: source ${s} and its licence`);
+  const checkMarks = (where, text, ms) => {
+    if (ms == null) return;
+    let end = 0;
+    const seen = new Set();
+    for (const part of String(ms).split(";")) {
+      const [a, b, i] = part.split(",").map(Number);
+      if (!(Number.isInteger(a) && Number.isInteger(b) && a >= end && b > a && b <= text.length && G.terms[i])) { fail(`${where}: mark ${part} of "${text.slice(0, 40)}"`); return; }
+      if (seen.has(i)) fail(`${where}: ${G.terms[i].id} marked twice`);
+      seen.add(i); end = b; nMarks++;
+    }
+  };
+  for (const c of D.claims) {
+    checkMarks(`claim ${c.id}`, c.text, c.marks);
+    if (c.terms && !(c.terms.length <= 5 && c.terms.every(x => terms.has(x)))) fail(`claim ${c.id}: terms ${c.terms}`);
+    for (const k of ["from", "to", "measures"]) { const x = c.model && c.model[k] && c.model[k].term; if (x && !terms.has(x)) fail(`claim ${c.id}: model ${k} term ${x}`); }
+  }
+  for (const p of D.papers) {
+    const m = p.marks || {};
+    if (Object.keys(m).some(k => !["title", "gap", "aim"].includes(k))) fail(`paper ${p.key}: marks ${Object.keys(m)}`);
+    checkMarks(`paper ${p.key} title`, p.title, m.title);
+    if (m.gap || m.aim) { if (!p.gap_aim) fail(`paper ${p.key}: marks of a gap and aim it has not`); else { checkMarks(`paper ${p.key} gap`, p.gap_aim.gap, m.gap); checkMarks(`paper ${p.key} aim`, p.gap_aim.aim, m.aim); } }
+  }
+}
+
 if (!process.exitCode) {
   console.log(`figures OK: ${nImg} images, ${nLink} links, ${onDisk.length} files`);
+  if (G) console.log(`glossary OK: ${G.terms.length} terms, ${nMarks} marks`);
   console.log(`data OK: ${D.papers.length} papers, ${D.fields.length} fields, ${D.claims.length} claims, ${D.cites.length} citations; outside the atlas: ${D.external.length} papers, ${extClaims.size} claims`);
 }
