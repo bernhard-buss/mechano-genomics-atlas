@@ -2,6 +2,13 @@
 
 Newest version first. Each entry says what you can do or see differently.
 
+## 0.11.2 — 2026-12-03
+
+Data:
+
+- **Each modelled claim names its terms.** The 380 claims on the model's chain now name, checked by hand, the up to five glossary terms they are about; these come first among a claim's term chips, and the claims of a term's panel include them even where the text uses other words. Most often: mechanical force, chromatin, fibroblasts, nuclear shape, gene expression and cell shape and confinement. Where a step of the chain has a glossary term, the claim records it too.
+- **Fewer wrong underlines.** Magnetic tweezers are no longer marked as optical tweezers, nor breast fat tissue as the subcutis, nor a diffusion-map analysis as diffusion.
+
 ## 0.11.1 — 2026-12-03
 
 Data:
