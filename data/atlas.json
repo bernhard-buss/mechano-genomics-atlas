@@ -10579,7 +10579,12 @@
    "pmid": "26404492",
    "openalex": "W4241502910",
    "field": "mechanotransduction",
-   "role": "group"
+   "role": "group",
+   "gap_aim": {
+    "gap": "Mechanobiology seeks a quantitative understanding of how forces and physico-chemical design shape molecules, cells and tissues, which new tools for measuring forces and new models have begun to provide.",
+    "aim": "To introduce a collection of papers in mechanobiology, from force-dependent folding of molecules to the mechanosensing of cells and tissues.",
+    "basis": "inferred"
+   }
   },
   {
    "key": "toh2015lamin",
@@ -10605,7 +10610,12 @@
    "pmid": "26359759",
    "openalex": "W2149575268",
    "field": "mechanotransduction/cytoskeleton",
-   "role": "group"
+   "role": "group",
+   "gap_aim": {
+    "gap": "The actin cytoskeleton influences nuclear integrity and chromatin, but how this physical coupling changes the dynamics of nuclear proteins such as lamin A, HP1α and H2B was not understood.",
+    "aim": "To use micropatterns of different geometry and fluorescence correlation spectroscopy in NIH3T3 fibroblasts to measure how actin organization alters these proteins' dynamics and chromatin condensation.",
+    "basis": "stated"
+   }
   },
   {
    "key": "milewski2015dermis",
@@ -10636,7 +10646,12 @@
    "pmid": "25460581",
    "openalex": "W2070610775",
    "field": "transport/skin",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "Intradermal delivery with microneedles is growing, but its kinetics differ from subcutaneous injection, and earlier pharmacokinetic fits of such data did not describe their models explicitly.",
+    "aim": "To gain quantitative insight into how macromolecules are absorbed from dermis and subcutis in humans and minipigs, first for FSH and then for seven further peptides and proteins.",
+    "basis": "stated"
+   }
   },
   {
    "key": "yokouchi2015tracers",
@@ -10679,7 +10694,12 @@
    "pmid": "25511077",
    "openalex": "W2002840861",
    "field": "transport/skin",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "Epidermal tight junctions appear impaired in filaggrin-deficient ichthyosis vulgaris and in atopic dermatitis, but it was unclear whether filaggrin deficiency alone or skin inflammation causes this.",
+    "aim": "To test tight-junction barrier function in vivo with tracers of different sizes in filaggrin knockout mice and in mice with hapten-induced dermatitis.",
+    "basis": "stated"
+   }
   },
   {
    "key": "ramdas2015cytoskeletal",
@@ -10702,7 +10722,12 @@
    "pmid": "25281900",
    "openalex": "W2090037368",
    "field": "mechanotransduction/cytoskeleton",
-   "role": "group"
+   "role": "group",
+   "gap_aim": {
+    "gap": "Cytoskeletal organization matters for how nuclear shape regulates chromatin, but the mechanisms by which the cytoskeleton controls chromatin remodelling were not well understood.",
+    "aim": "To compare the influence of perinuclear actin and microtubule assemblies on nuclear architecture and chromatin in Drosophila cells, using inhibitors and RNA interference.",
+    "basis": "stated"
+   }
   },
   {
    "key": "kawasaki2015rcm",
@@ -10729,7 +10754,12 @@
    "pmid": "25267556",
    "openalex": "W1997587765",
    "field": "skin/thickness",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "Histological signs of skin ageing need invasive biopsies, and it was unknown whether epidermal cells and dermal papillae change with age and how chronological ageing and photoageing modify them.",
+    "aim": "To examine with reflectance confocal microscopy the inner skin structures of the arm and face in 52 healthy Japanese aged 6 months to 81 years.",
+    "basis": "stated"
+   }
   },
   {
    "key": "marangoni2015adipocytes",
@@ -10780,7 +10810,12 @@
    "pmid": "25504959",
    "openalex": "W1558442378",
    "field": "skin/hypodermis",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "Myofibroblasts accumulate in fibrotic skin in systemic sclerosis, but their origin remained unknown, as did the nature and consequences of the loss of intradermal fat that accompanies fibrosis.",
+    "aim": "To study the loss of intradermal adipose tissue in cutaneous fibrosis and test whether dermal myofibroblasts derive from adipocytic progenitors.",
+    "basis": "stated"
+   }
   },
   {
    "key": "li2015micropillar",
@@ -10811,7 +10846,12 @@
    "pmid": "25911321",
    "openalex": "W2071554792",
    "field": "mechanotransduction/cytoskeleton",
-   "role": "group"
+   "role": "group",
+   "gap_aim": {
+    "gap": "Physical links from focal adhesions to the nucleus were only recently being explored, and the intrinsic time scales of this coupling in unperturbed cells were unknown.",
+    "aim": "To probe how micropillar deflections by traction forces at focal adhesions couple to displacements of the nucleus and of heterochromatin foci.",
+    "basis": "stated"
+   }
   },
   {
    "key": "shao2015formin",
@@ -10846,7 +10886,12 @@
    "pmid": "25941386",
    "openalex": "W1547861484",
    "field": "mechanotransduction/force",
-   "role": "group"
+   "role": "group",
+   "gap_aim": {
+    "gap": "Studies of force on actin had looked at structures where force is applied, such as focal adhesions and stress fibres, and the immediate effect of force on actin structures far from that site had not been assessed.",
+    "aim": "To apply local force to cells and follow the fast reorganization of actin, including a perinuclear actin rim, and its dependence on formins and calcium.",
+    "basis": "stated"
+   }
   },
   {
    "key": "ince2015dermal",
@@ -10881,7 +10926,12 @@
    "pmid": "25787787",
    "openalex": "W1974614231",
    "field": "skin/thickness",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "Why scars look different in different body regions of one person is not fully understood, and the relation between incision width and dermal thickness across regions had not been investigated.",
+    "aim": "To find out how dermal thickness affects scar formation, in a retrospective study of 50 patients treated for breast hypertrophy.",
+    "basis": "stated"
+   }
   },
   {
    "key": "saitoh2015infants",
@@ -10920,7 +10970,12 @@
    "pmid": "25944297",
    "openalex": "W2037628161",
    "field": "skin/thickness",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "Intradermal vaccines are marketed in many countries, but before intradermal injection can be used in infants and children the right needle lengths have to be determined for them.",
+    "aim": "To measure skin thickness by ultrasound in infants aged 2 months and adolescents aged 13–15 years, to inform intradermal vaccines and devices for children.",
+    "basis": "stated"
+   }
   },
   {
    "key": "ramdas2015morphology",
@@ -10947,7 +11002,12 @@
    "pmid": "26736269",
    "openalex": "W2296421613",
    "field": "mechanotransduction/cytoskeleton",
-   "role": "group"
+   "role": "group",
+   "gap_aim": {
+    "gap": "Matrix signals act on the links between cytoskeleton and nucleus to regulate gene expression, but how actomyosin assembly shapes the nucleus was not well understood.",
+    "aim": "To show quantitatively how cell geometry, set by micropatterning of fibroblasts, and specific actomyosin components control nuclear morphology.",
+    "basis": "stated"
+   }
   },
   {
    "key": "barcaui2015anatomy",
@@ -10982,7 +11042,12 @@
    "pmid": "26543285",
    "openalex": "W2137128602",
    "field": "skin/thickness",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "High-frequency ultrasound is an excellent tool for skin conditions, but because it depends on the operator, the normal skin structure and how histology corresponds to the sonographic image must be understood.",
+    "aim": "To familiarize radiologists with basic skin histology and its correlation with 22 MHz ultrasound images, and to discuss the scanning technique.",
+    "basis": "stated"
+   }
   },
   {
    "key": "boone2015hdoct",
@@ -11021,7 +11086,12 @@
    "pmid": "26066511",
    "openalex": "W1551957062",
    "field": "skin/thickness",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "Skin biopsy is the standard for studying skin ageing but too invasive for the general population, and among non-invasive techniques only in vivo microscopy allows histometric measurement.",
+    "aim": "To describe qualitatively and quantitatively, by high-definition OCT in 3D at the inner upper arm, the intrinsic age-related changes from the skin surface to the upper reticular dermis.",
+    "basis": "stated"
+   }
   },
   {
    "key": "romgens2015diffusion",
@@ -11056,7 +11126,12 @@
    "pmid": "26151288",
    "openalex": "W2145499557",
    "field": "transport/skin",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "Targeting drugs to particular skin layers needs insight into how molecules move through them, and how the diffusion coefficient varies within and between human skin layers was unknown.",
+    "aim": "To determine the diffusion coefficient of two model compounds throughout the different layers of human skin, to improve targeted drug delivery.",
+    "basis": "stated"
+   }
   },
   {
    "key": "chopra2015face",
@@ -11115,7 +11190,12 @@
    "pmid": "26508650",
    "openalex": "W2267074947",
    "field": "skin/thickness",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "Facial surgery often spans several subunits, yet descriptions of facial skin thickness were few and none comprehensive, and an earlier biopsy study used only 3 cadavers and 15 sites.",
+    "aim": "To report the relative thickness of epidermis and dermis across 39 subunits of the face from biopsies of 10 cadaver heads.",
+    "basis": "stated"
+   }
   },
   {
    "key": "shao2015mdia2",
@@ -11146,7 +11226,12 @@
    "pmid": "26519515",
    "openalex": "W1849509449",
    "field": "mechanotransduction/force",
-   "role": "group"
+   "role": "group",
+   "gap_aim": {
+    "gap": "Formins are key regulators of actin polymerization, but little was known about where in the cell they localize.",
+    "aim": "To show that the formin mDia2 sits on the cytoplasmic face of the nuclear envelope and to find what delivers and retains it there, including its nuclear localization signal and importin β.",
+    "basis": "stated"
+   }
   },
   {
    "key": "wang2016geometry",
@@ -11175,7 +11260,12 @@
    "doi": "10.1007/978-1-4939-5617-3_10",
    "openalex": "W2489730805",
    "field": "mechanotransduction/geometry",
-   "role": "group"
+   "role": "group",
+   "gap_aim": {
+    "gap": "Matrix signals reach the nucleus and change chromatin and chromosome organization, but the integrated mechanisms by which this signalling regulates the genome remained unclear.",
+    "aim": "To summarize the physical and chemical links between the matrix and 3D chromosome organization, from LINC complexes and nuclear mechanotransduction to the role of cell geometry in modular gene regulation.",
+    "basis": "stated"
+   }
   },
   {
    "key": "albro2016heterogeneous",
@@ -11222,7 +11312,12 @@
    "pmid": "26599624",
    "openalex": "W2199965127",
    "field": "transport/engineered-tissue",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "Engineered cartilage grows well only in small constructs, larger clinically useful ones grow unevenly, and gradients of supplied TGF-β in constructs had not been characterized.",
+    "aim": "To measure the gradients of active TGF-β supplied in the medium within engineered cartilage, test whether higher doses overcome them, and compare supplementation with latent TGF-β.",
+    "basis": "stated"
+   }
   },
   {
    "key": "kruglikov2016dermal",
@@ -11245,7 +11340,12 @@
    "pmid": "26643658",
    "openalex": "W2183121784",
    "field": "skin/hypodermis",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "Dermal white adipose tissue had received little attention as distinct from subcutaneous fat, although it contributes to immunity, wound healing, hair growth and thermoregulation, and many questions about it remain.",
+    "aim": "To argue, from recent work, that dermal adipocytes, including their transition into myofibroblasts, are a distinct tissue and a possible metabolic target.",
+    "basis": "inferred"
+   }
   },
   {
    "key": "makhija2016telomere",
@@ -11272,7 +11372,12 @@
    "pmid": "26699462",
    "openalex": "W2230606086",
    "field": "mechanotransduction/geometry",
-   "role": "group"
+   "role": "group",
+   "gap_aim": {
+    "gap": "Cytoskeletal forces reach the nucleus and chromatin, but how they and cell geometry regulate nuclear deformability, chromatin and telomere dynamics was not well understood.",
+    "aim": "To compare nuclear deformability and the dynamics of chromatin and telomeres in cells of different shapes on micropatterns, and to test the role of actomyosin contractility.",
+    "basis": "stated"
+   }
   },
   {
    "key": "ruprecht2016substrates",
@@ -11331,7 +11436,12 @@
    "pmid": "27856508",
    "openalex": "W2551448018",
    "field": "mechanotransduction",
-   "role": "group"
+   "role": "group",
+   "gap_aim": {
+    "gap": "Cells respond not only to chemical signals but also to the density and mechanics of the matrix, confinement and tension, which bio-functionalized substrates can control in vitro.",
+    "aim": "To review what bio-functionalized and micro-fabricated substrates have shown about how cells respond to the cues of their environment.",
+    "basis": "inferred"
+   }
   },
   {
    "key": "fisher2016size",
@@ -11374,7 +11484,12 @@
    "pmid": "26780887",
    "openalex": "W2116362631",
    "field": "tgfb/signalling",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "Fibroblasts in aged skin are smaller and less stretched, but the molecular basis of the link between fibroblast shape and matrix production was incompletely understood, and little was known about fibroblast mechanics in skin ageing.",
+    "aim": "To test in 3D collagen lattices whether reduced fibroblast size and mechanical force down-regulate the TGF-β type II receptor and so impair TGF-β/Smad signalling and matrix production.",
+    "basis": "stated"
+   }
   },
   {
    "key": "lichtman2016isoforms",
@@ -11401,7 +11516,12 @@
    "pmid": "26704519",
    "openalex": "W2199255753",
    "field": "tgfb/in-vivo",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "Scarring after wounds and in fibrosing disorders is a major problem with few strategies to prevent or treat it, and the TGF-β isoforms may act differently, even oppositely, in repair.",
+    "aim": "To review the roles of TGF-β1 and TGF-β3 in wound healing and scarring, and the case for TGF-β3 as a scar- reducing therapy.",
+    "basis": "stated"
+   }
   },
   {
    "key": "mercurio2016brazilian",
@@ -11436,7 +11556,12 @@
    "pmid": "26555889",
    "openalex": "W2141035474",
    "field": "skin/ethnicity",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "Ethnicity, sun habits and environment may change skin properties between populations, but no study had characterized skin completely with noninvasive imaging, biophysical methods and in vivo confocal microscopy in this light.",
+    "aim": "To compare the morphology, structure and biophysics of photoaged skin in French and Brazilian women with biophysical and skin imaging techniques.",
+    "basis": "stated"
+   }
   },
   {
    "key": "romgens2016compartment",
@@ -11467,7 +11592,12 @@
    "pmid": "26776970",
    "openalex": "W2234526662",
    "field": "transport/skin",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "Many types of microneedle exist for vaccinating through the skin, but little was known about how they influence the delivery and transport of an antigen and thus the immune response.",
+    "aim": "To build a compartment model of antigen distribution in the skin, including binding and uptake by skin cells, and to find which parameters must be measured accurately in vivo.",
+    "basis": "stated"
+   }
   },
   {
    "key": "ghaffarizadeh2016biofvm",
@@ -11494,7 +11624,12 @@
    "pmid": "26656933",
    "openalex": "W2256248976",
    "field": "computational",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "Models of multicellular systems must solve diffusion equations for many substrates in large 3D domains, and the solvers in existing simulation packages did not scale well beyond a few substrates.",
+    "aim": "To present BioFVM, a parallel finite-volume solver for the release, uptake, decay and diffusion of many substrates in 3D, and test its accuracy and performance.",
+    "basis": "stated"
+   }
   },
   {
    "key": "sathe2016paxillin",
@@ -11521,7 +11656,12 @@
    "pmid": "27068537",
    "openalex": "W2319356944",
    "field": "mechanotransduction/cytoskeleton",
-   "role": "group"
+   "role": "group",
+   "gap_aim": {
+    "gap": "Paxillin enters the nucleus, which seems important for its function, but the mechanism of this transport and the signals that control it had not been described.",
+    "aim": "To test how focal adhesion turnover, set by cell shape on fibronectin islands, and the FAT domains of paxillin regulate its transport into the nucleus.",
+    "basis": "stated"
+   }
   },
   {
    "key": "maharana2016intermingling",
@@ -11560,7 +11700,12 @@
    "pmid": "26939888",
    "openalex": "W2292009309",
    "field": "genome/intermingling",
-   "role": "group"
+   "role": "group",
+   "gap_aim": {
+    "gap": "Chromosome territories take tissue-specific positions in the nucleus, but the principles behind their relative organization were not yet clear, and chromosome length and gene density cannot explain why it differs between cell types.",
+    "aim": "To map chromosome territory positions and transcription in mouse embryonic stem cells, early in their differentiation and in NIH3T3 cells, and relate chromosome intermingling to transcriptional activity.",
+    "basis": "stated"
+   }
   },
   {
    "key": "uhler2016reprogramming",
@@ -11583,7 +11728,12 @@
    "pmid": "27434579",
    "openalex": "W2486614834",
    "field": "cell-state/reprogramming",
-   "role": "group"
+   "role": "group",
+   "gap_aim": {
+    "gap": "Genome sequencing and imaging of chromosome arrangements and contacts have advanced greatly, but the mechanical constraints acting on nucleus and genome were missing from this picture.",
+    "aim": "To bring together evidence that the 3D organization of chromosomes links cell geometry to genomic programs, and to outline experiments and packing models to decipher this mechano-genomic code.",
+    "basis": "stated"
+   }
   },
   {
    "key": "waaijer2016p16",
@@ -11634,7 +11784,12 @@
    "pmid": "26286607",
    "openalex": "W2290981040",
    "field": "senescence/markers",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "Senescent cells are more frequent in aged human skin, but evidence linking them to other markers of ageing was scarce.",
+    "aim": "To count p16INK4a-positive cells in sun-protected upper-inner-arm skin of 178 Leiden Longevity Study participants and relate them to elastic fibre morphology, facial wrinkles and perceived age.",
+    "basis": "stated"
+   }
   },
   {
    "key": "vierkotter2016extrinsic",
@@ -11697,7 +11852,12 @@
    "pmid": "27289339",
    "openalex": "W2408008918",
    "field": "skin/ethnicity",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "Caucasians are said to wrinkle more and East Asians to develop more pigment spots as skin ages extrinsically, but this rested on very few studies that did not include different East Asian populations.",
+    "aim": "To compare pigment spots and coarse wrinkles in German, Japanese and Chinese women by age and facial site.",
+    "basis": "stated"
+   }
   },
   {
    "key": "takahashi2016exposure",
@@ -11740,7 +11900,12 @@
    "pmid": "31057837",
    "openalex": "W2531139470",
    "field": "delivery/microneedles",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "Inclined and rotated UV lithography could make microneedles at scale, but conical needles had not yet been made this way, and no theory of the exposure existed to guide it.",
+    "aim": "To analyse theoretically the 3D distribution of the UV dose in thick negative resist under inclined and rotated exposure, and to test the predicted needle shapes and heights in experiments.",
+    "basis": "stated"
+   }
   },
   {
    "key": "nakazawa2016fhl2",
@@ -11771,7 +11936,12 @@
    "pmid": "27742790",
    "openalex": "W2531812293",
    "field": "mechanotransduction/force",
-   "role": "group"
+   "role": "group",
+   "gap_aim": {
+    "gap": "Cells sense matrix rigidity, but how the signal passes from adhesions on stiff or soft matrices to the nucleus to change gene expression remained largely unknown.",
+    "aim": "To show how the mechanics of the substrate control the movement of FHL2 from adhesions to the nucleus, where it activates p21 expression.",
+    "basis": "stated"
+   }
   },
   {
    "key": "wang2016insulin",
@@ -11818,7 +11988,12 @@
    "pmid": "27289143",
    "openalex": "W2419648860",
    "field": "skin/hypodermis",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "Millions of Chinese diabetes patients inject insulin, which must reach the subcutaneous tissue, yet there were no data on the anatomy of insulin injection sites in Chinese patients.",
+    "aim": "To measure skin and subcutaneous tissue thickness at the usual insulin injection sites in Chinese adults with diabetes, and to draw conclusions for needle length and injection technique.",
+    "basis": "stated"
+   }
   },
   {
    "key": "kumar2016nesprin",
@@ -11841,7 +12016,12 @@
    "pmid": "28192301",
    "openalex": "W2553017410",
    "field": "nucleus/prestress",
-   "role": "group"
+   "role": "group",
+   "gap_aim": {
+    "gap": "The mechanical coupling between nucleus and cytoskeleton is crucial for passing forces from the matrix to chromatin, but this interaction had not been quantified.",
+    "aim": "To characterize the link between nesprin2G and actin stress fibres with quantitative fluorescence methods in cells of different shapes, and see how removing the link changes the nucleus.",
+    "basis": "stated"
+   }
   },
   {
    "key": "firooz2017echodensity",

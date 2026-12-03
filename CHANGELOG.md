@@ -2,6 +2,12 @@
 
 Newest version first. Each entry says what you can do or see differently.
 
+## 0.10.6 — 2026-12-03
+
+Data:
+
+- **Gap and aim for 2015 and 2016.** The 36 papers from 2015 and 2016 now show their *Gap and aim*: how cell shape, forces and the cytoskeleton act on the nucleus and chromatin, TGF-β and fibroblasts in skin ageing and scarring, dermal fat, diffusion and drug delivery through skin, and skin thickness and structure measured by imaging. 33 state their gap and aim themselves; for 3 at least one of the two is read from the paper and marked *inferred*.
+
 ## 0.10.5 — 2026-12-03
 
 Data:
