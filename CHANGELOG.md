@@ -2,6 +2,10 @@
 
 Newest version first. Each entry says what you can do or see differently.
 
+## 0.11.6 — 2026-12-03
+
+- **The term card's × closes it reliably.** Clicking the × on a glossary term's popup no longer brings the card straight back; Esc still closes it, and the close button is a larger target, especially on a phone.
+
 ## 0.11.5 — 2026-12-03
 
 Data:

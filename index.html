@@ -435,7 +435,8 @@ button.term:hover,button.term[aria-expanded=true]{background:var(--accent-2)}
 #termcard .tch{display:flex;align-items:center;gap:8px}
 #termcard .tch b{font-size:14.5px}
 #termcard .tcat{color:var(--soft);font-size:12px;margin-right:auto}
-#termcard .tcx{width:28px;height:28px}
+#termcard .tcx{width:32px;height:32px;position:relative;z-index:1;flex:none}
+#termcard.sheet .tcx{width:44px;height:44px}
 #termcard .tdef{margin:4px 0 6px}
 #termcard .tal{margin:0 0 8px;color:var(--soft);font-size:12.5px}
 #termcard .tfoot{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center}
@@ -608,7 +609,7 @@ button.term:hover,button.term[aria-expanded=true]{background:var(--accent-2)}
 <script src="data/atlas.js"></script>
 <script>
 "use strict";
-const VERSION = "0.11.5";
+const VERSION = "0.11.6";
 
 // >>> layout
 // Pure functions: the same data and view give the same picture (tests/layout.mjs runs this block).
@@ -3086,7 +3087,7 @@ $("gmarks").addEventListener("click", () => setMarks(!S.marks));
 
 // the card of a term: on hover (a mouse), on focus, or pinned by a click or a tap (on a phone a sheet from the
 // bottom); it stays while the pointer is over it (WCAG 1.4.13) and closes with Esc, its × or a click elsewhere
-const TC = { id: null, from: null, pinned: false, t: null };
+const TC = { id: null, from: null, pinned: false, t: null, hold: false, holdT: null };
 function cardHtml(id) {
   const t = TERM.get(id), n = termClaims.get(id).size, np = termPapers.get(id).size;
   let xs = [];
@@ -3129,6 +3130,9 @@ function closeCard(refocus) {
   el.hidden = true;
   const from = TC.from;
   TC.id = null; TC.from = null; TC.pinned = false;
+  TC.hold = true;                 // same-turn: from.focus() and the leftover click must not reopen it
+  clearTimeout(TC.holdT);
+  TC.holdT = setTimeout(() => { TC.hold = false; }, 0);
   if (from) { from.setAttribute("aria-expanded", "false"); if (refocus && from.focus) from.focus(); }
 }
 const markOf = e => e.target && e.target.closest ? e.target.closest("[data-term]") : null;
@@ -3136,13 +3140,14 @@ $("pbody").addEventListener("click", e => {
   const m = markOf(e);
   if (!m) return;
   e.preventDefault && e.preventDefault();
+  if (TC.hold) return;
   if (TC.pinned && TC.from === m) return closeCard();
   openCard(m.getAttribute("data-term"), m, true);
   if (e.detail === 0) { const b = $("termcard").querySelector("[data-tc=open]"); if (b && b.focus) b.focus(); }   // by keyboard: into the card
 });
 $("pbody").addEventListener("pointerover", e => {
   const m = markOf(e);
-  if (!m || (e.pointerType && e.pointerType !== "mouse") || TC.pinned) return;
+  if (!m || (e.pointerType && e.pointerType !== "mouse") || TC.pinned || TC.hold) return;
   clearTimeout(TC.t);
   if (TC.from !== m) TC.t = setTimeout(() => openCard(m.getAttribute("data-term"), m, false), 250);
 });
@@ -3152,7 +3157,7 @@ $("pbody").addEventListener("pointerout", e => {
   clearTimeout(TC.t);
   TC.t = setTimeout(() => closeCard(), 300);
 });
-$("pbody").addEventListener("focusin", e => { const m = markOf(e); if (m && !TC.pinned && TC.from !== m) openCard(m.getAttribute("data-term"), m, false); });
+$("pbody").addEventListener("focusin", e => { const m = markOf(e); if (m && !TC.hold && !TC.pinned && TC.from !== m) openCard(m.getAttribute("data-term"), m, false); });
 $("pbody").addEventListener("focusout", e => {
   const m = markOf(e);
   if (!m || TC.pinned) return;
@@ -3160,13 +3165,22 @@ $("pbody").addEventListener("focusout", e => {
   TC.t = setTimeout(() => { const a = document.activeElement; if (!(a && a.closest && a.closest("[data-tcard]"))) closeCard(); }, 150);
 });
 $("pbody").addEventListener("scroll", () => { if (!$("termcard").hidden && !PHONE.matches) closeCard(); });
-$("termcard").addEventListener("pointerover", () => clearTimeout(TC.t));
-$("termcard").addEventListener("pointerout", () => { if (!TC.pinned) { clearTimeout(TC.t); TC.t = setTimeout(() => closeCard(), 300); } });
+$("termcard").addEventListener("pointerenter", () => clearTimeout(TC.t));
+$("termcard").addEventListener("pointerleave", () => { if (!TC.pinned) { clearTimeout(TC.t); TC.t = setTimeout(() => closeCard(), 300); } });
+function closeFromBtn(e) {
+  const b = e.target && e.target.closest && e.target.closest("[data-tc]");
+  if (!b || b.getAttribute("data-tc") !== "close") return false;
+  e.preventDefault && e.preventDefault();
+  e.stopPropagation && e.stopPropagation();
+  closeCard(true);
+  return true;
+}
+$("termcard").addEventListener("pointerup", e => { closeFromBtn(e); });
 $("termcard").addEventListener("click", e => {
+  if (closeFromBtn(e)) return;
   const b = e.target.closest && e.target.closest("[data-tc]");
   if (!b) return;
   const id = TC.id;
-  if (b.getAttribute("data-tc") === "close") return closeCard(true);
   closeCard();
   history.replaceState({ ...(history.state || {}), scroll: $("pbody").scrollTop }, "");
   panelFrom = S.term ? "term:" + S.term : S.ext || S.sel || S.view.focus || "";

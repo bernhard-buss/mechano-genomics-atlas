@@ -916,6 +916,27 @@ function run(screen, opts = {}) {
       if (phone !== card.classList.contains("sheet")) fail(`${screen}: the card is ${phone ? "not " : ""}a sheet`);
       document.fire("keydown", { key: "Escape" }); await drain();
       if (M.card().open || st().sel !== c.id) fail(`${screen}: Esc does not close the card alone (sel ${st().sel})`);
+      // the × must close the card and must not reopen it when focus returns to the term, which is what
+      // a click on the × does in a browser (closeCard refocuses the mark, and focusin would open it again)
+      if (!/#termcard \.tcx\{[^}]*width:32px;height:32px/.test(html)) fail(`${screen}: the card's × is not at least 32×32 px`);
+      if (!/#termcard\.sheet \.tcx\{[^}]*width:44px;height:44px/.test(html)) fail(`${screen}: the card's × is not at least 44×44 px on a phone`);
+      pb.fire("click", { target: mark }); await drain();
+      const xbtn = document.createElement("button"); xbtn.setAttribute("data-tc", "close"); xbtn.parentNode = card;
+      card.fire("click", { target: xbtn });
+      pb.fire("focusin", { target: mark });   // the same turn as from.focus() after the ×, before timers run
+      if (M.card().open) fail(`${screen}: the card's × does not close it, or it reopens when focus returns to the term`);
+      await drain();
+      if (M.card().open) fail(`${screen}: the card reopens after the × once timers run`);
+      pb.fire("click", { target: mark }); await drain();
+      card.fire("pointerup", { target: xbtn });
+      pb.fire("focusin", { target: mark });
+      if (M.card().open) fail(`${screen}: pointerup on the × does not close the card, or it reopens`);
+      await drain();
+      pb.fire("click", { target: mark }); await drain();
+      document.fire("keydown", { key: "Escape" });
+      pb.fire("focusin", { target: mark });
+      if (M.card().open) fail(`${screen}: Esc then focus on the term reopens the card`);
+      await drain();
       pb.fire("pointerover", { target: mark, pointerType: "mouse" }); await drain();
       if (!M.card().open || M.card().pinned) fail(`${screen}: hovering a term does not show its card`);
       pb.fire("pointerout", { target: mark, pointerType: "mouse" }); await drain();
