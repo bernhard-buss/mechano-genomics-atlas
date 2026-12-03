@@ -2,6 +2,12 @@
 
 Newest version first. Each entry says what you can do or see differently.
 
+## 0.13.4 — 2026-12-03
+
+Help:
+
+- **Papers and sources brought up to date.** *Which papers* now describes the corpus as the group's papers and the earlier and related work they sit in, not the group's papers from 1997 alone; an author correction and the unpublished thesis stay out. *Gap and aim* is no longer written as work in progress: every paper has one, stated or inferred. A new entry, *Figures*, covers previews, link cards, licences and the large view. The share-a-view table lists the term filter (`tf`, `tn`, `cp`), an outside entry (`x`) and a figure (`#fig/…`). Privacy and *Public values only* mention the figures and what the browser keeps (starred items, recently viewed, which sections you opened).
+
 ## 0.13.3 — 2026-12-03
 
 Data:

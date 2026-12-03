@@ -1,15 +1,16 @@
 # Mechano-Genomics Atlas
 
-A radial map of the Shivashankar group's papers in mechano-genomics and of the
-claims they make. The papers sit on a disc by publication date, the oldest
-nearest the centre and later ones further out, with a ring for every year;
-sectors follow the research fields and branch into sub-fields. Click a paper
-for its details, its claims and lines to the papers it cites and that cite it;
+A radial map of the Shivashankar group's papers in mechano-genomics, of the
+earlier and related work they sit in, and of the claims they make. The papers
+sit on a disc by publication date, the oldest nearest the centre and later ones
+further out, with a ring for every year; sectors follow the research fields and
+branch into sub-fields. Click a paper for its details, its gap and aim, a figure
+where it has one, its claims and lines to the papers it cites and that cite it;
 click it again to centre it, with all later work that builds on it, in every
 field. A switch shows the claims themselves on the map, with the chain of
-earlier claims each builds on. Work outside the atlas that a paper or claim cites,
-and related background it does not cite, open in the panel without being drawn on
-the map.
+earlier claims each builds on. Related background a paper does not cite is
+listed in its details; if that work is in the atlas it can be selected on the
+map. A work still outside the atlas, if any, opens in the panel only.
 
 **Open it:** <https://bernhard-buss.github.io/mechano-genomics-atlas/>
 
@@ -18,12 +19,16 @@ Part of the work of Bernhard Buss in the group of Prof. G.V. Shivashankar
 
 ## Status
 
-The atlas holds the group's papers in mechano-genomics from 1997 on, each with
-its claims. The claims are drafted by AI models (Claude Opus and Fable, Gemini
-Carbon and Neon, ChatGPT Astra and Sol, and Grok 4.8) from the full texts, their
-numbers are checked by script against the papers, and they are reviewed in
-samples. The page says how each claim was checked (Help › Claims). The tree of
-fields is a first draft.
+The atlas holds the group's papers in mechano-genomics and the earlier and
+related work they sit in, each with its claims. An author correction is not
+drawn, and the author's own unpublished thesis and its claims stay out until
+they are published. The claims are drafted by AI models (Claude Opus and Fable,
+Gemini Carbon and Neon, ChatGPT Astra and Sol, and Grok 4.8) from the full
+texts, their numbers are checked by script against the papers, and they are
+reviewed in samples. The page says how each claim was checked (Help › Claims).
+Every paper has a short gap and aim (stated, or inferred and marked so). Some
+papers from 2010 on show a figure, where the licence allows it, or a link to
+the publisher. The tree of fields is a draft.
 
 ## How it is made
 
@@ -42,8 +47,9 @@ only if they pass.
 ## Privacy
 
 The page carries published bibliographic data and claims checked against
-published papers only (no lab data, no PDFs, no abstracts) and runs entirely in
-the browser; nothing is uploaded and nothing is tracked. It asks search engines
+published papers, and, where the licence allows it, a figure of the paper
+(no lab data, no PDFs, no abstracts). It runs entirely in the browser;
+nothing is uploaded and nothing is tracked. It asks search engines
 not to index it (`<meta name="robots" content="noindex, nofollow">`); it is
 still reachable by anyone who has the address.
 

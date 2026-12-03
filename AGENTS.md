@@ -11,7 +11,7 @@ Paul Scherrer Institute).
   dependencies, no CDN) plus the generated `data/`. GitHub Pages is deployed
   by the workflow `.github/workflows/ci.yml` (Pages source "GitHub Actions"):
   every push to `main` runs `tests/page.mjs`, `tests/data.mjs`,
-  `tests/layout.mjs` and `tests/smoke.mjs` and deploys only if all pass,
+  `tests/layout.mjs`, `tests/groups.mjs` and `tests/smoke.mjs` and deploys only if all pass,
   about a minute later. Keep `main` working.
 - **Work on `main` directly**; do not open pull requests. Use semantic commit
   messages. Show the diff and wait for explicit approval before committing.
@@ -24,8 +24,9 @@ Paul Scherrer Institute).
   the `noindex`). GitHub Pages ignores `robots.txt` on project sites anyway.
   The tag hides the page from search results; it is not private, and anyone
   with the address can still open it.
-- **Public values only.** This repository may hold bibliographic data and
-  hand-checked claims only. Lab data never go here, and PDFs never go here.
+- **Public values only.** This repository may hold bibliographic data,
+  hand-checked claims, and figure images only where the licence allows them here.
+  Lab data never go here, and PDFs never go here.
 - **Every factual statement has a checked source.** Never state a value, DOI,
   finding or claim text from memory. Check each claim against its abstract or
   full text before it is shown on the page, and record the source location
@@ -182,7 +183,9 @@ Paul Scherrer Institute).
 - **The address holds the view** (`stateQuery`, `syncUrl`, `pushUrl`,
   `readUrl`): `c` the centred paper or claim, or `f` the field; `s` what is
   selected (with `c` only when it is not the centred one, `s=` for nothing);
-  `x` an entry outside the atlas open in the panel; `lv` level; a `#help/topic/entry` hash is kept. The settings `v`
+  `x` an entry outside the atlas open in the panel; `lv` level; `g` a glossary term in the panel;
+  `tf` the term filter (comma-separated ids), `tn=0` without narrower terms, `cp=1` the comparison in the panel;
+  a `#help/topic/entry` or `#fig/id` hash is kept. The settings `v`
   (papers/claims), `m` (map/list), `o` (the list's order: `date-desc` at the
   start, `setSort`; written while the list is shown), `d` (link depth) and
   `t` (light/dark) are kept in this browser when the reader changes them
@@ -308,10 +311,9 @@ The working plan, with the reasons for the layout and data choices, is
 
 ## Decisions (2026-12-01)
 
-- **Corpus.** Shivashankar's papers from the first single-molecule paper of
-  1997 on; that paper is the oldest, nearest the centre. Papers by other groups enter only as
-  prerequisites of checked claims or from a short hand-kept list, and are
-  drawn as hollow chips.
+- **Corpus** (superseded 2026-12-02; see below). Shivashankar's papers from the first single-molecule paper of
+  1997 on; that paper was then the oldest, nearest the centre. Papers by other groups entered only as
+  prerequisites of checked claims or from a short hand-kept list.
 - **Export source.** An `atlas/` folder in the private repository
   `dermal-rejuvenation` (field tree, paper → field, one claims file per
   paper, comparisons, citation pairs); `pixi run export-atlas` writes
@@ -339,6 +341,17 @@ The working plan, with the reasons for the layout and data choices, is
 Built with the defaults of `docs/PLAN.md` (section 7): the name
 Mechano-Genomics Atlas; animation 0.9 s, ease-in-out; the papers / claims
 switch in the header next to search; a claim sits in its paper's sector.
+
+## Decisions (2026-12-02)
+
+- **Corpus.** The claims of all papers are in the atlas; only the author's own
+  unpublished thesis and its claims stay out until they are published. An
+  author correction is not drawn. The atlas holds the group's papers and the
+  earlier and related work they sit in. The oldest drawn paper is the centre
+  of the whole atlas. Nothing is listed as outside the atlas: a cited work or
+  a background item that is itself in the atlas is selected on the map; the
+  panel-only tier is kept for any work still outside, and stays empty while
+  there is none.
 
 ## Open decisions
 

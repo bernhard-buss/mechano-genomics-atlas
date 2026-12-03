@@ -672,7 +672,7 @@ body.tfon #hovercard{bottom:calc(54px + var(--tbh,60px))}
 <script src="data/atlas.js"></script>
 <script>
 "use strict";
-const VERSION = "0.13.3";
+const VERSION = "0.13.4";
 
 // >>> layout
 // Pure functions: the same data and view give the same picture (tests/layout.mjs runs this block).
@@ -2158,7 +2158,7 @@ function updateStarBar() {
 $("staronly").addEventListener("click", () => setStarOnly(!S.starOnly));
 // ---------- gap and aim ----------
 // The main gap the authors set out to close and what they did about it, in our words: as the paper states it
-// (basis stated) or, where it names none, read from the paper as a whole (inferred, marked so). Not every paper has one yet.
+// (basis stated) or, where it names none, read from the paper as a whole (inferred, marked so). Every drawn paper has one.
 function gapHtml(key) {
   const g = P.get(key).gap_aim;
   if (!g) return "";
@@ -2202,7 +2202,7 @@ const topFigure = (key, seen) => (P.get(key).figures || []).filter(f => f.role =
 const claimFigures = (cid, seen) => (claimFigs.get(cid) || []).map(id => figureHtml(id, seen)).join("");
 function moreFigures(key, seen) {           // figures of the paper not shown with its title or a claim above
   const rest = (P.get(key).figures || []).filter(f => !seen.has(f.id));
-  return rest.length ? { name: "figs", label: "More figures", n: rest.length, body: rest.map(f => figureHtml(f.id, seen)).join("") } : null;
+  return rest.length ? { name: "figs", label: "More figures", n: rest.length, help: `<a class="hl" href="#help/papers/figures" data-help="papers/figures">ⓘ</a>`, body: rest.map(f => figureHtml(f.id, seen)).join("") } : null;
 }
 // the lightbox: a figure at its original resolution, fitted to the screen or at 100%; Esc, a click outside the
 // image, the close button and the browser's back close it (opening adds a step #fig/<id> to the history)
@@ -2307,7 +2307,7 @@ function claimPanel(id) {
   const c = C.get(id), p = P.get(c.paper), seen = new Set(), ext = extRefsLists(c), figs = claimFigs.get(id) || [];
   const pre = [...c.pre].sort((x, y) => newestFirst(x.id, y.id));
   const groups = [
-    figs.length ? { name: "fig", label: figs.length > 1 ? "Figures" : "Figure", n: figs.length, open: true, body: figs.map(f => figureHtml(f, seen)).join("") } : null,
+    figs.length ? { name: "fig", label: figs.length > 1 ? "Figures" : "Figure", n: figs.length, open: true, help: `<a class="hl" href="#help/papers/figures" data-help="papers/figures">ⓘ</a>`, body: figs.map(f => figureHtml(f, seen)).join("") } : null,
     pre.length ? { name: "depends", label: "What it builds on", n: pre.length, help: `<a class="hl" href="#help/claims/compare" data-help="claims/compare">ⓘ</a>`,
       body: `<ul class="refs">${pre.map(q => `<li><button type="button" data-act="select" data-id="${esc(q.id)}">${esc(clabel(q.id))}</button> <span class="w">— cited at ${esc(q.where)}</span></li>`).join("")}</ul>
        <p class="note">No comparison has been written yet. The texts are shown side by side, unchanged.</p>
@@ -2959,7 +2959,7 @@ const n = (key, fallback) => `<span data-n="${key}">${esc(fallback || "")}</span
 const hl = (t, text) => `<a href="#help/${t}" data-help="${t}">${text}</a>`;
 const HELP = [
   { topic: "start", title: "Getting started", entries: [
-    ["what", "What the atlas shows", () => `<p>Every paper of the corpus (${n("papers")} papers of the Shivashankar group, ${n("span")}) sits on a disc.
+    ["what", "What the atlas shows", () => `<p>Every paper of the corpus (${n("papers")} papers, ${n("span")}: the Shivashankar group's, and the earlier and related work they sit in) sits on a disc.
       The oldest, ${n("oldest")}, lies nearest the centre; the later ones lie further out by their publication date, with a ring for each year.
       The disc is cut into sectors by research field, with sub-fields further out (${hl("map/sectors", "fields")}).
       A dot's colour is its main field, and its size grows with the number of papers of the atlas that cite it (a claim's, with the claims that build on it).</p>
@@ -2967,7 +2967,7 @@ const HELP = [
     ["navigate", "Move and zoom", () => `<p>Drag the map to move it; zoom with the mouse wheel, a two-finger pinch on a trackpad or a touch screen, or the <b>+</b> and <b>−</b> buttons (on a large screen; on a phone or a short window, pinch).
       The round button under them (or the key <kbd>0</kbd>) puts the whole disc back in view; it is always there.</p>
       <p>The further you zoom in, the more names appear, then the year beside each name, then a label on every year ring and the names of the sub-fields (${hl("map/labels", "labels")}).</p>`],
-    ["select", "Select a paper", () => `<p>Click or tap a dot or a name to select the paper: it is highlighted with its lines, and the panel (beside the map on a large screen, over it on a tablet, a sheet from the bottom on a phone) shows the title, the authors, the journal, the date and links to the DOI, PubMed and OpenAlex, the field, its claims, the later papers of the atlas that build on it and the papers it builds on. These lists, like those of claims, run outward in time from it: what it builds on newest first, what builds on it oldest first. Every paper in them can be selected too, and each step you take this way can be taken back: the link at the top of the panel (‹ and the name you came from) returns to it, step by step, scrolled to where you left it, as do ‹ at the top of the map and the browser's back.</p>
+    ["select", "Select a paper", () => `<p>Click or tap a dot or a name to select the paper: it is highlighted with its lines, and the panel (beside the map on a large screen, over it on a tablet, a sheet from the bottom on a phone) shows the title, the authors, the journal, the date and links to the DOI, PubMed and OpenAlex, the field, its gap and aim, a figure where it has one, its claims, the later papers of the atlas that build on it and the papers it builds on. These lists, like those of claims, run outward in time from it: what it builds on newest first, what builds on it oldest first. Every paper in them can be selected too, and each step you take this way can be taken back: the link at the top of the panel (‹ and the name you came from) returns to it, step by step, scrolled to where you left it, as do ‹ at the top of the map and the browser's back.</p>
       <table><tr><td>the mouse on it</td><td>its title and lines, in a card in the lower-left corner of the map</td></tr>
       <tr><td>one click</td><td>select it</td></tr>
       <tr><td>a click on it again</td><td>centre it, with all that builds on it (${hl("start/recentre", "fields and papers")})</td></tr>
@@ -2999,19 +2999,25 @@ const HELP = [
       <tr><td><code>d=2</code></td><td>the link depth: how many steps of lines</td></tr>
       <tr><td><code>t=dark</code>, <code>t=light</code></td><td>dark or light</td></tr>
       <tr><td><code>g=chromatin</code></td><td>a term of the glossary open in the panel</td></tr>
-      <tr><td><code>#help/topic/entry</code></td><td>this help, open at an entry</td></tr></table>
-      <p>Papers or claims, map or list, the list's order, the link depth and light or dark are settings. Each is kept in this browser as you last set it, and the address overrides it: a link with <code>d=3</code> opens with three steps of lines, one without uses what you set last. The address always carries the first three, and light or dark once you have chosen; the link button in the header copies it with all four, so the link opens the same view for anyone.</p>`],
+      <tr><td><code>tf=chromatin</code></td><td>the term filter (${hl("glossary/filter", "a term on the map")}); more than one term, separated by commas, is a comparison (${hl("glossary/compare", "comparing terms")})</td></tr>
+      <tr><td><code>tn=0</code></td><td>with a term filter, do not include narrower terms</td></tr>
+      <tr><td><code>cp=1</code></td><td>the comparison of those terms open in the panel</td></tr>
+      <tr><td><code>x=key</code></td><td>a work still outside the atlas, open in the panel only (${hl("claims/outside", "background and work outside the atlas")})</td></tr>
+      <tr><td><code>#help/topic/entry</code></td><td>this help, open at an entry</td></tr>
+      <tr><td><code>#fig/id</code></td><td>a figure open at full size (${hl("papers/figures", "figures")})</td></tr></table>
+      <p>Papers or claims, map or list, the list's order, the link depth and light or dark are settings. Each is kept in this browser as you last set it, and the address overrides it: a link with <code>d=3</code> opens with three steps of lines, one without uses what you set last. The address always carries those first three settings (<code>v</code>, <code>m</code>, <code>d</code>), and light or dark once you have chosen; the link button in the header copies all four, so the link opens the same view for anyone.</p>`],
     ["picture", "Copy a picture", () => `<p>The camera button above the zoom buttons copies a picture of the map as you see it, so you can paste it into slides, a document or a chat: a PNG image at twice the sharpness of the screen or more, with the papers or claims, their names and lines, zoomed and centred as they are, in light or dark as you have it. The name above the disc stays; the buttons over the map are left out. A line at the foot names the atlas and its version, the view, the address and the date, so the picture says where it comes from.</p>
       <p>Where the browser's clipboard takes no images, the picture is saved as a file instead, named after the view and the day: <code>mechano-genomics-atlas-</code><i>view</i><code>-</code><i>date</i><code>.png</code>.</p>`],
     ["keys", "Keyboard", () => `<table>
       <tr><td><kbd>/</kbd></td><td>search</td></tr><tr><td><kbd>?</kbd></td><td>help</td></tr>
-      <tr><td><kbd>←</kbd> <kbd>→</kbd></td><td>move the cursor to the previous or next paper (or claim) by date, on the map</td></tr>
+      <tr><td><kbd>←</kbd> <kbd>→</kbd> <kbd>↑</kbd> <kbd>↓</kbd></td><td>move the cursor to the previous or next paper (or claim) by date, on the map</td></tr>
       <tr><td><kbd>Enter</kbd></td><td>select the paper under the cursor</td></tr><tr><td><kbd>C</kbd></td><td>centre it (or the selected paper)</td></tr>
       <tr><td><kbd>U</kbd></td><td>up one step: claim → paper → field → parent field</td></tr><tr><td><kbd>Backspace</kbd></td><td>back</td></tr>
       <tr><td><kbd>+</kbd> <kbd>−</kbd> <kbd>0</kbd></td><td>zoom in, out, reset the view</td></tr>
       <tr><td><kbd>V</kbd></td><td>papers or claims</td></tr><tr><td><kbd>L</kbd></td><td>map or list</td></tr>
       <tr><td><kbd>G</kbd></td><td>the glossary</td></tr>
-      <tr><td><kbd>Esc</kbd></td><td>close a term's card, the help or the results; on a phone, bring the details back to a line; unselect; from a centred paper back to its field</td></tr></table>`],
+      <tr><td><kbd>Esc</kbd></td><td>close a term's card, the help, a figure or the results; on a phone, bring the details back to a line; unselect; from a centred paper back to its field</td></tr>
+      <tr><td><kbd>←</kbd> <kbd>→</kbd> <kbd>F</kbd></td><td>with a figure open: the previous or next figure of the panel, and fit the window or show it at 100% (${hl("papers/figures", "figures")})</td></tr></table>`],
   ] },
   { topic: "map", title: "Reading the map", entries: [
     ["rings", "Rings: time", () => `<p>The distance from the centre is the publication date: the year and month as Crossref records them (the middle of the year where it gives no month), on a straight scale from the oldest paper shown (or the centred paper) to the end of the latest year (${n("lastYear")}).
@@ -3035,16 +3041,21 @@ const HELP = [
       When a claim is selected, the lines show its chain of prerequisites instead (${hl("claims/prereq", "prerequisites")}).</p>`],
   ] },
   { topic: "papers", title: "Papers and sources", entries: [
-    ["corpus", "Which papers", () => `<p>The corpus is the set of the Shivashankar group's papers in mechano-genomics, from the 1997 single-molecule work on: ${n("papers")} papers, ${n("span")}.
-      Doctoral theses and an author correction are not drawn. Papers of other groups will come in only where a checked claim builds on them. Works outside the atlas can be opened from the panel without being drawn (${hl("claims/outside", "outside the atlas")}).</p>`],
-    ["biblio", "Where the details come from", () => `<p>Authors, title, journal, year and month come from Crossref, by each paper's DOI; PubMed and OpenAlex numbers and the citations inside the atlas from OpenAlex. Nothing bibliographic is typed by hand, except where Crossref lists no authors and they were read from the paper.</p>
-      <p>Abstracts are not shown: most belong to their publishers. The links lead to the paper (DOI), PubMed and OpenAlex.</p>`],
-    ["gap", "Gap and aim", () => `<p>Under a paper's title and links, <b>Gap and aim</b> says in two short sentences which gap in knowledge (or in method) the authors set out to close, and what they did to close it. It is written in our own words from the paper's full text, never from its abstract alone, and nothing in it goes beyond what the paper says.</p>
-      <p>Most papers state their gap and aim themselves, typically at the end of the introduction. Where a paper does not, it is read from the paper as a whole and marked <span class="inf">inferred</span>. Papers are being done newest first: those of ${n("gapfrom")} on have one so far (${n("gaps")} papers); the others will follow.</p>`],
-    ["groups", "Sections of the details", () => `<p>Below the title, authors, links, <b>Gap and aim</b> and the top figure (always in view), the details of a paper or claim come in <b>sections</b>: the claims, what builds on it, what it builds on, background, more figures. Each section is a heading with its count; it starts closed (a paper with one or two claims starts with them open). A click on the heading opens or closes it.</p>
+    ["corpus", "Which papers", () => `<p>The atlas holds the papers of the Shivashankar group in mechano-genomics and the earlier and related work they sit in: ${n("papers")} papers, ${n("span")}, of which ${n("group")} are of the group and ${n("other")} of other groups.</p>
+      <p>A paper is drawn once its claims have been checked against its full text. An author correction is not drawn (it is not a work of its own). The author's own unpublished thesis and its claims stay out until they are published; a thesis of the group that is a work of its own is drawn.</p>
+      <p>Related work a paper does not cite can be listed as background in its details. If that work is itself in the atlas, a click selects it on the map. A work still outside the atlas, if any, opens in the panel only and is not a dot on the map (${hl("claims/outside", "background and work outside the atlas")}).</p>`],
+    ["biblio", "Where the details come from", () => `<p>Authors, title, journal, year and month come from Crossref, by each paper's DOI; PubMed and OpenAlex numbers and the citations inside the atlas from OpenAlex. Nothing bibliographic is typed by hand, except where Crossref lists no authors, or a paper has no DOI (a thesis, or an older article), and the details were read from the paper.</p>
+      <p>Abstracts are not shown: most belong to their publishers. The links lead to the paper (DOI), PubMed and OpenAlex, where those numbers exist.</p>`],
+    ["gap", "Gap and aim", () => `<p>Under a paper's title and links, <b>Gap and aim</b> says in two short sentences which gap in knowledge (or in method) the authors set out to close, and what they did to close it. It is written in our own words from the paper's full text, never from its abstract alone, and nothing in it goes beyond what the paper says. It is given for ${n("gapReach")} papers.</p>
+      <p>Most papers state their gap and aim themselves (${n("gapStated")}), typically at the end of the introduction. Where a paper does not, it is read from the paper as a whole and marked <span class="inf">inferred</span> (${n("gapInferred")}).</p>`],
+    ["figures", "Figures", () => `<p>Some papers from 2010 on show a figure in the details: the main one sits under <b>Gap and aim</b>, always in view; any further figures have their own section (${hl("papers/groups", "sections of the details")}).</p>
+      <p>Where the licence allows it on this site (CC BY, CC BY-SA or CC0, and the figure is not borrowed from a third party), a preview is shown. A click opens it at full size: <kbd>Esc</kbd>, a click outside, the close button or Back closes it; <kbd>←</kbd> <kbd>→</kbd> step through the figures of the panel; <kbd>F</kbd> (or a click on the image) switches between fitting the window and 100%.</p>
+      <p>Otherwise the figure is a card with a link to the publisher (or to the paper, when the publisher has no direct link to the figure). The card says why it is not shown here: the licence does not allow it, it holds third-party material, or it is not stored here yet.</p>
+      <p>Each figure carries a short caption (ours, or the published wording in quotation marks) and a credit with the licence. A copied address can open a figure with <code>#fig/…</code> (${hl("start/share", "share a view")}).</p>`],
+    ["groups", "Sections of the details", () => `<p>Below the title, authors, links, <b>Gap and aim</b> and the top figure (always in view; ${hl("papers/figures", "figures")}), the details of a paper or claim come in <b>sections</b>: the claims, what builds on it, what it builds on, background, more figures. Each section is a heading with its count; it starts closed (a paper with one or two claims starts with them open). A click on the heading opens or closes it.</p>
       <p>The row of links above the sections jumps to one and opens it. It scrolls up with the page and then stays at the top of the panel, so it is always at hand; <b>Expand all</b> and <b>Collapse all</b> sit at its end. The row works the same on a wide screen, on a narrow one and on a phone.</p>
       <p>A section you open or close with its heading stays so for the next paper (or claim) too, in this browser; the links and <b>Expand all</b> do not change that. With the keyboard: Tab to a heading, Enter or Space opens it, ↑ ↓ Home End move between headings, Esc inside a section goes back to its heading. A section with nothing in it is left out. A link to a figure or a claim opens the section it is in.</p>`],
-    ["fields", "The tree of fields", () => `<p>The fields and the field of each paper are a <b>first draft</b> of 2026-12-01, proposed from the titles of the papers and still to be reviewed. Names, borders and assignments may change.</p>`],
+    ["fields", "The tree of fields", () => `<p>The fields and the field of each paper are a <b>draft</b> (last shaped on 2026-12-02). The Mechano-Genomics sectors go back to the draft of 2026-12-01; the other top-level fields were added when the earlier literature was drawn. Names, borders and assignments may still change.</p>`],
   ] },
   { topic: "claims", title: "Claims", entries: [
     ["what", "What a claim is", () => `<p>A claim is one statement of a paper in our own words: shorter than an abstract and more precise, with the place in the paper it is read from (section, figure or page).
@@ -3063,17 +3074,17 @@ const HELP = [
       <p>The effect of an arrow is one of: ${D.vocab.effects.map(e => `<b>${esc(e.label)}</b>`).join("; ")}.</p>
       <p>Click a level in the drawing to highlight every claim at that level on the map.</p>`],
     ["prereq", "Prerequisites and chains", () => `<p>A claim can build on earlier claims of the atlas: its prerequisites. A link is drawn only where the paper cites the earlier paper at that point, and the place of that citation is given. A prerequisite is always from an earlier paper or one of the same year. A claim without one is a <i>root claim</i>.</p>
-      <p>Double-clicking a claim centres it, as for a paper: around it the later claims that build on it, and in the band marked <i>earlier</i> the claims it builds on. Its lines go to the claims it builds on (solid) and those building on it (dashed), and with a higher link depth further along the chain, fainter. As for papers, each line leaves the earlier claim outward and enters the later one from the inside (${hl("map/edges", "lines")}).</p>`],
-    ["outside", "Outside the atlas: references and background", () => `<p>Some works matter for what a paper or claim says but are not in the atlas. They can be opened <b>in the panel only</b>: they are no dots on the map and are not counted in the corpus (${n("external")} so far).</p>
-      <table><tr><td><b>Builds on, outside the atlas</b></td><td>the paper or claim cites the work, at the place given, as with a prerequisite, but the work is outside the corpus. Marked <span class="xtag">not on the map</span>.</td></tr>
-      <tr><td><b>Background</b></td><td>related work that the paper or claim does <i>not</i> cite, added by the atlas as context, with a line on why. Marked <span class="btag">background</span>. It is editorial context, never a dependency.</td></tr></table>
-      <p>Click one to open its entry: title, authors, DOI, the claims of it that were checked (with the same badges), and the papers and claims of the atlas that cite it or show it as background. The link at the top of the panel (‹ and the name you came from), the × and the browser's back return step by step, and the address (<code>x=</code>) holds the entry.</p>`],
+      <p>A second click on a claim centres it, as for a paper: around it the later claims that build on it, and in the band marked <i>earlier</i> the claims it builds on. Its lines go to the claims it builds on (solid) and those building on it (dashed), and with a higher link depth further along the chain, fainter. As for papers, each line leaves the earlier claim outward and enters the later one from the inside (${hl("map/edges", "lines")}).</p>`],
+    ["outside", "Background and work outside the atlas", () => `<p>A paper or claim can list related work in two ways, besides the papers of the atlas it cites or builds on.</p>
+      <table><tr><td><b>Background</b></td><td>related work that the paper or claim does <i>not</i> cite, added by the atlas as context, with a line on why. Marked <span class="btag">background</span>. It is editorial context, never a dependency. If that work is itself in the atlas, a click selects it on the map. If it is not, it opens in the panel only.</td></tr>
+      <tr><td><b>Builds on, outside the atlas</b></td><td>the paper or claim cites the work, at the place given, as with a prerequisite, but the work is not in the corpus. It is no dot on the map. Marked <span class="xtag">not on the map</span>. Click one to open its entry in the panel: title, authors, DOI, the claims of it that were checked, and the papers and claims of the atlas that cite it. The address (<code>x=</code>) holds the entry. There are ${n("external")} such works at present.</td></tr></table>
+      <p>From an entry opened in the panel only, the link at the top (‹ and the name you came from), the × and the browser's back return step by step.</p>`],
     ["compare", "Comparing claims", () => `<p>For each claim, the atlas is to say in a few words what is new against the claims it builds on, what they share, and what contradicts. These comparisons are not written yet. Until they are, the panel shows the texts of the claim and of its prerequisites side by side, unchanged.</p>
       <p>When they come, each comparison will say whether it was written by hand or generated by a model, and whether it was checked; a contradiction will be shown only where a paper states it, with the place, or marked as our own reading.</p>`],
   ] },
   { topic: "glossary", title: "Glossary", entries: [
     ["terms", "Terms in the texts", () => `<p>The atlas has a glossary of the terms its claims, titles and gaps are written in: ${n("terms")} terms in ${n("termCats")} groups, from mechanobiology and the nucleus to the skin, signalling, methods and models. In the details panel, the first place each term appears in a claim, a title, a gap or an aim is underlined with dots.</p>
-      <p>Hover over an underlined word (or move to it with <kbd>Tab</kbd>, or tap it) to see the term's card: what it means in a sentence, its other names, how many claims and papers name it, and links to the Gene Ontology (GO) and the Medical Subject Headings (MeSH) where they have it. The card stays while the pointer is on it; <kbd>Esc</kbd>, its <b>×</b> or a click elsewhere closes it.</p>
+      <p>Hover over an underlined word (or move to it with <kbd>Tab</kbd>, or tap it) to see the term's card: what it means in a sentence, its other names, how many claims and papers name it, and links to the Gene Ontology (GO) and the Medical Subject Headings (MeSH) where they have it, or to Uberon or the Cell Ontology if those are the match. The card stays while the pointer is on it; <kbd>Esc</kbd>, its <b>×</b> or a click elsewhere closes it.</p>
       <p>Under a claim's text, and under a paper's links, the chips name its terms: for a paper the five it is most about. A chip with a solid border is a term checked by hand for that claim; a dotted one is found in its text.</p>
       <p>The <b>Aa</b> button in the header turns the underlining off (and on again); your choice is kept in this browser. The chips stay.</p>`],
     ["view", "A term in the panel", () => `<p>The button at the foot of a card, a chip or a term in the search opens the term in the panel: its definition, its other names, the levels of the chain it belongs to, its wider and narrower terms, the same concept in other vocabularies, and every claim of the atlas that names it, newest first, then the papers with it in their title. A tick box adds the claims of its narrower terms (for <b>chromatin</b>: heterochromatin, euchromatin and chromatin compaction).</p>
@@ -3095,9 +3106,9 @@ const HELP = [
   { topic: "changelog", title: "Changelog", entries: () => CHANGELOG.entries },
   { topic: "about", title: "About", entries: [
     ["project", "The project", () => `<p>Part of the work of Bernhard Buss in the group of Prof. G.V. Shivashankar (ETH Zurich / Paul Scherrer Institute). The code is public at <a href="https://github.com/bernhard-buss/mechano-genomics-atlas" target="_blank" rel="noopener">github.com/bernhard-buss/mechano-genomics-atlas</a>, under the MIT licence.</p>`],
-    ["privacy", "Privacy", () => `<p>The page is a single file without a server: it loads nothing from elsewhere, tracks no one and uploads nothing. It asks search engines not to index it; it is still open to anyone with the address.
-      It keeps a few small things in your browser's storage: which version you last saw, the last help topic, your settings (papers or claims, map or list, the list's order, the link depth, light or dark once you have chosen, and whether the glossary terms are underlined).</p>`],
-    ["data", "Public values only", () => `<p>The page carries published bibliographic data and claims checked against published papers, nothing else: no lab data, no papers' files. It is generated from a private source and never edited by hand.</p>`],
+    ["privacy", "Privacy", () => `<p>The page runs in your browser, with no server of its own: it loads only its own files (the page, the data and the figures), tracks no one and uploads nothing. It asks search engines not to index it; it is still open to anyone with the address.</p>
+      <p>It keeps a few small things in your browser's storage: which version you last saw, the last help topic, your settings (papers or claims, map or list, the list's order, the link depth, light or dark once you have chosen, and whether the glossary terms are underlined), the papers and claims you have starred, the last ten you opened, and which sections of the details you last opened or closed. The logo's reset clears the settings, but not the starred items, the recent list or those sections.</p>`],
+    ["data", "Public values only", () => `<p>The page carries published bibliographic data and claims checked against published papers, and, where the licence allows it, a figure of the paper with its credit. It holds no lab data and no papers' PDFs or abstracts. It is generated from a private source and never edited by hand.</p>`],
   ] },
 ];
 const CHANGELOG = { text: null, entries: [["loading", "Loading", () => `<p>Loading the changelog…</p>`]] };
@@ -3122,6 +3133,11 @@ function computeNumbers() {
   const gy = D.papers.filter(p => p.gap_aim).map(p => p.year);
   N.gaps = gy.length;
   N.gapfrom = gy.length ? Math.min(...gy) : "–";
+  N.gapStated = D.papers.filter(p => p.gap_aim && p.gap_aim.basis === "stated").length;
+  N.gapInferred = D.papers.filter(p => p.gap_aim && p.gap_aim.basis === "inferred").length;
+  N.gapReach = N.gaps === N.papers ? `every one of its ${N.papers}` : `${N.gaps} of its ${N.papers}`;
+  N.group = D.papers.filter(p => p.role === "group").length;
+  N.other = D.papers.filter(p => p.role === "other").length;
   const mains = D.fields.filter(f => (f.parent || null) === START);      // the sectors of the start view, and their sub-fields
   N.mainFields = mains.length;
   N.subFields = D.fields.filter(f => f.parent && f.parent !== START && mains.some(m => within(f.id, m.id))).length;
