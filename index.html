@@ -260,6 +260,24 @@ a{color:var(--accent)}
 .gapaim p{margin:4px 0 6px;font-size:13.5px;line-height:1.45}
 .gapaim .inf{font-size:10.5px;font-weight:550;text-transform:none;letter-spacing:0;color:var(--soft);border:1px solid var(--rule);border-radius:9px;padding:0 6px;margin-left:6px;vertical-align:1px}
 .fseen button,.fseen a{font:inherit;color:var(--accent);background:none;border:0;padding:0;cursor:pointer;text-decoration:underline}
+/* the groups of the details: the row of links scrolls up with the content, then stays at the top of the panel
+   (the only part of the panel that does). The same at every width: no tabs, no rail. */
+.gnav{position:sticky;top:0;z-index:6;display:flex;flex-wrap:wrap;align-items:center;gap:5px 6px;margin:12px -16px 0;padding:7px 16px;background:var(--panel,var(--bg));border-bottom:1px solid var(--rule)}
+.gnav button{display:inline-flex;align-items:center;gap:5px;font:inherit;font-size:12.5px;line-height:1.3;color:var(--ink);background:var(--card,transparent);border:1px solid var(--rule);border-radius:999px;padding:2px 9px;cursor:pointer}
+.gnav button:hover{border-color:var(--accent)}
+.gnav .gc{font-size:10px;color:var(--soft);width:9px;text-align:center}
+.gnav .gn{color:var(--soft);font-variant-numeric:tabular-nums}
+.gnav .gjump[aria-current]{border-color:var(--accent);font-weight:600}
+.gnav .gall{margin-left:auto;background:none;border-color:transparent;color:var(--accent)}
+.gnav .gall:hover{text-decoration:underline;border-color:transparent}
+#panel .ghead{display:flex;align-items:center;gap:6px;margin:0;padding:0;border-top:1px solid var(--rule);font-size:13px}
+.gtoggle{flex:1;display:flex;align-items:center;gap:7px;text-align:left;font:inherit;font-weight:600;letter-spacing:inherit;text-transform:inherit;color:inherit;background:none;border:0;padding:11px 0;cursor:pointer}
+.gtoggle:hover{color:var(--ink)}
+.gcaret{display:inline-block;font-size:11px;color:var(--soft);transition:transform .12s}
+.gtoggle[aria-expanded=true] .gcaret{transform:rotate(90deg)}
+.gbody{padding:0 0 14px}
+.gbody[hidden]{display:none}
+.gbody>:first-child{margin-top:2px}
 #lightbox{position:fixed;inset:var(--lbtop,0px) 0 0 0;width:auto;height:auto;max-width:none;max-height:none;margin:0;z-index:28;padding:0;border:0;background:rgba(8,10,12,.95);color:#eee}
 #lightbox[open]{display:flex;flex-direction:column}
 .lbbar{display:flex;gap:8px;align-items:center;padding:8px 10px}
@@ -1865,86 +1883,201 @@ function claimCard(c, o = {}) {
     ${o.compact ? "" : `<div class="model">${modelSvg(c)}</div>${mw}`}
     <p class="where">Read in ${esc(c.where)} · checked ${esc(c.checked || "")}</p>
     ${c.caveat ? `<p class="note caveat"><b>Caveat:</b> ${esc(c.caveat)}</p>` : ""}
-    ${o.compact ? "" : claimFigures(c.id, o.seen || new Set())}
-    ${o.compact ? "" : pre + postHtml + extRefsHtml(c)}
+    ${o.compact || o.core ? "" : claimFigures(c.id, o.seen || new Set())}
+    ${o.compact ? "" : o.core ? (c.pre.length ? "" : pre) : pre + postHtml + extRefsHtml(c)}
   </article>`;
 }
 // what a claim builds on outside the atlas (cited at the place given) and its background (not cited); each opens
 // in the panel only. The marks differ: dashed for a citation, dotted for background.
 const extHelp = `<a class="hl" href="#help/claims/outside" data-help="claims/outside">ⓘ</a>`;
-function extRefsHtml(h) {
+function extRefsLists(h) {
   const b = [...(h.builds_on_external || [])].sort((x, y) => xNewestFirst(x.id, y.id)), all = h.background || [];
   const g = all.filter(e => isExt(e.id)).sort((x, y) => xNewestFirst(x.id, y.id)), gd = all.filter(e => !isExt(e.id)).sort(dNewestFirst);
   const btn = id => `<button type="button" data-act="ext" data-id="${esc(id)}">${esc(xlabel(id))}</button>`;
   const dbtn = id => `<button type="button" data-act="select" data-id="${esc(id)}">${esc(P.has(id) ? plabel(id) : clabel(id))}</button>`;
-  return (b.length ? `<ul class="refs"><li class="w">Builds on, outside the atlas ${extHelp}</li>` +
-      b.map(q => `<li>${btn(q.id)} <span class="xtag" title="Not a dot on the map: it opens in this panel">not on the map</span> <span class="w">— cited at ${esc(q.where)}</span></li>`).join("") + "</ul>" : "") +
-    (g.length + gd.length ? `<ul class="refs"><li class="w">Background, not cited by it ${extHelp}</li>` +
-      g.map(q => `<li>${btn(q.id)} <span class="btag" title="Related work the paper does not cite; not on the map">background</span> <span class="w">— ${esc(q.why)}</span></li>`).join("") +
-      gd.map(q => `<li>${dbtn(q.id)} <span class="btag" title="Related work of the atlas that the paper does not cite">background</span> <span class="w">— ${esc(q.why)}</span></li>`).join("") + "</ul>" : "");
+  return {
+    b: { n: b.length, lis: b.map(q => `<li>${btn(q.id)} <span class="xtag" title="Not a dot on the map: it opens in this panel">not on the map</span> <span class="w">— cited at ${esc(q.where)}</span></li>`).join("") },
+    g: { n: g.length + gd.length, lis: g.map(q => `<li>${btn(q.id)} <span class="btag" title="Related work the paper does not cite; not on the map">background</span> <span class="w">— ${esc(q.why)}</span></li>`).join("") +
+      gd.map(q => `<li>${dbtn(q.id)} <span class="btag" title="Related work of the atlas that the paper does not cite">background</span> <span class="w">— ${esc(q.why)}</span></li>`).join("") },
+  };
+}
+function extRefsHtml(h) {
+  const { b, g } = extRefsLists(h);
+  return (b.n ? `<ul class="refs"><li class="w">Builds on, outside the atlas ${extHelp}</li>${b.lis}</ul>` : "") +
+    (g.n ? `<ul class="refs"><li class="w">Background, not cited by it ${extHelp}</li>${g.lis}</ul>` : "");
 }
 const extItem = (id, note, bg) => {
   const c = XC.get(id), e = XP.get(xPaperOf(id));
   return `<li><button type="button" data-act="ext" data-id="${esc(id)}"><span class="sw ext"></span><span class="t"><b>${esc(xlabel(id))}</b> · ${esc(c ? c.text : e.title)}<span class="xnote">${bg ? `<span class="btag">background</span> ` : ""}${esc(note)}</span></span></button></li>`;
 };
-// the sections of a paper: what it builds on outside the atlas, and its background
-function extSections(h) {
+// the groups of a paper that come from outside its own claims: what it builds on outside the atlas, and its background
+function extGroups(h) {
   const b = [...(h.builds_on_external || [])].sort((x, y) => xNewestFirst(x.id, y.id)), all = h.background || [];
   const g = all.filter(e => isExt(e.id)).sort((x, y) => xNewestFirst(x.id, y.id)), gd = all.filter(e => !isExt(e.id)).sort(dNewestFirst);
   const dItem = q => {
     const isP = P.has(q.id), fld = P.get(isP ? q.id : C.get(q.id).paper).field;
     return `<li><button type="button" data-act="select" data-id="${esc(q.id)}"><span class="sw" style="--c:${colour(fld)}"></span><span class="t"><b>${esc(isP ? plabel(q.id) : clabel(q.id))}</b> · ${esc(isP ? P.get(q.id).title : C.get(q.id).text)}<span class="xnote"><span class="btag">background</span> ${esc(q.why)}</span></span></button></li>`;
   };
-  return (b.length ? `<h3>Builds on, outside the atlas (${b.length}) ${extHelp}</h3>
-      <p class="lead">Work it cites that is not in the atlas: not on the map, shown here only. Click one to open it in this panel.</p>
-      <ul class="plist">${b.map(q => extItem(q.id, "cited at " + q.where)).join("")}</ul>` : "") +
-    (g.length ? `<h3>Background (${g.length}) ${extHelp}</h3>
-      <p class="lead">Related work it does not cite, added by the atlas as context: not on the map, shown here only. Click one to open it in this panel.</p>
+  return [
+    b.length ? { name: "outside", label: "Builds on, outside the atlas", n: b.length, help: extHelp, body: `<p class="lead">Work it cites that is not in the atlas: not on the map, shown here only. Click one to open it in this panel.</p>
+      <ul class="plist">${b.map(q => extItem(q.id, "cited at " + q.where)).join("")}</ul>` } : null,
+    g.length + gd.length ? { name: "background", label: "Background", n: g.length + gd.length, help: extHelp, body:
+      (g.length ? `<p class="lead">Related work it does not cite, added by the atlas as context: not on the map, shown here only. Click one to open it in this panel.</p>
       <ul class="plist">${g.map(q => extItem(q.id, q.why, true)).join("")}</ul>` : "") +
-    (gd.length ? `<h3>Background (${gd.length}) ${extHelp}</h3>
-      <p class="lead">Related work of the atlas that it does not cite, added as context. Click one to select it on the map.</p>
-      <ul class="plist">${gd.map(dItem).join("")}</ul>` : "");
+      (gd.length ? `<p class="lead">Related work of the atlas that it does not cite, added as context. Click one to select it on the map.</p>
+      <ul class="plist">${gd.map(dItem).join("")}</ul>` : "") } : null,
+  ];
 }
 const paperItem = k => `<li><button type="button" data-act="select" data-id="${esc(k)}"><span class="sw" style="--c:${colour(P.get(k).field)}"></span><span class="t">${esc(plabel(k))}${favMark(k)} · ${esc(P.get(k).title)}</span></button></li>`;
 const claimItem = id => `<li><button type="button" data-act="select" data-id="${esc(id)}"><span class="sw" style="--c:${colour(P.get(C.get(id).paper).field)}"></span><span class="t"><b>${esc(clabel(id))}</b>${favMark(id)} · ${esc(C.get(id).text)}</span></button></li>`;
 // what a paper (claim) depends on directly: the papers it cites (the claims it builds on); for the focus
 // they lie in the band marked earlier
-function dependsHtml(id) {
+function dependsGroup(id) {
   const focused = id === S.view.focus, help = `<a class="hl" href="#help/map/earlier" data-help="map/earlier">ⓘ</a>`;
   if (isClaim(id)) {
     const ids = C.get(id).pre.map(q => q.id).sort(newestFirst);
-    return ids.length ? `<h3>What it builds on (${ids.length}) ${help}</h3><ul class="plist">${ids.map(claimItem).join("")}</ul>` : "";
+    return ids.length ? { name: "depends", label: "What it builds on", n: ids.length, help, body: `<ul class="plist">${ids.map(claimItem).join("")}</ul>` } : null;
   }
   const keys = ORDER.filter(k => (citesOut.get(id) || []).includes(k)).sort(newestFirst);
-  if (!keys.length) return `<h3>What it builds on</h3><p class="lead">It cites no other paper of the atlas.</p>`;
-  return `<h3>What it builds on (${keys.length}) ${help}</h3>
-    <p class="lead">The papers of the atlas it cites${focused ? ", in the band marked <i>earlier</i>" : ""} (solid lines; they leave it inward).</p>
-    <ul class="plist">${keys.map(paperItem).join("")}</ul>`;
+  if (!keys.length) return null;
+  return { name: "depends", label: "What it builds on", n: keys.length, help, body: `<p class="lead">The papers of the atlas it cites${focused ? ", in the band marked <i>earlier</i>" : ""} (solid lines; they leave it inward).</p>
+    <ul class="plist">${keys.map(paperItem).join("")}</ul>` };
 }
-// all later work that builds on a paper (claim), directly or through other papers (claims), in any field
-function buildsHtml(id) {
+// all later work that builds on a paper (claim), directly or through other papers (claims), in any field. A long
+// list shows its first GCAP rows (the oldest) until "Show all" is pressed.
+function buildsGroup(id) {
   const focused = id === S.view.focus, help = `<a class="hl" href="#help/map/across" data-help="map/across">ⓘ</a>`;
+  let lead = "", lists, item;
   if (isClaim(id)) {
     const seen = new Set(), queue = [id];
     while (queue.length) for (const d of builtOnBy.get(queue.pop()) || []) if (!seen.has(d.id)) { seen.add(d.id); queue.push(d.id); }
     const ids = [...seen].sort(oldestFirst);
-    if (!ids.length) return `<h3>Building on it ${help}</h3><p class="lead">No later claim of the atlas builds on it yet.</p>`;
+    if (!ids.length) return null;
     const direct = new Set((builtOnBy.get(id) || []).map(d => d.id));
-    const d = ids.filter(x => direct.has(x)), i = ids.filter(x => !direct.has(x));
-    return `<h3>Building on it (${ids.length}) ${help}</h3>
-      ${d.length ? `<p class="lead">Directly (${d.length}):</p><ul class="plist later">${d.map(claimItem).join("")}</ul>` : ""}
-      ${i.length ? `<p class="lead">Through other claims (${i.length}):</p><ul class="plist later">${i.map(claimItem).join("")}</ul>` : ""}`;
+    lists = [["Directly", ids.filter(x => direct.has(x))], ["Through other claims", ids.filter(x => !direct.has(x))]];
+    item = claimItem;
+  } else {
+    const all = descendantsOf(id), keys = ORDER.filter(k => all.has(k)).sort(oldestFirst);
+    if (!keys.length) return null;
+    const direct = new Set(citesIn.get(id) || []);
+    const fields = new Set(keys.map(k => mainField(P.get(k).field))).size;
+    lead = `<p class="lead">All later papers of the atlas that build on it, in ${fields} field${fields === 1 ? "" : "s"}${focused ? "" : `; <button type="button" class="cid" data-act="focus" data-id="${esc(id)}">centre it</button> (or click it again once selected) to see them all on the map`}.</p>`;
+    lists = [[`Citing it directly`, keys.filter(k => direct.has(k)), "; dashed lines, they leave it outward"], [`Through other papers`, keys.filter(k => !direct.has(k)), focused ? "; dotted lines" : ""]];
+    item = paperItem;
   }
-  const all = descendantsOf(id), keys = ORDER.filter(k => all.has(k)).sort(oldestFirst);
-  if (!keys.length) return `<h3>Building on it ${help}</h3><p class="lead">No later paper of the atlas cites it.</p>`;
-  const direct = new Set(citesIn.get(id) || []);
-  const d = keys.filter(k => direct.has(k)), i = keys.filter(k => !direct.has(k));
-  const fields = new Set(keys.map(k => mainField(P.get(k).field))).size;
-  return `<h3>Building on it (${keys.length}) ${help}</h3>
-    <p class="lead">All later papers of the atlas that build on it, in ${fields} field${fields === 1 ? "" : "s"}${focused ? "" : `; <button type="button" class="cid" data-act="focus" data-id="${esc(id)}">centre it</button> (or click it again once selected) to see them all on the map`}.</p>
-    ${d.length ? `<p class="lead">Citing it directly (${d.length}; dashed lines, they leave it outward):</p><ul class="plist later">${d.map(paperItem).join("")}</ul>` : ""}
-    ${i.length ? `<p class="lead">Through other papers (${i.length}${focused ? "; dotted lines" : ""}):</p><ul class="plist later">${i.map(paperItem).join("")}</ul>` : ""}`;
+  const total = lists.reduce((n, l) => n + l[1].length, 0), capped = total > GCAP && !GALL.has(id + "|later");
+  let room = capped ? GCAP : Infinity, body = lead;
+  for (const [name, ids, note] of lists) {
+    const show = ids.slice(0, room);
+    room -= show.length;
+    if (show.length) body += `<p class="lead">${name} (${ids.length}${note || ""}):</p><ul class="plist later">${show.map(item).join("")}</ul>`;
+  }
+  if (capped) body += `<p><button type="button" class="btn" data-act="gmore" data-g="later">Show all ${total}</button></p>`;
+  return { name: "later", label: "Building on it", n: total, help, body };
 }
+// ---------- the groups of the details ----------
+// Below the always-visible block (header, title, authors, links, term chips, Gap and aim, the top figure) the
+// details of a paper or claim come in groups: a header button with a count, collapsed by default, and above them a
+// row of links that scrolls up with the content and then stays at the top of the panel. A group without content is
+// left out. Whether a group is open, strongest first: what this panel was given (a toggle, Expand all, a jump, a
+// figure opened from an address), what this browser remembers for the group (a toggle only; by kind and name,
+// mga_groups, not cleared by the logo's reset), the group's own default.
+const GKEY = "mga_groups", GCAP = 20;
+let GPREF = null, GCUR = null;
+const GSTATE = new Map(), GALL = new Set();
+const gprefs = () => {
+  if (!GPREF) {
+    let o; try { o = JSON.parse(store.get(GKEY) || "{}"); } catch (e) { o = {}; }
+    GPREF = {};
+    if (o && typeof o === "object" && !Array.isArray(o)) for (const k in o) if (typeof o[k] === "boolean") GPREF[k] = o[k];
+  }
+  return GPREF;
+};
+const gIsOpen = (id, kind, g) => {
+  const ov = GSTATE.get(id);
+  if (ov && ov.has(g.name)) return ov.get(g.name);
+  const pr = gprefs()[kind + "." + g.name];
+  return typeof pr === "boolean" ? pr : !!g.open;
+};
+function groupsHtml(id, kind, list) {
+  const gs = list.filter(Boolean);
+  GCUR = gs.length ? { id, kind, list: gs.map(g => ({ name: g.name, open: !!g.open })) } : null;
+  if (!gs.length) return "";
+  const open = gs.map(g => gIsOpen(id, kind, g));
+  const nav = gs.length < 2 ? "" : `<nav class="gnav" aria-label="Sections of these details">` +
+    gs.map((g, i) => `<button type="button" class="gjump" data-act="gjump" data-g="${g.name}" title="Go to ${esc(g.label)}"><span class="gc" aria-hidden="true">${open[i] ? "▾" : "▸"}</span>${esc(g.label)}${g.n == null ? "" : ` <span class="gn">${g.n}</span>`}</button>`).join("") +
+    `<button type="button" class="gall" data-act="gall">${open.every(Boolean) ? "Collapse all" : "Expand all"}</button><a class="hl" href="#help/papers/groups" data-help="papers/groups" title="About these sections">ⓘ</a></nav>`;
+  return nav + gs.map((g, i) => `<section class="grp" data-g="${g.name}"><h3 class="ghead"><button type="button" class="gtoggle" data-act="gtoggle" data-g="${g.name}" id="gh-${g.name}" aria-expanded="${open[i]}" aria-controls="gb-${g.name}"><span class="gcaret" aria-hidden="true">▸</span><span>${esc(g.label)}${g.n == null ? "" : ` (${g.n})`}</span></button>${g.help || ""}</h3>` +
+    `<div class="gbody" id="gb-${g.name}" data-g="${g.name}" role="region" aria-labelledby="gh-${g.name}"${open[i] ? "" : " hidden"}>${g.body}</div></section>`).join("");
+}
+const gq = sel => $("pbody").querySelector(sel);
+// show the state of the groups in the panel as it is, without drawing the panel again (focus and scroll stay)
+function groupSync() {
+  if (!GCUR) return;
+  let all = true;
+  for (const g of GCUR.list) {
+    const on = gIsOpen(GCUR.id, GCUR.kind, g);
+    all = all && on;
+    const h = gq(`.gtoggle[data-g="${g.name}"]`), b = gq(`.gbody[data-g="${g.name}"]`), c = gq(`.gjump[data-g="${g.name}"] .gc`);
+    if (h) h.setAttribute("aria-expanded", String(on));
+    if (b) b.hidden = !on;
+    if (c) c.textContent = on ? "▾" : "▸";
+  }
+  const a = gq(".gall");
+  if (a) a.textContent = all ? "Collapse all" : "Expand all";
+}
+function groupSet(name, on, remember) {
+  if (!GCUR || !GCUR.list.some(g => g.name === name)) return false;
+  if (!GSTATE.has(GCUR.id)) GSTATE.set(GCUR.id, new Map());
+  GSTATE.get(GCUR.id).set(name, !!on);
+  if (remember) { const p = gprefs(); p[GCUR.kind + "." + name] = !!on; store.set(GKEY, JSON.stringify(p)); }
+  groupSync();
+  return true;
+}
+const groupIsOpen = name => { const g = GCUR && GCUR.list.find(x => x.name === name); return !!g && gIsOpen(GCUR.id, GCUR.kind, g); };
+const groupToggle = name => { if (GCUR && GCUR.list.some(g => g.name === name)) groupSet(name, !groupIsOpen(name), true); };
+function groupAll() {                      // this panel only: not remembered
+  if (!GCUR) return;
+  const on = !GCUR.list.every(g => groupIsOpen(g.name));
+  for (const g of GCUR.list) groupSet(g.name, on, false);
+}
+// a link of the row: open the group (for this panel only) and bring its header just under the row
+function groupJump(name) {
+  if (!groupSet(name, true, false)) return;
+  const b = $("pbody"), sec = gq(`section.grp[data-g="${name}"]`), nav = gq(".gnav");
+  if (sec && sec.getBoundingClientRect) b.scrollTop = Math.max(0, b.scrollTop + sec.getBoundingClientRect().top - b.getBoundingClientRect().top - (nav ? nav.getBoundingClientRect().height : 0));
+  const h = gq(`.gtoggle[data-g="${name}"]`);
+  if (h && h.focus) h.focus({ preventScroll: true });
+}
+// something inside the panel is to be seen (a figure opened from an address, the claim selected): open its group
+function groupReveal(el) {
+  const s = el && el.closest ? el.closest("section.grp") : null;
+  if (s && s.getAttribute("data-g")) groupSet(s.getAttribute("data-g"), true, false);
+}
+// the link of the group in view is marked (aria-current)
+let spyFrame = 0;
+function groupSpy() {
+  const nav = gq(".gnav");
+  if (!GCUR || !nav || !nav.getBoundingClientRect) return;
+  const line = nav.getBoundingClientRect().bottom + 4;
+  let cur = null;
+  for (const s of $("pbody").querySelectorAll("section.grp")) if (s.getBoundingClientRect().top <= line) cur = s.getAttribute("data-g");
+  for (const j of $("pbody").querySelectorAll(".gjump")) { if (j.getAttribute("data-g") === cur) j.setAttribute("aria-current", "location"); else j.removeAttribute("aria-current"); }
+}
+$("pbody").addEventListener("scroll", () => { if (!spyFrame) spyFrame = requestAnimationFrame(() => { spyFrame = 0; groupSpy(); }); });
+// keys: ↑ ↓ Home End move between the group headers; Esc inside a group goes back to its header (and goes no further)
+$("pbody").addEventListener("keydown", e => {
+  const t = e.target, isHead = !!(t && t.classList && t.classList.contains("gtoggle"));
+  if (e.key === "Escape") {
+    const s = !isHead && t && t.closest ? t.closest("section.grp") : null, h = s ? s.querySelector(".gtoggle") : null;
+    if (h) { e.preventDefault(); e.stopPropagation(); h.focus(); }
+    return;
+  }
+  if (!isHead) return;
+  const hs = [...$("pbody").querySelectorAll(".gtoggle")], i = hs.indexOf(t);
+  const j = e.key === "ArrowDown" ? Math.min(hs.length - 1, i + 1) : e.key === "ArrowUp" ? Math.max(0, i - 1) : e.key === "Home" ? 0 : e.key === "End" ? hs.length - 1 : -1;
+  if (j >= 0 && hs[j]) { e.preventDefault(); hs[j].focus(); }
+});
 const focusHead = (fid, label, text, id) => {
   const focused = id === S.view.focus;
   const centreBtn = focused ? "" : `<button type="button" class="btn primary" data-act="focus" data-id="${esc(id)}" title="Centre it, with all later work that builds on it">⊙ Centre it</button>`;
@@ -2063,7 +2196,7 @@ const topFigure = (key, seen) => (P.get(key).figures || []).filter(f => f.role =
 const claimFigures = (cid, seen) => (claimFigs.get(cid) || []).map(id => figureHtml(id, seen)).join("");
 function moreFigures(key, seen) {           // figures of the paper not shown with its title or a claim above
   const rest = (P.get(key).figures || []).filter(f => !seen.has(f.id));
-  return rest.length ? `<h3>More figures (${rest.length})</h3>` + rest.map(f => figureHtml(f.id, seen)).join("") : "";
+  return rest.length ? { name: "figs", label: "More figures", n: rest.length, body: rest.map(f => figureHtml(f.id, seen)).join("") } : null;
 }
 // the lightbox: a figure at its original resolution, fitted to the screen or at 100%; Esc, a click outside the
 // image, the close button and the browser's back close it (opening adds a step #fig/<id> to the history)
@@ -2095,6 +2228,7 @@ function openFig(id, o = {}) {
   $("lbcap").innerHTML = `<b>${esc(f.label)}</b>${figCaption(f)}<span class="fatt">${esc(f.img ? f.attribution : LICENCE[f.licence] || f.licence)}</span>`;
   $("lbpub").setAttribute("href", f.link);
   setFit(true);
+  groupReveal($("pbody").querySelector(`[data-act="fig"][data-id="${id}"]`));      // closed again, the figure is where it was seen
   if (!dlg.open) {
     // not modal: it lies over the map and the panel but under the header, whose Back closes it
     try { document.documentElement.style.setProperty("--lbtop", Math.round($("top").getBoundingClientRect().bottom) + "px"); } catch (e) { /* no layout */ }
@@ -2145,6 +2279,14 @@ function paperPanel(key) {
   const links = [p.doi && `<a href="https://doi.org/${esc(p.doi)}" target="_blank" rel="noopener">DOI ↗</a>`,
     p.pmid && `<a href="https://pubmed.ncbi.nlm.nih.gov/${esc(p.pmid)}/" target="_blank" rel="noopener">PubMed ↗</a>`,
     p.openalex && `<a href="https://openalex.org/${esc(p.openalex)}" target="_blank" rel="noopener">OpenAlex ↗</a>`].filter(Boolean).join("");
+  const top = topFigure(key, seen);                                          // drawn first: it is the one shown above the claims
+  // a paper with one or two claims opens on them; with more they start closed (so does everything below)
+  const here = [S.sel, S.view.focus].some(x => x && isClaim(x) && C.get(x).paper === key);
+  const claimsBody = cs.length ? cs.map(c => claimCard(c, { compact: false, seen })).join("") : `<p class="lead">No claims of this paper have been checked yet.</p>`;
+  const groups = [
+    { name: "claims", label: "Claims", n: cs.length, open: cs.length <= 2 || here, help: `<a class="hl" href="#help/claims/what" data-help="claims/what">ⓘ</a>`, body: claimsBody },
+    buildsGroup(key), dependsGroup(key), ...extGroups(p), moreFigures(key, seen),
+  ];
   return `${focusHead(p.field, plabel(key), p.title, key)}
     <h2>${marked(p.title, (p.marks || {}).title)}</h2>
     <p class="au" data-authors="${esc(au.join(", "))}">${auHtml}</p>
@@ -2152,26 +2294,27 @@ function paperPanel(key) {
     <div class="links">${links}</div>
     ${paperChips(key)}
     ${gapHtml(key)}
-    ${topFigure(key, seen)}
-    <h3>Claims (${cs.length}) <a class="hl" href="#help/claims/what" data-help="claims/what">ⓘ</a></h3>
-    ${cs.length ? cs.map(c => claimCard(c, { compact: false, seen })).join("") : `<p class="lead">No claims of this paper have been checked yet.</p>`}
-    ${moreFigures(key, seen)}
-    ${buildsHtml(key)}
-    ${dependsHtml(key)}
-    ${extSections(p)}`;
+    ${top}
+    ${groupsHtml(key, "paper", groups)}`;
 }
 function claimPanel(id) {
-  const c = C.get(id), p = P.get(c.paper);
-  const sideBySide = c.pre.length
-    ? `<h3>Compared with what it builds on <a class="hl" href="#help/claims/compare" data-help="claims/compare">ⓘ</a></h3>
+  const c = C.get(id), p = P.get(c.paper), seen = new Set(), ext = extRefsLists(c), figs = claimFigs.get(id) || [];
+  const pre = [...c.pre].sort((x, y) => newestFirst(x.id, y.id));
+  const groups = [
+    figs.length ? { name: "fig", label: figs.length > 1 ? "Figures" : "Figure", n: figs.length, open: true, body: figs.map(f => figureHtml(f, seen)).join("") } : null,
+    pre.length ? { name: "depends", label: "What it builds on", n: pre.length, help: `<a class="hl" href="#help/claims/compare" data-help="claims/compare">ⓘ</a>`,
+      body: `<ul class="refs">${pre.map(q => `<li><button type="button" data-act="select" data-id="${esc(q.id)}">${esc(clabel(q.id))}</button> <span class="w">— cited at ${esc(q.where)}</span></li>`).join("")}</ul>
        <p class="note">No comparison has been written yet. The texts are shown side by side, unchanged.</p>
-       <div class="side">${c.pre.map(q => q.id).sort(newestFirst).map(q => claimCard(C.get(q), { compact: true })).join("")}</div>` : "";
+       <div class="side">${pre.map(q => claimCard(C.get(q.id), { compact: true })).join("")}</div>` } : null,
+    buildsGroup(id),
+    ext.b.n ? { name: "outside", label: "Builds on, outside the atlas", n: ext.b.n, help: extHelp, body: `<ul class="refs">${ext.b.lis}</ul>` } : null,
+    ext.g.n ? { name: "background", label: "Background", n: ext.g.n, help: extHelp, body: `<ul class="refs">${ext.g.lis}</ul>` } : null,
+  ];
   return `${focusHead(p.field, clabel(id), c.text, id)}
     <h2>Claim ${esc(clabel(id))}</h2>
     <p class="meta">of <button type="button" class="cid" data-act="select" data-id="${esc(c.paper)}">${esc(plabel(c.paper))}</button>, <i>${esc(p.title)}</i></p>
-    ${claimCard(c, { chips: true })}
-    ${sideBySide}
-    ${buildsHtml(id)}`;
+    ${claimCard(c, { chips: true, core: true })}
+    ${groupsHtml(id, "claim", groups)}`;
 }
 const xClaimCard = c => `<article class="claim xclaim${c.id === S.ext ? " on" : ""}">
     <header><button type="button" class="cid" data-act="ext" data-id="${esc(c.id)}">${esc(xlabel(c.id))}</button>${statusBadge(c)}
@@ -2264,8 +2407,13 @@ function renderPanel() {
   if (S.cmp && !S.tf.length) S.cmp = false;
   if (S.term) noteViewed("term:" + S.term);
   else if (id && !S.ext && !S.cmp) noteViewed(id);
+  GCUR = null;                                // the panel of a paper or claim sets it again (groupsHtml)
   body.innerHTML = backLink() + (S.term ? termPanel(S.term) : S.cmp ? comparePanel() : S.ext ? externalPanel(S.ext) : !id ? overviewPanel() : isClaim(id) ? claimPanel(id) : paperPanel(id));
   body.scrollTop = 0;
+  if (GCUR) {                                 // what is to be seen is not left in a closed group: the figure open in the large view, the claim selected
+    if (LB.id) groupReveal(gq(`[data-act="fig"][data-id="${LB.id}"]`));
+    groupReveal(gq(".claim.on"));
+  }
 }
 // back to the paper or claim the panel came from, where the step was made in the panel
 function backLink() {
@@ -2294,6 +2442,10 @@ $("pbody").addEventListener("click", e => {
   if (act === "call") { S.cmpAll.add(t.getAttribute("data-k")); const y = $("pbody").scrollTop; renderPanel(); $("pbody").scrollTop = y; return; }
   if (act === "twide") { S.termWide = !S.termWide; S.termAll = false; const y = $("pbody").scrollTop; renderPanel(); $("pbody").scrollTop = y; return; }
   if (act === "tall") { S.termAll = true; const y = $("pbody").scrollTop; renderPanel(); $("pbody").scrollTop = y; return; }
+  if (act === "gtoggle") return groupToggle(t.getAttribute("data-g"));
+  if (act === "gjump") return groupJump(t.getAttribute("data-g"));
+  if (act === "gall") return groupAll();
+  if (act === "gmore") { if (GCUR) GALL.add(GCUR.id + "|" + t.getAttribute("data-g")); const y = $("pbody").scrollTop; renderPanel(); $("pbody").scrollTop = y; return; }
   if (act === "select" || act === "focus" || act === "drill" || act === "ext" || act === "term") {
     // the step this click leaves, for the panel's back link, and how far the panel was scrolled there
     history.replaceState({ ...(history.state || {}), scroll: $("pbody").scrollTop }, "");
@@ -2883,6 +3035,9 @@ const HELP = [
       <p>Abstracts are not shown: most belong to their publishers. The links lead to the paper (DOI), PubMed and OpenAlex.</p>`],
     ["gap", "Gap and aim", () => `<p>Under a paper's title and links, <b>Gap and aim</b> says in two short sentences which gap in knowledge (or in method) the authors set out to close, and what they did to close it. It is written in our own words from the paper's full text, never from its abstract alone, and nothing in it goes beyond what the paper says.</p>
       <p>Most papers state their gap and aim themselves, typically at the end of the introduction. Where a paper does not, it is read from the paper as a whole and marked <span class="inf">inferred</span>. Papers are being done newest first: those of ${n("gapfrom")} on have one so far (${n("gaps")} papers); the others will follow.</p>`],
+    ["groups", "Sections of the details", () => `<p>Below the title, authors, links, <b>Gap and aim</b> and the top figure (always in view), the details of a paper or claim come in <b>sections</b>: the claims, what builds on it, what it builds on, background, more figures. Each section is a heading with its count; it starts closed (a paper with one or two claims starts with them open). A click on the heading opens or closes it.</p>
+      <p>The row of links above the sections jumps to one and opens it. It scrolls up with the page and then stays at the top of the panel, so it is always at hand; <b>Expand all</b> and <b>Collapse all</b> sit at its end. The row works the same on a wide screen, on a narrow one and on a phone.</p>
+      <p>A section you open or close with its heading stays so for the next paper (or claim) too, in this browser; the links and <b>Expand all</b> do not change that. With the keyboard: Tab to a heading, Enter or Space opens it, ↑ ↓ Home End move between headings, Esc inside a section goes back to its heading. A section with nothing in it is left out. A link to a figure or a claim opens the section it is in.</p>`],
     ["fields", "The tree of fields", () => `<p>The fields and the field of each paper are a <b>first draft</b> of 2026-12-01, proposed from the titles of the papers and still to be reviewed. Names, borders and assignments may change.</p>`],
   ] },
   { topic: "claims", title: "Claims", entries: [
@@ -3679,6 +3834,7 @@ DARK.addEventListener && DARK.addEventListener("change", applyTheme);     // fol
 
 // test hook
 window.__mga = {
+  groups: () => GCUR ? { id: GCUR.id, kind: GCUR.kind, open: Object.fromEntries(GCUR.list.map(g => [g.name, groupIsOpen(g.name)])) } : null, groupToggle, groupJump, groupAll, groupSet,
   version: VERSION, data: D, layout: (v, m) => LAYOUT.layout(D, v, m || S.mode),
   state: () => ({ view: { ...S.view }, mode: S.mode, sel: S.sel, ext: S.ext, term: S.term, tf: [...S.tf], tfWide: S.tfWide, cmp: S.cmp, cur: S.cur, level: S.level, list: S.list, order: `${S.sort}-${S.sortDir}`, depth: S.depth, depthMax: DEPTH_MAX, z: { ...S.z }, query: stateQuery() }),
   frame: () => S.frame, resetAll, showExternal, closeExternal, select, focus, drill, up, fullAtlas, setMode, setList, setLevel, moveCursor, setHover, setDepth, setSort, pictureSvg, pictureName, pictureCaption, disc: () => ({ x: S.cx + S.z.px, y: S.cy + S.z.py, r: R * sc() }), search: searchAll,

@@ -576,7 +576,7 @@ function run(screen, opts = {}) {
       panelClick("select", NAK); await drain();
       if (st().sel !== NAK || st().ext) fail(`${screen}: a background paper does not select its node (${st().sel}, ${st().ext})`);
       M.select("liao2026chromatin.3"); await drain();
-      if (!pb.innerHTML.includes("Background, not cited by it") || !pb.innerHTML.includes(`data-act="select" data-id="${NAK}.1"`)) fail(`${screen}: the claim card lacks its background claim of the atlas`);
+      if (!/<section class="grp" data-g="background">/.test(pb.innerHTML) || !pb.innerHTML.includes(`data-act="select" data-id="${NAK}.1"`)) fail(`${screen}: the claim card lacks its background claim of the atlas`);
       panelClick("select", `${NAK}.1`); await drain();
       if (st().sel !== `${NAK}.1`) fail(`${screen}: a background claim does not select its node (${st().sel})`);
       M.select(`braunger2024aging.1`); await drain();
@@ -725,7 +725,7 @@ function run(screen, opts = {}) {
         const ph = M.paperPanel(key);
         for (const f of figs.filter(x => x.paper === key && !x.img && x.caption)) if (!ph.includes(f.caption.replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/'/g, "&#39;").replace(/</g, "&lt;"))) fail(`${screen}: the caption of the link figure ${f.id} is not under its card`);
         const top = figs.find(x => x.paper === key && x.role === "top"), iTop = top ? ph.indexOf(`data-id="${top.id}"`) : -1;
-        if (top && !(ph.indexOf('<div class="links">') < iTop && iTop < ph.indexOf("<h3>Claims"))) fail(`${screen}: the top figure of ${key} is not between the links and the claims`);
+        if (top && !(ph.indexOf('<div class="links">') < iTop && iTop < ph.indexOf('class="grp" data-g="claims"'))) fail(`${screen}: the top figure of ${key} is not between the links and the claims`);
       }
       const multi = figs.find(f => f.claims.length > 1);
       if (multi && !/shown above/.test(M.paperPanel(multi.paper))) fail(`${screen}: ${multi.id} serves ${multi.claims.length} claims but no "shown above" chip`);
@@ -737,7 +737,7 @@ function run(screen, opts = {}) {
         delete pp.marks;                                   // the real marks belong to the real texts, not to the stand-ins below
         for (const basis of ["stated", "inferred"]) {
           pp.gap_aim = { gap: "What was open <before>.", aim: "What they set out to do.", basis };
-          const h = M.paperPanel(pk), iG = h.indexOf('class="gapaim"'), iF = h.indexOf('class="fig'), iL = h.indexOf('<div class="links">'), iC = h.indexOf("<h3>Claims");
+          const h = M.paperPanel(pk), iG = h.indexOf('class="gapaim"'), iF = h.indexOf('class="fig'), iL = h.indexOf('<div class="links">'), iC = h.indexOf('class="grp" data-g="claims"');
           if (!(iL < iG && iG < iF && iF < iC)) fail(`${screen}: Gap and aim of ${pk} is not between the links and the top figure (${iL}, ${iG}, ${iF}, ${iC})`);
           if (!/<h3>Gap and aim/.test(h) || !h.includes("What was open &lt;before&gt;.") || !h.includes("What they set out to do.")) fail(`${screen}: the Gap and aim section of ${pk} lacks its heading or texts`);
           if (/class="inf"/.test(h) !== (basis === "inferred")) fail(`${screen}: the "inferred" label of a ${basis} gap`);
