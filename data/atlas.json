@@ -6792,8 +6792,15 @@
    "openalex": "W2086877549",
    "field": "senescence/markers",
    "role": "other",
+   "gap_aim": {
+    "gap": "Why tissues degenerate with age was poorly understood, and the role of cellular senescence remained speculative for lack of markers to detect senescent cells in tissues.",
+    "aim": "To test with new senescence markers whether senescent dermal fibroblasts accumulate in skin of 30 baboons spanning the species' lifespan.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "16,25,45;53,58,46"
+    "title": "16,25,45;53,58,46",
+    "gap": "80,90,45",
+    "aim": "17,27,45;54,60,65;61,72,79;87,91,63"
    }
   },
   {
@@ -6837,7 +6844,12 @@
    "pmid": "17255514",
    "openalex": "W1965558704",
    "field": "transport/morphogen",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "Many questions about morphogen transport remained open, partly because only a few quantitative studies of steady-state gradients and transport kinetics existed.",
+    "aim": "To measure the kinetic parameters that set the Dpp and Wingless gradients in the Drosophila wing disc, using GFP fusions and fluorescence recovery after photobleaching.",
+    "basis": "stated"
+   }
   },
   {
    "key": "verbaan2007arrays",
@@ -6881,8 +6893,15 @@
    "openalex": "W2134241623",
    "field": "delivery/microneedles",
    "role": "other",
+   "gap_aim": {
+    "gap": "The stratum corneum is a major barrier to drug delivery through skin, and little was known about how microneedle arrays affect transport of compounds of different molecular weight.",
+    "aim": "To test whether microneedle arrays made from commercial 30G needles, 300 to 900 µm long, pierce dermatomed human skin and enhance transport of compounds up to 72 kDa.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "10,21,93;135,139,63"
+    "title": "10,21,93;135,139,63",
+    "gap": "4,19,69;64,68,63;101,112,93",
+    "aim": "16,27,93;113,117,63"
    }
   },
   {
@@ -6913,8 +6932,15 @@
    "doi": "10.1111/j.1524-4725.2007.33060.x",
    "field": "delivery/cell-therapy",
    "role": "other",
+   "gap_aim": {
+    "gap": "Dermal fillers for facial contour defects have limitations, such as hypersensitivity to bovine collagen and only temporary correction, while earlier data showed that injected autologous fibroblasts increase dermal collagen.",
+    "aim": "To find out how well autologous living fibroblast injections work, and their side effects, compared with placebo for eight kinds of facial contour defects in a randomized phase III trial.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "20,30,79"
+    "title": "20,30,79",
+    "gap": "0,6,65;95,103,73;186,197,79",
+    "aim": "39,49,79"
    }
   },
   {
@@ -6950,8 +6976,15 @@
    "openalex": "W2078892366",
    "field": "physics/molecules",
    "role": "group",
+   "gap_aim": {
+    "gap": "Earlier studies had not addressed the forces that hold histone–histone contacts together at the level of single nucleosomes.",
+    "aim": "To unfold DNA–histone complexes mechanically with an atomic force microscope and analyse rupture events to infer the histone contacts in the octamer.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "53,60,26"
+    "title": "53,60,26",
+    "gap": "38,44,1;55,62,26",
+    "aim": "14,21,26;53,65,91"
    }
   },
   {
@@ -6980,8 +7013,15 @@
    "openalex": "W2082100830",
    "field": "physics/molecules",
    "role": "group",
+   "gap_aim": {
+    "gap": "Temperature fluctuations during thermal denaturation of the linker histone H1 monomer had, to the authors' knowledge, not been addressed.",
+    "aim": "To measure these thermal fluctuations during denaturation of H1 with a sensitive thermal detection method, compared with double-stranded DNA.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "24,31,26"
+    "title": "24,31,26",
+    "gap": "67,74,26",
+    "aim": "61,63,26;121,136,37"
    }
   },
   {
@@ -7030,8 +7070,14 @@
    "openalex": "W2066730603",
    "field": "skin/ethnicity",
    "role": "other",
+   "gap_aim": {
+    "gap": "Differences in skin ageing between Asians and Caucasians were known, but little was known about differences among Asian populations, and no comparison had been reported.",
+    "aim": "To identify features of facial wrinkles and sagging with age in Japanese, Chinese and Thai women and test whether a photo scale is suitable for such comparisons.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "72,76,63"
+    "title": "72,76,63",
+    "gap": "15,19,63;20,26,46;35,41,82"
    }
   },
   {
@@ -7080,8 +7126,15 @@
    "openalex": "W1992894246",
    "field": "skin/thickness",
    "role": "other",
+   "gap_aim": {
+    "gap": "Many studies reported effects of body site on skin thickness, but none had focused on the sites the WHO recommends for intradermal injection.",
+    "aim": "To measure skin thickness by 20 MHz ultrasound at deltoid, suprascapular, waist and thigh in 205 women and 137 men aged 18–70 of three ethnic groups, to choose a microneedle length.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "27,41,71;70,80,83;107,118,93"
+    "title": "27,41,71;70,80,83;107,118,93",
+    "gap": "46,60,71",
+    "aim": "11,25,71;32,35,83;135,141,82;162,173,93"
    }
   },
   {
@@ -7105,7 +7158,12 @@
    "pmid": "17459001",
    "openalex": "W2116167491",
    "field": "transport/diffusion",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "Interstitial flow shapes the morphogenesis, function and pathology of tissues, and using it in tissue engineering or drug delivery needs a comprehensive view of transport in the interstitium.",
+    "aim": "To compile the physical laws, material properties and measurements of fluid and mass transport in the interstitium, and discuss its role in cell biology, tissue engineering and drug delivery.",
+    "basis": "inferred"
+   }
   },
   {
    "key": "mazumder2007perturbation",
@@ -7129,8 +7187,15 @@
    "openalex": "W1974670138",
    "field": "nucleus/prestress",
    "role": "group",
+   "gap_aim": {
+    "gap": "Chromatin organization regulates genome function, but its mechanical coupling to nuclear architecture had remained elusive, and attempts to probe it mechanistically were few.",
+    "aim": "To modulate chromatin structure locally in living cells by nanoparticle-based laser perturbation of heterochromatin, euchromatin and nuclear envelope, and compare the responses under different cell conditions.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "49,58,21;95,102,15"
+    "title": "49,58,21;95,102,15",
+    "gap": "0,9,21;81,88,15",
+    "aim": "12,21,21;100,115,22;117,128,23;133,149,18"
    }
   },
   {
@@ -7159,8 +7224,15 @@
    "openalex": "W2030618860",
    "field": "physics/molecules",
    "role": "group",
+   "gap_aim": {
+    "gap": "Experiments had addressed histone modifications as regulators of nucleosome stability, but a detailed modelling analysis of their structural importance had not been done.",
+    "aim": "To simulate the human mononucleosome and compare energies under core mutations such as SIN mutations, tail substitutions, histone variants and orthologs, to see how they change its stability.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "0,11,97;33,40,26"
+    "title": "0,11,97;33,40,26",
+    "gap": "26,33,26",
+    "aim": "3,11,97;122,129,26"
    }
   },
   {
@@ -7197,8 +7269,15 @@
    "openalex": "W1981348314",
    "field": "nucleus/structure",
    "role": "group",
+   "gap_aim": {
+    "gap": "TSA causes histone hyperacetylation and chromatin decondensation, but its link to gene expression was unclear, and its effects on histone dynamics and expression had not been studied in detail.",
+    "aim": "To map how TSA changes chromatin compaction, nuclear volume, the mobility of core and linker histones, and histone gene expression in living cells.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "47,54,26"
+    "title": "47,54,26",
+    "gap": "11,18,26;40,49,21;50,64,24;82,97,36;130,146,25",
+    "aim": "23,32,21;33,43,24;45,59,16;93,101,26;115,130,36"
    }
   },
   {
@@ -7239,8 +7318,15 @@
    "openalex": "W2091094644",
    "field": "tgfb/responses",
    "role": "other",
+   "gap_aim": {
+    "gap": "TGF-β1, linked to scarring, is also present briefly during scarless fetal healing, but the roles of TGF-β family members and of myofibroblasts in fetal healing were unclear.",
+    "aim": "To determine whether TGF-β1 affects fibroblasts from early fetal and postnatal human skin differently, including their differentiation into myofibroblasts.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "11,17,52;52,57,49;77,85,48"
+    "title": "11,17,52;52,57,49;77,85,48",
+    "gap": "0,6,52;18,26,48;128,142,47",
+    "aim": "21,27,52;36,47,79;85,89,63;119,134,40;140,154,47"
    }
   },
   {
@@ -7281,8 +7367,15 @@
    "openalex": "W2099809497",
    "field": "tgfb/signalling",
    "role": "other",
+   "gap_aim": {
+    "gap": "Early human fetuses heal skin wounds without scars, and IGFs are pro-fibrotic mitogens in adult healing, but their contribution to fetal wound healing was unknown.",
+    "aim": "To compare how fibroblasts from early fetal skin, under 14 weeks, and postnatal skin respond to IGF-I and IGF- II in proliferation, collagen production and signalling.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "0,6,65;7,18,79"
+    "title": "0,6,65;7,18,79",
+    "gap": "25,29,63;30,36,49;45,50,48",
+    "aim": "15,26,79;44,48,63;117,130,38;132,140,73"
    }
   },
   {
@@ -7315,8 +7408,15 @@
    "openalex": "W1995592152",
    "field": "tgfb/activation",
    "role": "other",
+   "gap_aim": {
+    "gap": "Mechanical stress and active TGF-β1 together turn fibroblasts into myofibroblasts, but there was no direct evidence that mechanical stress frees TGF-β1 from its latent complex in the matrix.",
+    "aim": "To test with cultured myofibroblasts, and conditions that modulate matrix tension, whether myofibroblast contraction directly activates latent TGF-β1 from the matrix.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "0,13,47;36,46,53;59,79,76"
+    "title": "0,13,47;36,46,53;59,79,76",
+    "gap": "0,17,1;29,35,52;50,61,79;67,81,47",
+    "aim": "22,36,47;136,146,53"
    }
   },
   {
@@ -7348,8 +7448,15 @@
    "openalex": "W2094127000",
    "field": "skin/epidermis",
    "role": "other",
+   "gap_aim": {
+    "gap": "OCT could help diagnose skin cancer non-invasively, which requires baseline morphological features of normal skin to be established first.",
+    "aim": "To describe normal skin morphology with OCT and polarization-sensitive OCT at 12 regions in 20 healthy volunteers and relate epidermal thickness to age, sex and skin colour.",
+    "basis": "inferred"
+   },
    "marks": {
-    "title": "15,34,71;45,49,63;60,77,84"
+    "title": "15,34,71;45,49,63;60,77,84",
+    "gap": "0,3,84;24,28,63;29,35,50",
+    "aim": "19,23,63;40,43,84;125,144,71"
    }
   },
   {
@@ -7382,8 +7489,15 @@
    "openalex": "W2072208402",
    "field": "transport/skin",
    "role": "other",
+   "gap_aim": {
+    "gap": "In vivo experiments on dermal transport are relatively rare, and models of diffusion and clearance in the dermis were few.",
+    "aim": "To model partition coefficients and diffusivities of compounds in dermis from literature permeation data on 26 compounds in four species plus experiments with testosterone in human dermis.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "43,47,63;71,77,65"
+    "title": "43,47,63;71,77,65",
+    "gap": "23,29,65;75,84,95",
+    "aim": "66,72,65"
    }
   },
   {
@@ -7411,7 +7525,16 @@
    "pmid": "18490597",
    "openalex": "W2155238230",
    "field": "skin/matrix",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "Skin appearance is a primary sign of age, and progress in understanding the mechanisms of skin ageing underpins current and new anti-ageing treatments.",
+    "aim": "To present current knowledge of the mechanisms of skin ageing, focusing on fragmentation of the dermal collagen matrix and its effect on fibroblasts.",
+    "basis": "inferred"
+   },
+   "marks": {
+    "gap": "0,4,63;95,101,46",
+    "aim": "50,54,63;55,61,46;96,102,65;103,111,73;137,148,79"
+   }
   },
   {
    "key": "thorne2008lactoferrin",
@@ -7443,8 +7566,15 @@
    "openalex": "W2172049535",
    "field": "transport/diffusion",
    "role": "other",
+   "gap_aim": {
+    "gap": "Whether matrix components can bind and slow molecules diffusing through brain extracellular space was an open question, and the effect of protein–heparan sulfate binding on diffusion had not been quantified in vivo.",
+    "aim": "To measure in vivo by integrative optical imaging the diffusion of lactoferrin, which binds heparan sulfate, and of transferrin, which does not, in brain extracellular space.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "8,17,95"
+    "title": "8,17,95",
+    "gap": "54,63,95",
+    "aim": "54,63,95"
    }
   },
   {
@@ -7476,7 +7606,12 @@
    "pmid": "18572196",
    "openalex": "W2152803686",
    "field": "computational",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "Results of models of biological systems are made uncertain by uncertain experimental data and parameters, which are often hard to measure or unknown.",
+    "aim": "To review uncertainty and sensitivity analysis for deterministic models in biology and propose a procedure for stochastic agent-based models.",
+    "basis": "stated"
+   }
   },
   {
    "key": "mazumder2008decondensation",
@@ -7512,8 +7647,15 @@
    "openalex": "W2050455213",
    "field": "nucleus/prestress",
    "role": "group",
+   "gap_aim": {
+    "gap": "Chromatin anchored to the nuclear scaffold had been proposed as the main load-bearing element of the nucleus, but direct evidence for such mechanical anchoring remained elusive.",
+    "aim": "To probe the entropic swelling of chromatin in isolated nuclei after enzymatic disruption of its condensing interactions, and measure the resulting nuclear softening and scaffold rupture.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "12,21,21;22,36,24;88,99,13;100,107,15"
+    "title": "12,21,21;22,36,24;88,99,13;100,107,15",
+    "gap": "0,9,21;26,33,15",
+    "aim": "34,43,21;56,62,15"
    }
   },
   {
@@ -7574,8 +7716,15 @@
    "openalex": "W2048704264",
    "field": "delivery/cell-therapy",
    "role": "other",
+   "gap_aim": {
+    "gap": "Recessive dystrophic epidermolysis bullosa had no effective treatment, although in mice intradermal injection of normal human fibroblasts produced new type VII collagen and anchoring fibrils.",
+    "aim": "To test whether one intradermal injection of cultured allogeneic normal fibroblasts into people with this disease leads to type VII collagen deposition and anchoring fibrils at the dermal–epidermal junction.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "13,23,79"
+    "title": "13,23,79",
+    "gap": "126,137,79;160,168,73",
+    "aim": "72,83,79;132,140,73;181,187,65;188,197,64"
    }
   },
   {
@@ -7600,8 +7749,15 @@
    "openalex": "W2106495485",
    "field": "transport/diffusion",
    "role": "other",
+   "gap_aim": {
+    "gap": "Diffusion in brain extracellular space underlies signalling and drug delivery and has been measured with several methods and in many conditions, which calls for a comprehensive account.",
+    "aim": "To review concepts, measurement methods and findings on diffusion in brain extracellular space, including volume fraction, tortuosity and changes in physiology and disease.",
+    "basis": "inferred"
+   },
    "marks": {
-    "title": "0,9,95"
+    "title": "0,9,95",
+    "gap": "0,9,95",
+    "aim": "56,65,95"
    }
   },
   {
@@ -7654,8 +7810,15 @@
    "openalex": "W239602587",
    "field": "senescence/markers",
    "role": "other",
+   "gap_aim": {
+    "gap": "A comprehensive analysis of what senescent cells secrete was lacking, as was knowledge of how it varies with cell type and inducer and how it relates to the tumour suppressors controlling senescence.",
+    "aim": "To characterize the secretory phenotype of senescent human cells and how oncogenic RAS and loss of p53 shape it and its effects on neighbouring cells.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "0,10,45;108,113,50"
+    "title": "0,10,45;108,113,50",
+    "gap": "33,42,45;157,163,50",
+    "aim": "43,52,45"
    }
   },
   {
@@ -7688,8 +7851,15 @@
    "openalex": "W2081747986",
    "field": "senescence/fibroblasts",
    "role": "other",
+   "gap_aim": {
+    "gap": "Papillary and reticular dermal fibroblasts are distinct populations, but little was known about their specific functions and how they change during skin ageing.",
+    "aim": "To investigate age-related changes of matched papillary and reticular fibroblasts, their morphology, secretion, growth and interaction with keratinocytes, and their role in skin ageing.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "0,5,46;32,48,72;49,60,79;69,78,67;106,110,63"
+    "title": "0,5,46;32,48,72;49,60,79;69,78,67;106,110,63",
+    "gap": "0,9,66;14,23,67;24,30,65;31,42,79;148,152,63;153,159,46",
+    "aim": "46,55,66;60,69,67;70,81,79;140,153,80;173,177,63;178,184,46"
    }
   },
   {
@@ -7722,8 +7892,15 @@
    "openalex": "W2122417755",
    "field": "nucleus/structure",
    "role": "group",
+   "gap_aim": {
+    "gap": "The 3D organization of nuclear compartments determines genome function, but its self-organizing principles and how the dynamics of compartments relate to function were unclear.",
+    "aim": "To visualize transcriptionally active compartments in living cells by labelled UTP, map chromatin compaction at them, and track their dynamics and that of a gene locus.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "36,49,34;88,95,15"
+    "title": "36,49,34;88,95,15",
+    "gap": "23,30,15",
+    "aim": "13,30,34;88,97,21;98,108,24"
    }
   },
   {
@@ -7776,8 +7953,15 @@
    "openalex": "W1983125814",
    "field": "skin/matrix",
    "role": "other",
+   "gap_aim": {
+    "gap": "MMP-1 is a major cause of collagen damage in aged skin, but why its expression rises was not well understood, and little was known about how fragmented collagen affects fibroblasts.",
+    "aim": "To test whether fragmented collagen raises oxidative stress and MMP-1 in fibroblasts, in aged skin in vivo and in young fibroblasts cultured in lattices of fragmented collagen.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "0,8,73;69,86,56;92,103,79;118,122,63"
+    "title": "0,8,73;69,86,56;92,103,79;118,122,63",
+    "gap": "0,3,56;26,34,73;45,54,46;169,180,79",
+    "aim": "27,35,73;64,67,56;73,84,79;89,98,46"
    }
   },
   {
@@ -7830,8 +8014,15 @@
    "openalex": "W2065407763",
    "field": "tgfb/signalling",
    "role": "other",
+   "gap_aim": {
+    "gap": "Enhanced matrix contraction marks fibrotic fibroblasts, and Smad-independent pathways mediate TGF-β action, so the effect of losing TAK1 on fibroblast responses was unclear.",
+    "aim": "To test whether TAK1 is needed for TGF-β to induce α-smooth muscle actin, other responses and matrix contraction in fibroblasts.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "15,41,52;106,125,47;141,161,76;177,188,79"
+    "title": "15,41,52;106,125,47;141,161,76;177,188,79",
+    "gap": "34,42,48;43,54,79;60,64,55;94,99,52",
+    "aim": "35,40,52;53,72,47;116,127,79"
    }
   },
   {
@@ -7872,8 +8063,14 @@
    "openalex": "W2042246468",
    "field": "skin/ethnicity",
    "role": "other",
+   "gap_aim": {
+    "gap": "Conspicuous facial pores are a serious aesthetic concern for many women, but what makes them conspicuous remained unclear.",
+    "aim": "To survey whether facial pore size and the epidermal architecture around pores differ between ethnic groups, in 80 women aged 30–39 of Caucasian, Asian, Hispanic and African American background.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "0,6,82;58,62,63"
+    "title": "0,6,82;58,62,63",
+    "aim": "43,52,64;94,100,82"
    }
   },
   {
@@ -7906,8 +8103,15 @@
    "openalex": "W2002831389",
    "field": "nucleus/structure",
    "role": "group",
+   "gap_aim": {
+    "gap": "Plasticity of chromatin assembly matters for function, but its relation to how nuclear architecture moves and restructures was poorly understood.",
+    "aim": "To compare the dynamics of nuclear lamina and chromatin proteins in mouse embryonic stem cells and primary embryonic fibroblasts with live-cell imaging and spectroscopy.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "30,39,21;67,82,40"
+    "title": "30,39,21;67,82,40",
+    "gap": "14,23,21;79,86,15",
+    "aim": "27,41,19;46,55,21;84,94,44;117,128,79"
    }
   },
   {
@@ -7944,8 +8148,15 @@
    "openalex": "W2160355017",
    "field": "tgfb/signalling",
    "role": "other",
+   "gap_aim": {
+    "gap": "How cells sense the concentration of available TGF-β remained poorly understood, and whether cells deplete TGF-β from the medium had not been studied systematically.",
+    "aim": "To analyse quantitatively how TGF-β concentration is turned into phospho-Smad2 kinetics and what role ligand depletion plays.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "0,26,52;69,73,55"
+    "title": "0,26,52;69,73,55",
+    "gap": "47,52,52",
+    "aim": "30,35,52;73,78,55"
    }
   },
   {
@@ -7972,7 +8183,16 @@
    "doi": "10.1109/mcse.2009.52",
    "openalex": "W2080971404",
    "field": "computational",
-   "role": "other"
+   "role": "other",
+   "gap_aim": {
+    "gap": "Researchers who can formulate their equations often lack the time or skills to solve them well on a computer, and high-level PDE solver packages were mostly proprietary, expensive and hard to customize.",
+    "aim": "To present the design of FiPy, an open-source finite-volume PDE solver in Python, with examples of solving coupled sets of equations.",
+    "basis": "stated"
+   },
+   "marks": {
+    "gap": "125,128,96",
+    "aim": "46,59,96"
+   }
   },
   {
    "key": "prise2009bystander",
@@ -7996,8 +8216,14 @@
    "openalex": "W2014433188",
    "field": "transport/range",
    "role": "other",
+   "gap_aim": {
+    "gap": "Understanding of radiation effects rested on direct DNA damage, while signalling between cells, the bystander effect, may also shape how cells and tissues respond to radiation and chemotherapy.",
+    "aim": "To review the key aspects of radiation-induced signalling between cells and assess its relevance for current and future radiation therapies.",
+    "basis": "inferred"
+   },
    "marks": {
-    "title": "18,27,61;42,48,50"
+    "title": "18,27,61;42,48,50",
+    "gap": "52,62,37;100,109,61"
    }
   },
   {
@@ -8030,8 +8256,15 @@
    "openalex": "W2092414051",
    "field": "skin/ethnicity",
    "role": "other",
+   "gap_aim": {
+    "gap": "Most known differences between African and Caucasian skin concern pigmentation and the stratum corneum barrier, and little was known about differences in morphology and related biological functions.",
+    "aim": "To compare the architecture of African and Caucasian breast skin biopsies and the expression of cytokines, MMP-1 and its inhibitors in papillary and reticular fibroblasts.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "4,13,82;86,92,65"
+    "title": "4,13,82;86,92,65",
+    "gap": "31,38,82;53,57,63;87,102,69",
+    "aim": "31,38,82;60,64,63;65,73,87;96,105,57;107,110,56;135,144,66;149,158,67;159,170,79"
    }
   },
   {
@@ -8064,8 +8297,15 @@
    "openalex": "W2093651431",
    "field": "nucleus/structure",
    "role": "group",
+   "gap_aim": {
+    "gap": "Post-translational modifications of histones are known to matter, but their effect on the structural stability of local chromatin and along the chromatin fibre was not fully understood.",
+    "aim": "To map how such modifications stabilize histone–DNA complexes in chromatin sorted from living cells, using TIRF microscopy and dynamic force spectroscopy.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "32,41,21"
+    "title": "32,41,21",
+    "gap": "36,44,26;120,129,21",
+    "aim": "40,47,26;65,74,21"
    }
   },
   {
@@ -8110,8 +8350,15 @@
    "openalex": "W2037446306",
    "field": "skin/matrix",
    "role": "other",
+   "gap_aim": {
+    "gap": "Skin ageing is sped up by extrinsic factors, mainly sun damage, and clinical and pathological differences between intrinsic and sun-induced ageing had been characterized, which leaves non-invasive quantification to be done.",
+    "aim": "To quantify intrinsic, solar and sunbed-related skin ageing in vivo by multiphoton tomography and elasticity measurements, comparing young indoor tanners and older people with controls.",
+    "basis": "inferred"
+   },
    "marks": {
-    "title": "36,40,63;41,46,46;67,78,86"
+    "title": "36,40,63;41,46,46;67,78,86",
+    "gap": "0,4,63;5,11,46",
+    "aim": "48,52,63;53,59,46;71,82,86"
    }
   },
   {
@@ -8156,8 +8403,15 @@
    "openalex": "W2093106510",
    "field": "skin/ethnicity",
    "role": "other",
+   "gap_aim": {
+    "gap": "Ethnic differences in skin structure had not been thoroughly investigated, the few studies contradicted each other, and in vivo cross-sectional imaging data on skin layers were very scarce.",
+    "aim": "To measure skin structure in vivo with several imaging methods in about 400 women of African American, Mexican, Caucasian and Chinese origin in the same environment, by age and site.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "0,4,63;18,24,82;37,42,46"
+    "title": "0,4,63;18,24,82;37,42,46",
+    "gap": "0,6,82;22,26,63;182,188,48",
+    "aim": "11,15,63;85,92,82"
    }
   },
   {
@@ -8218,8 +8472,15 @@
    "openalex": "W1980369120",
    "field": "delivery/cell-therapy",
    "role": "other",
+   "gap_aim": {
+    "gap": "Early studies of fibroblast therapy for dystrophic epidermolysis bullosa raised questions about safety, adverse effects, and the mechanisms and duration of the effect of the new collagen VII.",
+    "aim": "To evaluate fibroblast therapy systematically over the long term in a large number of mice, with a standardized regimen and functional assessment of the skin.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "14,24,79;94,102,73;124,128,63"
+    "title": "14,24,79;94,102,73;124,128,63",
+    "gap": "17,27,79;178,186,73",
+    "aim": "12,22,79;153,157,63"
    }
   },
   {

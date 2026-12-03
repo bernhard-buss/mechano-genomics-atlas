@@ -2,6 +2,12 @@
 
 Newest version first. Each entry says what you can do or see differently.
 
+## 0.10.9 — 2026-12-03
+
+Data:
+
+- **Gap and aim for 2007 to 2009.** The 38 papers from 2007 to 2009 now show their *Gap and aim*: chromatin and nucleosome mechanics, nuclear plasticity in stem cells, TGF-β activation and signalling, morphogen gradients and diffusion in tissue, senescence, collagen fragmentation in aged skin, ethnic and age differences in skin, microneedles and intradermal delivery, and fibroblast therapies. 32 state their gap and aim themselves; for 6 the gap is read from the paper and marked *inferred*.
+
 ## 0.10.8 — 2026-12-03
 
 Data:
