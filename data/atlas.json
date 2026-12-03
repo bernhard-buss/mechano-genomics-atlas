@@ -398,8 +398,15 @@
    "openalex": "W2020322449",
    "field": "skin/ethnicity",
    "role": "other",
+   "gap_aim": {
+    "gap": "It was disputed whether melanin or a thick stratum corneum protects skin from solar ultraviolet, and why Africans tolerate it better than Europeans; thicker horny layer in Africans had been suggested.",
+    "aim": "To compare the inherent thickness of the horny layer in Africans and Europeans, and how much solar ultraviolet passes through it, to weigh pigment against horny layer thickness.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "75,79,63;97,105,82"
+    "title": "75,79,63;97,105,82",
+    "gap": "24,31,81;43,58,69;68,72,63;105,113,82",
+    "aim": "56,64,82"
    }
   },
   {
@@ -424,8 +431,15 @@
    "venue": "Gerontologia",
    "field": "skin/matrix",
    "role": "other",
+   "gap_aim": {
+    "gap": "Age changes of several skin components had been studied, but cell population and vascularity of the dermis had been quantified only in rats, not in humans.",
+    "aim": "To report a quantitative study of how the cell population and vascularity of human dermis change with advancing age, comparing two races.",
+    "basis": "inferred"
+   },
    "marks": {
-    "title": "59,65,65"
+    "title": "59,65,65",
+    "gap": "23,27,63;100,106,65",
+    "aim": "83,89,65"
    }
   },
   {
@@ -453,8 +467,15 @@
    "openalex": "W2158473853",
    "field": "transport/diffusion",
    "role": "other",
+   "gap_aim": {
+    "gap": "An empirical relation for the retarded sedimentation of compact particles in hyaluronic acid solutions existed, but no theoretical basis had been provided for it.",
+    "aim": "To find a theoretical explanation for this relation, test whether it holds in solutions of other chain- polymers, and apply it to deduce the effective radii of the polymer chains.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "65,73,100"
+    "title": "65,73,100",
+    "gap": "77,87,78",
+    "aim": "104,112,100"
    }
   },
   {
@@ -479,8 +500,15 @@
    "openalex": "W2114056631",
    "field": "skin/epidermis",
    "role": "other",
+   "gap_aim": {
+    "gap": "Much published data on epidermal thickness rests on inaccurate techniques, since skin shrinks after excision, and most values came from post-mortem rather than volunteer skin.",
+    "aim": "To measure epidermal thickness accurately in volunteers with a new technique that avoids shrinkage error, and describe its variation with individual, body site, sex and age.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "21,30,64"
+    "title": "21,30,64",
+    "gap": "23,42,71;81,85,63",
+    "aim": "11,30,71"
    }
   },
   {
@@ -509,8 +537,15 @@
    "openalex": "W2006071776",
    "field": "skin/ethnicity",
    "role": "other",
+   "gap_aim": {
+    "gap": "Black skin resists cutaneous irritants better than Caucasian skin while the two resist equally once the stratum corneum is removed, suggesting a better barrier whose physical basis was unknown.",
+    "aim": "To compare the stratum corneum of blacks and Caucasians in ease of tape stripping, number of cell layers and density, as physical attributes that might relate to barrier function.",
+    "basis": "inferred"
+   },
    "marks": {
-    "title": "36,45,82;46,61,69"
+    "title": "36,45,82;46,61,69",
+    "gap": "6,10,63;51,60,82;104,119,69",
+    "aim": "15,30,69;45,55,82"
    }
   },
   {
@@ -539,8 +574,15 @@
    "openalex": "W189200050",
    "field": "skin/matrix",
    "role": "other",
+   "gap_aim": {
+    "gap": "Collagen alterations in disease need both hydroxyproline and hydroxylysine to be measured together, yet the relation of the two in normal and diseased human skin was not established.",
+    "aim": "To quantify hydroxyproline and hydroxylysine in biopsies of clinically normal human skin from several body sites and of skin affected by disease.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "20,28,73;71,75,63;76,84,87"
+    "title": "20,28,73;71,75,63;76,84,87",
+    "gap": "0,8,73;157,161,63",
+    "aim": "48,56,87;84,88,63"
    }
   },
   {
@@ -565,8 +607,15 @@
    "openalex": "W2169484065",
    "field": "transport/skin",
    "role": "other",
+   "gap_aim": {
+    "gap": "The prevailing view held that the cornified cell interior alone provided the stratum corneum's barrier and selective transport, giving little weight to membrane or intercellular components.",
+    "aim": "To find out, with water-soluble tracers and freeze-fracture, which structures in mammalian epidermis form the permeability barrier, and whether intercellular ones take part.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "38,47,64"
+    "title": "38,47,64",
+    "gap": "77,92,69",
+    "aim": "91,100,64"
    }
   },
   {
@@ -595,8 +644,15 @@
    "openalex": "W1981224048",
    "field": "skin/thickness",
    "role": "other",
+   "gap_aim": {
+    "gap": "Normal reference values for how age and sex affect the collagen, thickness and density of the dermis were lacking, and it was unclear whether thickness can stand in for collagen content.",
+    "aim": "To measure collagen, dermal thickness and collagen density of forearm skin in many normal subjects as a reference for future studies, and relate them to age and sex.",
+    "basis": "inferred"
+   },
    "marks": {
-    "title": "32,46,71;48,52,63;53,61,73"
+    "title": "32,46,71;48,52,63;53,61,73",
+    "gap": "55,63,73;94,100,65",
+    "aim": "11,19,73;21,37,71;70,74,63"
    }
   },
   {
@@ -621,8 +677,15 @@
    "openalex": "W2031626975",
    "field": "transport/skin",
    "role": "other",
+   "gap_aim": {
+    "gap": "Tracer studies of the epidermal barrier had mostly used injected tracers in experimental animals, which poorly reflects the permeability of living human tissue.",
+    "aim": "To use fresh biopsies of skin and oral mucosa, incubated in vitro with horseradish peroxidase, to localise the permeability barrier and so allow study of normal and diseased human epithelia.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "39,48,64"
+    "title": "39,48,64",
+    "gap": "22,31,64",
+    "aim": "13,21,87;25,29,63"
    }
   },
   {
@@ -642,8 +705,15 @@
    "openalex": "W2065242058",
    "field": "skin/epidermis",
    "role": "other",
+   "gap_aim": {
+    "gap": "Earlier studies of how epidermal thickness and cell layers change with age disagreed on whether layers and rete ridges decrease, and few covered body regions or both mouse and human skin.",
+    "aim": "To measure how epidermal thickness and the number of cell layers change with age in many body regions of mice and in humans.",
+    "basis": "inferred"
+   },
    "marks": {
-    "title": "28,37,64;50,56,46"
+    "title": "28,37,64;50,56,46",
+    "gap": "23,42,71;107,118,72;182,186,63",
+    "aim": "15,34,71"
    }
   },
   {
@@ -672,8 +742,15 @@
    "openalex": "W1975388425",
    "field": "skin/epidermis",
    "role": "other",
+   "gap_aim": {
+    "gap": "Keratinocyte numbers, volumes and epidermal thickness change in some skin disorders, but epidermal cell populations had not been assessed; stereology on thin sections is difficult.",
+    "aim": "To develop a computer-assisted technique that counts and sizes keratinocytes and measures epidermal dimensions in fixed whole mounts of normal human epidermis.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "23,32,64;55,59,63"
+    "title": "23,32,64;55,59,63",
+    "gap": "0,12,80;34,53,71;69,73,63;89,98,64",
+    "aim": "63,76,80;90,99,64"
    }
   },
   {
@@ -702,8 +779,15 @@
    "openalex": "W2049655737",
    "field": "transport/skin",
    "role": "other",
+   "gap_aim": {
+    "gap": "Little was known about where and how the epidermal permeability barrier forms; if membrane-coating granules built it, epidermis lacking them, as reported in Kyrle-Flegel disease, should be leaky.",
+    "aim": "To test epidermal permeability in Kyrle-Flegel disease lesions, which lack normal membrane-coating granules, using horseradish peroxidase as an ultrastructural tracer.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "20,29,64"
+    "title": "20,29,64",
+    "gap": "41,50,64",
+    "aim": "8,17,64"
    }
   },
   {
@@ -728,8 +812,15 @@
    "openalex": "W2003043712",
    "field": "skin/thickness",
    "role": "other",
+   "gap_aim": {
+    "gap": "Skin thickness was hard to measure accurately and noninvasively: palpation, skinfold calipers and radiography each had drawbacks such as inaccuracy, radiation or limited sites.",
+    "aim": "To present a high-frequency pulsed ultrasonic echo technique for measuring full-thickness human skin and show its accuracy against a radiological method known to be accurate.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "12,26,71"
+    "title": "12,26,71",
+    "gap": "0,14,71",
+    "aim": "96,100,63"
    }
   },
   {
@@ -750,8 +841,15 @@
    "openalex": "W2072310852",
    "field": "skin/matrix",
    "role": "other",
+   "gap_aim": {
+    "gap": "The fine structural changes of ageing in the epidermis, dermal-epidermal junction and papillary dermis, and how they differ between sun-exposed and unexposed skin, had not been compared in detail.",
+    "aim": "To compare the fine structure of epidermis, dermal-epidermal junction and papillary dermis between unexposed and exposed sites of elderly and young people by electron microscopy.",
+    "basis": "inferred"
+   },
    "marks": {
-    "title": "48,57,46"
+    "title": "48,57,46",
+    "gap": "31,37,46;45,54,64;56,81,68;86,95,66;96,102,65;158,162,63",
+    "aim": "33,42,64;44,69,68;74,83,66;84,90,65"
    }
   },
   {
@@ -784,8 +882,15 @@
    "openalex": "W2080349213",
    "field": "skin/ethnicity",
    "role": "other",
+   "gap_aim": {
+    "gap": "How much melanin protects black skin from ultraviolet radiation, compared with Caucasian skin, had not been measured directly in skin samples.",
+    "aim": "To compare the transmission of UVA and UVB through skin of blacks and Caucasians using biologic and spectroscopic methods, and to see which skin layer accounts for the difference.",
+    "basis": "inferred"
+   },
    "marks": {
-    "title": "19,26,81;53,62,82;63,67,63"
+    "title": "19,26,81;53,62,82;63,67,63",
+    "gap": "9,16,81;32,36,63;79,88,82",
+    "aim": "51,55,63;70,80,82"
    }
   },
   {
@@ -816,8 +921,15 @@
    "doi": "10.1111/j.1365-2133.1982.tb14702.x",
    "field": "skin/thickness",
    "role": "other",
+   "gap_aim": {
+    "gap": "Pulsed ultrasound was used to measure skin thickness, but experiments had not shown that it gives true skin thickness, nor how reproducible it is.",
+    "aim": "To assess the reproducibility of the pulsed ultrasound technique with independent observers, validate it against true skin thickness, and describe how thickness varies by age, sex and body site in normal people.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "0,14,71;37,47,83"
+    "title": "0,14,71;37,47,83",
+    "gap": "7,17,83;38,52,71",
+    "aim": "44,54,83;118,132,71"
    }
   },
   {
@@ -858,8 +970,15 @@
    "openalex": "W2054548124",
    "field": "skin/hormones",
    "role": "other",
+   "gap_aim": {
+    "gap": "Oestrogens are known to relieve climacteric symptoms and prevent osteoporosis, but there was only indirect evidence of their effect on skin, unlike for bone.",
+    "aim": "To compare skin collagen content, from skin biopsies, between postmenopausal women treated with oestrogen and testosterone implants and untreated women matched for age.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "17,21,63;22,30,73"
+    "title": "17,21,63;22,30,73",
+    "gap": "0,10,62;135,139,63",
+    "aim": "11,15,63;16,24,73;44,52,87;96,105,62"
    }
   },
   {
@@ -892,8 +1011,15 @@
    "openalex": "W2144464927",
    "field": "tgfb/signalling",
    "role": "other",
+   "gap_aim": {
+    "gap": "Whether TGF-beta acts through a specific membrane receptor, and what that receptor is like, had not been shown, although pure TGF-beta had become available.",
+    "aim": "To iodinate TGF-beta with full biological activity and use it to detect and characterize its saturable receptors on normal rat kidney fibroblasts.",
+    "basis": "inferred"
+   },
    "marks": {
-    "title": "44,70,52;97,108,79"
+    "title": "44,70,52;97,108,79",
+    "gap": "8,16,52",
+    "aim": "12,20,52;134,145,79"
    }
   },
   {
@@ -930,8 +1056,15 @@
    "openalex": "W2041029576",
    "field": "tgfb/signalling",
    "role": "other",
+   "gap_aim": {
+    "gap": "Whether TGF-beta from human platelets binds specifically to cell surface sites, and how binding relates to cell responsiveness and transformation, was not known.",
+    "aim": "To radioiodinate platelet TGF-beta and measure its binding to many cultured cell types, comparing normal and transformed cells and tumour lines.",
+    "basis": "inferred"
+   },
    "marks": {
-    "title": "61,87,52"
+    "title": "61,87,52",
+    "gap": "8,16,52",
+    "aim": "26,34,52;131,137,50"
    }
   },
   {
@@ -976,8 +1109,15 @@
    "openalex": "W2031184539",
    "field": "skin/hormones",
    "role": "other",
+   "gap_aim": {
+    "gap": "After the menopause skin quality tracks bone loss, yet whether sex hormones influence the skin had not been adequately investigated.",
+    "aim": "To compare skin collagen content and skin thickness in postmenopausal women treated with sex hormone implants and in untreated women at various times after the menopause.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "25,34,62;55,69,71"
+    "title": "25,34,62;55,69,71",
+    "gap": "10,19,62;20,24,63",
+    "aim": "11,15,63;16,24,73;37,51,71;160,169,62"
    }
   },
   {
@@ -1002,8 +1142,15 @@
    "openalex": "W2020774254",
    "field": "tgfb/responses",
    "role": "other",
+   "gap_aim": {
+    "gap": "TGF-beta acts as a growth stimulator or inhibitor depending on the cell, and the molecular basis of its action was unknown, including how it relates to the stage of cell development.",
+    "aim": "To test, with 3T3-L1 preadipocytes as a model of cell development, whether TGF-beta changes adipogenic differentiation and at what stage, and how its receptors compare with those on other cells.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "10,36,52;61,76,40;84,95,79"
+    "title": "10,36,52;61,76,40;84,95,79",
+    "gap": "0,8,52",
+    "aim": "75,83,52;103,118,40"
    }
   },
   {
@@ -1028,8 +1175,15 @@
    "openalex": "W1505978562",
    "field": "tgfb/responses",
    "role": "other",
+   "gap_aim": {
+    "gap": "TGF-beta is stored in platelets and is active in tissues, but whether the extracellular matrix is one of its biochemical targets was not established.",
+    "aim": "To test whether TGF-beta changes the expression of fibronectin and collagen by cells and their incorporation into the extracellular matrix.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "0,26,52;61,72,77;77,85,73;119,139,76"
+    "title": "0,26,52;61,72,77;77,85,73;119,139,76",
+    "gap": "0,8,52;74,94,76",
+    "aim": "16,24,52;51,62,77;67,75,73;118,138,76"
    }
   },
   {
@@ -1078,8 +1232,15 @@
    "openalex": "W2118857294",
    "field": "tgfb/responses",
    "role": "other",
+   "gap_aim": {
+    "gap": "TGF-beta has both growth-enhancing and growth-inhibiting effects depending on context, and its production by, and effect on, human T lymphocytes were not known.",
+    "aim": "To test whether human T cells make TGF-beta and whether exogenous TGF-beta modulates T cell growth, including IL-2-dependent proliferation.",
+    "basis": "inferred"
+   },
    "marks": {
-    "title": "14,40,52"
+    "title": "14,40,52",
+    "gap": "0,8,52",
+    "aim": "35,43,52;110,114,57;125,138,38"
    }
   },
   {
@@ -1136,8 +1297,15 @@
    "openalex": "W2168476587",
    "field": "tgfb/responses",
    "role": "other",
+   "gap_aim": {
+    "gap": "Whether TGF-beta acts as an intrinsic mediator of connective tissue formation, as in wound repair and fibrosis, and how its effects differ from other peptide growth factors, was not established.",
+    "aim": "To test whether TGF-beta injected into newborn mice induces granulation tissue and whether it stimulates collagen formation in rodent and human fibroblasts, compared with EGF and PDGF.",
+    "basis": "inferred"
+   },
    "marks": {
-    "title": "0,26,52;57,65,48;110,118,73"
+    "title": "0,26,52;57,65,48;110,118,73",
+    "gap": "8,16,52;85,90,49;102,110,48",
+    "aim": "16,24,52;105,113,73;144,155,79"
    }
   },
   {
@@ -1162,8 +1330,15 @@
    "openalex": "W2063181556",
    "field": "tgfb/signalling",
    "role": "other",
+   "gap_aim": {
+    "gap": "The biochemical and dynamic properties of the TGF-beta receptor structure were unknown, including what happens to the ligand-receptor complex after binding at the cell surface.",
+    "aim": "To follow the fate of radiolabelled TGF-beta bound to its receptor on mouse fibroblasts, including internalization and degradation.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "19,45,52;79,90,79"
+    "title": "19,45,52;79,90,79",
+    "gap": "46,54,52",
+    "aim": "36,44,52;76,87,79"
    }
   },
   {
@@ -1192,8 +1367,14 @@
    "venue": "The American journal of pathology",
    "field": "tgfb/signalling",
    "role": "other",
+   "gap_aim": {
+    "gap": "Growth factors released by platelets and macrophages are studied extensively in vitro, but whether they act in vivo, and how each affects cell ingrowth into healing tissue, was unexplored.",
+    "aim": "To compare how PDGF, bFGF, TGF-beta and EGF affect the accumulation of cells in porous chambers implanted under the skin of rats.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "64,76,70"
+    "title": "64,76,70",
+    "aim": "27,35,52;116,120,63"
    }
   },
   {
@@ -1238,8 +1419,15 @@
    "openalex": "W2007453240",
    "field": "skin/hormones",
    "role": "other",
+   "gap_aim": {
+    "gap": "The effects of oestrogens on skin collagen content had not been thoroughly studied, and a route other than implants and tablets, applied percutaneously, had not been tested in postmenopausal women.",
+    "aim": "To follow skin collagen content in the abdomen and thigh of postmenopausal women over a year of percutaneous oestradiol gel treatment, using skin biopsies.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "0,4,63;5,13,73;30,40,62"
+    "title": "0,4,63;5,13,73;30,40,62",
+    "gap": "15,25,62;29,33,63;34,42,73",
+    "aim": "10,14,63;15,23,73;109,119,62;146,154,87"
    }
   },
   {
@@ -1284,8 +1472,15 @@
    "openalex": "W2062199188",
    "field": "tgfb/responses",
    "role": "other",
+   "gap_aim": {
+    "gap": "TGF-beta injected under the skin forms granulation tissue, suggesting it recruits inflammatory cells or fibroblasts, but the mechanism was unknown and the cells of this tissue had not been well characterized.",
+    "aim": "To test whether TGF-beta acts as an immunoregulatory peptide that attracts human monocytes and stimulates them to make mediators that drive fibroblast growth.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "0,26,52"
+    "title": "0,26,52",
+    "gap": "0,8,52;28,32,63;104,115,79",
+    "aim": "16,24,52;140,150,79"
    }
   },
   {
@@ -1322,8 +1517,15 @@
    "openalex": "W2164279207",
    "field": "tgfb/signalling",
    "role": "other",
+   "gap_aim": {
+    "gap": "How widely the TGF-beta receptor is expressed, and how its expression varies between cell types and under different conditions, had not been mapped.",
+    "aim": "To map how the TGF-beta receptor is expressed and modulated across many cell types, including after transformation and after exposure to ligand, and whether the inactive autocrine form can bind it.",
+    "basis": "inferred"
+   },
    "marks": {
-    "title": "57,83,52"
+    "title": "57,83,52",
+    "gap": "15,23,52",
+    "aim": "15,23,52"
    }
   },
   {
@@ -1364,8 +1566,15 @@
    "openalex": "W2139238288",
    "field": "skin/matrix",
    "role": "other",
+   "gap_aim": {
+    "gap": "No reports existed on how ageing affects the proportions of the two main dermal collagen types, I and III, or where they sit in the skin.",
+    "aim": "To assess, by a new liquid chromatography method, gel electrophoresis and scanning electron microscopy, how the content and distribution of type I and III collagen change in normal human skin with age.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "15,23,73;71,75,63;83,89,46"
+    "title": "15,23,73;71,75,63;83,89,46",
+    "gap": "26,32,46;73,79,65;80,88,73;132,136,63",
+    "aim": "155,163,73;187,191,63"
    }
   },
   {
@@ -1394,8 +1603,15 @@
    "openalex": "W1508850474",
    "field": "tgfb/responses",
    "role": "other",
+   "gap_aim": {
+    "gap": "TGF-beta1 was known to stimulate fibroblast collagen and fibronectin production, but the mechanisms behind that stimulation were unexamined.",
+    "aim": "To examine how TGF-beta1 stimulates biosynthesis of type I and III collagen and fibronectin in normal human dermal fibroblasts, including its effect on their mRNA levels.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "0,26,52;112,120,73;125,136,77;159,165,65;166,177,79"
+    "title": "0,26,52;112,120,73;125,136,77;159,165,65;166,177,79",
+    "gap": "0,9,52;33,43,79;44,52,73;57,68,77",
+    "aim": "15,24,52;67,75,73;80,91,77;108,114,65;115,126,79;158,162,36"
    }
   },
   {
@@ -1424,8 +1640,15 @@
    "openalex": "W2155383324",
    "field": "tgfb/activation",
    "role": "other",
+   "gap_aim": {
+    "gap": "Most cultured cells make TGF-beta in an inactive form, but the physiological mechanism that activates the latent complex was not known.",
+    "aim": "To study potential activation mechanisms of latent TGF-beta in fibroblast-conditioned medium, comparing acid treatment with the action of proteases such as plasmin and cathepsin D.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "33,59,52;70,80,79"
+    "title": "33,59,52;70,80,79",
+    "gap": "25,33,52",
+    "aim": "44,54,53;63,73,79"
    }
   },
   {
@@ -1450,8 +1673,15 @@
    "openalex": "W2066525457",
    "field": "tgfb/responses",
    "role": "other",
+   "gap_aim": {
+    "gap": "Fibroblast contraction of granulation tissue drives wound contraction, but the part played by polypeptide growth factors in that process was unclear.",
+    "aim": "To test, on in vitro collagen gels, whether TGF-beta or platelet-derived, fibroblast or epidermal growth factor makes fibroblasts shrink the gel more strongly.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "0,26,52;43,51,73;74,85,79;104,109,49"
+    "title": "0,26,52;43,51,73;74,85,79;104,109,49",
+    "gap": "0,10,79;52,57,49",
+    "aim": "21,29,73;44,52,52;74,84,79;88,97,64"
    }
   },
   {
@@ -1492,8 +1722,15 @@
    "openalex": "W1852725426",
    "field": "tgfb/responses",
    "role": "other",
+   "gap_aim": {
+    "gap": "TGF-beta is a potent inhibitor of epithelial proliferation, but the mechanism by which it stops growth, without blocking growth factor binding or the earliest events after it, was unknown.",
+    "aim": "To test how TGF-beta1 and calcium affect growth-factor-inducible gene expression, such as c-myc and KC, in growing murine keratinocytes.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "39,54,36;65,78,80;82,108,52"
+    "title": "39,54,36;65,78,80;82,108,52",
+    "gap": "0,8,52;45,58,38",
+    "aim": "12,21,52;65,80,36;122,135,80"
    }
   },
   {
@@ -1526,8 +1763,15 @@
    "openalex": "W2077487245",
    "field": "transport/skin",
    "role": "other",
+   "gap_aim": {
+    "gap": "The charge-selective permeability of the basement membrane at the dermo-epidermal junction had not been studied, unlike its size selectivity, partly because whole skin is hard to use for such tracer work.",
+    "aim": "To measure quantitatively the charge-selective permeability of the dermo-epidermal junction's basement membrane, with anionic and cationic ferritin tracers on epidermal sheets that expose the lamina densa.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "33,48,68"
+    "title": "33,48,68",
+    "gap": "41,58,68;163,167,63",
+    "aim": "67,82,68;159,168,64;192,198,19"
    }
   },
   {
@@ -1555,8 +1799,15 @@
    "openalex": "W1969384839",
    "field": "transport/skin",
    "role": "other",
+   "gap_aim": {
+    "gap": "Immunofluorescence reports had suggested that large plasma proteins reach normal epidermis through the basement membrane, but unambiguous evidence that they are present there was lacking.",
+    "aim": "To demonstrate by immunofluorescence and protein biochemistry that albumin and other plasma proteins really occur within normal human epidermis.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "42,51,64"
+    "title": "42,51,64",
+    "gap": "81,90,64;103,120,68",
+    "aim": "134,143,64"
    }
   },
   {
@@ -1585,8 +1836,15 @@
    "openalex": "W1600831053",
    "field": "tgfb/responses",
    "role": "other",
+   "gap_aim": {
+    "gap": "Several growth factors alter fibroblast procollagenase, but whether TGF-beta regulates matrix-degrading enzymes and their inhibitors, and how, was not established.",
+    "aim": "To test whether TGF-beta modulates the expression of collagenase, 72 kDa progelatinase, metalloproteinase inhibitor and PAI-1 in human fibroblasts, and whether these are regulated independently.",
+    "basis": "inferred"
+   },
    "marks": {
-    "title": "26,37,73;117,128,79;132,158,52"
+    "title": "26,37,73;117,128,79;132,158,52",
+    "gap": "29,39,79;68,76,52",
+    "aim": "16,24,52;53,64,73;88,105,56;135,146,79"
    }
   },
   {
@@ -1611,8 +1869,15 @@
    "openalex": "W1975832600",
    "field": "skin/ethnicity",
    "role": "other",
+   "gap_aim": {
+    "gap": "Histologic studies of chronologic ageing had been confined to white skin, and the changes that occur with age in black skin were almost undocumented.",
+    "aim": "To examine, by light and electron microscopy, the features of sun-protected black skin across ages to see whether chronologic ageing in black skin resembles that in white skin.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "12,17,46;27,31,63"
+    "title": "12,17,46;27,31,63",
+    "gap": "0,10,87;34,40,46;50,58,3;68,72,63",
+    "aim": "82,86,63;126,132,46"
    }
   },
   {
@@ -1653,8 +1918,15 @@
    "openalex": "W1982078232",
    "field": "skin/matrix",
    "role": "other",
+   "gap_aim": {
+    "gap": "Mechanical properties of ageing skin had been measured with devices and conditions so varied that results conflicted, for example for the elastic modulus, which made the ageing process hard to understand.",
+    "aim": "To measure, with a torsion device on forearm skin, how viscoelastic parameters of immediate extensibility, recovery, creep and relaxation vary with age and sex, together with skin thickness by ultrasound.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "43,47,63"
+    "title": "43,47,63",
+    "gap": "25,31,46;32,36,63;138,153,2",
+    "aim": "45,49,63;175,189,71;193,203,83"
    }
   },
   {
@@ -1695,8 +1967,15 @@
    "openalex": "W1971190125",
    "field": "skin/thickness",
    "role": "other",
+   "gap_aim": {
+    "gap": "Studies of skin ageing differed widely in technique and gave contradictory results, with few studies on the skin's structure and its statistical variability, so the dermal structure in ageing skin was poorly characterized.",
+    "aim": "To describe by in vivo B-scan ultrasonic imaging how the dermal layers of forearm skin change with age, in exposed and protected skin, and to avoid pitfalls of earlier studies.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "14,19,46;33,37,63"
+    "title": "14,19,46;33,37,63",
+    "gap": "11,15,63;16,22,46;165,171,65",
+    "aim": "57,63,65;82,86,63"
    }
   },
   {
@@ -1725,8 +2004,15 @@
    "openalex": "W2079434989",
    "field": "transport/skin",
    "role": "other",
+   "gap_aim": {
+    "gap": "Which macromolecules give the basement membrane at the dermo-epidermal junction its negative charge, and how they set what charged molecules can cross it, was not defined.",
+    "aim": "To identify which components form the anionic sites by enzymatic digestion of epidermal sheets, and to test how removing sialic acid or glycosaminoglycans changes charge-selective permeability using tracer experiments.",
+    "basis": "inferred"
+   },
    "marks": {
-    "title": "81,96,68"
+    "title": "81,96,68",
+    "gap": "30,47,68",
+    "aim": "78,87,64;136,154,78"
    }
   },
   {
@@ -1755,8 +2041,15 @@
    "openalex": "W2409715956",
    "field": "transport/diffusion",
    "role": "other",
+   "gap_aim": {
+    "gap": "Reported values of the volume of interstitial matrix from which albumin is excluded disagreed, and exclusion in dermis and subcutis had not been measured separately across hydration states.",
+    "aim": "To estimate albumin exclusion in rat dermis and subcutis, separately, from interstitial albumin concentration, fluid volume and albumin mass during control, overhydration and dehydration.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "41,47,65"
+    "title": "41,47,65",
+    "gap": "112,118,65",
+    "aim": "37,43,65"
    }
   },
   {
@@ -1785,8 +2078,15 @@
    "venue": "Gerontology",
    "field": "skin/thickness",
    "role": "other",
+   "gap_aim": {
+    "gap": "Ageing skin thins, and this is attributed to intrinsic ageing independent of environmental insults, but physical measurements may overestimate thickness and the thickness of epidermis, superficial dermis and whole dermis had not been followed by a morphometric method.",
+    "aim": "To measure epidermal, superficial dermal and total dermal thickness with a semiautomatic morphometric method on protected upper inner arm skin biopsies of adults of different ages.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "0,14,71;33,38,46;39,43,63"
+    "title": "0,14,71;33,38,46;39,43,63",
+    "gap": "0,6,46;7,11,63;174,183,64;197,203,65",
+    "aim": "11,20,64;34,40,65;51,67,71;138,142,63;143,151,87"
    }
   },
   {
@@ -1809,8 +2109,15 @@
    "openalex": "W2009879919",
    "field": "skin/thickness",
    "role": "other",
+   "gap_aim": {
+    "gap": "Ultrasound had been used to measure skin thickness, but mostly on the arm, and there were no reports of the thickness of facial skin, which matters for cosmetic questions.",
+    "aim": "To measure, by ultrasound, how skin thickness of the forehead and cheek changes with age in men and women, and how it varies across facial sites.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "22,36,71;40,50,83"
+    "title": "22,36,71;40,50,83",
+    "gap": "0,10,83;36,50,71;128,132,63",
+    "aim": "15,25,83;31,45,71"
    }
   },
   {
@@ -1839,8 +2146,15 @@
    "openalex": "W1586699825",
    "field": "transport/skin",
    "role": "other",
+   "gap_aim": {
+    "gap": "Lymphatics are important for absorbing macromolecules injected under the skin, but the molecular size needed for preferential lymphatic rather than blood transport was unknown.",
+    "aim": "To determine how molecular weight affects lymphatic absorption of water-soluble compounds after subcutaneous administration, by measuring their recovery in lymph draining the injection site in sheep.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "92,104,70"
+    "title": "92,104,70",
+    "gap": "73,77,63",
+    "aim": "96,108,70"
    }
   },
   {
@@ -1873,8 +2187,15 @@
    "openalex": "W2150535279",
    "field": "tgfb/signalling",
    "role": "other",
+   "gap_aim": {
+    "gap": "Scleroderma fibroblasts make excess procollagen and ground substance, and TGF-beta could regulate that in the right setting, but whether scleroderma fibroblasts themselves produce more TGF-beta or carry more receptors than normal ones was not known.",
+    "aim": "To compare TGF-beta production and binding between dermal fibroblast lines from scleroderma patients and healthy donors.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "25,51,52;80,86,65;87,98,79"
+    "title": "25,51,52;80,86,65;87,98,79",
+    "gap": "12,23,79;36,47,74;74,82,52",
+    "aim": "11,19,52;51,57,65;58,68,79"
    }
   },
   {
@@ -1903,8 +2224,15 @@
    "openalex": "W2053352199",
    "field": "tgfb/signalling",
    "role": "other",
+   "gap_aim": {
+    "gap": "Decorin made at high level in Chinese hamster ovary cells changes their morphology and growth, but the mechanism was not known.",
+    "aim": "To test whether decorin acts by binding TGF-beta, an autocrine growth stimulator, and so negatively regulates it.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "23,49,52;59,71,78"
+    "title": "23,49,52;59,71,78",
+    "gap": "0,7,78",
+    "aim": "16,23,78;40,48,52"
    }
   },
   {
@@ -1933,8 +2261,15 @@
    "openalex": "W2002505890",
    "field": "skin/matrix",
    "role": "other",
+   "gap_aim": {
+    "gap": "Age- and sex-dependent differences in the viscoelastic properties of skin, and how they vary across body regions, were not well characterized with a noninvasive in vivo suction device.",
+    "aim": "To evaluate age, sex and regional differences in skin elasticity, using a noninvasive suction device at several body regions and loads, in young and old men and women.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "28,32,63"
+    "title": "28,32,63",
+    "gap": "69,73,63",
+    "aim": "49,53,63"
    }
   },
   {
@@ -1959,8 +2294,15 @@
    "openalex": "W2051046695",
    "field": "skin/matrix",
    "role": "other",
+   "gap_aim": {
+    "gap": "The histologic changes of intrinsic ageing in the epidermis, dermis, glands, hair and nails of elderly people had been described piecemeal across studies.",
+    "aim": "To review the histologic changes seen in the skin of elderly individuals, organized by epidermis, dermis and appendages.",
+    "basis": "inferred"
+   },
    "marks": {
-    "title": "0,10,87;22,26,63;43,48,46"
+    "title": "0,10,87;22,26,63;43,48,46",
+    "gap": "4,14,87;36,42,46;50,59,64;61,67,65",
+    "aim": "14,24,87;45,49,63;87,96,64;98,104,65"
    }
   },
   {
@@ -2001,8 +2343,15 @@
    "openalex": "W2163755233",
    "field": "tgfb/signalling",
    "role": "other",
+   "gap_aim": {
+    "gap": "Several cytokines modulate fibroblast proliferation and biosynthesis, but whether interferon-gamma can counter the TGF-beta-driven stimulation of collagen and fibronectin production by dermal fibroblasts was not known.",
+    "aim": "To examine how combined interferon-gamma and TGF-beta affect collagen and fibronectin production, transcription and mRNA levels in normal human dermal fibroblasts.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "41,49,73;58,69,77;70,85,36;89,115,52;135,146,79"
+    "title": "41,49,73;58,69,77;70,85,36;89,115,52;135,146,79",
+    "gap": "8,17,57;27,37,79;38,51,38;115,123,52;146,154,73;159,170,77;185,191,65",
+    "aim": "45,53,52;61,69,73;74,85,77;98,111,34;116,120,36;144,150,65;151,162,79"
    }
   },
   {
@@ -2039,8 +2388,15 @@
    "openalex": "W2021218223",
    "field": "tgfb/responses",
    "role": "other",
+   "gap_aim": {
+    "gap": "TGF-beta is known as a growth inhibitor yet can stimulate proliferation of connective tissue cells, and how it does so, at a low dose but less at higher doses, was not understood.",
+    "aim": "To characterize the bimodal proliferative response of smooth muscle cells, fibroblasts and chondrocytes to TGF-beta and test whether an autocrine PDGF loop controlled by TGF-beta mediates it.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "0,5,52;22,35,38"
+    "title": "0,5,52;22,35,38",
+    "gap": "0,8,52;58,71,38;129,133,99",
+    "aim": "28,41,38;75,86,79;107,115,52"
    }
   },
   {
@@ -2081,8 +2437,15 @@
    "openalex": "W2246378037",
    "field": "tgfb/signalling",
    "role": "other",
+   "gap_aim": {
+    "gap": "Cells respond differently to the three TGF-beta isoforms, although they bind the receptors found in many cells, which was a paradox the known receptor types did not explain.",
+    "aim": "To study the basis of the differential cellular response to TGF-beta1, beta2 and beta3 and identify the receptor subsets that determine responsiveness to each isoform.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "9,35,52"
+    "title": "9,35,52",
+    "gap": "39,47,52",
+    "aim": "60,69,52"
    }
   },
   {
@@ -2123,8 +2486,15 @@
    "openalex": "W1972456273",
    "field": "tgfb/signalling",
    "role": "other",
+   "gap_aim": {
+    "gap": "TGF-beta1 is made as a latent complex whose significance was unknown, and the active form is cleared from rat plasma within minutes, so whether latency prolongs its circulation and changes where it goes was open.",
+    "aim": "To compare the plasma half-life and organ distribution of radiolabelled latent TGF-beta1 with those of active TGF-beta1 in rats.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "19,45,52;73,82,99"
+    "title": "19,45,52;73,82,99",
+    "gap": "0,9,52;144,151,53",
+    "aim": "22,31,99;72,82,53;110,119,52"
    }
   },
   {
@@ -2157,8 +2527,14 @@
    "openalex": "W18846665",
    "field": "skin/ethnicity",
    "role": "other",
+   "gap_aim": {
+    "gap": "Racial differences in the physicochemical properties of skin are known, but corneocyte size and spontaneous desquamation, which reflect stratum corneum cohesiveness and epidermal proliferation, had mostly been studied in Caucasians only.",
+    "aim": "To compare spontaneous desquamation and corneocyte size, by a non-invasive detergent scrub method on the upper outer arm, between black, white and oriental volunteers.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "82,86,63"
+    "title": "82,86,63",
+    "gap": "56,60,63;136,151,69;169,178,64;179,192,38;221,231,82"
    }
   },
   {
@@ -2187,8 +2563,15 @@
    "openalex": "W2088012334",
    "field": "tgfb/signalling",
    "role": "other",
+   "gap_aim": {
+    "gap": "Given TGF-beta's known effects on extracellular matrix, how it interacts with individual matrix macromolecules, and whether such binding affects its activity, had not been examined.",
+    "aim": "To measure binding of radiolabelled TGF-beta to different matrix macromolecules and test whether binding to type IV collagen changes its inhibitory effect on cell proliferation.",
+    "basis": "inferred"
+   },
    "marks": {
-    "title": "0,26,52;45,53,73;60,77,68"
+    "title": "0,26,52;45,53,73;60,77,68",
+    "gap": "6,14,52;34,54,76",
+    "aim": "36,44,52;116,124,73;163,176,38"
    }
   },
   {
@@ -2213,8 +2596,15 @@
    "openalex": "W1998577063",
    "field": "skin/ethnicity",
    "role": "other",
+   "gap_aim": {
+    "gap": "The morphology of facial skin of black women had not been compared in detail with that of white women, including epidermis, melanosomes, elastic and collagen fibres and fibroblasts, even though black skin resists photodamage differently.",
+    "aim": "To compare the morphology of facial skin of black and white women, covering epidermis, melanosomes, elastic and collagen fibres, fibroblasts and skin glands.",
+    "basis": "inferred"
+   },
    "marks": {
-    "title": "43,47,63"
+    "title": "43,47,63",
+    "gap": "25,29,63;113,122,64;149,157,73;169,180,79",
+    "aim": "36,40,63;76,85,64;112,120,73;129,140,79"
    }
   },
   {
@@ -2251,8 +2641,15 @@
    "openalex": "W2130284011",
    "field": "skin/matrix",
    "role": "other",
+   "gap_aim": {
+    "gap": "Ageing thins, fragments and disorients dermal collagen bundles, but the quantitative variation of dermal collagen fibres with age and sex had not been measured by computerized image analysis.",
+    "aim": "To quantify dermal collagen fibres as a function of age and sex by digital image analysis of sections, checked against an independent biochemical collagen measurement.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "25,31,65;32,40,73;64,68,63"
+    "title": "25,31,65;32,40,73;64,68,63",
+    "gap": "0,6,46;39,45,65;46,54,73",
+    "aim": "12,18,65;19,27,73"
    }
   },
   {
@@ -2277,8 +2674,15 @@
    "openalex": "W1993296447",
    "field": "tgfb/signalling",
    "role": "other",
+   "gap_aim": {
+    "gap": "IL-1 stimulates fibroblast biosynthesis, and it was possible that this is mediated by autocrine IL-6 made by the fibroblasts, but the effect of IL-6 on connective-tissue production by dermal fibroblasts was not known.",
+    "aim": "To test whether recombinant human IL-6 mimics IL-1 in stimulating collagen and glycosaminoglycan production by cultured adult dermal fibroblasts, and whether autocrine IL-6 mediates the effect of IL-1.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "15,23,73;28,45,78;81,87,65;88,99,79;121,132,57"
+    "title": "15,23,73;28,45,78;81,87,65;88,99,79;121,132,57",
+    "gap": "0,4,57;16,26,79;184,190,65",
+    "aim": "34,38,57;66,74,73;79,96,78;126,132,65;133,144,79"
    }
   },
   {
@@ -2307,8 +2711,15 @@
    "openalex": "W2002085952",
    "field": "skin/hormones",
    "role": "other",
+   "gap_aim": {
+    "gap": "Skin collagen falls with age and after the menopause, but how it varies with age and time since menopause, and whether hormone replacement regimens prevent the loss, had not been established.",
+    "aim": "To follow how skin collagen content changes with age and with years since the menopause, and to assess whether different hormone replacement regimens affect it, using skin biopsies.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "0,4,63;5,13,73"
+    "title": "0,4,63;5,13,73",
+    "gap": "0,4,63;5,13,73;43,52,62",
+    "aim": "14,18,63;19,27,73;78,87,62;172,180,87"
    }
   },
   {
@@ -2373,8 +2784,15 @@
    "openalex": "W2044069347",
    "field": "tgfb/in-vivo",
    "role": "other",
+   "gap_aim": {
+    "gap": "The relevance of the many in vitro activities of TGF-beta1 to normal development and function of the whole animal was unknown.",
+    "aim": "To disrupt the TGF-beta1 gene in mouse embryonic stem cells and characterize the mice that lack it, to learn the cytokine's role in vivo.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "33,59,52"
+    "title": "33,59,52",
+    "gap": "49,58,52",
+    "aim": "15,24,52;49,59,44;113,121,57"
    }
   },
   {
@@ -2407,8 +2825,15 @@
    "openalex": "W2026325139",
    "field": "tgfb/responses",
    "role": "other",
+   "gap_aim": {
+    "gap": "Many angiogenesis-regulating cytokines are known, but the response to combinations of them was largely unknown, and reports on whether TGF-beta1 promotes or inhibits angiogenesis in vitro conflicted.",
+    "aim": "To test in a three-dimensional in vitro model, where endothelial cells form capillary-like tubes, how a wide range of TGF-beta1 concentrations alters angiogenesis induced by bFGF and by VEGF.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "19,45,52"
+    "title": "19,45,52",
+    "gap": "29,38,57;135,144,52",
+    "aim": "118,127,52"
    }
   },
   {
@@ -2445,8 +2870,15 @@
    "openalex": "W2051969580",
    "field": "tgfb/responses",
    "role": "other",
+   "gap_aim": {
+    "gap": "Unstimulated human lung fibroblasts make little TGF-beta, and TGF-beta autoregulates its own production in some tumour cells and rodent lines, but whether it does in normal human lung fibroblasts was not tested.",
+    "aim": "To test whether exposing normal fetal human lung fibroblasts to TGF-beta induces their own TGF-beta production, using a bioassay for the cytokine.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "18,44,52;62,73,79"
+    "title": "18,44,52;62,73,79",
+    "gap": "24,35,79;48,56,52;112,118,50",
+    "aim": "49,60,79;64,72,52;137,145,57"
    }
   },
   {
@@ -2479,8 +2911,15 @@
    "openalex": "W2096280264",
    "field": "tgfb/responses",
    "role": "other",
+   "gap_aim": {
+    "gap": "Myofibroblasts are thought to drive wound contraction and fibrotic retraction, but the factor that induces their alpha-smooth muscle actin in granulation tissue was unknown.",
+    "aim": "To test whether TGF-beta1 given under the skin of rats induces granulation tissue rich in alpha-smooth muscle actin myofibroblasts, and whether other profibrotic cytokines do the same.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "0,26,52;48,67,47;154,165,79"
+    "title": "0,26,52;48,67,47;154,165,79",
+    "gap": "0,14,47;36,41,49;58,66,48",
+    "aim": "16,25,52;42,46,63;96,115,47;162,171,57"
    }
   },
   {
@@ -2509,8 +2948,15 @@
    "openalex": "W1994560336",
    "field": "tgfb/signalling",
    "role": "other",
+   "gap_aim": {
+    "gap": "The TGF-beta signalling receptor binds ligand poorly, and the function of the separate TGF-beta-binding membrane protein betaglycan was unknown.",
+    "aim": "To test whether betaglycan presents TGF-beta to the signalling receptor kinase subunit and so changes ligand binding, cell responsiveness and differences between TGF-beta isoforms.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "34,38,52"
+    "title": "34,38,52",
+    "gap": "4,12,52",
+    "aim": "36,44,52"
    }
   },
   {
@@ -2531,8 +2977,15 @@
    "openalex": "W2097273361",
    "field": "tgfb/activation",
    "role": "other",
+   "gap_aim": {
+    "gap": "Thrombospondin forms complexes with TGF-beta in platelets and inhibits endothelial growth, but whether thrombospondin itself activates latent TGF-beta was not known.",
+    "aim": "To test whether thrombospondin stripped of associated TGF-beta still inhibits endothelial cell growth and activates the latent TGF-beta secreted by those cells.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "43,69,52"
+    "title": "43,69,52",
+    "gap": "36,44,52;135,145,53",
+    "aim": "54,62,52;120,130,53"
    }
   },
   {
@@ -2561,8 +3014,15 @@
    "venue": "Skin pharmacology : the official journal of the Skin Pharmacology Society",
    "field": "skin/thickness",
    "role": "other",
+   "gap_aim": {
+    "gap": "Skin ageing had been studied mostly by morphological and biochemical or functional measurements, and the age-related changes in the ultrasound reflectivity of skin had not been described quantitatively.",
+    "aim": "To characterize and quantify the sonographic differences between young and elderly skin at several sites with a 20 MHz B-scanner and a new image analysis that highlights echo amplitude bands in the dermis and epidermis.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "53,57,63"
+    "title": "53,57,63",
+    "gap": "0,4,63;5,11,46;132,142,83",
+    "aim": "83,87,63;115,118,83;198,204,65;209,218,64"
    }
   },
   {
@@ -2595,8 +3055,15 @@
    "openalex": "W2052413295",
    "field": "tgfb/responses",
    "role": "other",
+   "gap_aim": {
+    "gap": "Delayed wound healing in ageing might reflect an impaired response of fibroblasts to growth factors, but little was known about how ageing alters their biosynthetic and contractile responses to TGF-beta.",
+    "aim": "To compare how dermal fibroblasts from young and elderly donors respond to TGF-beta1 in type I collagen and SPARC synthesis and in contraction of collagen gels.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "33,48,74;88,96,73;106,117,79;133,144,46"
+    "title": "33,48,74;88,96,73;106,117,79;133,144,46",
+    "gap": "8,13,49;25,31,46;70,81,79;169,180,4;194,202,52",
+    "aim": "15,21,65;22,33,79;75,84,52;88,103,74;146,154,73"
    }
   },
   {
@@ -2629,8 +3096,15 @@
    "openalex": "W2166224134",
    "field": "tgfb/activation",
    "role": "other",
+   "gap_aim": {
+    "gap": "TGF-beta1 is held in the extracellular matrix in latent form, but the role of the latent TGF-beta binding protein in that association, and how the matrix store is released, were unclear.",
+    "aim": "To study by immunochemical methods how latent TGF-beta binding protein links TGF-beta1 to the matrix of cultured fibroblasts and fibrosarcoma cells, and how plasmin releases them.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "7,33,52;55,65,79;66,86,76;91,101,53"
+    "title": "7,33,52;55,65,79;66,86,76;91,101,53",
+    "gap": "0,9,52;25,45,76;82,92,53",
+    "aim": "39,49,53;77,86,52;113,124,79"
    }
   },
   {
@@ -2675,8 +3149,15 @@
    "openalex": "W1997170157",
    "field": "skin/hormones",
    "role": "other",
+   "gap_aim": {
+    "gap": "Skin changes after menopause are visible, but the effect of oestrogen therapy on them had never been tested in a randomized, placebo-controlled clinical trial.",
+    "aim": "To assess in a double-blind randomized trial whether oral conjugated estrogens change skin thickness, measured by ultrasonography, and skin histology in postmenopausal women.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "81,90,62;94,108,71"
+    "title": "81,90,62;94,108,71",
+    "gap": "0,4,63;19,28,62",
+    "aim": "69,78,62;86,100,71;114,129,83;135,139,63;140,149,87"
    }
   },
   {
@@ -2709,8 +3190,15 @@
    "openalex": "W2123250684",
    "field": "skin/matrix",
    "role": "other",
+   "gap_aim": {
+    "gap": "Age-related changes of dermal collagen and elastic fibres had mostly been judged subjectively, which led to contrasting conclusions, so quantitative volumetric data by age, sex and body region were lacking.",
+    "aim": "To estimate by stereological point counting on semithin sections how the relative volumes of collagen and elastic fibres vary with age, sex and body region across the layers of normal human dermis.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "26,34,73;39,53,75;74,80,65"
+    "title": "26,34,73;39,53,75;74,80,65",
+    "gap": "23,29,65;30,38,73;43,57,75",
+    "aim": "93,101,73;106,120,75;190,196,65"
    }
   },
   {
@@ -2758,8 +3246,15 @@
    "openalex": "W2025840184",
    "field": "skin/thickness",
    "role": "other",
+   "gap_aim": {
+    "gap": "Ultrasound is suited to routine in vivo examination of skin, but normal reference values for skin thickness and the characteristic echo patterns at many body sites, with sex and age, were lacking.",
+    "aim": "To determine skin thickness and morphology at many body sites in healthy volunteers with a 20 MHz B-scanner and examine whether they vary with sex and age.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "7,10,83;51,65,71;87,91,63"
+    "title": "7,10,83;51,65,71;87,91,63",
+    "gap": "0,10,83;55,59,63;93,107,71",
+    "aim": "13,27,71;94,97,83"
    }
   },
   {
@@ -2796,8 +3291,15 @@
    "openalex": "W1494055834",
    "field": "tgfb/signalling",
    "role": "other",
+   "gap_aim": {
+    "gap": "TGF-beta signals through two transmembrane serine/threonine kinase receptors, but how ligand binding activates them, and the role of each receptor in signalling, was not established.",
+    "aim": "To determine the early events after TGF-beta binding: how receptor II, a constitutively active kinase, recruits and phosphorylates receptor I so that it can signal.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "31,45,54"
+    "title": "31,45,54",
+    "gap": "0,8,52",
+    "aim": "36,44,52;116,130,60"
    }
   },
   {
@@ -2842,8 +3344,15 @@
    "openalex": "W1544527238",
    "field": "tgfb/signalling",
    "role": "other",
+   "gap_aim": {
+    "gap": "Decorin binds TGF-beta, but whether the related small proteoglycans biglycan and fibromodulin also interact with it, and how specifically, had not been compared.",
+    "aim": "To analyse how recombinant and tissue-derived decorin, biglycan and fibromodulin bind TGF-beta and other growth factors.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "38,51,78;92,118,52"
+    "title": "38,51,78;92,118,52",
+    "gap": "0,7,78;14,22,52",
+    "aim": "46,53,78;86,94,52"
    }
   },
   {
@@ -2876,8 +3385,15 @@
    "openalex": "W2058443261",
    "field": "skin/matrix",
    "role": "other",
+   "gap_aim": {
+    "gap": "How skin thickness and elasticity of the face, which is exposed to sun, change with age compared with protected skin had not been compared using the newer non-invasive instruments.",
+    "aim": "To measure thickness and elasticity of facial and forearm skin in women of different ages with non-invasive instruments and evaluate the effects of age and sun exposure.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "76,80,63"
+    "title": "76,80,63",
+    "gap": "4,18,71;112,116,63",
+    "aim": "58,62,63"
    }
   },
   {
@@ -2906,8 +3422,15 @@
    "openalex": "W2123550509",
    "field": "tgfb/in-vivo",
    "role": "other",
+   "gap_aim": {
+    "gap": "Neutralizing TGF-beta1 and beta-2 reduces scarring of adult rodent wounds, but which of the three TGF-beta isoforms is responsible for scar formation was not identified.",
+    "aim": "To determine which TGF-beta isoform drives cutaneous scarring in adult rats, by lowering individual isoforms with isoform-specific neutralizing antibodies and by adding isoforms exogenously at the wound margins.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "18,24,52;85,91,49;100,108,48"
+    "title": "18,24,52;85,91,49;100,108,48",
+    "gap": "13,22,52;42,50,48;67,73,49",
+    "aim": "19,27,52;53,61,48;197,202,49"
    }
   },
   {
@@ -2932,8 +3455,15 @@
    "openalex": "W1532010693",
    "field": "skin/thickness",
    "role": "other",
+   "gap_aim": {
+    "gap": "Skin thickness changes with age through intrinsic and sun-related effects and differs by sex and site, but earlier ultrasound studies used few sites.",
+    "aim": "To assess how skin thickness varies with age and sex at several anatomical sites, in a large group of men and women, using a 20 MHz B-scanner.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "54,68,71"
+    "title": "54,68,71",
+    "gap": "0,14,71;115,125,83",
+    "aim": "14,28,71;128,131,83"
    }
   },
   {
@@ -2962,8 +3492,15 @@
    "openalex": "W2063650333",
    "field": "skin/thickness",
    "role": "other",
+   "gap_aim": {
+    "gap": "Regional variation of skin thickness was little studied, and biopsy and histology distort tissue geometry, whereas high-frequency ultrasound can measure many sites in vivo.",
+    "aim": "To map regional differences in skin thickness and the acoustic density of dermis and epidermal entrance echo at many anatomical sites in healthy volunteers using a 20 MHz scanner.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "15,25,83;53,57,63;59,73,71"
+    "title": "15,25,83;53,57,63;59,73,71",
+    "gap": "22,36,71;61,67,87;130,140,83",
+    "aim": "31,45,71;74,80,65;85,94,64;167,170,83"
    }
   },
   {
@@ -3008,8 +3545,15 @@
    "openalex": "W2013214195",
    "field": "tgfb/responses",
    "role": "other",
+   "gap_aim": {
+    "gap": "How TGF-beta1 promotes wound healing was incompletely understood, in particular whether it changes the integrin receptors that keratinocytes use to migrate.",
+    "aim": "To test how TGF-beta1 alters the integrin repertoire, polarized distribution and migration of normal human keratinocytes, in growing colonies and in stratified cultured epidermis.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "0,26,52;62,70,8;166,179,80;198,203,49"
+    "title": "0,26,52;62,70,8;166,179,80;198,203,49",
+    "gap": "4,13,52;23,28,49;103,111,8;127,140,80;148,155,14",
+    "aim": "12,21,52;33,41,8;81,90,14;107,120,80;169,178,64"
    }
   },
   {
@@ -3066,8 +3610,15 @@
    "openalex": "W2104908670",
    "field": "senescence/markers",
    "role": "other",
+   "gap_aim": {
+    "gap": "Whether replicative senescence contributes to organismal ageing was controversial because senescent cells could not be told from quiescent or terminally differentiated cells in tissue, so evidence that they exist and accumulate with age in vivo was lacking.",
+    "aim": "To find a simple histochemical marker of senescent cells, a beta-galactosidase active at pH 6, and to use it to look for senescent cells in cultured human cells and in skin of donors of different ages.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "28,37,45;68,73,46;74,78,63"
+    "title": "28,37,45;68,73,46;74,78,63",
+    "gap": "20,30,45;57,63,46;153,167,40",
+    "aim": "41,50,45;168,172,63"
    }
   },
   {
@@ -3120,8 +3671,15 @@
    "openalex": "W2064050439",
    "field": "tgfb/in-vivo",
    "role": "other",
+   "gap_aim": {
+    "gap": "Earlier work with antisense oligonucleotides and neutralizing antibodies suggested a role for TGF-beta3 in palate fusion, but whether it acts through an intrinsic mechanism or secondarily through craniofacial defects had not been shown genetically.",
+    "aim": "To create TGF-beta3-deficient mice and test whether palatal shelf fusion depends on TGF-beta3 directly, examining the palate and craniofacial structures.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "0,26,52"
+    "title": "0,26,52",
+    "gap": "94,103,52",
+    "aim": "10,19,52"
    }
   },
   {
@@ -3150,8 +3708,15 @@
    "venue": "The British journal of dermatology",
    "field": "skin/matrix",
    "role": "other",
+   "gap_aim": {
+    "gap": "Detailed structural and quantitative data on dermal collagen, elastic fibres, cells and non-structured matrix of normal human skin were lacking, since only a few light-microscopic studies had addressed how they differ with age.",
+    "aim": "To evaluate, by electron microscopy of biopsies from healthy Caucasian subjects from the fetus to old age, how the dermal connective tissue changes with age, sex and body region.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "63,69,65"
+    "title": "63,69,65",
+    "gap": "45,51,65;52,60,73;62,76,75;126,130,63",
+    "aim": "39,47,87;61,70,82;115,121,65"
    }
   },
   {
@@ -3176,8 +3741,15 @@
    "openalex": "W2056674311",
    "field": "tgfb/activation",
    "role": "other",
+   "gap_aim": {
+    "gap": "TGF-beta is secreted latent and its activation sets how much it acts in injury, and it is linked to reactive-oxygen-driven processes and is activated after radiation in vivo, but whether reactive oxygen species themselves can activate the latent complex was not known.",
+    "aim": "To test, in a cell-free system where reactive oxygen species arise from ionizing radiation or metal- catalysed ascorbate oxidation, whether redox chemistry activates recombinant latent TGF-beta1.",
+    "basis": "stated"
+   },
    "marks": {
-    "title": "36,62,52"
+    "title": "36,62,52",
+    "gap": "0,8,52",
+    "aim": "178,188,53"
    }
   },
   {

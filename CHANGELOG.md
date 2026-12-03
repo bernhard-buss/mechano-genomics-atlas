@@ -2,6 +2,12 @@
 
 Newest version first. Each entry says what you can do or see differently.
 
+## 0.11.4 — 2026-12-03
+
+Data:
+
+- **Gap and aim for the oldest papers, 1955 to 1996.** The last 82 papers now show their *Gap and aim*, so every one of the 478 papers has one: early TGF-β work (its receptors, binding and internalisation, and its effects on fibroblasts, monocytes and T cells), collagen and skin thickness in ageing and under oestrogen treatment, skin thickness measured by ultrasound, the epidermal permeability barrier, melanin and horny layer in protection against ultraviolet light, and the transport of particles through polymer solutions. 66 state their gap and aim themselves; for 16 the gap or aim is read from the paper and marked *inferred*. The wording of these older papers was checked by eye where the text came from a scan.
+
 ## 0.11.3 — 2026-12-03
 
 Data:
