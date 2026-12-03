@@ -3,7 +3,7 @@
 // carries the same data. The export checks these too; this catches a hand edit
 // or a half-copied export.
 // Run: node tests/data.mjs
-import { readFileSync } from "node:fs";
+import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { fileURLToPath } from "node:url";
 import vm from "node:vm";
@@ -133,6 +133,45 @@ for (const p of D.papers) {
   for (const h of [p, ...D.claims.filter(c => c.paper === p.key)]) for (const e of h.background || []) if (cited.has(paperKey(e.id))) fail(`${h.key || h.id}: background ${e.id} is also cited by ${p.key}`);
 }
 
+// figures (optional per paper, additive): papers from 2020 on only. An image (img, thumb) only under an allowed licence
+// and not third-party material; any other figure has no image, only a link to the publisher (https, new tab in the
+// viewer). A caption is ours (own) or the published one (verbatim, only with an image), or there is none.
+const ALLOWED = new Set(["cc-by", "cc-by-sa", "cc0"]);
+const figIds = new Set(), figFiles = new Set();
+let nImg = 0, nLink = 0;
+for (const p of D.papers) {
+  if (!("figures" in p)) continue;
+  if (p.year < 2020) fail(`paper ${p.key} (${p.year}): figures are only for papers from 2020 on`);
+  if (!Array.isArray(p.figures) || !p.figures.length) fail(`paper ${p.key}: figures is an empty or no list`);
+  if ((p.figures || []).filter(f => f.role === "top").length > 1) fail(`paper ${p.key}: more than one top figure`);
+  for (const f of p.figures || []) {
+    if (figIds.has(f.id)) fail(`figure ${f.id}: twice`);
+    figIds.add(f.id);
+    if (!f.id.startsWith(p.key + ".f") || !/^Fig\. \d+$/.test(f.label) || !["top", "claim"].includes(f.role)) fail(`figure ${f.id}: id, label or role`);
+    for (const c of f.claims || []) if (!claims.has(c) || claims.get(c).paper !== p.key) fail(`figure ${f.id}: claim ${c} is no claim of ${p.key}`);
+    if (!/^https:\/\//.test(f.link || "") || !["figure", "paper"].includes(f.link_level)) fail(`figure ${f.id}: link ${f.link}`);
+    if (p.doi && p.doi.toLowerCase().startsWith("10.1038/") ? f.link !== `https://www.nature.com/articles/${p.doi.split("/").slice(1).join("/")}#Fig${f.label.slice(5)}` : f.link !== `https://doi.org/${p.doi}`) fail(`figure ${f.id}: link ${f.link} is not the figure (nature.com) or DOI address`);
+    if ("caption" in f ? !(typeof f.caption === "string" && f.caption.trim() && ["own", "verbatim"].includes(f.caption_source)) : "caption_source" in f) fail(`figure ${f.id}: caption and caption_source`);
+    if (f.caption_source === "verbatim" && !f.img) fail(`figure ${f.id}: a verbatim caption without an image`);
+    if ("img" in f) {
+      nImg++;
+      if (!ALLOWED.has(f.licence) || f.third_party) fail(`figure ${f.id}: an image under ${f.licence}${f.third_party ? ", third-party" : ""}`);
+      if (!(Number.isInteger(f.w) && Number.isInteger(f.h) && f.attribution && f.thumb)) fail(`figure ${f.id}: an image needs w, h, attribution and thumb`);
+      for (const k of ["img", "thumb"]) {
+        if (!/^data\/figures\/[\w.-]+$/.test(f[k] || "") || !existsSync(join(root, f[k]))) fail(`figure ${f.id}: no file ${f[k]}`);
+        figFiles.add((f[k] || "").replace("data/figures/", ""));
+      }
+    } else {
+      nLink++;
+      for (const k of ["thumb", "w", "h", "attribution"]) if (k in f) fail(`figure ${f.id}: ${k} without an image`);
+    }
+  }
+}
+for (const c of D.claims) if (c.figures) fail(`claim ${c.id}: figures belong to the paper (its claims list them)`);
+const onDisk = existsSync(join(root, "data", "figures")) ? readdirSync(join(root, "data", "figures")) : [];
+for (const n of onDisk) if (!figFiles.has(n)) fail(`data/figures/${n}: no figure shows it (an image is never stored for a link)`);
+
 if (!process.exitCode) {
+  console.log(`figures OK: ${nImg} images, ${nLink} links, ${onDisk.length} files`);
   console.log(`data OK: ${D.papers.length} papers, ${D.fields.length} fields, ${D.claims.length} claims, ${D.cites.length} citations; outside the atlas: ${D.external.length} papers, ${extClaims.size} claims`);
 }

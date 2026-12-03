@@ -2,6 +2,13 @@
 
 Newest version first. Each entry says what you can do or see differently.
 
+## 0.9.2 — 2026-12-03
+
+- **Figures in the panels.** A paper from 2020 on can now show its figures: its main figure under the title and links, above the claims, and a claim's figure under the claim it supports. A figure appears once per panel; a later claim that rests on the same figure shows a small *shown above* link instead of repeating it. Papers before 2020 have no figures yet.
+- **An image only where the licence allows it.** A figure is shown as an image only when the published version of the paper is under CC BY, CC BY-SA or CC0 and the figure holds no third-party material (such as an illustration credited to BioRender). Open access alone is not enough: under CC BY-NC or CC BY-ND, or with all rights reserved, the atlas stores no image and shows a card instead, *Figure N — open at publisher*, that opens the figure at the publisher in a new tab. On nature.com the link goes straight to the figure (checked on the article pages); for other publishers (PNAS, ScienceDirect, Springer Link, Wiley, MDPI and the rest) it opens the paper through its DOI, since no figure address of theirs has been checked yet. Each image names its source and licence under it.
+- **Full size in a lightbox.** A click on an image opens it over the whole window at its original resolution: fitted to the screen, or at 100% (a click on the image, the 100% button or the F key) to read small labels, scrolling or pinching to move about. Esc, a click outside the image, the × button or the browser's back button close it, and ← → step through the images of the panel. The panel loads small previews only when they scroll into view; the full image loads when it is opened. An address ending in `#fig/<figure>` opens that figure.
+- **First figures.** Seven images from four papers of 2025 and 2026 on chromatin imaging of blood and fibroblasts (e.g. Afarani 2026, Schlüter 2026), and five links: three to papers whose licence does not allow reuse (e.g. Zhang 2026 in Nature Computational Science, Mitra 2025 in PNAS) and two to figures carrying a BioRender credit. Every caption is written in the atlas's own words and was checked against the figure.
+
 ## 0.9.1 — 2026-12-03
 
 - **Two more claims merged.** Arnal-Forné 2024: the claim on the thickness of the papillary and reticular dermis is now part of the claim on Table 5 (per age group), which also gives the reticular dermis thickness of each group; an address naming the old claim opens it. Afarani 2026: the remark that the CD25 increase is not significant, and that the single-cell tests are pooled, is now the *Caveat* under the claim on the immunofluorescence of Lamin A/C, CD25 and H3K9me3.

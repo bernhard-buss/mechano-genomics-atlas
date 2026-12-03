@@ -17040,7 +17040,22 @@
    "pmid": "40343993",
    "openalex": "W4410229877",
    "field": "nucleus/structure",
-   "role": "group"
+   "role": "group",
+   "figures": [
+    {
+     "id": "mitra2025decompaction.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "mitra2025decompaction.1"
+     ],
+     "licence": "cc-by-nc-nd",
+     "link": "https://doi.org/10.1073/pnas.2416659122",
+     "link_level": "paper",
+     "caption": "Chromatin decompaction stiffens the nucleus: nuclei deformed on vertical nanopillars, H3K9ac and Lamin A after Trichostatin A, and the stiffness readouts.",
+     "caption_source": "own"
+    }
+   ]
   },
   {
    "key": "dilger2025concentration",
@@ -17500,7 +17515,41 @@
    "pmid": "41298573",
    "openalex": "W4416719218",
    "field": "cell-state/ageing",
-   "role": "group"
+   "role": "group",
+   "figures": [
+    {
+     "id": "liu2025regulators.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "liu2025regulators.1"
+     ],
+     "licence": "cc-by",
+     "link": "https://www.nature.com/articles/s41598-025-25997-z#Fig1",
+     "link_level": "figure",
+     "caption": "The screening pipeline: transcription factors inferred from the expression data, hundreds of fibroblast spheroids in one dish, and 15 inhibitors scored by cell migration; below, the 119 genes both up under load and down with the ERK inhibitor.",
+     "caption_source": "own",
+     "img": "data/figures/liu2025regulators.f1.png",
+     "thumb": "data/figures/liu2025regulators.f1.thumb.webp",
+     "w": 2008,
+     "h": 1890,
+     "attribution": "Liu et al., Scientific Reports (2025), Fig. 1, doi:10.1038/s41598-025-25997-z, CC BY 4.0"
+    },
+    {
+     "id": "liu2025regulators.f4",
+     "label": "Fig. 4",
+     "role": "claim",
+     "claims": [
+      "liu2025regulators.4"
+     ],
+     "licence": "cc-by",
+     "link": "https://www.nature.com/articles/s41598-025-25997-z#Fig4",
+     "link_level": "figure",
+     "caption": "Heterochromatin distribution in the spheroid cells under load and with the inhibitors. The figure carries a BioRender credit, so it is not reproduced here.",
+     "caption_source": "own",
+     "third_party": true
+    }
+   ]
   },
   {
    "key": "ramamurthy2025borders",
@@ -17661,7 +17710,22 @@
    "pmid": "41741805",
    "openalex": "W7131356262",
    "field": "learning",
-   "role": "group"
+   "role": "group",
+   "figures": [
+    {
+     "id": "zhang2026embedding.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "zhang2026embedding.1"
+     ],
+     "licence": "cc-by-nc-nd",
+     "link": "https://www.nature.com/articles/s43588-025-00948-w#Fig1",
+     "link_level": "figure",
+     "caption": "Overview of APOLLO: an autoencoder with shared and modality-specific latent spaces, trained in two steps, for paired measurements of cells.",
+     "caption_source": "own"
+    }
+   ]
   },
   {
    "key": "afarani2026pbmc",
@@ -17696,7 +17760,45 @@
    "pmid": "41844789",
    "openalex": "W7138074356",
    "field": "disease/blood",
-   "role": "group"
+   "role": "group",
+   "figures": [
+    {
+     "id": "afarani2026pbmc.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "afarani2026pbmc.1"
+     ],
+     "licence": "cc-by",
+     "link": "https://www.nature.com/articles/s43856-026-01513-w#Fig1",
+     "link_level": "figure",
+     "caption": "Study design: the cohort of 57 people (healthy, prediabetic, diabetic) by age group and sex, the diagnoses that occur together in it, and the path from blood draw and density-gradient separation to live imaging of stained PBMC nuclei in a microchannel.",
+     "caption_source": "own",
+     "img": "data/figures/afarani2026pbmc.f1.png",
+     "thumb": "data/figures/afarani2026pbmc.f1.thumb.webp",
+     "w": 1973,
+     "h": 1849,
+     "attribution": "Afarani et al., Communications Medicine (2026), Fig. 1, doi:10.1038/s43856-026-01513-w, CC BY 4.0"
+    },
+    {
+     "id": "afarani2026pbmc.f5",
+     "label": "Fig. 5",
+     "role": "claim",
+     "claims": [
+      "afarani2026pbmc.6"
+     ],
+     "licence": "cc-by",
+     "link": "https://www.nature.com/articles/s43856-026-01513-w#Fig5",
+     "link_level": "figure",
+     "caption": "Immunofluorescence of fixed PBMCs from healthy and diabetic donors: Lamin, CD25 and H3K9me3 staining, with Lamin and H3K9me3 intensities and the CD25-positive fraction compared between the groups.",
+     "caption_source": "own",
+     "img": "data/figures/afarani2026pbmc.f5.png",
+     "thumb": "data/figures/afarani2026pbmc.f5.thumb.webp",
+     "w": 1980,
+     "h": 2279,
+     "attribution": "Afarani et al., Communications Medicine (2026), Fig. 5, doi:10.1038/s43856-026-01513-w, CC BY 4.0"
+    }
+   ]
   },
   {
    "key": "liao2026chromatin",
@@ -17839,7 +17941,61 @@
    "pmid": "42374060",
    "openalex": "W7166548542",
    "field": "disease/cancer",
-   "role": "group"
+   "role": "group",
+   "figures": [
+    {
+     "id": "karavelioglu2026secretomes.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "karavelioglu2026secretomes.1"
+     ],
+     "licence": "cc-by",
+     "link": "https://www.nature.com/articles/s41598-026-58794-3#Fig1",
+     "link_level": "figure",
+     "caption": "Hypothesis and image-analysis workflow. Its illustration carries a BioRender credit, so it is not reproduced here.",
+     "caption_source": "own",
+     "third_party": true
+    },
+    {
+     "id": "karavelioglu2026secretomes.f2",
+     "label": "Fig. 2",
+     "role": "claim",
+     "claims": [
+      "karavelioglu2026secretomes.2"
+     ],
+     "licence": "cc-by",
+     "link": "https://www.nature.com/articles/s41598-026-58794-3#Fig2",
+     "link_level": "figure",
+     "caption": "T cells after secretome from healthy donors or cancer patients: CD25 in single nuclei, CD25 intensity per nucleus, and random-forest classification of the two conditions and of bead-stimulated against unstimulated cells.",
+     "caption_source": "own",
+     "img": "data/figures/karavelioglu2026secretomes.f2.png",
+     "thumb": "data/figures/karavelioglu2026secretomes.f2.thumb.webp",
+     "w": 2008,
+     "h": 2067,
+     "attribution": "Karavelioglu et al., Scientific Reports (2026), Fig. 2, doi:10.1038/s41598-026-58794-3, CC BY 4.0"
+    },
+    {
+     "id": "karavelioglu2026secretomes.f3",
+     "label": "Fig. 3",
+     "role": "claim",
+     "claims": [
+      "karavelioglu2026secretomes.3",
+      "karavelioglu2026secretomes.4",
+      "karavelioglu2026secretomes.7"
+     ],
+     "licence": "cc-by",
+     "link": "https://www.nature.com/articles/s41598-026-58794-3#Fig3",
+     "link_level": "figure",
+     "caption": "Fibroblasts after healthy or cancer-associated secretome: classification of young-donor (66.7%) and aged-donor (77.2%) cells with their top features, cytoskeletal staining, and H3K9ac in young and aged cells.",
+     "caption_source": "own",
+     "img": "data/figures/karavelioglu2026secretomes.f3.png",
+     "thumb": "data/figures/karavelioglu2026secretomes.f3.thumb.webp",
+     "w": 1718,
+     "h": 2363,
+     "attribution": "Karavelioglu et al., Scientific Reports (2026), Fig. 3, doi:10.1038/s41598-026-58794-3, CC BY 4.0"
+    }
+   ]
   },
   {
    "key": "anayaperez2026ultrasound",
@@ -17938,7 +18094,46 @@
    "doi": "10.1038/s41598-026-74792-x",
    "openalex": "W7221677342",
    "field": "disease/blood",
-   "role": "group"
+   "role": "group",
+   "figures": [
+    {
+     "id": "schluter2026trajectories.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "schluter2026trajectories.1"
+     ],
+     "licence": "cc-by",
+     "link": "https://www.nature.com/articles/s41598-026-74792-x#Fig1",
+     "link_level": "figure",
+     "caption": "Study overview: liquid biopsies from 150 patients at five time points before, during and after proton therapy and from 50 healthy volunteers once, the imaging pipeline from Hoechst-stained wells to cropped nuclei, and a UMAP of the cells coloured by diagnosis.",
+     "caption_source": "own",
+     "img": "data/figures/schluter2026trajectories.f1.png",
+     "thumb": "data/figures/schluter2026trajectories.f1.thumb.webp",
+     "w": 1877,
+     "h": 1320,
+     "attribution": "Schlüter et al., Scientific Reports (2026), Fig. 1, doi:10.1038/s41598-026-74792-x, CC BY 4.0"
+    },
+    {
+     "id": "schluter2026trajectories.f4",
+     "label": "Fig. 4",
+     "role": "claim",
+     "claims": [
+      "schluter2026trajectories.4",
+      "schluter2026trajectories.6"
+     ],
+     "licence": "cc-by",
+     "link": "https://www.nature.com/articles/s41598-026-74792-x#Fig4",
+     "link_level": "figure",
+     "caption": "Similarity-to-healthy trajectories: how the score and the low, up and high classes are defined, their share in each cancer type, the curves of head-and-neck patients, and a classifier of bags of pre-treatment cells telling up from low trajectories.",
+     "caption_source": "own",
+     "img": "data/figures/schluter2026trajectories.f4.png",
+     "thumb": "data/figures/schluter2026trajectories.f4.thumb.webp",
+     "w": 1881,
+     "h": 2021,
+     "attribution": "Schlüter et al., Scientific Reports (2026), Fig. 4, doi:10.1038/s41598-026-74792-x, CC BY 4.0"
+    }
+   ]
   },
   {
    "key": "liang2026chinese",
@@ -17973,7 +18168,22 @@
    "pmid": "42618384",
    "openalex": "W7203784825",
    "field": "skin/ethnicity",
-   "role": "other"
+   "role": "other",
+   "figures": [
+    {
+     "id": "liang2026chinese.f5",
+     "label": "Fig. 5",
+     "role": "top",
+     "claims": [
+      "liang2026chinese.1"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1016/j.ultrasmedbio.2026.07.015",
+     "link_level": "paper",
+     "caption": "Skin thickness, elasticity and the grades of blood flow compared across five facial regions.",
+     "caption_source": "own"
+    }
+   ]
   },
   {
    "key": "vipulaguna2026aging",

@@ -92,6 +92,7 @@ function run(screen, opts = {}) {
   const store = new Map();
   const hist = [{ state: null, url: "/" }];
   let hi = 0;
+  const hi_ = () => hi;
   const location = { pathname: "/", search: "", hash: "", protocol: "http:", get href() { return "http://localhost" + this.pathname + this.search + this.hash; } };
   const setUrl = url => { const u = new URL(url, "http://localhost/"); location.pathname = u.pathname; location.search = u.search; location.hash = u.hash; };
   const winListeners = {};
@@ -682,6 +683,62 @@ function run(screen, opts = {}) {
       home.fire("click", { ...plain, preventDefault() {} }); await drain();
       if (hist.length !== n || st().view.root || st().sel) fail(`${screen}: a reset at the start adds a step or moves (${hist.length} ${n})`);
       M.fullAtlas(); await drain();
+    }
+    // figures: an image only under an allowed licence (CC BY, CC BY-SA, CC0, not third-party), any other figure a
+    // link card to the publisher in a new tab with its caption; one figure once per panel; the lightbox closes by Esc,
+    // a click outside the image, its close button and the browser's back
+    {
+      const ALLOWED = ["cc-by", "cc-by-sa", "cc0"];
+      const figs = D.papers.flatMap(pp => (pp.figures || []).map(f => ({ ...f, paper: pp.key, year: pp.year })));
+      if (!figs.some(f => f.img) || !figs.some(f => !f.img)) fail(`${screen}: the data have no image or no link figure to test`);
+      for (const f of figs) {
+        if (f.year < 2020) fail(`${screen}: figure ${f.id} on a paper before 2020`);
+        if (f.img && (!ALLOWED.includes(f.licence) || f.third_party)) fail(`${screen}: figure ${f.id} is an image under ${f.licence}`);
+      }
+      const esc_ = t => t.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+      for (const key of new Set(figs.map(f => f.paper))) {
+        for (const html_ of [M.paperPanel(key), ...D.claims.filter(c => c.paper === key).map(c => M.claimPanel(c.id))]) {
+          for (const f of figs.filter(x => x.paper === key)) {
+            const shown = (html_.match(new RegExp(`class="(?:fimg|fph)" data-act="fig" data-id="${esc_(f.id)}"`, "g")) || []).length;
+            if (shown > 1) fail(`${screen}: ${f.id} is shown ${shown} times in one panel`);
+            if (!f.img && html_.includes(`src="data/figures/${f.id}`)) fail(`${screen}: ${f.id} (${f.licence}) is shown as an image`);
+          }
+          for (const a_ of [...html_.matchAll(/<figure class="fig[\s\S]*?<\/figure>/g)].flatMap(m => [...m[0].matchAll(/<a [^>]*>/g)])) if (!/target="_blank" rel="noopener noreferrer"/.test(a_[0])) fail(`${screen}: a publisher link of ${key} does not open in a new tab: ${a_[0]}`);
+        }
+        const ph = M.paperPanel(key);
+        for (const f of figs.filter(x => x.paper === key && !x.img && x.caption)) if (!ph.includes(f.caption.replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/'/g, "&#39;").replace(/</g, "&lt;"))) fail(`${screen}: the caption of the link figure ${f.id} is not under its card`);
+        const top = figs.find(x => x.paper === key && x.role === "top"), iTop = top ? ph.indexOf(`data-id="${top.id}"`) : -1;
+        if (top && !(ph.indexOf('<div class="links">') < iTop && iTop < ph.indexOf("<h3>Claims"))) fail(`${screen}: the top figure of ${key} is not between the links and the claims`);
+      }
+      const multi = figs.find(f => f.claims.length > 1);
+      if (multi && !/shown above/.test(M.paperPanel(multi.paper))) fail(`${screen}: ${multi.id} serves ${multi.claims.length} claims but no "shown above" chip`);
+      // the lightbox
+      const lb = byId.get("lightbox"), img = figs.find(f => f.img), link = figs.find(f => !f.img);
+      M.select(img.paper); await drain();
+      const n0 = hist.length, h0 = hi_();
+      M.openFig(img.id); await drain();
+      if (!lb.open || location.hash !== "#fig/" + encodeURIComponent(img.id) || hi_() !== h0 + 1) fail(`${screen}: opening ${img.id} does not open the lightbox with its own history step (${location.hash})`);
+      if (byId.get("lbimg").attrs.get("src") !== img.img) fail(`${screen}: the lightbox does not load the original ${img.img}`);
+      byId.get("lbimg").fire("click"); await drain();
+      if (M.figure().fit !== false || !lb.classList.contains("actual")) fail(`${screen}: a click on the image does not switch to 100%`);
+      document.fire("keydown", { key: "Escape" }); await drain();
+      if (lb.open || location.hash || hi_() !== h0 || !st().sel) fail(`${screen}: Esc does not close the lightbox and step back (${location.hash}, sel ${st().sel})`);
+      M.openFig(img.id); await drain();
+      byId.get("lbclose").fire("click"); await drain();
+      if (lb.open || location.hash) fail(`${screen}: the close button does not close the lightbox`);
+      M.openFig(img.id); await drain();
+      lb.fire("click", { target: document.getElementById("lbstage") }); await drain();
+      if (lb.open || location.hash) fail(`${screen}: a click outside the image does not close the lightbox`);
+      M.openFig(img.id); await drain();
+      ctx.history.back(); await drain();
+      if (lb.open || location.hash || st().sel !== img.paper) fail(`${screen}: the browser's back does not close the lightbox (or moves the view: ${st().sel})`);
+      M.openFig(link.id); await drain();
+      if (!lb.open || !byId.get("lbimg").hidden || byId.get("lbph").hidden || !/target="_blank" rel="noopener noreferrer"/.test(byId.get("lbph").innerHTML) || !byId.get("lbfit").hidden) fail(`${screen}: the large view of the link figure ${link.id} is not a placeholder with a publisher link`);
+      if (link.caption && !byId.get("lbcap").innerHTML.includes("<b>" + link.label + "</b>")) fail(`${screen}: the large view of ${link.id} has no caption line`);
+      document.fire("keydown", { key: "Escape" }); await drain();
+      if (lb.open) fail(`${screen}: Esc does not close the large view of a link figure`);
+      if (hist.length < n0) fail(`${screen}: the history shrank`);
+      M.select(null); await drain();
     }
     for (const pp of D.papers) M.focus(pp.key);
     for (const c of D.claims) M.focus(c.id);
