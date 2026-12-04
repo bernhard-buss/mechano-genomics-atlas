@@ -15328,7 +15328,7 @@ window.MGA = {
      "thumb": "data/figures/rees2010epidermal.f2.thumb.webp",
      "w": 1073,
      "h": 717,
-     "attribution": "Robertson et al., Acta Dermato Venereologica (2010), Fig. 2, doi:10.2340/00015555-0875, CC BY-NC 4.0",
+     "attribution": "Rees et al., Acta Dermato Venereologica (2010), Fig. 2, doi:10.2340/00015555-0875, CC BY-NC 4.0",
      "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/"
     },
     {
@@ -15347,7 +15347,7 @@ window.MGA = {
      "thumb": "data/figures/rees2010epidermal.f3.thumb.webp",
      "w": 1299,
      "h": 1443,
-     "attribution": "Robertson et al., Acta Dermato Venereologica (2010), Fig. 3, doi:10.2340/00015555-0875, CC BY-NC 4.0",
+     "attribution": "Rees et al., Acta Dermato Venereologica (2010), Fig. 3, doi:10.2340/00015555-0875, CC BY-NC 4.0",
      "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/"
     }
    ],

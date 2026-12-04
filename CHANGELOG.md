@@ -2,6 +2,12 @@
 
 Newest version first. Each entry says what you can do or see differently.
 
+## 0.14.5 — 2026-12-04
+
+Data:
+
+- **The credit of Robertson and Rees 2010** now follows the bibliography and reads *Rees et al.*, not *Robertson et al.* The same wording appears under the figure and in the large view.
+
 ## 0.14.4 — 2026-12-04
 
 What you see:
