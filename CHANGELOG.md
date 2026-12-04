@@ -2,6 +2,12 @@
 
 Newest version first. Each entry says what you can do or see differently.
 
+## 0.14.3 — 2026-12-04
+
+Data:
+
+- **The Petrova 2025 figure credits** now start "Petrova et al.", not the affiliation that Crossref had listed as the first author.
+
 ## 0.14.2 — 2026-12-04
 
 Data:

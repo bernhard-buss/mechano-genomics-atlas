@@ -34357,7 +34357,7 @@ window.MGA = {
      "thumb": "data/figures/petrova2025epidermis.f1.thumb.webp",
      "w": 538,
      "h": 552,
-     "attribution": "N.I. Lobachevsky State University of Nizhny Novgorod et al., Russian Medical Inquiry (2025), Fig. 1, doi:10.32364/2587-6821-2025-9-6-1, CC BY",
+     "attribution": "Petrova et al., Russian Medical Inquiry (2025), Fig. 1, doi:10.32364/2587-6821-2025-9-6-1, CC BY",
      "licence_url": "https://creativecommons.org/licenses/"
     },
     {
@@ -34376,7 +34376,7 @@ window.MGA = {
      "thumb": "data/figures/petrova2025epidermis.f2.thumb.webp",
      "w": 1099,
      "h": 334,
-     "attribution": "N.I. Lobachevsky State University of Nizhny Novgorod et al., Russian Medical Inquiry (2025), Fig. 2, doi:10.32364/2587-6821-2025-9-6-1, CC BY",
+     "attribution": "Petrova et al., Russian Medical Inquiry (2025), Fig. 2, doi:10.32364/2587-6821-2025-9-6-1, CC BY",
      "licence_url": "https://creativecommons.org/licenses/"
     }
    ],
