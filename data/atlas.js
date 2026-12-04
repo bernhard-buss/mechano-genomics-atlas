@@ -923,6 +923,22 @@ window.MGA = {
     "aim": "To measure how epidermal thickness and the number of cell layers change with age in many body regions of mice and in humans.",
     "basis": "inferred"
    },
+   "figures": [
+    {
+     "id": "wada1978epidermis.f1",
+     "label": "unnumbered figure",
+     "role": "top",
+     "claims": [
+      "wada1978epidermis.1",
+      "wada1978epidermis.2"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.2535/ofaj1936.54.6_341",
+     "link_level": "paper",
+     "caption": "Diagram of a skin section showing where the epidermal thickness, horny layer, germinal layer and height of the dermal papillae were measured.",
+     "caption_source": "own"
+    }
+   ],
    "marks": {
     "title": "28,37,64;50,56,46",
     "gap": "23,42,73;107,118,74;182,186,63",
@@ -1304,6 +1320,19 @@ window.MGA = {
     "aim": "To compare skin collagen content, from skin biopsies, between postmenopausal women treated with oestrogen and testosterone implants and untreated women matched for age.",
     "basis": "stated"
    },
+   "figures": [
+    {
+     "id": "brincat1983hormones.f1",
+     "label": "unnumbered figure",
+     "role": "top",
+     "claims": [],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1136/bmj.287.6402.1337",
+     "link_level": "paper",
+     "caption": "Skin collagen content in each untreated and each hormone-treated postmenopausal woman, with the means marked.",
+     "caption_source": "own"
+    }
+   ],
    "marks": {
     "title": "17,21,63;22,30,75",
     "gap": "0,10,62;135,139,63",
@@ -8544,11 +8573,17 @@ window.MGA = {
      "claims": [
       "frippiat2001senescence.1"
      ],
-     "licence": "cc-by-nc-nd",
+     "licence": "cc-by",
      "link": "https://doi.org/10.1074/jbc.m006809200",
      "link_level": "paper",
      "caption": "Active TGF-β1 released into the culture medium of IMR-90 fibroblasts after H2O2 stress, compared with controls.",
-     "caption_source": "own"
+     "caption_source": "own",
+     "img": "data/figures/frippiat2001senescence.f4.jpg",
+     "thumb": "data/figures/frippiat2001senescence.f4.thumb.webp",
+     "w": 448,
+     "h": 293,
+     "attribution": "Frippiat et al., Journal of Biological Chemistry (2001), Fig. 4, doi:10.1074/jbc.m006809200, CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/"
     }
    ],
    "marks": {
@@ -14708,6 +14743,34 @@ window.MGA = {
     "aim": "To review the key aspects of radiation-induced signalling between cells and assess its relevance for current and future radiation therapies.",
     "basis": "inferred"
    },
+   "figures": [
+    {
+     "id": "prise2009bystander.f3",
+     "label": "Fig. 3",
+     "role": "top",
+     "claims": [
+      "prise2009bystander.1"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://www.nature.com/articles/nrc2603#Fig3",
+     "link_level": "figure",
+     "caption": "Routes of radiation-induced bystander signalling: gap junctions between neighbouring cells and cytokines released into the matrix, with the main signalling pathways involved.",
+     "caption_source": "own"
+    },
+    {
+     "id": "prise2009bystander.f5",
+     "label": "Fig. 5",
+     "role": "claim",
+     "claims": [
+      "prise2009bystander.2"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://www.nature.com/articles/nrc2603#Fig5",
+     "link_level": "figure",
+     "caption": "Two routes by which bystander responses may affect radiotherapy, including longer-range abscopal and systemic effects.",
+     "caption_source": "own"
+    }
+   ],
    "marks": {
     "title": "18,27,61;42,48,50",
     "gap": "52,62,37;100,109,61"
@@ -15260,7 +15323,13 @@ window.MGA = {
      "link": "https://doi.org/10.2340/00015555-0875",
      "link_level": "paper",
      "caption": "Share of each confocal image taken up by each epidermal layer, by depth.",
-     "caption_source": "own"
+     "caption_source": "own",
+     "img": "data/figures/rees2010epidermal.f2.png",
+     "thumb": "data/figures/rees2010epidermal.f2.thumb.webp",
+     "w": 1073,
+     "h": 717,
+     "attribution": "Robertson et al., Acta Dermato Venereologica (2010), Fig. 2, doi:10.2340/00015555-0875, CC BY-NC 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/"
     },
     {
      "id": "rees2010epidermal.f3",
@@ -15273,7 +15342,13 @@ window.MGA = {
      "link": "https://doi.org/10.2340/00015555-0875",
      "link_level": "paper",
      "caption": "Our thickness measurements set against values from the literature.",
-     "caption_source": "own"
+     "caption_source": "own",
+     "img": "data/figures/rees2010epidermal.f3.png",
+     "thumb": "data/figures/rees2010epidermal.f3.thumb.webp",
+     "w": 1299,
+     "h": 1443,
+     "attribution": "Robertson et al., Acta Dermato Venereologica (2010), Fig. 3, doi:10.2340/00015555-0875, CC BY-NC 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/"
     }
    ],
    "marks": {
@@ -16369,11 +16444,17 @@ window.MGA = {
      "claims": [
       "song2011fgf2.1"
      ],
-     "licence": "cc-by-nc",
+     "licence": "cc-by",
      "link": "https://doi.org/10.1590/s0100-879x2011007500041",
      "link_level": "paper",
      "caption": "bFGF changes the proliferation and death of normal-skin and hypertrophic-scar fibroblasts.",
-     "caption_source": "own"
+     "caption_source": "own",
+     "img": "data/figures/song2011fgf2.f2.jpg",
+     "thumb": "data/figures/song2011fgf2.f2.thumb.webp",
+     "w": 600,
+     "h": 1211,
+     "attribution": "Song et al., Brazilian Journal of Medical and Biological Research (2011), Fig. 2, doi:10.1590/s0100-879x2011007500041, CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/"
     },
     {
      "id": "song2011fgf2.f3",
@@ -16382,11 +16463,17 @@ window.MGA = {
      "claims": [
       "song2011fgf2.2"
      ],
-     "licence": "cc-by-nc",
+     "licence": "cc-by",
      "link": "https://doi.org/10.1590/s0100-879x2011007500041",
      "link_level": "paper",
      "caption": "bFGF changes the type I and III collagen and fibronectin protein of the fibroblasts.",
-     "caption_source": "own"
+     "caption_source": "own",
+     "img": "data/figures/song2011fgf2.f3.jpg",
+     "thumb": "data/figures/song2011fgf2.f3.thumb.webp",
+     "w": 800,
+     "h": 190,
+     "attribution": "Song et al., Brazilian Journal of Medical and Biological Research (2011), Fig. 3, doi:10.1590/s0100-879x2011007500041, CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/"
     }
    ],
    "marks": {

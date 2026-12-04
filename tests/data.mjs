@@ -143,14 +143,14 @@ for (const p of D.papers) {
   for (const k of ["gap", "aim"]) if (typeof g[k] !== "string" || !g[k].trim() || g[k].split(/\s+/).length > 70) fail(`paper ${p.key}: gap_aim.${k} is empty or too long`);
   if (!["stated", "inferred"].includes(g.basis)) fail(`paper ${p.key}: gap_aim.basis ${g.basis}`);
 }
-// figures (optional per paper, additive): any year. A label is as printed (Fig. 3, Fig. 31.1, Fig. 2-1, Fig. II). An image (img, thumb) only under an allowed licence
+// figures (optional per paper, additive): any year. A label is as printed (Fig. 3, Fig. 31.1, Fig. 2-1, Fig. II, unnumbered figure). An image (img, thumb) only under an allowed licence
 // and not third-party material; any other figure has no image, only a link to the publisher (https, new tab in the
 // viewer). A caption is ours (own) or the published one (verbatim, only with an image), or there is none.
 // figure licences shown as images (decision of 2026-12-04: the site is non-commercial, so the NC licences too);
-// all rights reserved, unknown and CC BY-ND always stay link cards
-const ALLOWED = new Set(["cc-by", "cc-by-sa", "cc0", "public-domain", "cc-by-nc", "cc-by-nc-sa", "cc-by-nc-nd"]);
-const NEVER_SHOWN = new Set(["all rights reserved", "unknown", "cc-by-nd"]);
-const LIC_NAME = { "cc-by": "CC BY", "cc-by-sa": "CC BY-SA", "cc-by-nc": "CC BY-NC", "cc-by-nc-sa": "CC BY-NC-SA", "cc-by-nc-nd": "CC BY-NC-ND" };
+// all rights reserved and unknown always stay link cards (CC BY-ND is shown, unmodified)
+const ALLOWED = new Set(["cc-by", "cc-by-sa", "cc0", "public-domain", "cc-by-nc", "cc-by-nc-sa", "cc-by-nc-nd", "cc-by-nd"]);
+const NEVER_SHOWN = new Set(["all rights reserved", "unknown"]);
+const LIC_NAME = { "cc-by": "CC BY", "cc-by-sa": "CC BY-SA", "cc-by-nc": "CC BY-NC", "cc-by-nc-sa": "CC BY-NC-SA", "cc-by-nc-nd": "CC BY-NC-ND", "cc-by-nd": "CC BY-ND" };
 const nByLicence = {};
 const figIds = new Set(), figFiles = new Set();
 let nImg = 0, nLink = 0;
@@ -161,7 +161,7 @@ for (const p of D.papers) {
   for (const f of p.figures || []) {
     if (figIds.has(f.id)) fail(`figure ${f.id}: twice`);
     figIds.add(f.id);
-    if (!f.id.startsWith(p.key + ".f") || !/^Fig\. (\d+([.-]\d+)?|[IVXL]+)$/.test(f.label) || !["top", "claim"].includes(f.role)) fail(`figure ${f.id}: id, label or role`);
+    if (!f.id.startsWith(p.key + ".f") || !/^(Fig\. (\d+([.-]\d+)?|[IVXL]+)|unnumbered figure)$/.test(f.label) || !["top", "claim"].includes(f.role)) fail(`figure ${f.id}: id, label or role`);
     for (const c of f.claims || []) if (!claims.has(c) || claims.get(c).paper !== p.key) fail(`figure ${f.id}: claim ${c} is no claim of ${p.key}`);
     if (!/^https:\/\//.test(f.link || "") || !["figure", "paper"].includes(f.link_level)) fail(`figure ${f.id}: link ${f.link}`);
     if (!p.doi) { if (!/^https:\/\/(doi\.org\/10\.|pubmed\.ncbi\.nlm\.nih\.gov\/\d+\/$)/.test(f.link || "")) fail(`figure ${f.id}: a paper without DOI links to a DOI or its PubMed page, not ${f.link}`); }
@@ -174,12 +174,12 @@ for (const p of D.papers) {
       if (!(Number.isInteger(f.w) && Number.isInteger(f.h) && f.attribution && f.thumb)) fail(`figure ${f.id}: an image needs w, h, attribution and thumb`);
       if (NEVER_SHOWN.has(f.licence)) fail(`figure ${f.id}: ${f.licence} is never shown as an image`);
       if (!/^https:\/\/creativecommons\.org\/(licenses|publicdomain)\//.test(f.licence_url || "")) fail(`figure ${f.id}: an image needs licence_url (the Creative Commons deed), not ${f.licence_url}`);
-      if (/^cc-by-nc/.test(f.licence)) {
+      if (/^cc-by-nc/.test(f.licence) || f.licence === "cc-by-nd") {
         nByLicence[f.licence] = (nByLicence[f.licence] || 0) + 1;
         const m = String(f.attribution).match(/CC BY(?:-[A-Z-]+)? (\d\.\d)$/);
         if (!m || !f.attribution.endsWith(`${LIC_NAME[f.licence]} ${m[1]}`) || f.licence_url !== `https://creativecommons.org/licenses/${f.licence.slice(3)}/${m[1]}/`) fail(`figure ${f.id}: a ${LIC_NAME[f.licence]} image credits its licence with the version, linked to that deed (${f.attribution} / ${f.licence_url})`);
       }
-      if (f.licence === "cc-by-nc-nd" && f.thumb !== f.img) fail(`figure ${f.id}: a no-derivatives image has no thumbnail of its own (thumb is the original)`);
+      if (/^cc-by-n(c-n)?d$/.test(f.licence) && f.thumb !== f.img) fail(`figure ${f.id}: a no-derivatives image has no thumbnail of its own (thumb is the original)`);
       for (const k of ["img", "thumb"]) {
         if (!/^data\/figures\/[\w.-]+$/.test(f[k] || "") || !existsSync(join(root, f[k]))) fail(`figure ${f.id}: no file ${f[k]}`);
         figFiles.add((f[k] || "").replace("data/figures/", ""));

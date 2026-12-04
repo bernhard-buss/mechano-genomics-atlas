@@ -2,6 +2,19 @@
 
 Newest version first. Each entry says what you can do or see differently.
 
+## 0.14.4 — 2026-12-04
+
+What you see:
+
+- **Figures under CC BY-ND are shown as images too,** unmodified: the original file, uncropped, only scaled by the page. Their credit says *Shown unmodified* and, since the licence allows commercial use, carries no non-commercial note. No paper in the atlas has such a figure yet.
+- **A figure printed without a number** is labelled *unnumbered figure* (Brincat 1983, Wada 1978), as printed.
+
+Data:
+
+- **5 more figures shown as images** (268 in all, up from 263). *Growth factors, TGF-β:* Frippiat 2001 (H₂O₂ stress releases active TGF-β1; its published PDF states CC BY) and Song 2011 (bFGF in scar fibroblasts; the journal page states CC BY 4.0, not CC BY-NC as a catalogue listed). *Skin structure and ageing:* Robertson and Rees 2010 (epidermal layers by depth; CC BY-NC 4.0, read on the journal page).
+- **5 more link cards** (516 in all): the two figures of Prise 2009 on bystander signalling (its published version, now read at the publisher), and the unnumbered figures of Brincat 1983 and Wada 1978, whose journals state no open licence. 479 of 506 papers show a figure.
+- The Wiley papers Olsen 1995 and Hoffmann 1994 stay cards: Wiley's page and licence line say only "OA articles are governed by the applicable Creative Commons licence", which every Wiley PDF carries, and neither paper has a licence of its own.
+
 ## 0.14.3 — 2026-12-04
 
 Data:

@@ -764,7 +764,7 @@ function run(screen, opts = {}) {
     // link card to the publisher in a new tab with its caption; one figure once per panel; the lightbox closes by Esc,
     // a click outside the image, its close button and the browser's back
     {
-      const ALLOWED = ["cc-by", "cc-by-sa", "cc0", "public-domain", "cc-by-nc", "cc-by-nc-sa", "cc-by-nc-nd"];
+      const ALLOWED = ["cc-by", "cc-by-sa", "cc0", "public-domain", "cc-by-nc", "cc-by-nc-sa", "cc-by-nc-nd", "cc-by-nd"];
       const figs = D.papers.flatMap(pp => (pp.figures || []).map(f => ({ ...f, paper: pp.key, year: pp.year })));
       if (!figs.some(f => f.img) || !figs.some(f => !f.img)) fail(`${screen}: the data have no image or no link figure to test`);
       for (const f of figs) {
@@ -803,6 +803,15 @@ function run(screen, opts = {}) {
         if (!/Non-commercial use only/.test(fig_)) fail(`${screen}: ${f.id} (${lic}) lacks the non-commercial notice`);
         if (lic === "cc-by-nc-sa" && !/stay under CC BY-NC-SA/.test(fig_)) fail(`${screen}: ${f.id} lacks the share-alike note`);
         if (lic === "cc-by-nc-nd" && (f.thumb !== f.img || !/shown unmodified/.test(fig_))) fail(`${screen}: ${f.id} is not the unmodified original`);
+      }
+      // CC BY-ND (no figure of it in the data yet): the same unmodified rules as CC BY-NC-ND, but no non-commercial notice
+      {
+        const f = figs.find(x => x.licence === "cc-by-nc-nd" && x.img && x.role === "top");
+        const orig = M.FIG.get(f.id);
+        M.FIG.set(f.id, { ...orig, licence: "cc-by-nd", attribution: orig.attribution.replace("CC BY-NC-ND", "CC BY-ND"), licence_url: orig.licence_url.replace("by-nc-nd", "by-nd") });
+        const h_ = M.paperPanel(f.paper), i_ = h_.indexOf(`data-id="${f.id}"`), fig_ = h_.slice(i_, h_.indexOf("</figure>", i_));
+        M.FIG.set(f.id, orig);
+        if (!fig_.includes(`<img src="${f.thumb}"`) || !/Shown unmodified/.test(fig_) || /Non-commercial/.test(fig_) || !fig_.includes("/licenses/by-nd/") || !/class="flic"[^>]*>CC BY-ND \d\.\d</.test(fig_)) fail(`${screen}: a CC BY-ND figure is not shown unmodified without a non-commercial notice`);
       }
       const multi = figs.find(f => f.claims.length > 1);
       if (multi && !/shown above/.test(M.paperPanel(multi.paper))) fail(`${screen}: ${multi.id} serves ${multi.claims.length} claims but no "shown above" chip`);

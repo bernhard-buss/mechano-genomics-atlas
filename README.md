@@ -30,7 +30,7 @@ Every paper has a short gap and aim (stated, or inferred and marked so). Almost
 every paper shows a figure, where the licence allows it, or a link to
 the publisher. Images are shown under CC BY, CC BY-SA, CC0, public domain and,
 the atlas being non-commercial, CC BY-NC, CC BY-NC-SA and CC BY-NC-ND (those
-unmodified), each with its credit and licence; all other figures are links. The tree of fields is a draft.
+unmodified), and CC BY-ND (unmodified), each with its credit and licence; all other figures are links. The tree of fields is a draft.
 
 ## How it is made
 
