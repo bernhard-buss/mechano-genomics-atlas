@@ -47769,7 +47769,16 @@ window.MGA = {
    "checked": "2026-12-04",
    "kind": "finding",
    "marks": "4,11,15;109,114,27",
-   "pre": []
+   "pre": [
+    {
+     "id": "pichler2002ranbp2.1",
+     "where": "Results: \"We have shown recently that RanBP2 strongly enhances SUMO-1 modification\" of Sp100 with E1 and E2 (Pichler et al., 2002), so HDAC4 modification was tested for stimulation by RanBP2 en route to the nucleus (Fig. 7A)"
+    },
+    {
+     "id": "pichler2002ranbp2.2",
+     "where": "Results: the assay used the 33 kDa RanBP2 fragment BP2deltaFG, shown previously to contain the E3 ligase activity (Pichler et al., 2002) (Fig. 7A)"
+    }
+   ]
   },
   {
    "id": "pichler2002traffic.1",
@@ -48143,7 +48152,16 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-04",
    "kind": "review",
-   "pre": []
+   "pre": [
+    {
+     "id": "pichler2002ranbp2.1",
+     "where": "SUMO E3 ligases: the second E3 is a single vertebrate-specific 358-kDa protein, RanBP2/Nup358 (ref. 19, Pichler et al. 2002)"
+    },
+    {
+     "id": "pichler2002ranbp2.2",
+     "where": "SUMO E3 ligases: a 30-kDa domain of RanBP2 suffices for catalytic activity, lacks a RING-finger motif and has no obvious homology to ubiquitin E3 ligases (ref. 19)"
+    }
+   ]
   },
   {
    "id": "melchior2003ligases.3",
@@ -48517,7 +48535,12 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-04",
    "kind": "finding",
-   "pre": []
+   "pre": [
+    {
+     "id": "pichler2002ranbp2.2",
+     "where": "Introduction: the E3 activity of RanBP2 resides in a 33-kDa fragment without substantial homology to any other protein (ref. 18, Pichler et al. 2002), the 286-residue fragment BP2deltaFG that this study dissects"
+    }
+   ]
   },
   {
    "id": "pichler2004ranbp2.2",
@@ -48550,7 +48573,12 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-04",
    "kind": "interpretation",
-   "pre": []
+   "pre": [
+    {
+     "id": "pichler2002ranbp2.2",
+     "where": "Introduction: the E3 activity resides in a 33-kDa fragment without homology to other proteins (ref. 18), which suggested that E3 ligases work by more diverse mechanisms than previously anticipated"
+    }
+   ]
   },
   {
    "id": "williams2004postbake.1",
@@ -49729,7 +49757,12 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-04",
    "kind": "method",
-   "pre": []
+   "pre": [
+    {
+     "id": "pichler2004ranbp2.2",
+     "where": "Introduction: the tool comes from analysing the E3 ligase RanBP2 (ref. 10, Pichler et al. 2004); a small fragment, IR1+M, enhances SUMO transfer from the E2 to the target while keeping site specificity but not substrate discrimination (ref. 10)"
+    }
+   ]
   },
   {
    "id": "kretsos2008dermis.1",
@@ -49788,7 +49821,12 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-04",
    "kind": "finding",
-   "pre": []
+   "pre": [
+    {
+     "id": "pichler2005e225k.3",
+     "where": "Results: Lys14 lies in the N-terminal helix of Ubc9 and is structurally equivalent to the E2-25K sumoylation site; in the E2-25K helical acceptor site Arg8, Lys10, Arg11 and Phe13 were important for sumoylation (Pichler et al., 2005) (Fig. 1)"
+    }
+   ]
   },
   {
    "id": "knipscheer2008ubc9.2",
@@ -49811,7 +49849,12 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-04",
    "kind": "interpretation",
-   "pre": []
+   "pre": [
+    {
+     "id": "pichler2005e225k.3",
+     "where": "Results, A beta-Hairpin Explains the Different Outcome of E2-25K and Ubc9 Sumoylation: the structure of Ubc9*SUMO is compared with that of E2-25K*SUMO (Pichler et al., 2005), and the conjugated SUMOs hardly overlap (Fig. 6C)"
+    }
+   ]
   },
   {
    "id": "marino2008sensitivity.1",
@@ -50119,7 +50162,12 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-04",
    "kind": "method",
-   "pre": []
+   "pre": [
+    {
+     "id": "pichler2005e225k.2",
+     "where": "Introduction: E2-25K is sumoylated at a site needed for E1 interaction, and SUMO modification there severely impairs ubiquitin thioester formation (ref. 18, Pichler et al. 2005); the method described allowed mapping of the site, the structure and a function (ref. 18)"
+    }
+   ]
   },
   {
    "id": "knipscheer2009substrates.2",
@@ -50533,7 +50581,12 @@ window.MGA = {
    "checked": "2026-12-04",
    "kind": "review",
    "marks": "277,292,60",
-   "pre": []
+   "pre": [
+    {
+     "id": "knipscheer2008ubc9.2",
+     "where": "Regulating the E2 Conjugating Enzyme: \"we could recently show\" that Ubc9 sumoylation regulates target discrimination, sumoylated Ubc9 enhancing modification of selected SIM-containing substrates while others are unaffected or impaired (ref. 23, Knipscheer et al. 2008)"
+    }
+   ]
   },
   {
    "id": "maderbock2010control.5",
@@ -52416,7 +52469,12 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-04",
    "kind": "finding",
-   "pre": []
+   "pre": [
+    {
+     "id": "knipscheer2008ubc9.1",
+     "where": "Introduction: \"We have shown that mammalian and yeast Ubc9 orthologs are sumoylated at different locations\" (Knipscheer et al., 2008), and the mammalian modification at Lys14 creates a new interface; the biological role being unknown, the authors study Ubc9 sumoylation in yeast"
+    }
+   ]
   },
   {
    "id": "klug2013ubc9.2",
@@ -54664,7 +54722,12 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-04",
    "kind": "method",
-   "pre": []
+   "pre": [
+    {
+     "id": "eisenhardt2015znf451.1",
+     "where": "Introduction: E3 ligases display SUMO paralog-specific preferences (refs. 7, 8, 16-18; ref. 18 is Eisenhardt et al. 2015), and the assay can test SUMO mutants for chain formation, paralog specificity and enzymatic activity (ref. 18)"
+    }
+   ]
   },
   {
    "id": "eisenhardt2016paralog.2",
@@ -55523,7 +55586,20 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-04",
    "kind": "finding",
-   "pre": []
+   "pre": [
+    {
+     "id": "eisenhardt2015znf451.1",
+     "where": "Results: the ZNF-N fragment \"was sufficient to efficiently form SUMO2/3 chains (Eisenhardt et al., 2015)\" and was therefore tested on PML-III; Introduction: the ZNF451 family was identified as SUMO2/3-specific E3 ligases for chain initiation and extension (Cappadocia et al., 2015; Eisenhardt et al., 2015)"
+    },
+    {
+     "id": "eisenhardt2015znf451.2",
+     "where": "Results, \"ZNF451's substrate modification depends on the tandem SIM motif and SUMO/Ubc9 backside interaction\": the earlier study revealed the tandem SIM catalytic unit, one SIM orienting the donor SUMO and the other binding a backside SUMO on the E2 (Cappadocia et al., 2015; Eisenhardt et al., 2015); the authors test whether it applies to substrate modification"
+    },
+    {
+     "id": "cappadocia2015znf451.3",
+     "where": "Results: the tandem SIM mechanism, one SIM for the donor SUMO and one for the backside SUMO on the E2 (Cappadocia et al., 2015; Eisenhardt et al., 2015), is tested for PML-III sumoylation (Fig. 2)"
+    }
+   ]
   },
   {
    "id": "koidl2016pml.2",
@@ -55853,7 +55929,24 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-04",
    "kind": "finding",
-   "pre": []
+   "pre": [
+    {
+     "id": "pichler2002ranbp2.1",
+     "where": "The RanBP2 section: an internal repeat region of RanBP2 (IR1, IR2, linker M) \"was mapped to accelerate the transfer of SUMO to a substrate\" (refs. 110, 124, 125, 179; ref. 110 is Pichler et al. 2002)"
+    },
+    {
+     "id": "pichler2004ranbp2.2",
+     "where": "Structural Insights into E3 Ligase Catalysis: one IR flanked by M suffices to bind Ubc9 and SUMO, and IR1-M is more efficient and binds Ubc9 more tightly than M-IR2 (refs. 124, 179, 193; ref. 124 is Pichler et al. 2004)"
+    },
+    {
+     "id": "eisenhardt2015znf451.2",
+     "where": "The ZNF451 Family: its members depend on a tandem SIM and the inter-SIM PxRP motif to discharge SUMO~Ubc9 (refs. 75, 83; ref. 83 is Eisenhardt et al. 2015); both SIMs are essential for E3 activity"
+    },
+    {
+     "id": "cappadocia2015znf451.3",
+     "where": "Structural Insights into E3 Ligase Catalysis: the second structure of a SUMO E3 with a charged E2 mimic was solved for the tandem SIM region of ZNF451, with the PxRP motif making the only E2 contacts (ref. 75 is Cappadocia et al. 2015)"
+    }
+   ]
   },
   {
    "id": "pichler2017mechanistic.3",
@@ -55864,7 +55957,20 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-04",
    "kind": "finding",
-   "pre": []
+   "pre": [
+    {
+     "id": "knipscheer2008ubc9.2",
+     "where": "Ubc9 section: a SIM close to the consensus motif stabilises the interaction with the charged E2 for substrates such as PML, Daxx, Usp25 and BLM (refs. 69, 84, 113-115; ref. 69 is Knipscheer et al. 2008); Fig. 3 shows sumoylated Ubc9 enhancing affinity to SIM-containing proteins (69)"
+    },
+    {
+     "id": "klug2013ubc9.3",
+     "where": "Ubc9 section: the backside of Ubc9 has key functions in SUMO chain formation, and its modification in yeast accelerates chain formation (refs. 68, 72, 77, 83; ref. 68 is Klug et al. 2013); SUMO Chains section and Fig. 7, left panel (68)"
+    },
+    {
+     "id": "eisenhardt2015znf451.1",
+     "where": "SUMO Chains section: novel insights into SUMO chain assembly came from the tandem-SIM region of ZNF451, which extends a short chain from the backside of Ubc9 (Fig. 7, right panel; ref. 83 is Eisenhardt et al. 2015)"
+    }
+   ]
   },
   {
    "id": "vanmulder2017ultrasound.1",
@@ -57886,7 +57992,12 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-04",
    "kind": "interpretation",
-   "pre": []
+   "pre": [
+    {
+     "id": "pichler2017mechanistic.2",
+     "where": "Main text: E3 ligases bind substrate and SUMO-charged Ubc9 and speed donor SUMO discharge (Pichler et al, 2017; Cappadocia & Lima, 2018), and the Siz/Pias, RanBP2 and ZNF451 families position the donor SUMO through a SIM, a hallmark the authors of the study did not consider (Pichler et al, 2017)"
+    }
+   ]
   },
   {
    "id": "jokhun2018telomeres.1",
@@ -58180,7 +58291,16 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-04",
    "kind": "method",
-   "pre": []
+   "pre": [
+    {
+     "id": "pichler2004ranbp2.2",
+     "where": "Introduction: the small RanBP2 fragment IR1+M largely lost substrate specificity but still enhances SUMO transfer from the E2 without impairing lysine specificity (ref. 13, Pichler et al. 2004)"
+    },
+    {
+     "id": "pichler2008analysis.2",
+     "where": "Materials: RanBP2 IR1+M and GST-PIAS1 for in vitro sumoylation (refs. 6, 13-15; ref. 6 is Pichler 2008, Analysis of sumoylation)"
+    }
+   ]
   },
   {
    "id": "czekalla2019epidermis.1",
@@ -58227,7 +58347,16 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-04",
    "kind": "finding",
-   "pre": []
+   "pre": [
+    {
+     "id": "eisenhardt2015znf451.2",
+     "where": "Section 5: all three classes of SUMO E3 ligases were shown to depend on positioning the donor SUMO in the closed conformation (Cappadocia et al., 2015; Eisenhardt et al., 2015; Reverter & Lima, 2005; Streich & Lima, 2016; Yunus & Lima, 2009)"
+    },
+    {
+     "id": "cappadocia2015znf451.3",
+     "where": "Section 5: all three classes of SUMO E3 ligases were shown to depend on positioning the donor SUMO in the closed conformation (Cappadocia et al., 2015; Eisenhardt et al., 2015; Reverter & Lima, 2005; Streich & Lima, 2016; Yunus & Lima, 2009)"
+    }
+   ]
   },
   {
    "id": "eisenhardt2019sumoconjugating.2",
@@ -58238,7 +58367,12 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-04",
    "kind": "finding",
-   "pre": []
+   "pre": [
+    {
+     "id": "knipscheer2008ubc9.2",
+     "where": "Section 2: the E2 sumoylated at Lys 14 stabilises its interaction with GST-Sp100 through a SIM next to the consensus motif and so enhances Sp100 modification to a degree comparable to some E3 ligases (Knipscheer et al., 2008); Section 6 calls this a cofactor function (Knipscheer et al., 2008)"
+    }
+   ]
   },
   {
    "id": "eisenhardt2019sumoconjugating.3",
@@ -58249,7 +58383,20 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-04",
    "kind": "finding",
-   "pre": []
+   "pre": [
+    {
+     "id": "pichler2004ranbp2.3",
+     "where": "Section 4: E2 F22A has mild effects on RanBP2 because E2 Phe22 contributes to the larger RanBP2-E2 interface, and RanBP2 binds the E2 backside directly without a scaffold SUMO (Pichler et al., 2004; Reverter & Lima, 2005)"
+    },
+    {
+     "id": "eisenhardt2015znf451.2",
+     "where": "Section 4: the scaffold SUMO on the E2 backside is essential for the E3 activity of ZNF451 family members (Cappadocia et al., 2015; Eisenhardt et al., 2015), and ZNF451 requires the SUMO-E2 backside interaction as PIAS1 does (Eisenhardt et al., 2015; Koidl et al., 2016)"
+    },
+    {
+     "id": "koidl2016pml.1",
+     "where": "Section 4: PIAS1 clearly requires the scaffold SUMO-E2 interaction for efficient Sp100 sumoylation, as does ZNF451 (Eisenhardt et al., 2015; Koidl et al., 2016)"
+    }
+   ]
   },
   {
    "id": "eisenhardt2019sumoconjugating.4",
@@ -58282,7 +58429,16 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-04",
    "kind": "review",
-   "pre": []
+   "pre": [
+    {
+     "id": "pichler2002ranbp2.1",
+     "where": "Introduction: mammals have a handful of E3 ligases in three classes, the SP-RING family, RanBP2 and the ZNF451 family (Cappadocia, Pichler, & Lima, 2015; Eisenhardt et al., 2015; Kahyo et al., 2001; Pichler, Gast, Seeler, Dejean, & Melchior, 2002; Sachdev et al., 2001)"
+    },
+    {
+     "id": "eisenhardt2015znf451.1",
+     "where": "Introduction: the third class of E3 ligases is the ZNF451 family (Cappadocia, Pichler, & Lima, 2015; Eisenhardt et al., 2015)"
+    }
+   ]
   },
   {
    "id": "rashed2019head.1",
@@ -60114,7 +60270,16 @@ window.MGA = {
    "checked": "2026-12-03",
    "kind": "finding",
    "marks": "29,44,40",
-   "pre": []
+   "pre": [
+    {
+     "id": "eisenhardt2015znf451.1",
+     "where": "Results: ZNF451 was recently characterised as a bona fide SUMO E3 ligase with a marked preference for SUMO2 (Cappadocia et al. 2015; Eisenhardt et al. 2015), and a recombinant ZFP451 fragment carrying E3 activity (Eisenhardt et al. 2015) was used to sumoylate SATB2 in vitro"
+    },
+    {
+     "id": "cappadocia2015znf451.2",
+     "where": "Results: ZNF451 was recently characterised as a bona fide SUMO E3 ligase with a marked preference for SUMO2 conjugation (Cappadocia et al. 2015; Eisenhardt et al. 2015)"
+    }
+   ]
   },
   {
    "id": "urrutia2021satb2.3",
@@ -61480,7 +61645,12 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "method",
-   "pre": []
+   "pre": [
+    {
+     "id": "eisenhardt2015znf451.2",
+     "where": "Results: for the catalytic-dead controls of the ZNF451 family E3s, the SUMO interaction motifs were mutated to alanines (ref. 23, Eisenhardt et al. 2015) (Fig. 1A)"
+    }
+   ]
   },
   {
    "id": "salaslloret2023satts.2",
@@ -61491,7 +61661,12 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "finding",
-   "pre": []
+   "pre": [
+    {
+     "id": "cappadocia2015znf451.2",
+     "where": "Results: ZNF451 and LAZSUL were included only in the SUMO2 SATTs because they are exclusive for SUMO2/3 (refs. 22, 23; ref. 22 is Cappadocia et al. 2015) (fig. S2A)"
+    }
+   ]
   },
   {
    "id": "salaslloret2023satts.3",

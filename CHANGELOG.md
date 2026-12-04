@@ -2,6 +2,12 @@
 
 Newest version first. Each entry says what you can do or see differently.
 
+## 0.14.10 — 2026-12-04
+
+Data:
+
+- **The SUMO claims now show what they build on**: 38 new links from claims to the earlier claims they rest on, each with the passage that cites it (223 such links in the atlas, up from 185). Most lead back to the RanBP2 E3 ligase (Pichler 2002, 2004), Ubc9 sumoylation (Knipscheer 2008) and the ZNF451 family (Eisenhardt and Cappadocia 2015), from later reviews, methods chapters and studies such as the SATB2 work (Urrutia 2021).
+
 ## 0.14.9 — 2026-12-04
 
 Data:
