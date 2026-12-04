@@ -8531,9 +8531,9 @@ window.MGA = {
     }
    ],
    "marks": {
-    "title": "0,5,55;70,83,54",
-    "gap": "143,151,52",
-    "aim": "55,60,55;90,98,52"
+    "title": "0,5,55;36,45,115;70,83,54",
+    "gap": "0,9,115;143,151,52",
+    "aim": "24,33,115;55,60,55;90,98,52"
    }
   },
   {
@@ -9015,9 +9015,9 @@ window.MGA = {
     }
    ],
    "marks": {
-    "title": "9,16,15;61,65,58",
+    "title": "0,5,109;9,16,15;35,42,108;61,65,58",
     "gap": "0,4,58;18,31,34",
-    "aim": "23,27,58;130,137,15"
+    "aim": "23,27,58;76,93,106;130,137,15"
    }
   },
   {
@@ -9175,7 +9175,9 @@ window.MGA = {
     }
    ],
    "marks": {
-    "aim": "101,108,15"
+    "title": "16,22,110;27,32,105;33,42,108",
+    "gap": "0,5,105;89,93,109",
+    "aim": "32,38,110;66,70,107;75,85,106;101,108,15;126,131,105"
    }
   },
   {
@@ -9703,9 +9705,9 @@ window.MGA = {
     }
    ],
    "marks": {
-    "title": "55,60,27",
-    "gap": "9,14,27",
-    "aim": "16,21,27"
+    "title": "4,11,108;19,25,110;55,60,27",
+    "gap": "9,14,27;90,94,105",
+    "aim": "16,21,27;25,35,106"
    }
   },
   {
@@ -9762,7 +9764,12 @@ window.MGA = {
      "caption": "SUMOylation in different cellular compartments: RanGAP1 at the nuclear pore, septins and Lef1/p53 in yeast, and Sp100 in the nucleus.",
      "caption_source": "own"
     }
-   ]
+   ],
+   "marks": {
+    "title": "0,9,115;27,32,105",
+    "gap": "0,5,105",
+    "aim": "52,57,105"
+   }
   },
   {
    "key": "soma2002catagen",
@@ -10618,8 +10625,9 @@ window.MGA = {
     }
    ],
    "marks": {
-    "title": "33,40,15",
-    "aim": "78,85,15"
+    "title": "0,4,105;15,28,112;33,40,15",
+    "gap": "10,17,108;47,60,112",
+    "aim": "10,22,108;24,37,112;65,69,105;78,85,15"
    }
   },
   {
@@ -10728,7 +10736,12 @@ window.MGA = {
      "caption": "The SUMO modification pathway: precursor processing, the E1–E2–E3 conjugation cascade, and de-modification by isopeptidases.",
      "caption_source": "own"
     }
-   ]
+   ],
+   "marks": {
+    "title": "0,17,106",
+    "gap": "25,29,105",
+    "aim": "17,21,105"
+   }
   },
   {
    "key": "pichler2004e3",
@@ -10752,6 +10765,11 @@ window.MGA = {
     "gap": "Ubc9 can modify some targets alone, but most need an E3 ligase, and three kinds of E3 had only just been found.",
     "aim": "To summarise what is known about the function of the SUMO E3 ligases in sumoylation.",
     "basis": "stated"
+   },
+   "marks": {
+    "title": "0,7,108",
+    "gap": "0,4,107;53,62,108",
+    "aim": "53,60,108;72,83,106"
    }
   },
   {
@@ -11469,7 +11487,12 @@ window.MGA = {
      "caption": "Ubc9 side chains whose mutation disrupts RanBP2-dependent modification.",
      "caption_source": "own"
     }
-   ]
+   ],
+   "marks": {
+    "title": "4,10,110;11,18,108",
+    "gap": "0,6,110;27,38,106",
+    "aim": "27,33,110;83,90,108"
+   }
   },
   {
    "key": "williams2004postbake",
@@ -11639,7 +11662,12 @@ window.MGA = {
      "caption": "Online time courses of conjugation and SENP1-dependent cleavage, plus applications to E1 titration, Ubc9 mutants and competing RanGAP1.",
      "caption_source": "own"
     }
-   ]
+   ],
+   "marks": {
+    "title": "62,79,106",
+    "gap": "0,17,106",
+    "aim": "37,53,106;124,128,105"
+   }
   },
   {
    "key": "debacqchainiaux2005uvb",
@@ -11969,7 +11997,12 @@ window.MGA = {
      "caption": "SUMO modification blocks ubiquitin thioester formation on E2-25K.",
      "caption_source": "own"
     }
-   ]
+   ],
+   "marks": {
+    "title": "0,17,106;25,34,115",
+    "gap": "4,8,105",
+    "aim": "18,22,105"
+   }
   },
   {
    "key": "ha2005facial",
@@ -14114,7 +14147,9 @@ window.MGA = {
     }
    ],
    "marks": {
-    "gap": "28,34,48"
+    "title": "12,23,106",
+    "gap": "5,15,106;28,34,48",
+    "aim": "25,30,105"
    }
   },
   {
@@ -14379,7 +14414,12 @@ window.MGA = {
      "caption": "Enhanced Sp100 modification by SUMOylated Ubc9 depends on a SIM in Sp100.",
      "caption_source": "own"
     }
-   ]
+   ],
+   "marks": {
+    "title": "0,4,107;5,16,106;27,31,105",
+    "gap": "15,22,107;113,124,106",
+    "aim": "7,11,107;14,18,105"
+   }
   },
   {
    "key": "marino2008sensitivity",
@@ -14925,7 +14965,12 @@ window.MGA = {
      "caption": "Chromatographic separation of SUMO-modified E2-25K from the unmodified protein after the in vitro reaction.",
      "caption_source": "own"
     }
-   ]
+   ],
+   "marks": {
+    "title": "15,25,106",
+    "gap": "9,13,105",
+    "aim": "48,58,106"
+   }
   },
   {
    "key": "fisher2009fragmentation",
@@ -15913,7 +15958,11 @@ window.MGA = {
      "caption": "The SUMO cycle: processing of the precursor, activation, transfer to the E2, attachment to a substrate, and later cleavage.",
      "caption_source": "own"
     }
-   ]
+   ],
+   "marks": {
+    "gap": "25,35,106",
+    "aim": "38,49,106;80,84,105;113,123,108;132,146,112"
+   }
   },
   {
    "key": "mazumder2010organization",
@@ -19655,7 +19704,12 @@ window.MGA = {
      "caption": "SUMOylated Ubc9 speeds SUMO chain formation independently of catalysis by its own core.",
      "caption_source": "own"
     }
-   ]
+   ],
+   "marks": {
+    "title": "0,4,107;5,16,106;26,36,114",
+    "gap": "0,4,107;19,29,106;120,131,114",
+    "aim": "20,24,107;25,36,106;115,125,114"
+   }
   },
   {
    "key": "jain2013modular",
@@ -20337,7 +20391,12 @@ window.MGA = {
      "caption": "Neurological functions and diseases associated with the SUMO pathway.",
      "caption_source": "own"
     }
-   ]
+   ],
+   "marks": {
+    "title": "0,4,105",
+    "gap": "4,21,106",
+    "aim": "46,50,105"
+   }
   },
   {
    "key": "mcnairn2013sebocytes",
@@ -23302,7 +23361,12 @@ window.MGA = {
      "caption": "Why the PLRP loop is essential: its contacts with the charged E2 underlie ligase activity.",
      "caption_source": "own"
     }
-   ]
+   ],
+   "marks": {
+    "title": "55,61,111;62,69,108",
+    "gap": "8,11,113;38,54,106;68,74,111;85,92,108",
+    "aim": "79,85,111;173,177,105"
+   }
   },
   {
    "key": "eisenhardt2015znf451",
@@ -23394,7 +23458,12 @@ window.MGA = {
      "caption": "The inter-SIM region is needed for enzymatic activity.",
      "caption_source": "own"
     }
-   ]
+   ],
+   "marks": {
+    "title": "17,21,105;63,77,114",
+    "gap": "0,11,114;36,46,108;171,175,105",
+    "aim": "16,22,111;28,41,114;82,92,113"
+   }
   },
   {
    "key": "eisenhardt2016paralog",
@@ -23453,7 +23522,12 @@ window.MGA = {
      "caption": "Paralog-specific SUMO chain formation by E3 ligases assayed with fluorescent SUMO1 and SUMO2.",
      "caption_source": "own"
     }
-   ]
+   ],
+   "marks": {
+    "title": "61,77,106",
+    "gap": "15,22,108;81,85,105",
+    "aim": "61,77,106;82,97,114"
+   }
   },
   {
    "key": "wang2016geometry",
@@ -24826,7 +24900,12 @@ window.MGA = {
      "caption": "ZNF451-1 adds SUMO2/3 to PML and to several PML-body proteins in vitro.",
      "caption_source": "own"
     }
-   ]
+   ],
+   "marks": {
+    "title": "4,9,105;21,30,108;31,37,111",
+    "gap": "4,10,111;38,51,114;60,70,108;122,132,106",
+    "aim": "8,14,111;22,27,105;30,39,108"
+   }
   },
   {
    "key": "takahashi2016exposure",
@@ -25379,7 +25458,12 @@ window.MGA = {
      "attribution": "Pichler et al., Biomolecular Concepts (2017), Fig. 5, doi:10.1515/bmc-2016-0030, CC BY-NC-ND 3.0",
      "licence_url": "https://creativecommons.org/licenses/by-nc-nd/3.0/"
     }
-   ]
+   ],
+   "marks": {
+    "title": "0,16,106",
+    "gap": "42,46,105",
+    "aim": "50,66,106;98,112,114"
+   }
   },
   {
    "key": "vanmulder2017ultrasound",
@@ -27916,7 +28000,11 @@ window.MGA = {
      "caption": "Diagram of DNA-dependent activation of the Nse2 SUMO E3 ligase in the SMC5-6 complex.",
      "caption_source": "own"
     }
-   ]
+   ],
+   "marks": {
+    "title": "26,33,108",
+    "gap": "27,34,108"
+   }
   },
   {
    "key": "jokhun2018telomeres",
@@ -28310,7 +28398,12 @@ window.MGA = {
      "caption": "In vitro SUMOylation assays of the substrate GST-MBD1 with SUMO1 or SUMO2 and the E3 ligases RanBP2 IR1+M and PIAS1.",
      "caption_source": "own"
     }
-   ]
+   ],
+   "marks": {
+    "title": "12,23,106",
+    "gap": "39,43,105",
+    "aim": "44,55,106"
+   }
   },
   {
    "key": "czekalla2019epidermis",
@@ -28467,7 +28560,12 @@ window.MGA = {
      "caption": "Effect of a SUMO mutant that cannot be positioned as donor SUMO on E2-only and E3-dependent sumoylation.",
      "caption_source": "own"
     }
-   ]
+   ],
+   "marks": {
+    "title": "32,56,107;69,80,106",
+    "gap": "5,9,105;29,38,108",
+    "aim": "21,32,106;59,66,108"
+   }
   },
   {
    "key": "rashed2019head",
@@ -29849,7 +29947,12 @@ window.MGA = {
      "attribution": "Böckelmann et al., Haematologica (2020), Fig. 1, doi:10.3324/haematol.2020.246587, CC BY-NC 4.0",
      "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/"
     }
-   ]
+   ],
+   "marks": {
+    "title": "60,71,106",
+    "gap": "137,148,106",
+    "aim": "117,128,106"
+   }
   },
   {
    "key": "tsuboi2020dsc",
@@ -31155,9 +31258,9 @@ window.MGA = {
     }
    ],
    "marks": {
-    "title": "54,63,44;64,79,40",
+    "title": "0,6,111;16,27,106;54,63,44;64,79,40",
     "gap": "0,21,35;44,59,40;69,78,21;114,126,43",
-    "aim": "98,108,44;116,128,43;138,153,40"
+    "aim": "20,29,108;30,36,111;51,56,105;98,108,44;116,128,43;138,153,40"
    }
   },
   {
@@ -33614,7 +33717,12 @@ window.MGA = {
      "attribution": "Salas-Lloret et al., Science Advances (2023), Fig. 2, doi:10.1126/sciadv.adh2073, CC BY-NC 4.0",
      "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/"
     }
-   ]
+   ],
+   "marks": {
+    "title": "0,4,105",
+    "gap": "13,17,105;58,65,108",
+    "aim": "34,41,108;110,114,105"
+   }
   },
   {
    "key": "delriosancho2023children",
@@ -47365,7 +47473,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-02",
    "kind": "finding",
-   "marks": "0,5,55;68,75,15;107,121,54",
+   "marks": "0,5,55;16,25,115;68,75,15;107,121,54",
    "pre": []
   },
   {
@@ -47461,7 +47569,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-04",
    "kind": "finding",
-   "marks": "16,19,58;31,51,35",
+   "marks": "0,5,109;16,19,58;31,51,35;78,95,106;150,157,108",
    "pre": []
   },
   {
@@ -47473,7 +47581,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-04",
    "kind": "finding",
-   "marks": "27,31,58;66,79,34",
+   "marks": "16,21,109;27,31,58;66,79,34",
    "pre": []
   },
   {
@@ -47485,7 +47593,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-04",
    "kind": "interpretation",
-   "marks": "12,19,15;68,72,58",
+   "marks": "0,5,109;12,19,15;68,72,58",
    "pre": []
   },
   {
@@ -47574,6 +47682,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-04",
    "kind": "finding",
+   "marks": "16,22,110;34,39,105;81,85,107",
    "pre": []
   },
   {
@@ -47585,6 +47694,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-04",
    "kind": "finding",
+   "marks": "51,57,110;108,112,109;123,135,108",
    "pre": []
   },
   {
@@ -47596,6 +47706,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-04",
    "kind": "finding",
+   "marks": "0,6,110;132,137,105",
    "pre": []
   },
   {
@@ -47744,7 +47855,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-04",
    "kind": "finding",
-   "marks": "13,20,26;33,38,27",
+   "marks": "13,20,26;33,38,27;65,69,105",
    "pre": []
   },
   {
@@ -47756,7 +47867,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-04",
    "kind": "finding",
-   "marks": "3,8,27;77,92,34;182,189,26",
+   "marks": "3,8,27;44,54,106;77,92,34;182,189,26",
    "pre": []
   },
   {
@@ -47768,7 +47879,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-04",
    "kind": "finding",
-   "marks": "0,5,27;89,96,15",
+   "marks": "0,5,27;6,17,106;89,96,15",
    "pre": []
   },
   {
@@ -47780,7 +47891,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-04",
    "kind": "finding",
-   "marks": "4,11,15;109,114,27",
+   "marks": "4,11,15;25,31,110;60,67,108;86,90,105;109,114,27",
    "pre": [
     {
      "id": "pichler2002ranbp2.1",
@@ -47801,6 +47912,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-04",
    "kind": "review",
+   "marks": "8,13,105;77,86,115;115,128,112",
    "pre": []
   },
   {
@@ -47812,6 +47924,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-04",
    "kind": "review",
+   "marks": "136,140,105",
    "pre": []
   },
   {
@@ -47823,7 +47936,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-04",
    "kind": "review",
-   "marks": "50,57,15",
+   "marks": "40,45,105;50,57,15;110,116,110;121,125,107",
    "pre": []
   },
   {
@@ -48153,6 +48266,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-04",
    "kind": "review",
+   "marks": "8,12,105",
    "pre": []
   },
   {
@@ -48164,6 +48278,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-04",
    "kind": "review",
+   "marks": "33,40,108;81,85,105;86,99,112",
    "pre": [
     {
      "id": "pichler2002ranbp2.1",
@@ -48184,7 +48299,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-04",
    "kind": "review",
-   "marks": "56,63,15",
+   "marks": "0,14,106;30,42,112;56,63,15;171,175,105",
    "pre": []
   },
   {
@@ -48220,6 +48335,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-04",
    "kind": "review",
+   "marks": "8,12,105;44,53,115",
    "pre": []
   },
   {
@@ -48231,6 +48347,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-04",
    "kind": "review",
+   "marks": "52,56,105;143,147,107;194,203,108;228,241,112",
    "pre": []
   },
   {
@@ -48242,7 +48359,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-04",
    "kind": "review",
-   "marks": "214,221,15;283,291,28",
+   "marks": "8,12,107;33,37,105;114,123,108;158,162,109;214,221,15;235,241,110;283,291,28",
    "pre": []
   },
   {
@@ -48254,7 +48371,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-04",
    "kind": "review",
-   "marks": "52,59,15;61,70,21;96,109,34",
+   "marks": "52,59,15;61,70,21;96,109,34;269,285,106",
    "pre": []
   },
   {
@@ -48266,6 +48383,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-04",
    "kind": "review",
+   "marks": "64,68,109",
    "pre": []
   },
   {
@@ -48277,7 +48395,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-04",
    "kind": "review",
-   "marks": "74,81,15;110,118,28",
+   "marks": "23,30,108;53,57,109;74,81,15;95,101,110;110,118,28",
    "pre": []
   },
   {
@@ -48289,6 +48407,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-04",
    "kind": "review",
+   "marks": "145,149,107;266,275,108",
    "pre": []
   },
   {
@@ -48300,6 +48419,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-04",
    "kind": "review",
+   "marks": "8,12,109;145,149,107;199,217,113;271,280,115;286,296,108",
    "pre": []
   },
   {
@@ -48311,6 +48431,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-04",
    "kind": "review",
+   "marks": "29,35,110;74,78,107;111,115,105;179,183,109",
    "pre": []
   },
   {
@@ -48322,7 +48443,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-04",
    "kind": "review",
-   "marks": "260,268,28",
+   "marks": "37,48,106;119,124,109;158,162,107;190,199,108;260,268,28",
    "pre": []
   },
   {
@@ -48334,6 +48455,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-04",
    "kind": "interpretation",
+   "marks": "77,81,109;97,107,106;220,226,110;367,378,114",
    "pre": []
   },
   {
@@ -48547,6 +48669,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-04",
    "kind": "finding",
+   "marks": "37,44,108;52,58,110;141,150,115",
    "pre": [
     {
      "id": "pichler2002ranbp2.2",
@@ -48563,6 +48686,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-04",
    "kind": "finding",
+   "marks": "179,183,107",
    "pre": []
   },
   {
@@ -48574,6 +48698,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-04",
    "kind": "finding",
+   "marks": "5,11,110;22,26,107;74,85,106",
    "pre": []
   },
   {
@@ -48585,6 +48710,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-04",
    "kind": "interpretation",
+   "marks": "0,6,110;71,82,106;95,99,107",
    "pre": [
     {
      "id": "pichler2002ranbp2.2",
@@ -48668,6 +48794,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-04",
    "kind": "method",
+   "marks": "25,41,106;77,82,105",
    "pre": []
   },
   {
@@ -48679,6 +48806,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-04",
    "kind": "method",
+   "marks": "181,193,112",
    "pre": []
   },
   {
@@ -48690,6 +48818,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-04",
    "kind": "method",
+   "marks": "73,77,107",
    "pre": []
   },
   {
@@ -48957,6 +49086,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-04",
    "kind": "finding",
+   "marks": "19,24,105;62,71,115",
    "pre": []
   },
   {
@@ -48968,6 +49098,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-04",
    "kind": "finding",
+   "marks": "0,15,106;42,51,115",
    "pre": []
   },
   {
@@ -48979,6 +49110,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-04",
    "kind": "finding",
+   "marks": "54,68,106",
    "pre": []
   },
   {
@@ -48990,6 +49122,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-04",
    "kind": "finding",
+   "marks": "210,225,106",
    "pre": []
   },
   {
@@ -49758,6 +49891,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-04",
    "kind": "method",
+   "marks": "22,32,106;125,130,105",
    "pre": []
   },
   {
@@ -49769,6 +49903,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-04",
    "kind": "method",
+   "marks": "20,31,106;53,59,110",
    "pre": [
     {
      "id": "pichler2004ranbp2.2",
@@ -49833,6 +49968,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-04",
    "kind": "finding",
+   "marks": "10,14,107;18,28,106;103,107,105",
    "pre": [
     {
      "id": "pichler2005e225k.3",
@@ -49849,7 +49985,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-04",
    "kind": "finding",
-   "marks": "52,57,27",
+   "marks": "0,11,106;15,19,107;52,57,27;147,169,113",
    "pre": []
   },
   {
@@ -49861,6 +49997,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-04",
    "kind": "interpretation",
+   "marks": "23,27,107;28,32,105",
    "pre": [
     {
      "id": "pichler2005e225k.3",
@@ -50174,10 +50311,15 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-04",
    "kind": "method",
+   "marks": "28,37,115;78,89,106",
    "pre": [
     {
      "id": "pichler2005e225k.2",
      "where": "Introduction: E2-25K is sumoylated at a site needed for E1 interaction, and SUMO modification there severely impairs ubiquitin thioester formation (ref. 18, Pichler et al. 2005); the method described allowed mapping of the site, the structure and a function (ref. 18)"
+    },
+    {
+     "id": "pichler2008analysis.2",
+     "where": "Notes, item 4: the catalytic RanBP2 fragment IR1+M can be used to enhance in vitro sumoylation because it has lost substrate specificity (refs. 4, 21; ref. 21 is Pichler 2008, Analysis of sumoylation)"
     }
    ]
   },
@@ -50265,6 +50407,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-04",
    "kind": "interpretation",
+   "marks": "120,129,115",
    "pre": []
   },
   {
@@ -50558,6 +50701,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-04",
    "kind": "review",
+   "marks": "8,12,105;204,208,107;291,314,112",
    "pre": []
   },
   {
@@ -50569,6 +50713,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-04",
    "kind": "review",
+   "marks": "8,12,107;194,197,109;241,247,110;316,319,113",
    "pre": []
   },
   {
@@ -50580,7 +50725,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-04",
    "kind": "review",
-   "marks": "117,132,60;296,303,15",
+   "marks": "29,39,106;117,132,60;202,211,115;261,265,105;296,303,15",
    "pre": []
   },
   {
@@ -50592,7 +50737,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-04",
    "kind": "review",
-   "marks": "277,292,60",
+   "marks": "148,152,107;191,201,106;220,223,113;277,292,60;373,378,109;442,448,110",
    "pre": [
     {
      "id": "knipscheer2008ubc9.2",
@@ -50609,6 +50754,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-04",
    "kind": "review",
+   "marks": "8,12,105;44,47,112;231,244,114",
    "pre": []
   },
   {
@@ -52481,6 +52627,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-04",
    "kind": "finding",
+   "marks": "18,29,106;33,37,107",
    "pre": [
     {
      "id": "knipscheer2008ubc9.1",
@@ -52497,6 +52644,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-04",
    "kind": "finding",
+   "marks": "0,4,107;5,9,105",
    "pre": []
   },
   {
@@ -52508,6 +52656,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-04",
    "kind": "finding",
+   "marks": "0,10,106;11,15,107;28,38,114",
    "pre": []
   },
   {
@@ -52862,7 +53011,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-04",
    "kind": "review",
-   "marks": "66,79,34;155,164,21;182,189,15",
+   "marks": "8,25,106;66,79,34;155,164,21;182,189,15",
    "pre": []
   },
   {
@@ -52874,7 +53023,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-04",
    "kind": "review",
-   "marks": "52,58,50;145,151,48",
+   "marks": "0,4,105;52,58,50;145,151,48",
    "pre": []
   },
   {
@@ -52886,6 +53035,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-04",
    "kind": "review",
+   "marks": "51,55,105;76,86,108;88,102,112;104,108,113",
    "pre": []
   },
   {
@@ -54635,6 +54785,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "finding",
+   "marks": "33,39,111;73,96,113;178,185,108;245,250,105",
    "pre": []
   },
   {
@@ -54646,6 +54797,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "finding",
+   "marks": "0,6,111;15,20,105;224,228,107",
    "pre": []
   },
   {
@@ -54657,6 +54809,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "finding",
+   "marks": "23,29,111;39,44,105;53,57,107;82,85,113",
    "pre": []
   },
   {
@@ -54668,6 +54821,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "finding",
+   "marks": "185,189,113",
    "pre": []
   },
   {
@@ -54679,6 +54833,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "finding",
+   "marks": "0,17,106;21,27,111;39,44,105",
    "pre": []
   },
   {
@@ -54690,6 +54845,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-04",
    "kind": "finding",
+   "marks": "0,6,111;55,69,114;113,118,105;124,128,107;161,168,108",
    "pre": []
   },
   {
@@ -54701,6 +54857,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-04",
    "kind": "finding",
+   "marks": "4,14,113;103,107,105;202,206,107;318,334,114",
    "pre": []
   },
   {
@@ -54712,6 +54869,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-04",
    "kind": "finding",
+   "marks": "63,68,105;103,117,114",
    "pre": []
   },
   {
@@ -54723,6 +54881,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-04",
    "kind": "finding",
+   "marks": "26,32,111;121,126,105",
    "pre": []
   },
   {
@@ -54734,6 +54893,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-04",
    "kind": "method",
+   "marks": "62,66,105;89,100,106;186,196,108;205,211,110;213,218,109;223,229,111",
    "pre": [
     {
      "id": "eisenhardt2015znf451.1",
@@ -54750,6 +54910,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-04",
    "kind": "method",
+   "marks": "55,59,105",
    "pre": []
   },
   {
@@ -55338,7 +55499,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-04",
    "kind": "finding",
-   "marks": "40,46,50;145,150,59;166,175,39",
+   "marks": "19,28,115;40,46,50;145,150,59;166,175,39",
    "pre": []
   },
   {
@@ -55598,6 +55759,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-04",
    "kind": "finding",
+   "marks": "0,6,111;71,76,105;88,97,108;150,160,113;210,225,114",
    "pre": [
     {
      "id": "eisenhardt2015znf451.1",
@@ -55622,7 +55784,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-04",
    "kind": "finding",
-   "marks": "105,112,15",
+   "marks": "52,58,111;105,112,15",
    "pre": []
   },
   {
@@ -55634,6 +55796,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-04",
    "kind": "finding",
+   "marks": "74,80,111",
    "pre": []
   },
   {
@@ -55645,6 +55808,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-04",
    "kind": "finding",
+   "marks": "0,6,111;29,33,105;43,52,115",
    "pre": []
   },
   {
@@ -55930,6 +56094,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-04",
    "kind": "finding",
+   "marks": "8,24,106;71,94,112",
    "pre": []
   },
   {
@@ -55941,6 +56106,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-04",
    "kind": "finding",
+   "marks": "18,25,108;116,123,109;136,142,110",
    "pre": [
     {
      "id": "pichler2002ranbp2.1",
@@ -55969,6 +56135,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-04",
    "kind": "finding",
+   "marks": "8,18,114;45,49,105;77,87,108",
    "pre": [
     {
      "id": "knipscheer2008ubc9.2",
@@ -57993,6 +58160,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-04",
    "kind": "interpretation",
+   "marks": "92,99,108",
    "pre": []
   },
   {
@@ -58004,6 +58172,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-04",
    "kind": "interpretation",
+   "marks": "61,68,108",
    "pre": [
     {
      "id": "pichler2017mechanistic.2",
@@ -58292,6 +58461,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-04",
    "kind": "method",
+   "marks": "16,26,106",
    "pre": []
   },
   {
@@ -58303,6 +58473,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-04",
    "kind": "method",
+   "marks": "42,53,106;138,142,105",
    "pre": [
     {
      "id": "pichler2004ranbp2.2",
@@ -58359,6 +58530,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-04",
    "kind": "finding",
+   "marks": "51,55,105;91,113,113;144,154,108;187,200,106",
    "pre": [
     {
      "id": "eisenhardt2015znf451.2",
@@ -58379,6 +58551,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-04",
    "kind": "finding",
+   "marks": "36,46,108;48,57,110;59,64,109;84,95,106;156,160,105",
    "pre": [
     {
      "id": "knipscheer2008ubc9.2",
@@ -58395,6 +58568,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-04",
    "kind": "finding",
+   "marks": "40,44,105;105,110,109;121,132,106;194,200,110",
    "pre": [
     {
      "id": "pichler2004ranbp2.3",
@@ -58419,6 +58593,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-04",
    "kind": "finding",
+   "marks": "30,40,108;74,78,105",
    "pre": []
   },
   {
@@ -58430,6 +58605,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-04",
    "kind": "method",
+   "marks": "17,28,106;70,75,105;143,150,108",
    "pre": []
   },
   {
@@ -58441,6 +58617,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-04",
    "kind": "review",
+   "marks": "62,72,108;91,98,109;107,113,110;115,121,111;263,267,105;277,286,115",
    "pre": [
     {
      "id": "pichler2002ranbp2.1",
@@ -59725,7 +59902,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-04",
    "kind": "finding",
-   "marks": "167,184,34",
+   "marks": "31,42,106;98,103,105;167,184,34",
    "pre": []
   },
   {
@@ -59737,7 +59914,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-04",
    "kind": "interpretation",
-   "marks": "61,81,35",
+   "marks": "13,24,106;61,81,35",
    "pre": []
   },
   {
@@ -60196,7 +60373,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "finding",
-   "marks": "0,12,24",
+   "marks": "0,12,24;133,138,105;250,261,106",
    "pre": []
   },
   {
@@ -60281,7 +60458,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "finding",
-   "marks": "29,44,40",
+   "marks": "29,44,40;119,124,105;178,184,111;192,199,108",
    "pre": [
     {
      "id": "eisenhardt2015znf451.1",
@@ -60302,7 +60479,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "finding",
-   "marks": "147,159,43;180,195,40;289,304,36",
+   "marks": "147,159,43;180,195,40;236,241,105;289,304,36",
    "pre": []
   },
   {
@@ -60314,7 +60491,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "finding",
-   "marks": "55,64,21;86,101,40",
+   "marks": "0,11,106;55,64,21;86,101,40;172,178,111",
    "pre": []
   },
   {
@@ -61657,6 +61834,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "method",
+   "marks": "18,22,105;57,64,108",
    "pre": [
     {
      "id": "eisenhardt2015znf451.2",
@@ -61673,6 +61851,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "finding",
+   "marks": "17,24,108;34,39,109;70,76,111;139,144,105",
    "pre": [
     {
      "id": "cappadocia2015znf451.2",
@@ -61689,7 +61868,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "finding",
-   "marks": "40,47,15",
+   "marks": "15,22,108;40,47,15;48,53,105;82,91,115",
    "pre": []
   },
   {
@@ -61701,6 +61880,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-03",
    "kind": "finding",
+   "marks": "134,140,111;166,171,109",
    "pre": []
   },
   {
@@ -62338,6 +62518,7 @@ window.MGA = {
    "status": "full text",
    "checked": "2026-12-04",
    "kind": "finding",
+   "marks": "185,194,115",
    "pre": []
   },
   {
@@ -66455,7 +66636,7 @@ window.MGA = {
     "focal-adhesion",
     "hi-c"
    ],
-   "marks": "36,44,7;65,81,31;222,226,32",
+   "marks": "36,44,7;65,81,31;222,226,32;551,560,115",
    "pre": [
     {
      "id": "belyaeva2017hotspots.1",
@@ -69812,6 +69993,361 @@ window.MGA = {
       }
      ]
     }
+   },
+   {
+    "id": "sumo",
+    "label": "SUMO",
+    "category": "signalling",
+    "definition": "Small ubiquitin-related modifier, a small protein that cells attach to other proteins to change their interactions, place or activity.",
+    "aliases": [
+     "small ubiquitin-related modifier",
+     "SUMO1",
+     "SUMO2",
+     "SUMO3",
+     "Smt3"
+    ],
+    "related": [
+     "sumoylation",
+     "ubiquitin"
+    ],
+    "levels": [
+     "molecule"
+    ],
+    "domains": [
+     "sumo",
+     "mechano-genomics"
+    ],
+    "xref": {
+     "mesh": [
+      {
+       "id": "D025841",
+       "label": "Small Ubiquitin-Related Modifier Proteins",
+       "match": "exact"
+      }
+     ]
+    }
+   },
+   {
+    "id": "sumoylation",
+    "label": "sumoylation",
+    "category": "signalling",
+    "definition": "The reversible attachment of SUMO to a lysine of a target protein by the E1, E2 and E3 enzymes.",
+    "aliases": [
+     "SUMOylation",
+     "SUMO modification",
+     "SUMO conjugation"
+    ],
+    "related": [
+     "sumo",
+     "ubc9",
+     "sumo-e3-ligase",
+     "sumo-protease"
+    ],
+    "levels": [
+     "molecule"
+    ],
+    "domains": [
+     "sumo",
+     "mechano-genomics"
+    ],
+    "xref": {
+     "go": [
+      {
+       "id": "GO:0016925",
+       "label": "protein sumoylation",
+       "match": "exact"
+      }
+     ],
+     "mesh": [
+      {
+       "id": "D058207",
+       "label": "Sumoylation",
+       "match": "exact"
+      }
+     ]
+    }
+   },
+   {
+    "id": "ubc9",
+    "label": "Ubc9",
+    "category": "signalling",
+    "definition": "The single E2 enzyme of the SUMO pathway, which carries activated SUMO and transfers it to substrates.",
+    "aliases": [
+     "UBE2I",
+     "SUMO E2",
+     "SUMO-conjugating enzyme"
+    ],
+    "related": [
+     "sumoylation",
+     "sumo-e3-ligase"
+    ],
+    "levels": [
+     "molecule"
+    ],
+    "domains": [
+     "sumo"
+    ],
+    "xref": {
+     "go": [
+      {
+       "id": "GO:0061656",
+       "label": "SUMO conjugating enzyme activity",
+       "match": "close"
+      }
+     ],
+     "mesh": [
+      {
+       "id": "D044763",
+       "label": "Ubiquitin-Conjugating Enzymes",
+       "match": "broader"
+      }
+     ]
+    }
+   },
+   {
+    "id": "sumo-e3-ligase",
+    "label": "SUMO E3 ligase",
+    "category": "signalling",
+    "definition": "An enzyme that speeds the transfer of SUMO from the loaded E2 to a substrate, often choosing which substrate.",
+    "aliases": [
+     "SUMO ligase",
+     "SUMO E3"
+    ],
+    "related": [
+     "ubc9",
+     "pias",
+     "ranbp2",
+     "znf451"
+    ],
+    "levels": [
+     "molecule"
+    ],
+    "domains": [
+     "sumo"
+    ],
+    "xref": {
+     "go": [
+      {
+       "id": "GO:0061665",
+       "label": "SUMO ligase activity",
+       "match": "exact"
+      }
+     ],
+     "mesh": [
+      {
+       "id": "D044767",
+       "label": "Ubiquitin-Protein Ligases",
+       "match": "broader"
+      }
+     ]
+    }
+   },
+   {
+    "id": "pias",
+    "label": "PIAS / SP-RING ligases",
+    "category": "signalling",
+    "definition": "The largest family of SUMO E3 ligases (PIAS1-4, yeast Siz1 and Siz2, Nse2/MMS21), built around an SP-RING domain.",
+    "aliases": [
+     "PIAS",
+     "Siz/PIAS",
+     "SP-RING",
+     "Siz1",
+     "Siz2"
+    ],
+    "broader": [
+     "sumo-e3-ligase"
+    ],
+    "levels": [
+     "molecule"
+    ],
+    "domains": [
+     "sumo"
+    ],
+    "xref": {
+     "mesh": [
+      {
+       "id": "D050828",
+       "label": "Protein Inhibitors of Activated STAT",
+       "match": "close"
+      }
+     ]
+    }
+   },
+   {
+    "id": "ranbp2",
+    "label": "RanBP2",
+    "category": "signalling",
+    "definition": "A large nuclear pore protein whose internal-repeat region acts as a SUMO E3 ligase without a RING domain.",
+    "aliases": [
+     "Nup358",
+     "RANBP2"
+    ],
+    "broader": [
+     "sumo-e3-ligase"
+    ],
+    "related": [
+     "nuclear-envelope"
+    ],
+    "levels": [
+     "molecule",
+     "envelope"
+    ],
+    "domains": [
+     "sumo"
+    ],
+    "xref": {
+     "mesh": [
+      {
+       "id": "D028861",
+       "label": "Nuclear Pore Complex Proteins",
+       "match": "broader"
+      }
+     ]
+    }
+   },
+   {
+    "id": "znf451",
+    "label": "ZNF451 family",
+    "category": "signalling",
+    "definition": "A vertebrate family of SUMO2/3-specific E3 ligases that work through a tandem SUMO-interacting motif and build SUMO chains.",
+    "aliases": [
+     "ZNF451",
+     "ZFP451",
+     "ZATT",
+     "KIAA1586"
+    ],
+    "broader": [
+     "sumo-e3-ligase"
+    ],
+    "related": [
+     "sim",
+     "sumo-chain"
+    ],
+    "levels": [
+     "molecule"
+    ],
+    "domains": [
+     "sumo"
+    ],
+    "xref_note": "no GO, MeSH, UBERON or CL term names this protein family; GO SUMO ligase activity (on sumo-e3-ligase) is the nearest."
+   },
+   {
+    "id": "sumo-protease",
+    "label": "SUMO protease",
+    "category": "signalling",
+    "definition": "An enzyme that matures SUMO precursors and cuts SUMO off its substrates or chains (SENP and Ulp families).",
+    "aliases": [
+     "SUMO isopeptidase",
+     "SENP",
+     "Ulp1",
+     "deSUMOylase"
+    ],
+    "related": [
+     "sumoylation"
+    ],
+    "levels": [
+     "molecule"
+    ],
+    "domains": [
+     "sumo"
+    ],
+    "xref": {
+     "go": [
+      {
+       "id": "GO:0016929",
+       "label": "deSUMOylase activity",
+       "match": "exact"
+      }
+     ]
+    }
+   },
+   {
+    "id": "sim",
+    "label": "SUMO-interacting motif",
+    "category": "signalling",
+    "definition": "A short hydrophobic stretch in a protein that binds SUMO without a covalent bond.",
+    "aliases": [
+     "SIM",
+     "SUMO-binding motif",
+     "tandem SIM"
+    ],
+    "related": [
+     "sumo",
+     "znf451"
+    ],
+    "levels": [
+     "molecule"
+    ],
+    "domains": [
+     "sumo"
+    ],
+    "xref": {
+     "go": [
+      {
+       "id": "GO:0032183",
+       "label": "SUMO binding",
+       "match": "related"
+      }
+     ]
+    }
+   },
+   {
+    "id": "sumo-chain",
+    "label": "SUMO chain",
+    "category": "signalling",
+    "definition": "A chain of SUMO molecules linked to one another, mostly SUMO2/3 joined through a lysine near their N-terminus.",
+    "aliases": [
+     "poly-SUMO chain",
+     "polySUMO",
+     "polysumoylation"
+    ],
+    "broader": [
+     "sumoylation"
+    ],
+    "levels": [
+     "molecule"
+    ],
+    "domains": [
+     "sumo"
+    ],
+    "xref_note": "GO has no term for SUMO chain formation; protein sumoylation (on sumoylation) is the nearest."
+   },
+   {
+    "id": "ubiquitin",
+    "label": "ubiquitin",
+    "category": "signalling",
+    "definition": "A small protein attached to other proteins, alone or in chains, often to mark them for degradation.",
+    "aliases": [
+     "ubiquitination",
+     "ubiquitylation"
+    ],
+    "related": [
+     "sumo"
+    ],
+    "levels": [
+     "molecule"
+    ],
+    "domains": [
+     "sumo",
+     "tgfb",
+     "mechano-genomics"
+    ],
+    "xref": {
+     "go": [
+      {
+       "id": "GO:0016567",
+       "label": "protein ubiquitination",
+       "match": "close"
+      }
+     ],
+     "mesh": [
+      {
+       "id": "D054875",
+       "label": "Ubiquitination",
+       "match": "close"
+      }
+     ]
+    }
    }
   ],
   "sources": {
@@ -69827,7 +70363,7 @@ window.MGA = {
     "archive": "2026-08-05",
     "doi": "10.5281/zenodo.21844811",
     "from": "https://current.geneontology.org/ontology/go-basic.obo",
-    "checked": "2026-12-03"
+    "checked": "2026-12-04"
    },
    "mesh": {
     "name": "Medical Subject Headings (MeSH)",
@@ -69835,7 +70371,7 @@ window.MGA = {
     "url": "https://www.nlm.nih.gov/mesh/",
     "note": "Source: U.S. National Library of Medicine. The atlas is not endorsed by the NLM.",
     "from": "NCBI E-utilities, db=mesh (the MeSH of PubMed)",
-    "checked": "2026-12-03"
+    "checked": "2026-12-04"
    },
    "uberon": {
     "name": "Uberon anatomy ontology",
@@ -69846,7 +70382,7 @@ window.MGA = {
     ],
     "release": "2026-11-05",
     "from": "EBI OLS4",
-    "checked": "2026-12-03"
+    "checked": "2026-12-04"
    },
    "cl": {
     "name": "Cell Ontology",
@@ -69857,7 +70393,7 @@ window.MGA = {
     ],
     "release": "2026-11-13",
     "from": "EBI OLS4",
-    "checked": "2026-12-03"
+    "checked": "2026-12-04"
    }
   },
   "reviewed": null

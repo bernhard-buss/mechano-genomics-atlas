@@ -2,6 +2,13 @@
 
 Newest version first. Each entry says what you can do or see differently.
 
+## 0.15.1 — 2026-12-04
+
+Data:
+
+- **SUMO words in the glossary**: 11 new terms (SUMO, sumoylation, Ubc9, SUMO E3 ligase, the PIAS family, RanBP2, ZNF451, SUMO protease, SUMO-interacting motif, SUMO chain and ubiquitin) are now marked in the SUMO claims and link to Gene Ontology and MeSH, so far fewer SUMO claims are left without a term (44, down from 113).
+- **A method that builds on a method**: the method of the Knipscheer 2009 chapter now links to the Pichler 2008 method it reuses (224 such links in the atlas).
+
 ## 0.15.0 — 2026-12-04
 
 Features:
