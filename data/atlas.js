@@ -10214,7 +10214,15 @@ window.MGA = {
    "authors": [
     [
      "Melchior",
-     "F"
+     "Frauke"
+    ],
+    [
+     "Schergaut",
+     "Marion"
+    ],
+    [
+     "Pichler",
+     "Andrea"
     ]
    ],
    "year": 2003,
@@ -15123,7 +15131,20 @@ window.MGA = {
    "pmid": "21222281",
    "openalex": "W4248938880",
    "field": "sumo/enzymes",
-   "role": "other"
+   "role": "other",
+   "figures": [
+    {
+     "id": "maderbock2010control.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1007/978-1-4419-6676-6_13",
+     "link_level": "paper",
+     "caption": "The SUMO cycle: processing of the precursor, activation, transfer to the E2, attachment to a substrate, and later cleavage.",
+     "caption_source": "own"
+    }
+   ]
   },
   {
    "key": "mazumder2010organization",
@@ -28686,39 +28707,39 @@ window.MGA = {
   },
   {
    "key": "bockelmann2021lnk",
-   "first": "Lukas Clemens Böckelmann",
+   "first": "Böckelmann",
    "authors": [
     [
-     "Lukas Clemens Böckelmann",
-     ""
+     "Böckelmann",
+     "Lukas Clemens"
     ],
     [
-     "Titiksha Basu",
-     ""
+     "Basu",
+     "Titiksha"
     ],
     [
-     "Albert Gründer",
-     ""
+     "Gründer",
+     "Albert"
     ],
     [
-     "Wei Wang",
-     ""
+     "Wang",
+     "Wei"
     ],
     [
-     "Jan Breucker",
-     ""
+     "Breucker",
+     "Jan"
     ],
     [
-     "Sandra Kaiser",
-     ""
+     "Kaiser",
+     "Sandra"
     ],
     [
-     "Andrea Pichler",
-     ""
+     "Pichler",
+     "Andrea"
     ],
     [
-     "Heike Luise Pahl",
-     ""
+     "Pahl",
+     "Heike Luise"
     ]
    ],
    "year": 2020,
@@ -29969,11 +29990,11 @@ window.MGA = {
   },
   {
    "key": "urrutia2021satb2",
-   "first": "Antonio Urrutia",
+   "first": "Urrutia",
    "authors": [
     [
-     "Antonio Urrutia",
-     "Gustavo"
+     "Urrutia",
+     "Gustavo Antonio"
     ],
     [
      "Ramachandran",
@@ -30056,7 +30077,7 @@ window.MGA = {
      "thumb": "data/figures/urrutia2021satb2.f1.thumb.webp",
      "w": 662,
      "h": 800,
-     "attribution": "Antonio Urrutia et al., Genes & Development (2021), Fig. 1, doi:10.1101/gad.345843.120, CC BY-NC 4.0",
+     "attribution": "Urrutia et al., Genes & Development (2021), Fig. 1, doi:10.1101/gad.345843.120, CC BY-NC 4.0",
      "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/"
     }
    ],
@@ -34268,12 +34289,8 @@ window.MGA = {
   },
   {
    "key": "petrova2025epidermis",
-   "first": "N.I. Lobachevsky State University of Nizhny Novgorod",
+   "first": "Petrova",
    "authors": [
-    [
-     "N.I. Lobachevsky State University of Nizhny Novgorod",
-     "Nizhny Novgorod, Russian Federation"
-    ],
     [
      "Petrova",
      "K.S."
@@ -34283,64 +34300,32 @@ window.MGA = {
      "N.K."
     ],
     [
-     "N.I. Lobachevsky State University of Nizhny Novgorod",
-     "Nizhny Novgorod, Russian Federation"
-    ],
-    [
      "Proidakova",
      "E.V."
-    ],
-    [
-     "N.I. Lobachevsky State University of Nizhny Novgorod",
-     "Nizhny Novgorod, Russian Federation"
     ],
     [
      "Karpenko",
      "A.A."
     ],
     [
-     "Kstovskaya Central District Hospital",
-     "Kstovo, Russian Federation"
-    ],
-    [
      "Sovetsky",
      "A.A."
-    ],
-    [
-     "A.V. Gaponov-Grekhov Institute of Applied Physics of the Russian Academy of Sciences",
-     "Nizhny Novgorod, Russian Federation"
     ],
     [
      "Goeva",
      "O.N."
     ],
     [
-     "N.I. Lobachevsky State University of Nizhny Novgorod",
-     "Nizhny Novgorod, Russian Federation"
-    ],
-    [
      "Guruli",
      "G.G."
-    ],
-    [
-     "N.I. Lobachevsky State University of Nizhny Novgorod",
-     "Nizhny Novgorod, Russian Federation"
     ],
     [
      "Brueva",
      "M.A."
     ],
     [
-     "A.V. Gaponov-Grekhov Institute of Applied Physics of the Russian Academy of Sciences",
-     "Nizhny Novgorod, Russian Federation"
-    ],
-    [
      "Korobova",
      "A.A."
-    ],
-    [
-     "N.I. Lobachevsky State University of Nizhny Novgorod",
-     "Nizhny Novgorod, Russian Federation"
     ]
    ],
    "year": 2025,

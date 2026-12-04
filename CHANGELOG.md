@@ -2,6 +2,13 @@
 
 Newest version first. Each entry says what you can do or see differently.
 
+## 0.14.2 — 2026-12-04
+
+Data:
+
+- **First-author names and credits corrected** for three papers whose Crossref records had put a given name or an affiliation in the family-name field: Böckelmann 2021 (hereditary thrombocythemia; the surname was previously shown as "Lukas Clemens Böckelmann"), Urrutia 2021 (ZFP451 and SATB2; the figure credit now starts "Urrutia et al."), and Petrova 2025 (epidermal thickness by OCT; the name had been a 52-character affiliation). The three authors of Melchior 2003 (SUMO ligases and nuclear pores) are now listed in full. The Böckelmann key stays `bockelmann2021lnk` (the issue is April 2021); the year shown is 2020, the online date in Crossref, which has no print date — the same convention as other online-versus-issue keys.
+- **The Maderböck 2010 chapter now has its figure** (Fig. 1, the SUMO conjugation cycle), a card that opens the publisher (the chapter is not open access). Claims were not drawn: the PDF's text layer does not extract.
+
 ## 0.14.1 — 2026-12-04
 
 What you see:
