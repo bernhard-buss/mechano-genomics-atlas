@@ -47710,6 +47710,30 @@ window.MGA = {
    "pre": []
   },
   {
+   "id": "pichler2002ranbp2.4",
+   "paper": "pichler2002ranbp2",
+   "n": 4,
+   "text": "Method: recombinant SUMO1, the E1 subunits Aos1 and Uba2, the E2 Ubc9, and RanBP2 fragments are expressed in E. coli and purified into transport buffer (TB: 20 mM HEPES, 110 mM K-acetate, 2 mM Mg-acetate, 0.5 mM EGTA) for use in in vitro modification assays.",
+   "where": "Experimental Procedures, Expression and Purification of Recombinant Proteins",
+   "status": "full text",
+   "checked": "2026-12-04",
+   "kind": "method",
+   "marks": "20,25,105;65,69,107;75,81,110",
+   "pre": []
+  },
+  {
+   "id": "pichler2002ranbp2.5",
+   "paper": "pichler2002ranbp2",
+   "n": 5,
+   "text": "Method: an in vitro SUMO1 modification assay in a 20 μl reaction in transport buffer with protease inhibitors and 1 mM DTT, supplemented with 0.05% Tween and 0.2 mg/ml ovalbumin when enzyme concentrations are low, incubated at 30 or 37 °C and stopped with Laemmli buffer; thioester reactions are run separately in 20 mM Tris (pH 7.6), 50 mM NaCl, 10 mM MgCl2, protease inhibitors and 0.1 mM DTT.",
+   "where": "Experimental Procedures, In Vitro SUMOylation Assay",
+   "status": "full text",
+   "checked": "2026-12-04",
+   "kind": "method",
+   "marks": "20,25,105",
+   "pre": []
+  },
+  {
    "id": "sauermann2002clsm.1",
    "paper": "sauermann2002clsm",
    "n": 1,
@@ -48719,6 +48743,40 @@ window.MGA = {
    ]
   },
   {
+   "id": "pichler2004ranbp2.5",
+   "paper": "pichler2004ranbp2",
+   "n": 5,
+   "text": "Method: RanBP2 catalytic fragments including GST-IR1+M (residues 2633–2711) and related IR deletions are expressed in E. coli, and SUMO1, Aos1, Uba2 and Ubc9 are purified as described in Pichler et al. 2002.",
+   "where": "Methods, Plasmids; Expression and purification of recombinant proteins",
+   "status": "full text",
+   "checked": "2026-12-04",
+   "kind": "method",
+   "marks": "8,14,110;131,136,105;153,157,107",
+   "pre": [
+    {
+     "id": "pichler2002ranbp2.4",
+     "where": "Methods, Expression and purification of recombinant proteins: Purification of SUMO1, Aos1, Uba2 and Ubc9 was done as described (ref. 18, Pichler et al. 2002)"
+    }
+   ]
+  },
+  {
+   "id": "pichler2004ranbp2.6",
+   "paper": "pichler2004ranbp2",
+   "n": 6,
+   "text": "Method: in vitro SUMOylation is done as described in Pichler et al. 2002, in a 20 μl reaction in transport buffer with protease inhibitors, 1 mM DTT, 0.05% Tween and 0.2 mg/ml ovalbumin, at 30 °C for 30 min, using stated amounts of substrate, Ubc9, E1, SUMO1 and RanBP2 fragment.",
+   "where": "Methods, In vitro SUMOylation",
+   "status": "full text",
+   "checked": "2026-12-04",
+   "kind": "method",
+   "marks": "17,28,106;243,247,107;253,258,105;263,269,110",
+   "pre": [
+    {
+     "id": "pichler2002ranbp2.5",
+     "where": "Methods, In vitro SUMOylation: In vitro SUMOylation was done as described (ref. 18, Pichler et al. 2002)"
+    }
+   ]
+  },
+  {
    "id": "williams2004postbake.1",
    "paper": "williams2004postbake",
    "n": 1,
@@ -48795,7 +48853,12 @@ window.MGA = {
    "checked": "2026-12-04",
    "kind": "method",
    "marks": "25,41,106;77,82,105",
-   "pre": []
+   "pre": [
+    {
+     "id": "pichler2002ranbp2.4",
+     "where": "Methods: the coding sequence for human mature SUMO1 (amino acids 1–97) was obtained by PCR amplification from pET11SUMO1ΔC4 (Pichler et al., 2002)"
+    }
+   ]
   },
   {
    "id": "bossis2005fret.2",
@@ -48819,7 +48882,12 @@ window.MGA = {
    "checked": "2026-12-04",
    "kind": "method",
    "marks": "73,77,107",
-   "pre": []
+   "pre": [
+    {
+     "id": "pichler2004ranbp2.5",
+     "where": "Results: assays were set up with wt His-Ubc9 or several single point mutants (Pichler et al., 2004) and were compared for modification rates; only the N85Q mutant is impaired for RanGAP1 modification"
+    }
+   ]
   },
   {
    "id": "debacqchainiaux2005uvb.1",
@@ -49099,7 +49167,12 @@ window.MGA = {
    "checked": "2026-12-04",
    "kind": "finding",
    "marks": "0,15,106;42,51,115",
-   "pre": []
+   "pre": [
+    {
+     "id": "pichler2002ranbp2.5",
+     "where": "Methods, In vitro SUMOylation and ubiquitination and thioester bond formation: Small-scale in vitro SUMOylation assays were done as described (ref. 31, Pichler et al. 2002); E2-25K–ubiquitin thioester and chain formation assays were essentially done as described (ref. 31), using Uba1 and ubiquitin instead of Aos1–Uba2 and SUMO1"
+    }
+   ]
   },
   {
    "id": "pichler2005e225k.3",
@@ -49124,6 +49197,23 @@ window.MGA = {
    "kind": "finding",
    "marks": "210,225,106",
    "pre": []
+  },
+  {
+   "id": "pichler2005e225k.5",
+   "paper": "pichler2005e225k",
+   "n": 5,
+   "text": "Method: E2-25K is expressed in E. coli as a GST fusion, purified by glutathione affinity and size exclusion after TEV cleavage, and SUMO-modified on a large scale with E1, Ubc9 and SUMO to prepare E2-25K*SUMO1 conjugates for crystallization; small-scale in vitro SUMOylation assays are done as described in Pichler et al. 2002.",
+   "where": "Methods, In vitro SUMOylation and ubiquitination and thioester bond formation; Expression and purification of E2-25K*SUMO1 conjugates for crystallization",
+   "status": "full text",
+   "checked": "2026-12-04",
+   "kind": "method",
+   "marks": "132,145,106;172,176,107;181,185,105",
+   "pre": [
+    {
+     "id": "pichler2002ranbp2.5",
+     "where": "Methods, In vitro SUMOylation and ubiquitination and thioester bond formation: Small-scale in vitro SUMOylation assays were done as described (ref. 31, Pichler et al. 2002)"
+    }
+   ]
   },
   {
    "id": "ha2005facial.1",
@@ -50002,6 +50092,48 @@ window.MGA = {
     {
      "id": "pichler2005e225k.3",
      "where": "Results, A beta-Hairpin Explains the Different Outcome of E2-25K and Ubc9 Sumoylation: the structure of Ubc9*SUMO is compared with that of E2-25K*SUMO (Pichler et al., 2005), and the conjugated SUMOs hardly overlap (Fig. 6C)"
+    }
+   ]
+  },
+  {
+   "id": "knipscheer2008ubc9.4",
+   "paper": "knipscheer2008ubc9",
+   "n": 4,
+   "text": "Method: Ubc9 is expressed in E. coli and purified on a POROS S column and by Superdex 75 gel filtration; SUMO, Aos1-Uba2, GST-Sp100, GST-HDAC4, E2-25K, RanGAP1, RanBP2ΔFG and PIAS1 are purified as described in Pichler et al. 2002, 2004 and 2005; SUMO-modified Ubc9 is prepared on a large scale for biochemical and structural work.",
+   "where": "Experimental Procedures, Protein Expression and Purification; Ubc9*SUMO Purification and Crystallization",
+   "status": "full text",
+   "checked": "2026-12-04",
+   "kind": "method",
+   "marks": "8,12,107;105,109,105;137,142,27;161,170,110;175,180,109;246,259,106",
+   "pre": [
+    {
+     "id": "pichler2002ranbp2.4",
+     "where": "Experimental Procedures, Protein Expression and Purification: Purification of SUMO, Aos1-Uba2, GST-Sp100, GST-HDAC4, E2-25K, RanGAP1, RanBP2ΔFG and PIAS1 was as described (Pichler et al., 2002, 2005, 2004)"
+    },
+    {
+     "id": "pichler2004ranbp2.5",
+     "where": "Experimental Procedures, Protein Expression and Purification: Purification of SUMO, Aos1-Uba2, GST-Sp100, GST-HDAC4, E2-25K, RanGAP1, RanBP2ΔFG and PIAS1 was as described (Pichler et al., 2002, 2005, 2004)"
+    },
+    {
+     "id": "pichler2005e225k.5",
+     "where": "Experimental Procedures, Protein Expression and Purification: Purification of SUMO, Aos1-Uba2, GST-Sp100, GST-HDAC4, E2-25K, RanGAP1, RanBP2ΔFG and PIAS1 was as described (Pichler et al., 2002, 2005, 2004)"
+    }
+   ]
+  },
+  {
+   "id": "knipscheer2008ubc9.5",
+   "paper": "knipscheer2008ubc9",
+   "n": 5,
+   "text": "Method: multiple- and single-turnover in vitro sumoylation and thioester-bond formation assays for Ubc9 and E2-25K, performed as described in Pichler et al. 2002, with single-turnover after generating the E2–SUMO thioester, inactivating E1 with EDTA, and diluting before adding substrate; and an in vivo sumoylation assay that enriches His-tagged Ubc9 conjugates from transfected cells or yeast on Ni-NTA.",
+   "where": "Experimental Procedures, Multiple and Single Turnover In Vitro Sumoylation and Thioester Bond Formation; In Vivo Sumoylation Assays",
+   "status": "full text",
+   "checked": "2026-12-04",
+   "kind": "method",
+   "marks": "47,58,106;99,103,107;208,212,105",
+   "pre": [
+    {
+     "id": "pichler2002ranbp2.5",
+     "where": "Experimental Procedures, Multiple and Single Turnover In Vitro Sumoylation and Thioester Bond Formation: In vitro modification and thioester bond formation assays for Ubc9 and E2-25K were performed as described (Pichler et al., 2002)"
     }
    ]
   },
@@ -52657,7 +52789,20 @@ window.MGA = {
    "checked": "2026-12-04",
    "kind": "finding",
    "marks": "0,10,106;11,15,107;28,38,114",
-   "pre": []
+   "pre": [
+    {
+     "id": "pichler2002ranbp2.4",
+     "where": "Methods: proteins were purified from E. coli as described (Johnson and Gupta, 2001; Pichler et al., 2002)"
+    },
+    {
+     "id": "pichler2002ranbp2.5",
+     "where": "Methods: In vitro sumoylation and thioester formation assays were performed as described (Knipscheer et al., 2008; Pichler et al., 2002)"
+    },
+    {
+     "id": "knipscheer2008ubc9.5",
+     "where": "Methods: In vitro sumoylation and thioester formation assays were performed as described (Knipscheer et al., 2008; Pichler et al., 2002)"
+    }
+   ]
   },
   {
    "id": "jain2013modular.1",
@@ -54846,7 +54991,20 @@ window.MGA = {
    "checked": "2026-12-04",
    "kind": "finding",
    "marks": "0,6,111;55,69,114;113,118,105;124,128,107;161,168,108",
-   "pre": []
+   "pre": [
+    {
+     "id": "pichler2002ranbp2.5",
+     "where": "Online Methods, Multi- and single-turnover SUMOylation reactions: Multiturnover reactions were performed as previously described (refs 27, 28, 35: Pichler et al. 2004, Pichler et al. 2002, Knipscheer et al. 2008), with a slightly modified reaction buffer"
+    },
+    {
+     "id": "pichler2004ranbp2.6",
+     "where": "Online Methods, Multi- and single-turnover SUMOylation reactions: Multiturnover reactions were performed as previously described (refs 27, 28, 35: Pichler et al. 2004, Pichler et al. 2002, Knipscheer et al. 2008), with a slightly modified reaction buffer"
+    },
+    {
+     "id": "knipscheer2008ubc9.5",
+     "where": "Online Methods, Multi- and single-turnover SUMOylation reactions: Multiturnover reactions were performed as previously described (refs 27, 28, 35), with a slightly modified reaction buffer"
+    }
+   ]
   },
   {
    "id": "eisenhardt2015znf451.2",
@@ -54883,6 +55041,60 @@ window.MGA = {
    "kind": "finding",
    "marks": "26,32,111;121,126,105",
    "pre": []
+  },
+  {
+   "id": "eisenhardt2015znf451.5",
+   "paper": "eisenhardt2015znf451",
+   "n": 5,
+   "text": "Method: N-terminal ZNF451 fragments are expressed in E. coli as 6×His-MBP fusions (in zinc-supplemented medium when a zinc-finger domain is present), purified by nickel affinity and size exclusion, and flash frozen; mammalian SUMO E1, Ubc9, SUMO proteins and GST-RanBP2ΔFG are purified as previously described in Pichler et al. 2002 and 2004 and Knipscheer et al. 2008.",
+   "where": "Online Methods, Protein purification",
+   "status": "full text",
+   "checked": "2026-12-04",
+   "kind": "method",
+   "marks": "19,25,111;226,230,105;235,239,107;263,272,110",
+   "pre": [
+    {
+     "id": "pichler2002ranbp2.4",
+     "where": "Online Methods, Protein purification: Purification of mammalian SUMO E1 (Aos1/Uba2), SUMO E2 (Ubc9), SUMO proteins and GST-RanBP2ΔFG have been previously described (refs 27, 28, 35: Pichler et al. 2004, Pichler et al. 2002, Knipscheer et al. 2008)"
+    },
+    {
+     "id": "pichler2004ranbp2.5",
+     "where": "Online Methods, Protein purification: Purification of mammalian SUMO E1 (Aos1/Uba2), SUMO E2 (Ubc9), SUMO proteins and GST-RanBP2ΔFG have been previously described (refs 27, 28, 35: Pichler et al. 2004, Pichler et al. 2002, Knipscheer et al. 2008)"
+    },
+    {
+     "id": "knipscheer2008ubc9.4",
+     "where": "Online Methods, Protein purification: Purification of mammalian SUMO E1 (Aos1/Uba2), SUMO E2 (Ubc9), SUMO proteins and GST-RanBP2ΔFG have been previously described (refs 27, 28, 35: Pichler et al. 2004, Pichler et al. 2002, Knipscheer et al. 2008)"
+    }
+   ]
+  },
+  {
+   "id": "eisenhardt2015znf451.6",
+   "paper": "eisenhardt2015znf451",
+   "n": 6,
+   "text": "Method: multi- and single-turnover in vitro SUMOylation reactions are performed as previously described in Pichler et al. 2002 and 2004 and Knipscheer et al. 2008, in a slightly modified buffer; SUMOylated Ubc9 is purified as in Knipscheer et al. 2008.",
+   "where": "Online Methods, Multi- and single-turnover SUMOylation reactions; SUMO(2)ylated Ubc9 was purified as previously described",
+   "status": "full text",
+   "checked": "2026-12-04",
+   "kind": "method",
+   "marks": "44,55,106;206,210,107",
+   "pre": [
+    {
+     "id": "pichler2002ranbp2.5",
+     "where": "Online Methods, Multi- and single-turnover SUMOylation reactions: Multiturnover reactions were performed as previously described (refs 27, 28, 35: Pichler et al. 2004, Pichler et al. 2002, Knipscheer et al. 2008), with a slightly modified reaction buffer; single-turnover reactions as previously described (refs 28, 35)"
+    },
+    {
+     "id": "pichler2004ranbp2.6",
+     "where": "Online Methods, Multi- and single-turnover SUMOylation reactions: Multiturnover reactions were performed as previously described (refs 27, 28, 35: Pichler et al. 2004, Pichler et al. 2002, Knipscheer et al. 2008), with a slightly modified reaction buffer"
+    },
+    {
+     "id": "knipscheer2008ubc9.5",
+     "where": "Online Methods, Multi- and single-turnover SUMOylation reactions: Multiturnover reactions were performed as previously described (refs 27, 28, 35); single-turnover reactions as previously described (refs 28, 35)"
+    },
+    {
+     "id": "knipscheer2008ubc9.4",
+     "where": "Online Methods: SUMO(2)ylated Ubc9 was purified as previously described (ref. 35, Knipscheer et al. 2008)"
+    }
+   ]
   },
   {
    "id": "eisenhardt2016paralog.1",
@@ -55772,6 +55984,38 @@ window.MGA = {
     {
      "id": "cappadocia2015znf451.3",
      "where": "Results: the tandem SIM mechanism, one SIM for the donor SUMO and one for the backside SUMO on the E2 (Cappadocia et al., 2015; Eisenhardt et al., 2015), is tested for PML-III sumoylation (Fig. 2)"
+    },
+    {
+     "id": "pichler2002ranbp2.4",
+     "where": "Methods: the expression and purification of mammalian SUMO E1 (Aos1-Uba2), SUMO E2 (Ubc9), SUMO paralogs and substrates have been previously described (Eisenhardt et al., 2015; Knipscheer et al., 2008; Pichler et al., 2002; Pichler et al., 2004)"
+    },
+    {
+     "id": "pichler2002ranbp2.5",
+     "where": "Methods, In vitro sumoylation reactions: In vitro sumoylation reactions were performed as described before (Eisenhardt et al., 2015; Knipscheer et al., 2008; Pichler et al., 2002; Pichler et al., 2004) with a slightly modified reaction buffer"
+    },
+    {
+     "id": "pichler2004ranbp2.5",
+     "where": "Methods: the expression and purification of mammalian SUMO E1, E2, SUMO paralogs and substrates have been previously described (Eisenhardt et al., 2015; Knipscheer et al., 2008; Pichler et al., 2002; Pichler et al., 2004)"
+    },
+    {
+     "id": "pichler2004ranbp2.6",
+     "where": "Methods, In vitro sumoylation reactions: In vitro sumoylation reactions were performed as described before (Eisenhardt et al., 2015; Knipscheer et al., 2008; Pichler et al., 2002; Pichler et al., 2004) with a slightly modified reaction buffer"
+    },
+    {
+     "id": "knipscheer2008ubc9.4",
+     "where": "Methods: the expression and purification of mammalian SUMO E1, E2, SUMO paralogs and substrates have been previously described (Eisenhardt et al., 2015; Knipscheer et al., 2008; Pichler et al., 2002; Pichler et al., 2004)"
+    },
+    {
+     "id": "knipscheer2008ubc9.5",
+     "where": "Methods, In vitro sumoylation reactions: In vitro sumoylation reactions were performed as described before (Eisenhardt et al., 2015; Knipscheer et al., 2008; Pichler et al., 2002; Pichler et al., 2004) with a slightly modified reaction buffer"
+    },
+    {
+     "id": "eisenhardt2015znf451.5",
+     "where": "Methods: the expression and purification of mammalian SUMO E1, E2, SUMO paralogs, substrates and ZNF-N mutants have been previously described (Eisenhardt et al., 2015; Knipscheer et al., 2008; Pichler et al., 2002; Pichler et al., 2004)"
+    },
+    {
+     "id": "eisenhardt2015znf451.6",
+     "where": "Methods, In vitro sumoylation reactions: In vitro sumoylation reactions were performed as described before (Eisenhardt et al., 2015; Knipscheer et al., 2008; Pichler et al., 2002; Pichler et al., 2004) with a slightly modified reaction buffer"
     }
    ]
   },
@@ -58606,7 +58850,20 @@ window.MGA = {
    "checked": "2026-12-04",
    "kind": "method",
    "marks": "17,28,106;70,75,105;143,150,108",
-   "pre": []
+   "pre": [
+    {
+     "id": "pichler2002ranbp2.4",
+     "where": "Section 2.2: Proteins are expressed recombinantly and purified as described (Eisenhardt et al., 2015; Knipscheer et al., 2008; Pichler et al., 2002; Werner et al., 2009)"
+    },
+    {
+     "id": "knipscheer2008ubc9.4",
+     "where": "Section 2.2: Proteins are expressed recombinantly and purified as described (Eisenhardt et al., 2015; Knipscheer et al., 2008; Pichler et al., 2002; Werner et al., 2009)"
+    },
+    {
+     "id": "eisenhardt2015znf451.5",
+     "where": "Section 2.2: Proteins are expressed recombinantly and purified as described (Eisenhardt et al., 2015; Knipscheer et al., 2008; Pichler et al., 2002; Werner et al., 2009)"
+    }
+   ]
   },
   {
    "id": "eisenhardt2019sumoconjugating.6",
@@ -59903,7 +60160,20 @@ window.MGA = {
    "checked": "2026-12-04",
    "kind": "finding",
    "marks": "31,42,106;98,103,105;167,184,34",
-   "pre": []
+   "pre": [
+    {
+     "id": "pichler2004ranbp2.5",
+     "where": "Letter; Fig. 2: addition of the E3 ligases IR1+M (ref. 11, Pichler et al. 2004), PIAS1 or ZNF451-N led to sumoylation of GST-NFE2-WT but not the NFE2-K368X mutant; IR1+M is the catalytic core domain of RanBP2"
+    },
+    {
+     "id": "pichler2004ranbp2.2",
+     "where": "Letter: IR1+M, the catalytic core domain of the E3 enzyme RanBP2, has high SUMO ligase activity but low substrate specificity (ref. 11, Pichler et al. 2004)"
+    },
+    {
+     "id": "koidl2016pml.1",
+     "where": "Letter; Fig. 2: addition of the E3 ligases IR1+M, PIAS1 or ZNF451-N (ref. 13, Koidl et al. 2016) led to sumoylation of GST-NFE2-WT but not the NFE2-K368X mutant"
+    }
+   ]
   },
   {
    "id": "bockelmann2021lnk.3",
@@ -60467,6 +60737,10 @@ window.MGA = {
     {
      "id": "cappadocia2015znf451.2",
      "where": "Results: ZNF451 was recently characterised as a bona fide SUMO E3 ligase with a marked preference for SUMO2 conjugation (Cappadocia et al. 2015; Eisenhardt et al. 2015)"
+    },
+    {
+     "id": "eisenhardt2015znf451.5",
+     "where": "Materials and methods, In vitro SUMOylation assay: recombinant SATB2wt, SATB2K → R, and ZFP451-N (6xHis-MBP-ZNF451 amino acids 2–246) (Eisenhardt et al. 2015) were purified and used at equimolar concentrations"
     }
    ]
   },

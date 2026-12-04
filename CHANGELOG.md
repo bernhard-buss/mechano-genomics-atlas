@@ -2,6 +2,12 @@
 
 Newest version first. Each entry says what you can do or see differently.
 
+## 0.15.2 — 2026-12-04
+
+Data:
+
+- **The SUMO protocols that later papers reuse are now drawn as method claims**, and the claims that follow them link to those methods: protein purification and the in vitro SUMOylation assay of Pichler 2002, the RanBP2 catalytic fragments of Pichler 2004, E2-25K preparation in Pichler 2005, Ubc9 and the single-turnover assays of Knipscheer 2008, and the ZNF451 fragment work of Eisenhardt 2015 (nine new method claims; 1,146 claims in the atlas, 262 links from a claim to an earlier one it builds on, up from 224).
+
 ## 0.15.1 — 2026-12-04
 
 Data:
