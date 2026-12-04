@@ -2,6 +2,13 @@
 
 Newest version first. Each entry says what you can do or see differently.
 
+## 0.14.7 — 2026-12-04
+
+Data:
+
+- **Three more papers from Andrea Pichler's published corpus** (521 in the atlas, up from 518; 1,132 claims, up from 1,115), all in *SUMO enzymes, E3 ligases and chain assembly*: an encyclopedia entry on SUMO modification (Melchior and Pichler 2004), a book chapter that reviews the first SUMO E3 ligases, PIAS, RanBP2 and Pc2 (Pichler and Melchior 2004), and a methods chapter on in vitro assays that tell a true E3 ligase from a cofactor (Eisenhardt 2019).
+- **Figures for two of them** as cards (811 figures in all, up from 805; 493 of 521 papers show a figure). The 2004 chapter has no DOI to link a figure card to, so it lists none.
+
 ## 0.14.6 — 2026-12-04
 
 Data:

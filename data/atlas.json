@@ -10675,6 +10675,85 @@
    }
   },
   {
+   "key": "melchior2004sumo",
+   "first": "Melchior",
+   "authors": [
+    [
+     "Melchior",
+     "Frauke"
+    ],
+    [
+     "Pichler",
+     "Andrea"
+    ]
+   ],
+   "year": 2004,
+   "title": "SUMO Modification",
+   "venue": "Encyclopedia of Biological Chemistry",
+   "doi": "10.1016/b0-12-443710-9/00647-5",
+   "openalex": "W4242961742",
+   "field": "sumo/enzymes",
+   "role": "other",
+   "gap_aim": {
+    "gap": "Reversible attachment of SUMO regulates many proteins, and the enzymes and rules behind it needed a concise overview for a general reference work.",
+    "aim": "To summarise the SUMO family, the enzymes that attach and remove SUMO, and what is known of its targets.",
+    "basis": "inferred"
+   },
+   "figures": [
+    {
+     "id": "melchior2004sumo.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "melchior2004sumo.1"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1016/b0-12-443710-9/00647-5",
+     "link_level": "paper",
+     "caption": "Structures of ubiquitin and SUMO1 side by side, with the C-terminal double glycine that attaches to substrates.",
+     "caption_source": "own"
+    },
+    {
+     "id": "melchior2004sumo.f2",
+     "label": "Fig. 2",
+     "role": "claim",
+     "claims": [
+      "melchior2004sumo.2",
+      "melchior2004sumo.3"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1016/b0-12-443710-9/00647-5",
+     "link_level": "paper",
+     "caption": "The SUMO modification pathway: precursor processing, the E1–E2–E3 conjugation cascade, and de-modification by isopeptidases.",
+     "caption_source": "own"
+    }
+   ]
+  },
+  {
+   "key": "pichler2004e3",
+   "first": "Pichler",
+   "authors": [
+    [
+     "Pichler",
+     "Andrea"
+    ],
+    [
+     "Melchior",
+     "Frauke"
+    ]
+   ],
+   "year": 2004,
+   "title": "SUMO E3 Ligases",
+   "venue": "Sumoylation: Molecular Biology and Biochemistry",
+   "field": "sumo/enzymes",
+   "role": "other",
+   "gap_aim": {
+    "gap": "Ubc9 can modify some targets alone, but most need an E3 ligase, and three kinds of E3 had only just been found.",
+    "aim": "To summarise what is known about the function of the SUMO E3 ligases in sumoylation.",
+    "basis": "stated"
+   }
+  },
+  {
    "key": "ozawa2004vegf",
    "first": "Ozawa",
    "authors": [
@@ -28281,6 +28360,95 @@
    }
   },
   {
+   "key": "eisenhardt2019sumoconjugating",
+   "first": "Eisenhardt",
+   "authors": [
+    [
+     "Eisenhardt",
+     "Nathalie"
+    ],
+    [
+     "Ilic",
+     "Dragana"
+    ],
+    [
+     "Nagamalleswari",
+     "Easa"
+    ],
+    [
+     "Pichler",
+     "Andrea"
+    ]
+   ],
+   "year": 2019,
+   "title": "Biochemical characterization of SUMO-conjugating enzymes by in vitro sumoylation assays",
+   "venue": "Methods in Enzymology",
+   "doi": "10.1016/bs.mie.2018.12.025",
+   "pmid": "30850051",
+   "openalex": "W2912771048",
+   "field": "sumo/enzymes",
+   "role": "other",
+   "gap_aim": {
+    "gap": "Most SUMO substrates need an E3 ligase or a cofactor, and cell-based tests cannot easily tell the two apart.",
+    "aim": "To describe in vitro sumoylation assays that can tell true SUMO E3 ligases from mere cofactors.",
+    "basis": "stated"
+   },
+   "figures": [
+    {
+     "id": "eisenhardt2019sumoconjugating.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "eisenhardt2019sumoconjugating.2"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1016/bs.mie.2018.12.025",
+     "link_level": "paper",
+     "caption": "Immunoblots of Sp100 sumoylation at increasing concentrations of E2, SUMO-modified E2 and three E3 ligases, and over time.",
+     "caption_source": "own"
+    },
+    {
+     "id": "eisenhardt2019sumoconjugating.f2",
+     "label": "Fig. 2",
+     "role": "claim",
+     "claims": [
+      "eisenhardt2019sumoconjugating.4"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1016/bs.mie.2018.12.025",
+     "link_level": "paper",
+     "caption": "Discharge of the SUMO-charged E2 to the substrate without and with RanBP2 or PIAS1.",
+     "caption_source": "own"
+    },
+    {
+     "id": "eisenhardt2019sumoconjugating.f3",
+     "label": "Fig. 3",
+     "role": "claim",
+     "claims": [
+      "eisenhardt2019sumoconjugating.3"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1016/bs.mie.2018.12.025",
+     "link_level": "paper",
+     "caption": "Effect of mutations that impair the E2 backside–scaffold SUMO interaction on E3-dependent and E3-independent sumoylation.",
+     "caption_source": "own"
+    },
+    {
+     "id": "eisenhardt2019sumoconjugating.f4",
+     "label": "Fig. 4",
+     "role": "claim",
+     "claims": [
+      "eisenhardt2019sumoconjugating.1"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1016/bs.mie.2018.12.025",
+     "link_level": "paper",
+     "caption": "Effect of a SUMO mutant that cannot be positioned as donor SUMO on E2-only and E3-dependent sumoylation.",
+     "caption_source": "own"
+    }
+   ]
+  },
+  {
    "key": "rashed2019head",
    "first": "Rashed",
    "authors": [
@@ -38917,6 +39085,38 @@
    "pichler2004ranbp2"
   ],
   [
+   "eisenhardt2019sumoconjugating",
+   "cappadocia2015znf451"
+  ],
+  [
+   "eisenhardt2019sumoconjugating",
+   "droescher2013rules"
+  ],
+  [
+   "eisenhardt2019sumoconjugating",
+   "eisenhardt2015znf451"
+  ],
+  [
+   "eisenhardt2019sumoconjugating",
+   "knipscheer2008ubc9"
+  ],
+  [
+   "eisenhardt2019sumoconjugating",
+   "koidl2016pml"
+  ],
+  [
+   "eisenhardt2019sumoconjugating",
+   "pichler2002ranbp2"
+  ],
+  [
+   "eisenhardt2019sumoconjugating",
+   "pichler2004ranbp2"
+  ],
+  [
+   "eisenhardt2019sumoconjugating",
+   "pichler2017mechanistic"
+  ],
+  [
    "eldomyati2002photoaging",
    "lavker1979aged"
   ],
@@ -40987,6 +41187,10 @@
   [
    "melchior2003ligases",
    "pichler2002traffic"
+  ],
+  [
+   "melchior2004sumo",
+   "melchior2003ligases"
   ],
   [
    "meng2022facial",
@@ -47966,6 +48170,131 @@
    "checked": "2026-11-17",
    "kind": "finding",
    "marks": "92,100,90;201,216,69;230,239,64;291,310,73",
+   "pre": []
+  },
+  {
+   "id": "melchior2004sumo.1",
+   "paper": "melchior2004sumo",
+   "n": 1,
+   "text": "Review: SUMO proteins are small (10–12 kDa) ubiquitin-related modifiers of many target proteins; they share the ubiquitin fold despite only 10–20% sequence identity, and in mammals SUMO1 is mainly found conjugated while SUMO2/3 are mostly free until stress triggers their conjugation.",
+   "where": "Abstract; The SUMO Family (Expression, Structure); Fig. 1",
+   "status": "full text",
+   "checked": "2026-12-04",
+   "kind": "review",
+   "pre": []
+  },
+  {
+   "id": "melchior2004sumo.2",
+   "paper": "melchior2004sumo",
+   "n": 2,
+   "text": "Review: after C-terminal trimming of the precursor, SUMO is attached by an ATP-dependent cascade from the E1 (Aos1/Uba2) through the single E2 Ubc9 to a lysine of the target, with or without an E3 ligase, and a single family of isopeptidases with a catalytic core of about 200 amino acids removes SUMO again and also matures nascent SUMO.",
+   "where": "Enzymology; Conjugation; Deconjugation; Fig. 2",
+   "status": "full text",
+   "checked": "2026-12-04",
+   "kind": "review",
+   "pre": []
+  },
+  {
+   "id": "melchior2004sumo.3",
+   "paper": "melchior2004sumo",
+   "n": 3,
+   "text": "Review: Ubc9 can bind and modify SUMO targets directly, but with few exceptions it does so very poorly without an E3 ligase; three kinds of E3 are known, the PIAS/Siz family with a RING-like domain, the vertebrate nuclear pore protein RanBP2/Nup358 (358 kDa) without a RING, and the Polycomb protein Pc2.",
+   "where": "SUMO Conjugating Enzyme (E2); SUMO Ligases (E3); Table I; Fig. 2",
+   "status": "full text",
+   "checked": "2026-12-04",
+   "kind": "review",
+   "marks": "214,221,15;283,291,28",
+   "pre": []
+  },
+  {
+   "id": "melchior2004sumo.4",
+   "paper": "melchior2004sumo",
+   "n": 4,
+   "text": "Review: more than 70 targets are documented, mostly nuclear (chromatin remodelling, DNA repair, transcription, nuclear transport); most are modified at a short consensus motif around the acceptor lysine, the effects of modification differ by target, and what regulates SUMO conjugation is still poorly known.",
+   "where": "SUMO Target Proteins; Consensus Sites for Modification; Functional Consequences; Regulation",
+   "status": "full text",
+   "checked": "2026-12-04",
+   "kind": "review",
+   "marks": "52,59,15;61,70,21;96,109,34",
+   "pre": []
+  },
+  {
+   "id": "pichler2004e3.1",
+   "paper": "pichler2004e3",
+   "n": 1,
+   "text": "Review: from mid-2001 a rapid succession of studies showed that PIAS family proteins (yeast Siz1 and Siz2 and mammalian PIAS1, PIAS3, PIASxα, PIASxβ and PIASy) enhance modification of many targets in vivo and in vitro; the chapter's table lists the published substrates of each E3.",
+   "where": "PIAS Proteins are SUMO E3 Ligases; Table 1",
+   "status": "full text",
+   "checked": "2026-12-04",
+   "kind": "review",
+   "pre": []
+  },
+  {
+   "id": "pichler2004e3.2",
+   "paper": "pichler2004e3",
+   "n": 2,
+   "text": "Review: three types of SUMO E3 ligase are known (the PIAS/Siz family, the nuclear pore protein RanBP2 and the Polycomb protein Pc2), each first identified in a different context; whether their cellular roles depend on their E3 activity remains open.",
+   "where": "Abstract; Discovery of Distinct SUMO E3 Ligases; Fig. 1",
+   "status": "full text",
+   "checked": "2026-12-04",
+   "kind": "review",
+   "marks": "74,81,15;110,118,28",
+   "pre": []
+  },
+  {
+   "id": "pichler2004e3.3",
+   "paper": "pichler2004e3",
+   "n": 3,
+   "text": "Review: RanGAP1 is modified efficiently by E1 and E2 alone, with catalytic amounts of enzyme, while most other targets need above-stoichiometric Ubc9 and are modified only marginally; this separates targets that need only E1 and E2 from a larger group that needs an E3 ligase.",
+   "where": "E3 Ligase Independent Sumoylation",
+   "status": "full text",
+   "checked": "2026-12-04",
+   "kind": "review",
+   "pre": []
+  },
+  {
+   "id": "pichler2004e3.4",
+   "paper": "pichler2004e3",
+   "n": 4,
+   "text": "Review: PIAS proteins share an N-terminal SAP domain with a predicted DNA-binding role, a RING-like SP-RING domain that most data indicate binds Ubc9, and a variable C-terminus that contains a short SUMO-binding motif; they are thought to bridge Ubc9 and the target like ubiquitin RING E3 ligases.",
+   "where": "Architecture and Function of PIAS E3 Ligases; Fig. 2",
+   "status": "full text",
+   "checked": "2026-12-04",
+   "kind": "review",
+   "pre": []
+  },
+  {
+   "id": "pichler2004e3.5",
+   "paper": "pichler2004e3",
+   "n": 5,
+   "text": "Review: a 33 kDa fragment of RanBP2 containing its internal repeats binds Ubc9 very stably, speeds transfer of SUMO from Ubc9 to Sp100 and does not enhance modification of p53, a PIAS target; the authors found no direct binding to its targets, so it may act like a RING E3 or as an allosteric cofactor, and no in vivo target is yet known.",
+   "where": "RanBP2 is a SUMO E3 Ligase; Fig. 3",
+   "status": "full text",
+   "checked": "2026-12-04",
+   "kind": "review",
+   "pre": []
+  },
+  {
+   "id": "pichler2004e3.6",
+   "paper": "pichler2004e3",
+   "n": 6,
+   "text": "Review: Pc2 weakly enhances in vitro sumoylation of the co-repressor CtBP1 at Lys 428, with a much smaller effect than PIAS1; because it binds both CtBP1 and Ubc9, it was concluded to be an E3 ligase, and the authors suggest that sumoylation may contribute to Polycomb-mediated gene silencing.",
+   "where": "Pc2 is a SUMO E3 Ligase; Biological Function of Pc2",
+   "status": "full text",
+   "checked": "2026-12-04",
+   "kind": "review",
+   "marks": "260,268,28",
+   "pre": []
+  },
+  {
+   "id": "pichler2004e3.7",
+   "paper": "pichler2004e3",
+   "n": 7,
+   "text": "Interpretation: open questions are how many E3 families exist (yeast lacking Siz1 and Siz2 still sumoylates at a reduced level), how specificity arises in vivo given that in vitro one target, CtBP1, is modified by PIAS, RanBP2 and Pc2 (in yeast, localization helps: Siz1 moves to the bud neck in mitosis and sumoylates septins), and whether the self-modification and SUMO chains seen on all known E3s have a regulatory role.",
+   "where": "Unresolved Issues; Fig. 4",
+   "status": "full text",
+   "checked": "2026-12-04",
+   "kind": "interpretation",
    "pre": []
   },
   {
@@ -57821,6 +58150,72 @@
    "checked": "2026-12-03",
    "kind": "method",
    "marks": "8,11,87;42,61,73;73,77,63;215,224,64;346,361,69",
+   "pre": []
+  },
+  {
+   "id": "eisenhardt2019sumoconjugating.1",
+   "paper": "eisenhardt2019sumoconjugating",
+   "n": 1,
+   "text": "The authors conclude that positioning of the donor SUMO, the one carried on the E2, by the SUMO-interacting motif of an E3 is essential for all E3 ligases but dispensable for E2-only and SUMO-modified-E2 sumoylation, which makes it the hallmark of a bona fide E3 ligase and the most conclusive in vitro test.",
+   "where": "Section 5; Fig. 4; Section 6",
+   "status": "full text",
+   "checked": "2026-12-04",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "eisenhardt2019sumoconjugating.2",
+   "paper": "eisenhardt2019sumoconjugating",
+   "n": 2,
+   "text": "At substoichiometric concentrations E3 ligases (RanBP2ΔFG, PIAS1, ZNF-N) accelerate sumoylation of the model substrate GST-Sp100, as does the E2 carrying a SUMO on Lys 14, to a degree comparable to some E3s, whereas the unmodified E2 modifies it only at high concentration; potent activity at low ratios points to an E3 and a stoichiometric requirement to a cofactor, a role the authors assign to the SUMO-modified E2.",
+   "where": "Section 2; Fig. 1; Section 6",
+   "status": "full text",
+   "checked": "2026-12-04",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "eisenhardt2019sumoconjugating.3",
+   "paper": "eisenhardt2019sumoconjugating",
+   "n": 3,
+   "text": "The backside of the E2 binds a scaffold SUMO. A SUMO2 mutant (D62R) that cannot bind it nearly abolishes PIAS1-dependent sumoylation at low PIAS1 and the E2 mutant F22A reduces it less, whereas RanBP2 shows no major defect with either (F22A is mildly lowering because Phe 22 is part of the RanBP2–E2 interface), and E2-only and SUMO-modified-E2 reactions are unaffected.",
+   "where": "Section 4; Fig. 3",
+   "status": "full text",
+   "checked": "2026-12-04",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "eisenhardt2019sumoconjugating.4",
+   "paper": "eisenhardt2019sumoconjugating",
+   "n": 4,
+   "text": "In single-turnover reactions, E3 ligases accelerate both discharge of the SUMO–E2 thioester and transfer of SUMO to the substrate; because the E2 also discharges unaided within minutes at 30 °C, these assays need high E3 concentrations and short incubations, and ATP is removed with apyrase to prevent recharging.",
+   "where": "Section 3; Fig. 2",
+   "status": "full text",
+   "checked": "2026-12-04",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "eisenhardt2019sumoconjugating.5",
+   "paper": "eisenhardt2019sumoconjugating",
+   "n": 5,
+   "text": "Method: in vitro sumoylation assays with purified recombinant E1, E2, SUMO2 and a substrate, read on SDS-PAGE and immunoblots, can tell a true SUMO E3 ligase from a cofactor without structural work; a SUMO conjugate runs about 15–20 kDa higher, and thioester linkages are separated from isopeptide bonds by their sensitivity to DTT.",
+   "where": "Abstract; Introduction; Sections 2–5",
+   "status": "full text",
+   "checked": "2026-12-04",
+   "kind": "method",
+   "pre": []
+  },
+  {
+   "id": "eisenhardt2019sumoconjugating.6",
+   "paper": "eisenhardt2019sumoconjugating",
+   "n": 6,
+   "text": "Review: mammals have a single E1 and E2 and only a handful of E3 ligases in three classes (SP-RING family, RanBP2, ZNF451 family) for thousands of substrates; cellular tests of putative E3s are often inconclusive, since more conjugation may come from protease or SUMO-targeted ubiquitin ligase inhibition rather than E3 activity.",
+   "where": "Introduction",
+   "status": "full text",
+   "checked": "2026-12-04",
+   "kind": "review",
    "pre": []
   },
   {
