@@ -15893,12 +15893,20 @@ window.MGA = {
    "openalex": "W4248938880",
    "field": "sumo/enzymes",
    "role": "other",
+   "gap_aim": {
+    "gap": "Hundreds of proteins are sumoylated by only a handful of enzymes, so how the system keeps its specificity and is controlled in space and time was not clear.",
+    "aim": "To review the mechanisms that control sumoylation at each level: the substrate, SUMO itself, the E1, the E2, the E3 ligases and the SUMO proteases.",
+    "basis": "stated"
+   },
    "figures": [
     {
      "id": "maderbock2010control.f1",
      "label": "Fig. 1",
      "role": "top",
-     "claims": [],
+     "claims": [
+      "maderbock2010control.1",
+      "maderbock2010control.2"
+     ],
      "licence": "all rights reserved",
      "link": "https://doi.org/10.1007/978-1-4419-6676-6_13",
      "link_level": "paper",
@@ -50479,6 +50487,63 @@ window.MGA = {
    "checked": "2026-12-03",
    "kind": "finding",
    "marks": "29,37,75;52,63,82;65,80,36;94,102,57;332,343,38;350,357,50;367,375,48",
+   "pre": []
+  },
+  {
+   "id": "maderbock2010control.1",
+   "paper": "maderbock2010control",
+   "n": 1,
+   "text": "Review: SUMO, a protein of about 11 kDa present in all eukaryotes but not in eubacteria or archaea, is made as a precursor that proteases trim, is activated with ATP by the Aos1/Uba2 E1, passed to the E2 Ubc9 and attached to substrate lysines directly or with an E3, and is removed again by SUMO-specific proteases; mammals have four paralogs, SUMO2 and SUMO3 nearly identical and SUMO4 limited to a few tissues.",
+   "where": "Introduction; The SUMO Modification Cycle Allows Different Levels of Regulation; Fig. 1",
+   "status": "full text",
+   "checked": "2026-12-04",
+   "kind": "review",
+   "pre": []
+  },
+  {
+   "id": "maderbock2010control.2",
+   "paper": "maderbock2010control",
+   "n": 2,
+   "text": "Review: Ubc9 binds the consensus motif of a substrate directly, but that alone gives little modification; the transfer is sped up by E3s that raise the affinity of the loaded E2 for the target (Siz/PIAS), by E3s that position the loaded E2 (RanBP2), by a second Ubc9-binding surface on the substrate (RanGAP1), by a SIM in the substrate, or by modification of the substrate or the E2.",
+   "where": "The SUMO Modification Cycle Allows Different Levels of Regulation",
+   "status": "full text",
+   "checked": "2026-12-04",
+   "kind": "review",
+   "pre": []
+  },
+  {
+   "id": "maderbock2010control.3",
+   "paper": "maderbock2010control",
+   "n": 3,
+   "text": "Review: whether a protein is sumoylated is set mostly at the substrate, by other modifications and by where it sits: phosphorylation can promote sumoylation (Hsf1, Mef2) or block it (p53, c-jun, Elk1), ubiquitin or acetyl groups on the same lysine compete with SUMO, and Sp100 needs to enter the nucleus to be modified well.",
+   "where": "Regulating the Substrate",
+   "status": "full text",
+   "checked": "2026-12-04",
+   "kind": "review",
+   "marks": "117,132,60;296,303,15",
+   "pre": []
+  },
+  {
+   "id": "maderbock2010control.4",
+   "paper": "maderbock2010control",
+   "n": 4,
+   "text": "Review: the enzymes are controlled too: a viral protein (Gam1) has the E1 degraded, low hydrogen peroxide links the catalytic cysteines of Uba2 and Ubc9 by a disulfide and stops conjugation, sumoylated Ubc9 favours some SIM-containing targets over others, and E3s are tuned by phosphorylation (KAP1 and Topors inhibited, Pc2 activated via HIPK2), by their own sumoylation (Piasy) and by where they are (Siz1 at the yeast bud neck in mitosis, RanBP2 at kinetochores).",
+   "where": "Regulating the E1 Activating Enzyme; Regulating the E2 Conjugating Enzyme; Regulating the E3 Ligases",
+   "status": "full text",
+   "checked": "2026-12-04",
+   "kind": "review",
+   "marks": "277,292,60",
+   "pre": []
+  },
+  {
+   "id": "maderbock2010control.5",
+   "paper": "maderbock2010control",
+   "n": 5,
+   "text": "Review: SUMO is removed by proteases of the Ulp family, two in yeast and six in humans, which share a C-terminal catalytic core of 200 residues but differ at the N-terminus; they split precursor processing, isopeptide cleavage and chain editing, prefer some paralogs (SUMO3 is matured poorly, with a 50-fold lower kcat than SUMO1 at a similar Km); the best understood control is their location in the cell, besides splicing, expression and modification.",
+   "where": "Regulating the SUMO Specific Proteases",
+   "status": "full text",
+   "checked": "2026-12-04",
+   "kind": "review",
    "pre": []
   },
   {

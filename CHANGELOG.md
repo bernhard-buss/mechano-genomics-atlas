@@ -2,6 +2,12 @@
 
 Newest version first. Each entry says what you can do or see differently.
 
+## 0.14.9 — 2026-12-04
+
+Data:
+
+- **Claims for Maderböck and Pichler 2010** (*SUMO control*), the last paper of *SUMO enzymes, E3 ligases and chain assembly* that had none: five review claims on how sumoylation is controlled, at the substrate, at SUMO itself, at the E1, E2 and E3 enzymes and at the SUMO proteases, with its aim and the open question it addresses (1,137 claims, up from 1,132). Its Fig. 1, the SUMO cycle, now belongs to the first two claims.
+
 ## 0.14.8 — 2026-12-04
 
 Data:
