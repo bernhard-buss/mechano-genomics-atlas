@@ -4520,6 +4520,77 @@ window.MGA = {
    }
   },
   {
+   "key": "ogris1993e2f",
+   "first": "Ogris",
+   "authors": [
+    [
+     "Ogris",
+     "E"
+    ],
+    [
+     "Rotheneder",
+     "H"
+    ],
+    [
+     "Mudrak",
+     "I"
+    ],
+    [
+     "Pichler",
+     "A"
+    ],
+    [
+     "Wintersberger",
+     "E"
+    ]
+   ],
+   "year": 1993,
+   "month": 4,
+   "title": "A binding site for transcription factor E2F is a target for trans activation of murine thymidine kinase by polyomavirus large T antigen and plays an important role in growth regulation of the gene",
+   "venue": "Journal of Virology",
+   "doi": "10.1128/jvi.67.4.1765-1771.1993",
+   "pmid": "8445710",
+   "openalex": "W2145006719",
+   "field": "genome",
+   "role": "other",
+   "gap_aim": {
+    "gap": "It was not known which site in the murine thymidine kinase promoter mediates transactivation by polyomavirus large T, or whether that same site also controls growth-dependent expression of the gene.",
+    "aim": "To test whether the E2F site is the target of large T, whether T's pRb-binding motif is required, and what role the site plays in growth regulation.",
+    "basis": "stated"
+   },
+   "figures": [
+    {
+     "id": "ogris1993e2f.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "ogris1993e2f.1"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1128/jvi.67.4.1765-1771.1993",
+     "link_level": "paper",
+     "caption": "Reporter constructs of the murine thymidine kinase promoter, with or without an intact E2F site, used to measure transactivation by large T antigen.",
+     "caption_source": "own"
+    },
+    {
+     "id": "ogris1993e2f.f4",
+     "label": "Fig. 4",
+     "role": "claim",
+     "claims": [
+      "ogris1993e2f.2"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1128/jvi.67.4.1765-1771.1993",
+     "link_level": "paper",
+     "caption": "Large T antigen mutated in its pRb-binding site is inefficient at transactivating the thymidine kinase promoter.",
+     "caption_source": "own"
+    }
+   ],
+   "marks": {
+    "title": "19,39,35"
+   }
+  },
+  {
    "key": "desmouliere1993asma",
    "first": "Desmoulière",
    "authors": [
@@ -8875,6 +8946,81 @@ window.MGA = {
    }
   },
   {
+   "key": "sachdev2001piasy",
+   "first": "Sachdev",
+   "authors": [
+    [
+     "Sachdev",
+     "Shrikesh"
+    ],
+    [
+     "Bruhn",
+     "Laurakay"
+    ],
+    [
+     "Sieber",
+     "Heidemarie"
+    ],
+    [
+     "Pichler",
+     "Andrea"
+    ],
+    [
+     "Melchior",
+     "Frauke"
+    ],
+    [
+     "Grosschedl",
+     "Rudolf"
+    ]
+   ],
+   "year": 2001,
+   "month": 12,
+   "title": "PIASy, a nuclear matrix–associated SUMO E3 ligase, represses LEF1 activity by sequestration into nuclear bodies",
+   "venue": "Genes & Development",
+   "doi": "10.1101/gad.944801",
+   "field": "sumo/enzymes",
+   "role": "other",
+   "gap_aim": {
+    "gap": "LEF1 can activate transcription with beta-catenin or repress it with Groucho, but further ways of controlling its activity were not known.",
+    "aim": "To identify additional LEF1 partners and test whether they regulate LEF1 by SUMO modification or by changing where it sits in the nucleus.",
+    "basis": "stated"
+   },
+   "figures": [
+    {
+     "id": "sachdev2001piasy.f4",
+     "label": "Fig. 4",
+     "role": "top",
+     "claims": [
+      "sachdev2001piasy.1"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1101/gad.944801",
+     "link_level": "paper",
+     "caption": "Reconstituted in vitro assay in which PIASy stimulates SUMO conjugation of LEF1.",
+     "caption_source": "own"
+    },
+    {
+     "id": "sachdev2001piasy.f7",
+     "label": "Fig. 7",
+     "role": "claim",
+     "claims": [
+      "sachdev2001piasy.3"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1101/gad.944801",
+     "link_level": "paper",
+     "caption": "PIASy redistributes LEF1 into nuclear bodies in transfected cells.",
+     "caption_source": "own"
+    }
+   ],
+   "marks": {
+    "title": "9,16,15;61,65,58",
+    "gap": "0,4,58;18,31,34",
+    "aim": "23,27,58;130,137,15"
+   }
+  },
+  {
    "key": "soni2002tweezer",
    "first": "Soni",
    "authors": [
@@ -8958,6 +9104,78 @@ window.MGA = {
     "title": "0,14,73",
     "gap": "0,14,73;178,183,85;184,188,63",
     "aim": "11,20,64;25,41,73;70,78,90"
+   }
+  },
+  {
+   "key": "pichler2002ranbp2",
+   "first": "Pichler",
+   "authors": [
+    [
+     "Pichler",
+     "Andrea"
+    ],
+    [
+     "Gast",
+     "Andreas"
+    ],
+    [
+     "Seeler",
+     "Jacob S."
+    ],
+    [
+     "Dejean",
+     "Anne"
+    ],
+    [
+     "Melchior",
+     "Frauke"
+    ]
+   ],
+   "year": 2002,
+   "month": 1,
+   "title": "The Nucleoporin RanBP2 Has SUMO1 E3 Ligase Activity",
+   "venue": "Cell",
+   "doi": "10.1016/s0092-8674(01)00633-x",
+   "pmid": "11792325",
+   "openalex": "W2040825545",
+   "field": "sumo/enzymes",
+   "role": "other",
+   "gap_aim": {
+    "gap": "SUMO1 conjugation was thought either to need no E3, or to depend only on the newly found PIAS family, leaving open whether other cellular factors could act as ligases.",
+    "aim": "To test whether the nucleoporin RanBP2, already known to sit with Ubc9 and SUMOylated RanGAP1 at the nuclear pore, itself has SUMO1 E3 activity.",
+    "basis": "stated"
+   },
+   "figures": [
+    {
+     "id": "pichler2002ranbp2.f5",
+     "label": "Fig. 5",
+     "role": "top",
+     "claims": [
+      "pichler2002ranbp2.1",
+      "pichler2002ranbp2.3"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1016/s0092-8674(01)00633-x",
+     "link_level": "paper",
+     "caption": "In vitro SUMO1 conjugation of Sp100 is stimulated by RanBP2, whereas modification of p53 is not.",
+     "caption_source": "own"
+    },
+    {
+     "id": "pichler2002ranbp2.f6",
+     "label": "Fig. 6",
+     "role": "claim",
+     "claims": [
+      "pichler2002ranbp2.1"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1016/s0092-8674(01)00633-x",
+     "link_level": "paper",
+     "caption": "RanBP2 accelerates SUMO1 transfer from the E2 Ubc9 onto Sp100.",
+     "caption_source": "own"
+    }
+   ],
+   "marks": {
+    "aim": "101,108,15"
    }
   },
   {
@@ -9391,6 +9609,103 @@ window.MGA = {
     "title": "35,40,49;76,102,52",
     "gap": "0,9,52;36,40,63;81,91,53;106,119,83;132,137,49;209,217,57",
     "aim": "15,25,53;41,54,83;176,182,49"
+   }
+  },
+  {
+   "key": "kirsh2002hdac4",
+   "first": "Kirsh",
+   "authors": [
+    [
+     "Kirsh",
+     "Olivier"
+    ],
+    [
+     "Seeler",
+     "Jacob‐S."
+    ],
+    [
+     "Pichler",
+     "Andrea"
+    ],
+    [
+     "Gast",
+     "Andreas"
+    ],
+    [
+     "Müller",
+     "Stefan"
+    ],
+    [
+     "Miska",
+     "Eric"
+    ],
+    [
+     "Mathieu",
+     "Marion"
+    ],
+    [
+     "Harel‐Bellan",
+     "Annick"
+    ],
+    [
+     "Kouzarides",
+     "Tony"
+    ],
+    [
+     "Melchior",
+     "Frauke"
+    ],
+    [
+     "Dejean",
+     "Anne"
+    ]
+   ],
+   "year": 2002,
+   "month": 6,
+   "title": "The SUMO E3 ligase RanBP2 promotes modification of the HDAC4 deacetylase",
+   "venue": "The EMBO Journal",
+   "doi": "10.1093/emboj/21.11.2682",
+   "pmid": "12032081",
+   "openalex": "W2140513365",
+   "field": "sumo/substrates",
+   "role": "other",
+   "gap_aim": {
+    "gap": "Class II HDACs are controlled by nucleocytoplasmic shuttling, but whether they also carry SUMO, and where that mark would be added, was not known.",
+    "aim": "To test whether HDAC4 is SUMOylated, map the acceptor site, and identify the ligase and the spatial cues that control the modification.",
+    "basis": "stated"
+   },
+   "figures": [
+    {
+     "id": "kirsh2002hdac4.f4",
+     "label": "Fig. 4",
+     "role": "top",
+     "claims": [
+      "kirsh2002hdac4.2"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1093/emboj/21.11.2682",
+     "link_level": "paper",
+     "caption": "The K559R substitution weakens HDAC4's transcriptional repression and its deacetylase activity.",
+     "caption_source": "own"
+    },
+    {
+     "id": "kirsh2002hdac4.f7",
+     "label": "Fig. 7",
+     "role": "claim",
+     "claims": [
+      "kirsh2002hdac4.4"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1093/emboj/21.11.2682",
+     "link_level": "paper",
+     "caption": "RanBP2 stimulates SUMO-1 modification of HDAC4 in vitro.",
+     "caption_source": "own"
+    }
+   ],
+   "marks": {
+    "title": "55,60,27",
+    "gap": "9,14,27",
+    "aim": "16,21,27"
    }
   },
   {
@@ -11174,6 +11489,78 @@ window.MGA = {
     "gap": "4,10,1;36,40,36;78,93,98",
     "aim": "118,122,36"
    }
+  },
+  {
+   "key": "bossis2005fret",
+   "first": "Bossis",
+   "authors": [
+    [
+     "Bossis",
+     "Guillaume"
+    ],
+    [
+     "Chmielarska",
+     "Katarzyna"
+    ],
+    [
+     "Gärtner",
+     "Ulrike"
+    ],
+    [
+     "Pichler",
+     "Andrea"
+    ],
+    [
+     "Stieger",
+     "Evelyn"
+    ],
+    [
+     "Melchior",
+     "Frauke"
+    ]
+   ],
+   "year": 2005,
+   "title": "A Fluorescence Resonance Energy Transfer‐Based Assay to Study SUMO Modification in Solution",
+   "venue": "Methods in Enzymology",
+   "doi": "10.1016/s0076-6879(05)98003-8",
+   "pmid": "16275316",
+   "openalex": "W1512599107",
+   "field": "sumo/enzymes",
+   "role": "other",
+   "gap_aim": {
+    "gap": "SUMO modification is usually scored by immunoblotting or autoradiography, which are poorly suited to kinetic, quantitative or high-throughput work.",
+    "aim": "To provide a FRET assay that follows SUMO conjugation and deconjugation in solution, in microtiter format, with fluorescent SUMO and RanGAP1 fusions.",
+    "basis": "stated"
+   },
+   "figures": [
+    {
+     "id": "bossis2005fret.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "bossis2005fret.1"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1016/s0076-6879(05)98003-8",
+     "link_level": "paper",
+     "caption": "Design of the YFP-SUMO1 / CFP-GAPtail FRET sumoylation assay, including purified components and verification that ATP-dependent conjugation produces a FRET signal.",
+     "caption_source": "own"
+    },
+    {
+     "id": "bossis2005fret.f2",
+     "label": "Fig. 2",
+     "role": "claim",
+     "claims": [
+      "bossis2005fret.2",
+      "bossis2005fret.3"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1016/s0076-6879(05)98003-8",
+     "link_level": "paper",
+     "caption": "Online time courses of conjugation and SENP1-dependent cleavage, plus applications to E1 titration, Ubc9 mutants and competing RanGAP1.",
+     "caption_source": "own"
+    }
+   ]
   },
   {
    "key": "debacqchainiaux2005uvb",
@@ -13611,6 +13998,47 @@ window.MGA = {
    }
   },
   {
+   "key": "pichler2008analysis",
+   "first": "Pichler",
+   "authors": [
+    [
+     "Pichler",
+     "Andrea"
+    ]
+   ],
+   "year": 2008,
+   "title": "Analysis of Sumoylation",
+   "venue": "Methods in Molecular Biology™",
+   "doi": "10.1007/978-1-60327-084-7_9",
+   "pmid": "18373254",
+   "openalex": "W2436333667",
+   "field": "sumo/enzymes",
+   "role": "other",
+   "gap_aim": {
+    "gap": "Most SUMOylated species are scarce and are stripped off quickly, so they are hard to see in ordinary lysates.",
+    "aim": "To give a denaturing His-SUMO1 enrichment method and a robust in vitro modification assay for follow-up work.",
+    "basis": "stated"
+   },
+   "figures": [
+    {
+     "id": "pichler2008analysis.f1",
+     "label": "Fig. 9.1",
+     "role": "top",
+     "claims": [
+      "pichler2008analysis.1"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1007/978-1-60327-084-7_9",
+     "link_level": "paper",
+     "caption": "Nickel pull-down of His-SUMO1 conjugates from a HeLa line that expresses His-tagged SUMO1, as used in the denaturing enrichment protocol.",
+     "caption_source": "own"
+    }
+   ],
+   "marks": {
+    "gap": "28,34,48"
+   }
+  },
+  {
    "key": "kretsos2008dermis",
    "first": "Kretsos",
    "authors": [
@@ -13785,6 +14213,94 @@ window.MGA = {
     "gap": "54,63,99;78,97,79",
     "aim": "54,63,99;154,173,79"
    }
+  },
+  {
+   "key": "knipscheer2008ubc9",
+   "first": "Knipscheer",
+   "authors": [
+    [
+     "Knipscheer",
+     "Puck"
+    ],
+    [
+     "Flotho",
+     "Annette"
+    ],
+    [
+     "Klug",
+     "Helene"
+    ],
+    [
+     "Olsen",
+     "Jesper V."
+    ],
+    [
+     "van Dijk",
+     "Willem J."
+    ],
+    [
+     "Fish",
+     "Alexander"
+    ],
+    [
+     "Johnson",
+     "Erica S."
+    ],
+    [
+     "Mann",
+     "Matthias"
+    ],
+    [
+     "Sixma",
+     "Titia K."
+    ],
+    [
+     "Pichler",
+     "Andrea"
+    ]
+   ],
+   "year": 2008,
+   "month": 8,
+   "title": "Ubc9 Sumoylation Regulates SUMO Target Discrimination",
+   "venue": "Molecular Cell",
+   "doi": "10.1016/j.molcel.2008.05.022",
+   "pmid": "18691969",
+   "openalex": "W2105289395",
+   "field": "sumo/enzymes",
+   "role": "other",
+   "gap_aim": {
+    "gap": "How the single SUMO E2, Ubc9, chooses among many substrates was unclear, and whether Ubc9 itself is regulated by SUMOylation had not been worked out.",
+    "aim": "To map Ubc9's SUMO site, determine how the modification changes target preference, and place that change on a structural footing.",
+    "basis": "stated"
+   },
+   "figures": [
+    {
+     "id": "knipscheer2008ubc9.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "knipscheer2008ubc9.1"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1016/j.molcel.2008.05.022",
+     "link_level": "paper",
+     "caption": "Mapping of the SUMO attachment site on Ubc9, including mass-spectrometric identification of Lys14.",
+     "caption_source": "own"
+    },
+    {
+     "id": "knipscheer2008ubc9.f5",
+     "label": "Fig. 5",
+     "role": "claim",
+     "claims": [
+      "knipscheer2008ubc9.2"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1016/j.molcel.2008.05.022",
+     "link_level": "paper",
+     "caption": "Enhanced Sp100 modification by SUMOylated Ubc9 depends on a SIM in Sp100.",
+     "caption_source": "own"
+    }
+   ]
   },
   {
    "key": "marino2008sensitivity",
@@ -14270,6 +14786,69 @@ window.MGA = {
    }
   },
   {
+   "key": "knipscheer2009substrates",
+   "first": "Knipscheer",
+   "authors": [
+    [
+     "Knipscheer",
+     "Puck"
+    ],
+    [
+     "Klug",
+     "Helene"
+    ],
+    [
+     "Sixma",
+     "Titia K."
+    ],
+    [
+     "Pichler",
+     "Andrea"
+    ]
+   ],
+   "year": 2009,
+   "title": "Preparation of Sumoylated Substrates for Biochemical Analysis",
+   "venue": "Methods in Molecular Biology",
+   "doi": "10.1007/978-1-59745-566-4_13",
+   "pmid": "19107419",
+   "openalex": "W2419534973",
+   "field": "sumo/enzymes",
+   "role": "other",
+   "gap_aim": {
+    "gap": "For many SUMO targets, mutating the acceptor lysine is uninformative, so a way to compare modified and unmodified protein directly is needed.",
+    "aim": "To describe how to produce, separate and purify SUMOylated and unmodified E2-25K in vitro for biochemical comparison.",
+    "basis": "stated"
+   },
+   "figures": [
+    {
+     "id": "knipscheer2009substrates.f1",
+     "label": "Fig. 13.1",
+     "role": "top",
+     "claims": [
+      "knipscheer2009substrates.1"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1007/978-1-59745-566-4_13",
+     "link_level": "paper",
+     "caption": "Stepwise purification of GST-tagged E2-25K, followed by cleavage and polishing, monitored by SDS-PAGE.",
+     "caption_source": "own"
+    },
+    {
+     "id": "knipscheer2009substrates.f3",
+     "label": "Fig. 13.3",
+     "role": "claim",
+     "claims": [
+      "knipscheer2009substrates.1"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1007/978-1-59745-566-4_13",
+     "link_level": "paper",
+     "caption": "Chromatographic separation of SUMO-modified E2-25K from the unmodified protein after the in vitro reaction.",
+     "caption_source": "own"
+    }
+   ]
+  },
+  {
    "key": "fisher2009fragmentation",
    "first": "Fisher",
    "authors": [
@@ -14522,6 +15101,46 @@ window.MGA = {
     "title": "0,6,85;58,62,63",
     "aim": "43,52,64;94,100,85"
    }
+  },
+  {
+   "key": "pichler2009nedd8",
+   "first": "Pichler",
+   "authors": [
+    [
+     "Pichler",
+     "Andrea"
+    ]
+   ],
+   "year": 2009,
+   "month": 3,
+   "title": "A Second E2 for Nedd8ylation Expands Substrate Selection",
+   "venue": "Structure",
+   "doi": "10.1016/j.str.2009.02.003",
+   "pmid": "19278645",
+   "openalex": "W2016846268",
+   "field": "sumo/ubiquitin",
+   "role": "other",
+   "gap_aim": {
+    "gap": "Neddylation of cullin-RING ligases was thought to use a single E2, leaving unexplained how different cullin targets are chosen.",
+    "aim": "To place the identification of Ube2F as a second NEDD8 E2 in the context of E1–E2–RING pairing and substrate selection.",
+    "basis": "stated"
+   },
+   "figures": [
+    {
+     "id": "pichler2009nedd8.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "pichler2009nedd8.1",
+      "pichler2009nedd8.2"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1016/j.str.2009.02.003",
+     "link_level": "paper",
+     "caption": "Scheme of how two NEDD8 E2 enzymes, Ube2M and Ube2F, pair with different Rbx RING partners and thereby expand which cullins are neddylated.",
+     "caption_source": "own"
+    }
+   ]
   },
   {
    "key": "bhattacharya2009plasticity",
@@ -18874,6 +19493,82 @@ window.MGA = {
     "gap": "54,64,85;99,119,78;123,127,63",
     "aim": "15,22,77;41,46,52;58,72,90;76,80,63;84,93,85"
    }
+  },
+  {
+   "key": "klug2013ubc9",
+   "first": "Klug",
+   "authors": [
+    [
+     "Klug",
+     "Helene"
+    ],
+    [
+     "Xaver",
+     "Martin"
+    ],
+    [
+     "Chaugule",
+     "Viduth K."
+    ],
+    [
+     "Koidl",
+     "Stefanie"
+    ],
+    [
+     "Mittler",
+     "Gerhard"
+    ],
+    [
+     "Klein",
+     "Franz"
+    ],
+    [
+     "Pichler",
+     "Andrea"
+    ]
+   ],
+   "year": 2013,
+   "month": 6,
+   "title": "Ubc9 Sumoylation Controls SUMO Chain Formation and Meiotic Synapsis in Saccharomyces cerevisiae",
+   "venue": "Molecular Cell",
+   "doi": "10.1016/j.molcel.2013.03.027",
+   "pmid": "23644018",
+   "openalex": "W2128719376",
+   "field": "sumo/enzymes",
+   "role": "other",
+   "gap_aim": {
+    "gap": "Ubc9 can itself be SUMOylated, but it was not clear what that mark does in a living cell, particularly in meiosis where SUMO chains and synapsis matter.",
+    "aim": "To test the role of Ubc9 SUMOylation in yeast growth, meiotic SUMO conjugation, synaptonemal-complex formation and SUMO chain assembly.",
+    "basis": "stated"
+   },
+   "figures": [
+    {
+     "id": "klug2013ubc9.f3",
+     "label": "Fig. 3",
+     "role": "top",
+     "claims": [
+      "klug2013ubc9.2"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1016/j.molcel.2013.03.027",
+     "link_level": "paper",
+     "caption": "Ubc9*SUMO is required for assembly of the synaptonemal complex in meiotic yeast cells.",
+     "caption_source": "own"
+    },
+    {
+     "id": "klug2013ubc9.f5",
+     "label": "Fig. 5",
+     "role": "claim",
+     "claims": [
+      "klug2013ubc9.3"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1016/j.molcel.2013.03.027",
+     "link_level": "paper",
+     "caption": "SUMOylated Ubc9 speeds SUMO chain formation independently of catalysis by its own core.",
+     "caption_source": "own"
+    }
+   ]
   },
   {
    "key": "jain2013modular",
@@ -24524,6 +25219,70 @@ window.MGA = {
    }
   },
   {
+   "key": "pichler2017mechanistic",
+   "first": "Pichler",
+   "authors": [
+    [
+     "Pichler",
+     "Andrea"
+    ],
+    [
+     "Fatouros",
+     "Chronis"
+    ],
+    [
+     "Lee",
+     "Heekyoung"
+    ],
+    [
+     "Eisenhardt",
+     "Nathalie"
+    ]
+   ],
+   "year": 2017,
+   "month": 3,
+   "title": "SUMO conjugation – a mechanistic view",
+   "venue": "Biomolecular Concepts",
+   "doi": "10.1515/bmc-2016-0030",
+   "pmid": "28284030",
+   "openalex": "W2597003300",
+   "field": "sumo/enzymes",
+   "role": "other",
+   "gap_aim": {
+    "gap": "A large body of work describes individual SUMO enzymes, but a concise mechanistic comparison of how E1, E2 and the different E3 classes actually transfer SUMO was needed.",
+    "aim": "To review and compare the catalytic principles of SUMO conjugation, deconjugation, E3 classes and chain assembly.",
+    "basis": "stated"
+   },
+   "figures": [
+    {
+     "id": "pichler2017mechanistic.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "pichler2017mechanistic.1"
+     ],
+     "licence": "cc-by",
+     "link": "https://doi.org/10.1515/bmc-2016-0030",
+     "link_level": "paper",
+     "caption": "Overview of the SUMO conjugation and deconjugation cycle.",
+     "caption_source": "own"
+    },
+    {
+     "id": "pichler2017mechanistic.f5",
+     "label": "Fig. 5",
+     "role": "claim",
+     "claims": [
+      "pichler2017mechanistic.2"
+     ],
+     "licence": "cc-by",
+     "link": "https://doi.org/10.1515/bmc-2016-0030",
+     "link_level": "paper",
+     "caption": "The three classes of bona fide SUMO E3 ligases and how they engage the E2.",
+     "caption_source": "own"
+    }
+   ]
+  },
+  {
    "key": "vanmulder2017ultrasound",
    "first": "Van Mulder",
    "authors": [
@@ -27020,6 +27779,45 @@ window.MGA = {
     "gap": "54,65,43;66,76,44;94,112,1;116,129,42",
     "aim": "8,19,82;34,45,3;97,104,15;105,118,42"
    }
+  },
+  {
+   "key": "pichler2018dna",
+   "first": "Pichler",
+   "authors": [
+    [
+     "Pichler",
+     "Andrea"
+    ]
+   ],
+   "year": 2018,
+   "month": 6,
+   "title": "How DNA vicinity controls SUMO E3 ligase activity",
+   "venue": "The EMBO Journal",
+   "doi": "10.15252/embj.201899705",
+   "pmid": "29794112",
+   "openalex": "W2803461328",
+   "field": "sumo/enzymes",
+   "role": "other",
+   "gap_aim": {
+    "gap": "Little was known about how SUMO E3 ligases are switched on in response to stress or to nearby DNA.",
+    "aim": "To explain new structural and biochemical evidence that DNA vicinity activates Nse2 in the SMC5-6 complex.",
+    "basis": "stated"
+   },
+   "figures": [
+    {
+     "id": "pichler2018dna.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "pichler2018dna.1"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.15252/embj.201899705",
+     "link_level": "paper",
+     "caption": "Diagram of DNA-dependent activation of the Nse2 SUMO E3 ligase in the SMC5-6 complex.",
+     "caption_source": "own"
+    }
+   ]
   },
   {
    "key": "jokhun2018telomeres",
@@ -37428,6 +38226,14 @@ window.MGA = {
    "wurm2012rcm"
   ],
   [
+   "bossis2005fret",
+   "pichler2002ranbp2"
+  ],
+  [
+   "bossis2005fret",
+   "pichler2004ranbp2"
+  ],
+  [
    "bouchelkia2025quantification",
    "shuster1975collagen"
   ],
@@ -37473,11 +38279,19 @@ window.MGA = {
   ],
   [
    "breucker2019analysis",
+   "pichler2002ranbp2"
+  ],
+  [
+   "breucker2019analysis",
    "pichler2004ranbp2"
   ],
   [
    "breucker2019analysis",
    "pichler2005e225k"
+  ],
+  [
+   "breucker2019analysis",
+   "pichler2008analysis"
   ],
   [
    "brincat1983hormones",
@@ -37546,6 +38360,10 @@ window.MGA = {
   [
    "cappadocia2015znf451",
    "eisenhardt2015znf451"
+  ],
+  [
+   "cappadocia2015znf451",
+   "klug2013ubc9"
   ],
   [
    "cappadocia2015znf451",
@@ -38037,6 +38855,18 @@ window.MGA = {
   ],
   [
    "droescher2013rules",
+   "klug2013ubc9"
+  ],
+  [
+   "droescher2013rules",
+   "knipscheer2008ubc9"
+  ],
+  [
+   "droescher2013rules",
+   "pichler2002ranbp2"
+  ],
+  [
+   "droescher2013rules",
    "pichler2004ranbp2"
   ],
   [
@@ -38053,7 +38883,23 @@ window.MGA = {
   ],
   [
    "eisenhardt2015znf451",
+   "klug2013ubc9"
+  ],
+  [
+   "eisenhardt2015znf451",
+   "knipscheer2008ubc9"
+  ],
+  [
+   "eisenhardt2015znf451",
+   "pichler2002ranbp2"
+  ],
+  [
+   "eisenhardt2015znf451",
    "pichler2004ranbp2"
+  ],
+  [
+   "eisenhardt2016paralog",
+   "bossis2005fret"
   ],
   [
    "eisenhardt2016paralog",
@@ -38062,6 +38908,10 @@ window.MGA = {
   [
    "eisenhardt2016paralog",
    "eisenhardt2015znf451"
+  ],
+  [
+   "eisenhardt2016paralog",
+   "pichler2002ranbp2"
   ],
   [
    "eisenhardt2016paralog",
@@ -39008,6 +39858,10 @@ window.MGA = {
    "vanmulder2017ultrasound"
   ],
   [
+   "kirsh2002hdac4",
+   "pichler2002ranbp2"
+  ],
+  [
    "klingberg2014prestress",
    "hinz2001tension"
   ],
@@ -39024,6 +39878,58 @@ window.MGA = {
    "wipff2007contraction"
   ],
   [
+   "klug2013ubc9",
+   "knipscheer2008ubc9"
+  ],
+  [
+   "klug2013ubc9",
+   "maderbock2010control"
+  ],
+  [
+   "klug2013ubc9",
+   "pichler2002ranbp2"
+  ],
+  [
+   "klug2013ubc9",
+   "pichler2004ranbp2"
+  ],
+  [
+   "knipscheer2008ubc9",
+   "kirsh2002hdac4"
+  ],
+  [
+   "knipscheer2008ubc9",
+   "pichler2002ranbp2"
+  ],
+  [
+   "knipscheer2008ubc9",
+   "pichler2004ranbp2"
+  ],
+  [
+   "knipscheer2008ubc9",
+   "pichler2005e225k"
+  ],
+  [
+   "knipscheer2009substrates",
+   "bossis2005fret"
+  ],
+  [
+   "knipscheer2009substrates",
+   "pichler2002ranbp2"
+  ],
+  [
+   "knipscheer2009substrates",
+   "pichler2004ranbp2"
+  ],
+  [
+   "knipscheer2009substrates",
+   "pichler2005e225k"
+  ],
+  [
+   "knipscheer2009substrates",
+   "pichler2008analysis"
+  ],
+  [
    "koehler2009multiphoton",
    "takema1994facial"
   ],
@@ -39038,6 +39944,14 @@ window.MGA = {
   [
    "koidl2016pml",
    "eisenhardt2015znf451"
+  ],
+  [
+   "koidl2016pml",
+   "knipscheer2008ubc9"
+  ],
+  [
+   "koidl2016pml",
+   "pichler2002ranbp2"
   ],
   [
    "koidl2016pml",
@@ -39745,6 +40659,10 @@ window.MGA = {
   ],
   [
    "maderbock2010control",
+   "knipscheer2008ubc9"
+  ],
+  [
+   "maderbock2010control",
    "pichler2002traffic"
   ],
   [
@@ -40058,6 +40976,14 @@ window.MGA = {
   [
    "meghana2011polarization",
    "mazumder2008decondensation"
+  ],
+  [
+   "melchior2003ligases",
+   "kirsh2002hdac4"
+  ],
+  [
+   "melchior2003ligases",
+   "pichler2002ranbp2"
   ],
   [
    "melchior2003ligases",
@@ -40597,7 +41523,91 @@ window.MGA = {
   ],
   [
    "pichler2004ranbp2",
+   "kirsh2002hdac4"
+  ],
+  [
+   "pichler2004ranbp2",
    "melchior2003ligases"
+  ],
+  [
+   "pichler2004ranbp2",
+   "pichler2002ranbp2"
+  ],
+  [
+   "pichler2005e225k",
+   "pichler2002ranbp2"
+  ],
+  [
+   "pichler2008analysis",
+   "bossis2005fret"
+  ],
+  [
+   "pichler2008analysis",
+   "melchior2003ligases"
+  ],
+  [
+   "pichler2008analysis",
+   "pichler2002ranbp2"
+  ],
+  [
+   "pichler2008analysis",
+   "pichler2004ranbp2"
+  ],
+  [
+   "pichler2008analysis",
+   "pichler2005e225k"
+  ],
+  [
+   "pichler2009nedd8",
+   "knipscheer2008ubc9"
+  ],
+  [
+   "pichler2017mechanistic",
+   "cappadocia2015znf451"
+  ],
+  [
+   "pichler2017mechanistic",
+   "droescher2013rules"
+  ],
+  [
+   "pichler2017mechanistic",
+   "eisenhardt2015znf451"
+  ],
+  [
+   "pichler2017mechanistic",
+   "eisenhardt2016paralog"
+  ],
+  [
+   "pichler2017mechanistic",
+   "klug2013ubc9"
+  ],
+  [
+   "pichler2017mechanistic",
+   "knipscheer2008ubc9"
+  ],
+  [
+   "pichler2017mechanistic",
+   "koidl2016pml"
+  ],
+  [
+   "pichler2017mechanistic",
+   "pichler2002ranbp2"
+  ],
+  [
+   "pichler2017mechanistic",
+   "pichler2004ranbp2"
+  ],
+  [
+   "pichler2017mechanistic",
+   "pichler2005e225k"
+  ],
+  [
+   "pichler2017mechanistic",
+   "pichler2008analysis"
+  ],
+  [
+   "pichler2018dna",
+   "pichler2017mechanistic"
   ],
   [
    "ploin2011children",
@@ -40873,7 +41883,15 @@ window.MGA = {
   ],
   [
    "rawat2021nelf",
+   "knipscheer2008ubc9"
+  ],
+  [
+   "rawat2021nelf",
    "pichler2004ranbp2"
+  ],
+  [
+   "rawat2021nelf",
+   "pichler2008analysis"
   ],
   [
    "rawlings2006ethnic",
@@ -44404,6 +45422,40 @@ window.MGA = {
    "pre": []
   },
   {
+   "id": "ogris1993e2f.1",
+   "paper": "ogris1993e2f",
+   "n": 1,
+   "text": "An E2F-binding site in the promoter of the murine thymidine kinase gene is the target through which polyomavirus large T antigen transactivates that promoter; mutating the E2F site removes the response.",
+   "where": "Abstract; Results; Fig. 1",
+   "status": "full text",
+   "checked": "2026-12-04",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "ogris1993e2f.2",
+   "paper": "ogris1993e2f",
+   "n": 2,
+   "text": "Transactivation requires an intact retinoblastoma-protein-binding site in large T antigen: a mutant T antigen defective for pRb binding is inefficient in the assay.",
+   "where": "Abstract; Results; Fig. 3, Fig. 4",
+   "status": "full text",
+   "checked": "2026-12-04",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "ogris1993e2f.3",
+   "paper": "ogris1993e2f",
+   "n": 3,
+   "text": "In serum-starved cells that can be induced to express large T, induction of T antigen activates transcription of the endogenous thymidine kinase gene, and the same promoter region plays a major role in growth regulation of the gene.",
+   "where": "Abstract; Results",
+   "status": "full text",
+   "checked": "2026-12-04",
+   "kind": "finding",
+   "marks": "96,109,34",
+   "pre": []
+  },
+  {
    "id": "desmouliere1993asma.1",
    "paper": "desmouliere1993asma",
    "n": 1,
@@ -46177,6 +47229,42 @@ window.MGA = {
    "pre": []
   },
   {
+   "id": "sachdev2001piasy.1",
+   "paper": "sachdev2001piasy",
+   "n": 1,
+   "text": "PIASy binds the Wnt-responsive transcription factor LEF1, markedly stimulates SUMO modification of LEF1 and of other proteins in cells, and acts as a SUMO E3 ligase for LEF1 in a reconstituted system in vitro.",
+   "where": "Abstract; Results; Fig. 3, Fig. 4",
+   "status": "full text",
+   "checked": "2026-12-04",
+   "kind": "finding",
+   "marks": "16,19,58;31,51,35",
+   "pre": []
+  },
+  {
+   "id": "sachdev2001piasy.2",
+   "paper": "sachdev2001piasy",
+   "n": 2,
+   "text": "Coexpression of PIASy with LEF1 strongly represses LEF1-dependent transcription.",
+   "where": "Abstract; Results; Fig. 5",
+   "status": "full text",
+   "checked": "2026-12-04",
+   "kind": "finding",
+   "marks": "27,31,58;66,79,34",
+   "pre": []
+  },
+  {
+   "id": "sachdev2001piasy.3",
+   "paper": "sachdev2001piasy",
+   "n": 3,
+   "text": "PIASy binds nuclear matrix-associated DNA sequences and relocalizes LEF1 into nuclear bodies, which the authors interpret as the means of repression.",
+   "where": "Abstract; Results; Fig. 6, Fig. 7",
+   "status": "full text",
+   "checked": "2026-12-04",
+   "kind": "interpretation",
+   "marks": "12,19,15;68,72,58",
+   "pre": []
+  },
+  {
    "id": "soni2002tweezer.1",
    "paper": "soni2002tweezer",
    "n": 1,
@@ -46251,6 +47339,39 @@ window.MGA = {
    "checked": "2026-12-03",
    "kind": "finding",
    "marks": "4,13,64;285,289,63",
+   "pre": []
+  },
+  {
+   "id": "pichler2002ranbp2.1",
+   "paper": "pichler2002ranbp2",
+   "n": 1,
+   "text": "The nucleoporin RanBP2/Nup358 has SUMO1 E3-like activity: it binds the E2 enzyme Ubc9 directly and strongly enhances transfer of SUMO1 from Ubc9 to the substrate Sp100.",
+   "where": "Title; Abstract; Results; Fig. 5, Fig. 6",
+   "status": "full text",
+   "checked": "2026-12-04",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "pichler2002ranbp2.2",
+   "paper": "pichler2002ranbp2",
+   "n": 2,
+   "text": "That E3-like activity maps to a 33 kDa fragment of RanBP2 that has no RING finger and does not resemble the PIAS family of SUMO ligases.",
+   "where": "Abstract; Results",
+   "status": "full text",
+   "checked": "2026-12-04",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "pichler2002ranbp2.3",
+   "paper": "pichler2002ranbp2",
+   "n": 3,
+   "text": "RanBP2 stimulates in vitro modification of Sp100 but not of p53, indicating substrate preference rather than a general boost of all SUMO1 conjugation.",
+   "where": "Results; Fig. 5",
+   "status": "full text",
+   "checked": "2026-12-04",
+   "kind": "finding",
    "pre": []
   },
   {
@@ -46388,6 +47509,54 @@ window.MGA = {
    "checked": "2026-12-02",
    "kind": "finding",
    "marks": "4,10,52;35,45,53;61,70,64;114,120,49;172,178,65;179,190,82;202,210,48;221,230,61;250,261,76;262,266,36;307,315,75",
+   "pre": []
+  },
+  {
+   "id": "kirsh2002hdac4.1",
+   "paper": "kirsh2002hdac4",
+   "n": 1,
+   "text": "The class II histone deacetylase HDAC4 is covalently modified by SUMO-1 at a single lysine, Lys559.",
+   "where": "Abstract; Results; Fig. 3",
+   "status": "full text",
+   "checked": "2026-12-04",
+   "kind": "finding",
+   "marks": "13,20,26;33,38,27",
+   "pre": []
+  },
+  {
+   "id": "kirsh2002hdac4.2",
+   "paper": "kirsh2002hdac4",
+   "n": 2,
+   "text": "An HDAC4-K559R mutant that can no longer be SUMOylated shows slightly weaker transcriptional repression (about 25% less on a MEF2 reporter and 40% less as a GAL4 fusion) and reduced histone deacetylase activity.",
+   "where": "Abstract; Results; Fig. 4",
+   "status": "full text",
+   "checked": "2026-12-04",
+   "kind": "finding",
+   "marks": "3,8,27;77,92,34;182,189,26",
+   "pre": []
+  },
+  {
+   "id": "kirsh2002hdac4.3",
+   "paper": "kirsh2002hdac4",
+   "n": 3,
+   "text": "HDAC4 sumoylation in vivo requires the protein's ability to self-aggregate and an intact nuclear localization signal; CaMK signalling, which drives nuclear export, prevents the modification.",
+   "where": "Abstract; Results; Fig. 5, Fig. 6",
+   "status": "full text",
+   "checked": "2026-12-04",
+   "kind": "finding",
+   "marks": "0,5,27;89,96,15",
+   "pre": []
+  },
+  {
+   "id": "kirsh2002hdac4.4",
+   "paper": "kirsh2002hdac4",
+   "n": 4,
+   "text": "The nuclear-pore protein RanBP2, then newly identified as a SUMO E3 ligase, catalyses SUMO-1 modification of HDAC4, consistent with modification occurring at the pore and being coupled to nuclear import.",
+   "where": "Abstract; Results; Fig. 7",
+   "status": "full text",
+   "checked": "2026-12-04",
+   "kind": "finding",
+   "marks": "4,11,15;109,114,27",
    "pre": []
   },
   {
@@ -47111,6 +48280,39 @@ window.MGA = {
     "gene-expression"
    ],
    "marks": "147,153,1;161,176,36",
+   "pre": []
+  },
+  {
+   "id": "bossis2005fret.1",
+   "paper": "bossis2005fret",
+   "n": 1,
+   "text": "Method: a FRET assay for SUMO conjugation in solution uses YFP-tagged mature SUMO1 (residues 1–97) and CFP-tagged RanGAP1 (residues 400–589, the GAPtail) as the model pair, set up in 384-well plates and followed online on a fluorescence plate reader.",
+   "where": "Abstract; Results; Fig. 1",
+   "status": "full text",
+   "checked": "2026-12-04",
+   "kind": "method",
+   "pre": []
+  },
+  {
+   "id": "bossis2005fret.2",
+   "paper": "bossis2005fret",
+   "n": 2,
+   "text": "After ATP is added, the ratio of emissions rises linearly until the CFP-GAPtail is fully conjugated, giving a direct readout of conjugation rate; adding the catalytic domain of the isopeptidase SENP1 (residues 419–644) reverses the signal and reports cleavage.",
+   "where": "Results; Fig. 2",
+   "status": "full text",
+   "checked": "2026-12-04",
+   "kind": "method",
+   "pre": []
+  },
+  {
+   "id": "bossis2005fret.3",
+   "paper": "bossis2005fret",
+   "n": 3,
+   "text": "The same format can compare enzyme or substrate mutants (for example the Ubc9 N85Q point mutant is impaired), titrate E1, test competing unmodified RanGAP1, and is intended for screens of small-molecule inhibitors; the outline should also apply to other Ubl conjugation systems.",
+   "where": "Abstract; Results; Fig. 2",
+   "status": "full text",
+   "checked": "2026-12-04",
+   "kind": "method",
    "pre": []
   },
   {
@@ -48171,6 +49373,28 @@ window.MGA = {
    "pre": []
   },
   {
+   "id": "pichler2008analysis.1",
+   "paper": "pichler2008analysis",
+   "n": 1,
+   "text": "Method: enrichment of SUMOylated proteins under denaturing conditions by nickel pull-down from cells that express His-tagged SUMO1, to overcome the low steady-state abundance of the modified forms.",
+   "where": "Abstract; Methods; Fig. 9.1",
+   "status": "full text",
+   "checked": "2026-12-04",
+   "kind": "method",
+   "pre": []
+  },
+  {
+   "id": "pichler2008analysis.2",
+   "paper": "pichler2008analysis",
+   "n": 2,
+   "text": "Method: an in vitro SUMOylation protocol that uses a RanBP2 E3-ligase fragment which works without target discrimination, so that larger amounts of modified substrate can be produced once a target is confirmed.",
+   "where": "Abstract; Methods",
+   "status": "full text",
+   "checked": "2026-12-04",
+   "kind": "method",
+   "pre": []
+  },
+  {
    "id": "kretsos2008dermis.1",
    "paper": "kretsos2008dermis",
    "n": 1,
@@ -48216,6 +49440,40 @@ window.MGA = {
    "checked": "2026-12-02",
    "kind": "finding",
    "marks": "27,40,81;63,72,99",
+   "pre": []
+  },
+  {
+   "id": "knipscheer2008ubc9.1",
+   "paper": "knipscheer2008ubc9",
+   "n": 1,
+   "text": "Mammalian Ubc9 is SUMOylated at Lys14; the equivalent site in yeast Ubc9 is Lys153, matching the known SUMO site on E2-25K.",
+   "where": "Results; Fig. 1",
+   "status": "full text",
+   "checked": "2026-12-04",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "knipscheer2008ubc9.2",
+   "paper": "knipscheer2008ubc9",
+   "n": 2,
+   "text": "SUMOylation of Ubc9 does not change activity toward HDAC4, E2-25K or PML, but strongly increases modification of Sp100, and that gain depends on a SUMO-interacting motif in Sp100.",
+   "where": "Abstract; Results; Fig. 4, Fig. 5",
+   "status": "full text",
+   "checked": "2026-12-04",
+   "kind": "finding",
+   "marks": "52,57,27",
+   "pre": []
+  },
+  {
+   "id": "knipscheer2008ubc9.3",
+   "paper": "knipscheer2008ubc9",
+   "n": 3,
+   "text": "A crystal structure of Ubc9*SUMO, together with the Sp100 result, supports a model in which the attached SUMO creates an extra interface that helps the E2 discriminate among targets.",
+   "where": "Abstract; Results; Fig. 6, Fig. 7",
+   "status": "full text",
+   "checked": "2026-12-04",
+   "kind": "interpretation",
    "pre": []
   },
   {
@@ -48516,6 +49774,28 @@ window.MGA = {
    "pre": []
   },
   {
+   "id": "knipscheer2009substrates.1",
+   "paper": "knipscheer2009substrates",
+   "n": 1,
+   "text": "Method: purification of the ubiquitin-conjugating enzyme E2-25K, its in vitro SUMOylation with recombinant enzymes, and chromatographic separation of the modified and unmodified forms for side-by-side functional assays.",
+   "where": "Abstract; Methods; Fig. 13.1, Fig. 13.2, Fig. 13.3",
+   "status": "full text",
+   "checked": "2026-12-04",
+   "kind": "method",
+   "pre": []
+  },
+  {
+   "id": "knipscheer2009substrates.2",
+   "paper": "knipscheer2009substrates",
+   "n": 2,
+   "text": "The protocol is offered as a \"gain of modification\" alternative when mapping or mutating the target lysine does not yield a clear phenotype.",
+   "where": "Abstract",
+   "status": "full text",
+   "checked": "2026-12-04",
+   "kind": "method",
+   "pre": []
+  },
+  {
    "id": "fisher2009fragmentation.1",
    "paper": "fisher2009fragmentation",
    "n": 1,
@@ -48566,6 +49846,28 @@ window.MGA = {
    "checked": "2026-11-18",
    "kind": "finding",
    "marks": "30,34,63;72,82,85;189,197,88;396,405,64;478,493,74",
+   "pre": []
+  },
+  {
+   "id": "pichler2009nedd8.1",
+   "paper": "pichler2009nedd8",
+   "n": 1,
+   "text": "Commentary on Huang et al. (2009): a second NEDD8 E2, Ube2F, works with a distinct RING partner (Rbx2) from the previously known E2 Ube2M (which prefers Rbx1), thereby widening which cullins can be neddylated.",
+   "where": "Title; Main text; Fig. 1",
+   "status": "full text",
+   "checked": "2026-12-04",
+   "kind": "interpretation",
+   "pre": []
+  },
+  {
+   "id": "pichler2009nedd8.2",
+   "paper": "pichler2009nedd8",
+   "n": 2,
+   "text": "The commentary highlights that the NEDD8 E1 binds Ube2F and Ube2M through overlapping but distinct surfaces on a shared ubiquitin-fold domain, and that the cullin substrates themselves also affect modification efficiency.",
+   "where": "Main text; Fig. 1",
+   "status": "full text",
+   "checked": "2026-12-04",
+   "kind": "interpretation",
    "pre": []
   },
   {
@@ -50709,6 +52011,39 @@ window.MGA = {
    "checked": "2026-12-03",
    "kind": "finding",
    "marks": "18,27,85;66,73,77;99,103,63;340,346,52;381,392,82;403,407,36",
+   "pre": []
+  },
+  {
+   "id": "klug2013ubc9.1",
+   "paper": "klug2013ubc9",
+   "n": 1,
+   "text": "In budding yeast, SUMOylation of Ubc9 is dispensable during vegetative growth but is required for proper SUMO conjugation in meiosis.",
+   "where": "Abstract; Results; Fig. 1, Fig. 2",
+   "status": "full text",
+   "checked": "2026-12-04",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "klug2013ubc9.2",
+   "paper": "klug2013ubc9",
+   "n": 2,
+   "text": "Ubc9*SUMO is needed for formation of the synaptonemal complex during meiosis.",
+   "where": "Abstract; Results; Fig. 3",
+   "status": "full text",
+   "checked": "2026-12-04",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "klug2013ubc9.3",
+   "paper": "klug2013ubc9",
+   "n": 3,
+   "text": "SUMOylated Ubc9 accelerates SUMO chain assembly even when its own catalytic core is not the source of the chain-building activity.",
+   "where": "Abstract; Results; Fig. 5",
+   "status": "full text",
+   "checked": "2026-12-04",
+   "kind": "finding",
    "pre": []
   },
   {
@@ -54105,6 +55440,39 @@ window.MGA = {
    "pre": []
   },
   {
+   "id": "pichler2017mechanistic.1",
+   "paper": "pichler2017mechanistic",
+   "n": 1,
+   "text": "Review: SUMO conjugation is a hierarchical E1–E2–E3 cascade opposed by SUMO-specific proteases, and the balance of the two sides makes the modification highly dynamic.",
+   "where": "Abstract; Fig. 1",
+   "status": "full text",
+   "checked": "2026-12-04",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "pichler2017mechanistic.2",
+   "paper": "pichler2017mechanistic",
+   "n": 2,
+   "text": "Review: bona fide SUMO E3 ligases fall into three mechanistic classes, with catalysis discussed for each (including SP-RING enzymes and RanBP2).",
+   "where": "Main text; Fig. 5, Fig. 6",
+   "status": "full text",
+   "checked": "2026-12-04",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "pichler2017mechanistic.3",
+   "paper": "pichler2017mechanistic",
+   "n": 3,
+   "text": "Review: SUMO chain assembly and non-covalent SUMO-binding surfaces on E2 and E3 enzymes add further layers of specificity.",
+   "where": "Main text; Fig. 2, Fig. 7",
+   "status": "full text",
+   "checked": "2026-12-04",
+   "kind": "finding",
+   "pre": []
+  },
+  {
    "id": "vanmulder2017ultrasound.1",
    "paper": "vanmulder2017ultrasound",
    "n": 1,
@@ -56103,6 +57471,28 @@ window.MGA = {
      "where": "Discussion, p. E4748, ref. 27: dynamic chromatin fluctuations in embryonic stem cells"
     }
    ]
+  },
+  {
+   "id": "pichler2018dna.1",
+   "paper": "pichler2018dna",
+   "n": 1,
+   "text": "News & Views of Varejão et al.: proximity to DNA, preferably single-stranded, activates the SUMO E3 ligase Nse2 when it is part of the SMC5-6 complex.",
+   "where": "Title; Opening; Fig. 1",
+   "status": "full text",
+   "checked": "2026-12-04",
+   "kind": "interpretation",
+   "pre": []
+  },
+  {
+   "id": "pichler2018dna.2",
+   "paper": "pichler2018dna",
+   "n": 2,
+   "text": "The piece frames this as a rare mechanistic account of how a SUMO E3 is switched on by a local nucleic-acid cue during DNA repair, replication and meiosis.",
+   "where": "Opening; Closing",
+   "status": "full text",
+   "checked": "2026-12-04",
+   "kind": "interpretation",
+   "pre": []
   },
   {
    "id": "jokhun2018telomeres.1",

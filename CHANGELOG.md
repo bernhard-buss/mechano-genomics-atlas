@@ -2,6 +2,13 @@
 
 Newest version first. Each entry says what you can do or see differently.
 
+## 0.14.6 — 2026-12-04
+
+Data:
+
+- **Twelve more papers from Andrea Pichler's published corpus** (518 in the atlas, up from 506). *SUMO enzymes, E3 ligases and chain assembly* now includes the landmark that RanBP2 is a SUMO1 E3 ligase (Pichler 2002), PIASy as a SUMO E3 for LEF1 (Sachdev 2001), Ubc9 SUMOylation (Knipscheer 2008, Klug 2013), and a CC BY review of the conjugation mechanism (Pichler 2017), with methods chapters alongside. *SUMO substrates:* Kirsh 2002 (HDAC4). *Ubiquitin and other protein modification:* Pichler 2009 (a second NEDD8 E2). *The 3D genome and gene regulation:* Ogris 1993 (an E2F site in the thymidine kinase promoter).
+- **Figures for all twelve** as cards that open the publisher (805 figures in all, up from 784; 491 of 518 papers show a figure).
+
 ## 0.14.5 — 2026-12-04
 
 Data:
