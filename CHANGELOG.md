@@ -2,19 +2,13 @@
 
 Newest version first. Each entry says what you can do or see differently.
 
+## 0.15.4 — 2026-12-04
+
+- Back and Up button placement: Back at the far left of the header, Up at the top left of the map, on every screen.
+
 ## 0.15.3 — 2026-12-04
 
-Fixes (phones):
-
-- **Back is at the top left of the map again** on a phone, upright or on its side, in the path row, instead of in the page header.
-- **Field titles are short on a phone** (the title over the map, the panel, the list and the legend): "Cytoskeleton" instead of "Coupling of the cytoskeleton and the nucleus".
-- **A phone on its side shows the map's title** again, on a second row under the path, so the path can use the full width of the map.
-- **The map uses the full height on a phone**: the disc reaches almost to the title and the foot of the map, keeping room only for the field names on the rim where there are any.
-- **The header of a phone on its side** keeps the logo and the short title **Atlas** at the left edge and the controls at the right edge, and the search box takes the room between them, up to 560 px (and down to 110 px). The full name **Mechano-Genomics Atlas** stays where it fits (a tablet or a desktop).
-
-Fixes:
-
-- **The up-arrow button is gone.** A click on a field (or Atlas) in the path goes there; the key **U** still goes up one step.
+- Better phone layout.
 
 ## 0.15.2 — 2026-12-04
 

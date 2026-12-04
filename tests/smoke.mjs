@@ -195,7 +195,7 @@ function run(screen, opts = {}) {
     // the logo and the title are one real link to the page's own bare address
     {
       if (!/<a class="home" id="home" href="[^"]*"[^>]*>\s*<svg[\s\S]*?<\/svg>\s*<h1><span class="tfull">Mechano-Genomics Atlas<\/span><span class="tshort">Atlas<\/span><\/h1>\s*<\/a>/.test(html)) fail(`${screen}: the logo and the title are not one link with id home`);
-      if (/id="upbtn"/.test(html)) fail(`${screen}: the up-arrow button is still on the page; the path goes up`);
+      if (!/id="upbtn"/.test(html)) fail(`${screen}: no up button (↑) in the path row`);
       if (byId.get("home").attrs.get("href") !== location.pathname) fail(`${screen}: the home link does not lead to the page's own address (${byId.get("home").attrs.get("href")})`);
     }
     if (opts.start) return startScenario(opts.start, { M, D, st, byId, drain, ctx, store, location, screen, hist, setUrl });

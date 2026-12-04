@@ -366,22 +366,13 @@ body.tightbrand .brand h1 .tshort{display:inline}
   body.popen:not(.phone) #crumbs{right:calc(var(--drawer) + 8px)}
   body.popen:not(.phone) #zoombar{right:calc(var(--drawer) + 10px)}
 }
-/* phones (upright or on their side) and other short windows: Back at the top left of the view, in the path row,
-   not in the page header. Kept in the header's markup, so it still has the header's order for keys and readers.
-   A tablet or a desktop keeps Back in the header. */
-@media (max-width:700px), (max-height:500px){
-  #backbtn{position:absolute;top:calc(100% + 7px);left:max(6px,env(safe-area-inset-left));width:32px;height:32px;z-index:6;
-    background:var(--chip);box-shadow:var(--shadow)}
-  #crumbs .crow{padding-left:38px}
-  #lightbox .lbbar{padding-left:50px}                  /* the figure's bar leaves the Back button its place */
-}
 /* phones held upright: the panel is a bottom sheet, compact or expanded. On its side a phone has too little
    height for a sheet and gets the drawer, as a tablet does (PHONE in the script asks the same). */
 @media (max-width:700px) and (min-height:501px){
   .brand h1{font-size:15px}
   .search{order:4;flex:1 1 100%;max-width:none}
-  .tools{order:3}
-  .seg button{padding:6px 9px}
+  .tools{order:3;gap:4px}
+  .seg button{padding:6px 8px}
   #panel{top:auto;left:0;right:0;width:auto;height:var(--sheet,var(--peek));border-left:0;border-top:1px solid var(--rule);
     border-radius:14px 14px 0 0;transform:none;visibility:visible;transition:height .22s ease;padding-bottom:env(safe-area-inset-bottom)}
   #handle{display:flex;align-items:flex-end;justify-content:center;flex:none;height:30px;cursor:ns-resize;touch-action:none;position:relative;padding-bottom:3px}
@@ -413,12 +404,12 @@ body.tightbrand .brand h1 .tshort{display:inline}
 @media (max-height:500px){
   #top{padding-top:max(6px,env(safe-area-inset-top));padding-bottom:6px;flex-wrap:nowrap}
   /* the brand (logo and Atlas) hugs the left edge, the controls the right edge; the search takes what lies between, growing with the
-     screen up to 560px (then it stays centred in the gap) and shrinking down to 110px */
+     screen up to 560px (then it stays centred in the gap) and shrinking down to 90px */
   .brand{flex:none;margin-right:0}
   .brand h1{font-size:15px}
   .brand h1 .tfull{display:none}
   .brand h1 .tshort{display:inline}
-  .search{flex:1 1 140px;min-width:110px;max-width:560px;margin-left:auto;margin-right:auto}
+  .search{flex:1 1 140px;min-width:90px;max-width:560px;margin-left:auto;margin-right:auto}
   .tools{flex:none}
   /* the map's title on a second row under the path, so the path can use the full width; keep the title compact
      so the disc does not shrink more than it must */
@@ -623,8 +614,9 @@ body.tfon #hovercard{bottom:calc(54px + var(--tbh,60px))}
     </svg>
     <nav id="crumbs" class="overlay" aria-label="Where you are">
       <div class="crow">
+        <button type="button" class="ib" id="upbtn" title="Up one level (U)" aria-label="Up one level"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 10l5-5 5 5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></button>
         <div class="path" id="path"></div>
-        <a class="hl" href="#help/start/recentre" data-help="start/recentre" title="Fields and focus, the path, back">ⓘ</a>
+        <a class="hl" href="#help/start/recentre" data-help="start/recentre" title="Fields and focus, back, up">ⓘ</a>
         <span id="lvslot"></span>
         <button type="button" class="ib xov" id="ovbtn" title="About this view" aria-label="About this view"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 4h10M3 8h10M3 12h10" stroke="currentColor" stroke-width="1.6"/></svg></button>
       </div>
@@ -694,7 +686,7 @@ body.tfon #hovercard{bottom:calc(54px + var(--tbh,60px))}
 <script src="data/atlas.js"></script>
 <script>
 "use strict";
-const VERSION = "0.15.3";
+const VERSION = "0.15.4";
 
 // >>> layout
 // Pure functions: the same data and view give the same picture (tests/layout.mjs runs this block).
@@ -2578,9 +2570,11 @@ function renderCrumbs() {
   }
   if (S.sel && S.sel !== f) parts.push(`<span class="sep">·</span><button type="button" class="selc" data-focus="${esc(S.sel)}" title="Selected; click here to centre it">${esc(isClaim(S.sel) ? clabel(S.sel) : plabel(S.sel))}</button>${unsel}`);
   $("path").innerHTML = parts.join("");
+  $("upbtn").disabled = !f && !S.view.root;
   updateBack();
   $("lvslot").innerHTML = S.level ? `<span class="lvchip">Level: ${esc(LEVEL.get(S.level).label.split(" (")[0])}<button type="button" data-act="nolevel" aria-label="Clear the level">×</button></span>` : "";
 }
+$("upbtn").addEventListener("click", () => up());
 $("crumbs").addEventListener("click", e => {
   const b = e.target.closest("button");
   if (!b) return;
@@ -2622,7 +2616,7 @@ $("home").addEventListener("click", e => {
 });
 $("dminus").addEventListener("click", () => setDepth(S.depth - 1));
 $("dplus").addEventListener("click", () => setDepth(S.depth + 1));
-// Back, at the left of the header (on a phone held upright at the top left of the map): closes the figure when one is open, else a step back in this tab's history of
+// Back, at the left of the header: closes the figure when one is open, else a step back in this tab's history of
 // views (the previous selection, view or entry: the browser's back within the atlas); disabled at the first step
 function updateBack() {
   const lb = $("lightbox").open, b = $("backbtn");
@@ -3038,10 +3032,10 @@ const HELP = [
       <p>On a phone the sheet stays a single line until you open it with <b>Details ▴</b> (${hl("views/screens", "on a phone")}).</p>`],
     ["home", "Back to the start", () => `<p>The logo and the title <b>Mechano-Genomics Atlas</b> at the top left are a link to the start. On a short screen the title reads <b>Atlas</b>. A plain click puts the page back as if you had just opened it: nothing selected, no entry outside the atlas open, the start view (${START ? `the field <b>${esc(F.get(START).label)}</b>` : "the whole atlas"}) as papers on the map, the link depth at 1, no level and no search, and the settings this browser kept (papers or claims, map or list, the list's order, the link depth, light or dark) cleared, so light or dark follows your system again. A step is added to the browser's history, so back returns to where you were.</p>
       <p>It is an ordinary link to the page's own address, so a middle click, a right click (open in a new tab) or a click with Ctrl or ⌘ opens the start in a new tab or window without changing this one. <b>Atlas</b> in the path goes to the view of every top-level field and keeps your selection and settings.</p>`],
-    ["recentre", "Fields and papers, the path and back", () => `<p>The map shows either a <b>field</b> or a <b>paper</b>.</p>
+    ["recentre", "Fields and papers, back and up", () => `<p>The map shows either a <b>field</b> or a <b>paper</b>.</p>
       <p>A <b>field</b> (or the whole atlas${START ? "" : ", which is where the atlas opens"}) shows all its papers by date, its oldest nearest the centre, with nothing at the centre itself. Open a field by its name on the rim (a click in its sector does not open it), in the path at the top or in the panel.</p>
       <p>A <b>paper</b> is centred when you click it a second time, once selected (or use <b>⊙ Centre it</b> in the panel): it moves to the centre, and the map shows all later work that builds on it, directly or through other papers, in every field, each in its own field's sector; older than it only what it depends on directly, the papers it cites, in the band marked <i>earlier</i> (${hl("map/across", "building on it")}, ${hl("map/earlier", "earlier")}). The movement is smooth, not a cut. In the claims view a claim is centred the same way. The centred paper is selected at first; click the background inside the disc (or the path's ×) to unselect it, and it stays at the centre without its lines.</p>
-      <p>The path at the top says where you are: <b>Atlas</b> › field › sub-field, then the centred paper (and claim). <b>Atlas</b> shows every top-level field side by side; the logo and the title at the top left are a link back to the start (${hl("start/home", "back to the start")}). Click a field in it to see that field: the paper stays selected there, on its rings if it belongs to the field, otherwise in the band near the centre marked <i>outside the field</i>; a click on it again (or its name in the path) centres it again, the × beside it unselects it. A click outside the disc goes up one step and keeps the selection. Click a field (or <b>Atlas</b>) in the path to go there, or press <kbd>U</kbd> for one step up (claim → paper → field → parent field). <b>‹</b> at the left of the header (or the browser's back, or <kbd>Backspace</kbd>) returns to the view before; with a figure open, it closes the figure.</p>
+      <p>The path at the top says where you are: <b>Atlas</b> › field › sub-field, then the centred paper (and claim). <b>Atlas</b> shows every top-level field side by side; the logo and the title at the top left are a link back to the start (${hl("start/home", "back to the start")}). Click a field in it to see that field: the paper stays selected there, on its rings if it belongs to the field, otherwise in the band near the centre marked <i>outside the field</i>; a click on it again (or its name in the path) centres it again, the × beside it unselects it. A click outside the disc goes up one step and keeps the selection. Click a field (or <b>Atlas</b>) in the path to go there; the arrow <b>↑</b> at the top left of the map (key <kbd>U</kbd>) goes up one step (claim → paper → field → parent field). <b>‹</b> at the left of the header (or the browser's back, or <kbd>Backspace</kbd>) returns to the view before; with a figure open, it closes the figure.</p>
       <p>The <b>☆</b> in the header of a paper's or a claim's details stars it (and unstars it again), kept in this browser. On the map a starred paper or claim keeps its dot or diamond and gets a thin golden ring and a ★ after its name; <b>★ Starred only</b>, in the lower left of the map, shows only the starred, with the paper of each starred claim.</p>`],
     ["search", "Search", () => `<p>The search box finds papers by author (any author's family name), words of the title, the journal, the year or the key, claims by their text, and the terms of the glossary by their names (${hl("glossary/search", "terms in the search")}).
       <kbd>/</kbd> puts the cursor there; arrow keys and <kbd>Enter</kbd> pick a result, which is then selected (and comes into view: in a field in the band near the centre, from a centred paper in the whole atlas). In the list, the search filters the rows.</p>
