@@ -58,6 +58,9 @@ a{color:var(--accent)}
 .brand .home:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 .brand svg{flex:none}
 .brand h1{font-size:16px;line-height:1.2;margin:0;font-weight:650;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.brand h1 .tshort{display:none}
+body.tightbrand .brand h1 .tfull{display:none}
+body.tightbrand .brand h1 .tshort{display:inline}
 .verchip{display:inline-flex;align-items:center;gap:4px;font-size:11.5px;text-decoration:none;color:var(--soft);border:1px solid var(--rule);
   border-radius:999px;padding:1px 8px;white-space:nowrap}
 .verchip:hover{color:var(--ink);border-color:var(--soft)}
@@ -363,6 +366,15 @@ a{color:var(--accent)}
   body.popen:not(.phone) #crumbs{right:calc(var(--drawer) + 8px)}
   body.popen:not(.phone) #zoombar{right:calc(var(--drawer) + 10px)}
 }
+/* phones (upright or on their side) and other short windows: Back at the top left of the view, in the path row,
+   not in the page header. Kept in the header's markup, so it still has the header's order for keys and readers.
+   A tablet or a desktop keeps Back in the header. */
+@media (max-width:700px), (max-height:500px){
+  #backbtn{position:absolute;top:calc(100% + 7px);left:max(6px,env(safe-area-inset-left));width:32px;height:32px;z-index:6;
+    background:var(--chip);box-shadow:var(--shadow)}
+  #crumbs .crow{padding-left:38px}
+  #lightbox .lbbar{padding-left:50px}                  /* the figure's bar leaves the Back button its place */
+}
 /* phones held upright: the panel is a bottom sheet, compact or expanded. On its side a phone has too little
    height for a sheet and gets the drawer, as a tablet does (PHONE in the script asks the same). */
 @media (max-width:700px) and (min-height:501px){
@@ -397,12 +409,22 @@ a{color:var(--accent)}
   #list td.c-field{grid-column:1/-1;color:var(--soft);font-size:12.5px}
   .peekline{margin:0 0 6px}
 }
-/* short screens (a phone on its side): the header in one line, the name kept for screen readers only */
+/* short screens (a phone on its side): the header in one line; the short title Atlas, not the full name */
 @media (max-height:500px){
   #top{padding-top:max(6px,env(safe-area-inset-top));padding-bottom:6px;flex-wrap:nowrap}
-  .brand{flex:none}
-  .brand h1{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
-  .search{flex:1 1 90px;min-width:90px}
+  /* the brand (logo and Atlas) hugs the left edge, the controls the right edge; the search takes what lies between, growing with the
+     screen up to 560px (then it stays centred in the gap) and shrinking down to 110px */
+  .brand{flex:none;margin-right:0}
+  .brand h1{font-size:15px}
+  .brand h1 .tfull{display:none}
+  .brand h1 .tshort{display:inline}
+  .search{flex:1 1 140px;min-width:110px;max-width:560px;margin-left:auto;margin-right:auto}
+  .tools{flex:none}
+  /* the map's title on a second row under the path, so the path can use the full width; keep the title compact
+     so the disc does not shrink more than it must */
+  #crumbs{top:4px;left:6px;right:6px}
+  #vtitle{font-size:16px;line-height:1.2;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
+    max-width:calc(100% - 160px)!important}          /* leave the Links chip at the right of this row */
   .tools{gap:5px}
   .seg button{padding:6px 8px}
 }
@@ -552,7 +574,7 @@ body.tfon #hovercard{bottom:calc(54px + var(--tbh,60px))}
 <header id="top">
   <div class="brand">
     <button type="button" class="ib" id="backbtn" title="Back (Backspace)" aria-label="Back"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M10 3L5 8l5 5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></button>
-    <a class="home" id="home" href="./" title="Back to the start: the default view, settings cleared"><svg width="26" height="26" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="14.5" fill="none" stroke="currentColor" stroke-opacity=".35"/><circle cx="16" cy="16" r="9.5" fill="none" stroke="currentColor" stroke-opacity=".35"/><path d="M16 1.5V16L27 6.5" fill="none" stroke="#009E73" stroke-width="2"/><circle cx="16" cy="16" r="3" fill="#0072B2"/><circle cx="23.5" cy="9" r="2.2" fill="#E69F00"/><circle cx="9" cy="24" r="2.2" fill="#CC79A7"/></svg><h1>Mechano-Genomics Atlas</h1></a>
+    <a class="home" id="home" href="./" title="Back to the start: the default view, settings cleared"><svg width="26" height="26" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="14.5" fill="none" stroke="currentColor" stroke-opacity=".35"/><circle cx="16" cy="16" r="9.5" fill="none" stroke="currentColor" stroke-opacity=".35"/><path d="M16 1.5V16L27 6.5" fill="none" stroke="#009E73" stroke-width="2"/><circle cx="16" cy="16" r="3" fill="#0072B2"/><circle cx="23.5" cy="9" r="2.2" fill="#E69F00"/><circle cx="9" cy="24" r="2.2" fill="#CC79A7"/></svg><h1><span class="tfull">Mechano-Genomics Atlas</span><span class="tshort">Atlas</span></h1></a>
     <a class="verchip" href="#help/changelog" data-help="changelog" title="What is new (Help › Changelog)"><span id="ver"></span><span id="vernew" hidden>new</span></a>
   </div>
   <div class="search">
@@ -601,9 +623,8 @@ body.tfon #hovercard{bottom:calc(54px + var(--tbh,60px))}
     </svg>
     <nav id="crumbs" class="overlay" aria-label="Where you are">
       <div class="crow">
-        <button type="button" class="ib" id="upbtn" title="Up one level (U)" aria-label="Up one level"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 10l5-5 5 5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></button>
         <div class="path" id="path"></div>
-        <a class="hl" href="#help/start/recentre" data-help="start/recentre" title="Fields and focus, back, up">ⓘ</a>
+        <a class="hl" href="#help/start/recentre" data-help="start/recentre" title="Fields and focus, the path, back">ⓘ</a>
         <span id="lvslot"></span>
         <button type="button" class="ib xov" id="ovbtn" title="About this view" aria-label="About this view"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 4h10M3 8h10M3 12h10" stroke="currentColor" stroke-width="1.6"/></svg></button>
       </div>
@@ -673,7 +694,7 @@ body.tfon #hovercard{bottom:calc(54px + var(--tbh,60px))}
 <script src="data/atlas.js"></script>
 <script>
 "use strict";
-const VERSION = "0.15.2";
+const VERSION = "0.15.3";
 
 // >>> layout
 // Pure functions: the same data and view give the same picture (tests/layout.mjs runs this block).
@@ -914,6 +935,7 @@ const svgEl = (tag, attrs, parent) => {
 const mq = q => window.matchMedia(q);
 const REDUCED = mq("(prefers-reduced-motion: reduce)");
 const DESK = mq("(min-width: 1100px) and (min-height: 620px)");
+const SMALL = mq("(max-width: 700px), (max-height: 500px)");     // a phone, upright or on its side: field titles in their short form, as the header and the map rim do
 const PHONE = mq("(max-width: 700px) and (min-height: 501px)");   // upright; on its side the drawer, as on a tablet
 const COARSE = mq("(pointer: coarse)");    // a finger needs a larger target than a mouse
 // Light or dark: t= in the address (S.theme), else the reader's choice with the switch in the header (kept as
@@ -1003,6 +1025,7 @@ const pdate = p => (p.month ? MONTHS[p.month - 1] + " " : "") + p.year;
 const fieldPath = fid => { const out = []; for (let f = fid; f; f = F.get(f).parent) out.unshift(f); return out; };
 const colour = fid => F.get(fid).colour;
 const shortOf = fid => F.get(fid).short || F.get(fid).label;     // the field's short name (fields.yaml), for the rim and the path
+const fname = fid => SMALL.matches ? shortOf(fid) : F.get(fid).label;     // a field's title: the short name on a phone, the long one elsewhere
 const oldestIn = fid => ORDER.find(k => within(P.get(k).field, fid));
 const isClaim = id => C.has(id);
 const paperOf = id => isClaim(id) ? C.get(id).paper : id;
@@ -1155,31 +1178,52 @@ function fit() {
   const sheet = document.body.classList.contains("phone") ? peekPx() : 0;
   const drawer = !DESK.matches && !PHONE.matches && document.body.classList.contains("popen") ? $("panel").getBoundingClientRect().width || Math.min(420, S.W * 0.92) : 0;
   const avW = Math.max(Math.min(240, S.W), S.W - drawer);      // the disc fits the part the drawer leaves free
-  // the title (#vtitle) under the path and Links, centred over the disc; left out where height is short
-  const t = $("vtitle"), withTitle = !S.list && S.H >= 420;
+  // the title (#vtitle) under the path, centred over the disc; left out only where height is very short
+  const t = $("vtitle"), withTitle = titleShown(), low = S.H < 420;     // low: a phone on its side, the title sits under the path
   t.hidden = !withTitle;
   let top = 46;
   if (withTitle) {
-    let y = $("crumbs").getBoundingClientRect().bottom - st.getBoundingClientRect().top;
+    // on a short screen, measure the path row only, so Links can share the title's row and the disc keeps its height
+    const bar = low ? (document.querySelector("#crumbs .crow") || $("crumbs")) : $("crumbs");
+    let y = bar.getBoundingClientRect().bottom - st.getBoundingClientRect().top;
     if (!(y > 20 && y < 160)) y = DESK.matches ? 40 : 76;
     let h = t.offsetHeight;
     if (!(h > 10 && h < 120)) h = 26;
-    t.style.top = f2(y + 4) + "px";
+    t.style.top = f2(y + (low ? 0 : 4)) + "px";
     t.style.left = f2(avW / 2) + "px";
-    t.style.maxWidth = f2(avW - 24) + "px";
-    top = y + 6 + h;
+    t.style.maxWidth = f2(avW - (low ? 160 : 24)) + "px";
+    top = y + (low ? 0 : 6) + h;
   }
-  const avH = S.H - sheet - top - 8;
-  S.s0 = Math.max(0.05, (Math.min(avW - 16, avH) / 2 - 40) / R);   // room outside the rim for the field names
-  S.cx = avW / 2;
-  S.cy = top + avH / 2 + 4;
+  // a phone uses the height it has: a smaller gap at the foot and a narrower band outside the rim for the field names
+  // the band is only needed where the rim carries names (more than one sector); a single field has none
+  S.rim = rimNames();
+  const tight = SMALL.matches, foot = tight ? 3 : 8;
+  const avH = S.H - sheet - top - foot;
+  if (!tight) {
+    S.s0 = Math.max(0.05, (Math.min(avW - 16, avH) / 2 - 40) / R);   // room outside the rim for the field names
+    S.cx = avW / 2;
+    S.cy = top + avH / 2 + 4;
+  } else {
+    // a phone: the disc fills the height under the title; a band only where the rim carries names, as tall as they
+    // need (names at the foot of the disc hang below their arc, so that band is taller), the sides likewise
+    const [bt, bb, bs] = S.rim ? RIMBAND : [3, 3, 3];
+    const r = Math.max(20, Math.min((avW - 2 * bs) / 2, (avH - bt - bb) / 2));
+    S.s0 = Math.max(0.05, r / R);
+    S.cx = avW / 2;
+    S.cy = top + bt + r + Math.max(0, (avH - bt - bb - 2 * r) / 2);
+  }
 }
+// on a phone: the bands outside the rim for the field names (a top-level name sits 22 px out, about 12 px high)
+const RIMBAND = [26, 36, 34];     // top, bottom, sides (px)
+const rimNames = () => !!(S.layout && S.layout.sectors && S.layout.sectors.length > 1);
+// the title shows on the map, where there is height for it: below the path (on a phone on its side, on a second row under the path)
+const titleShown = () => !S.list && S.H >= (SMALL.matches ? 300 : 420);
 // the title: the open field, for a centred paper the lowest field that holds all it shows, else the atlas
 function renderTitle() {
   const L = S.layout, fid = !L ? null : S.view.focus ? L.base : S.view.root;
-  const title = fid ? F.get(fid).label : START ? "Atlas" : "Mechano-Genomics";
+  const title = fid ? fname(fid) : START ? "Atlas" : "Mechano-Genomics";
   const t = $("vtitle");
-  if (t.hidden !== (S.list || S.H < 420)) { fit(); if (S.frame) draw(); }   // list opened from the address, or back
+  if (t.hidden !== !titleShown() || (SMALL.matches && S.rim !== rimNames())) { fit(); if (S.frame) draw(); }   // list opened from the address, or back; on a phone, names on the rim or not
   if (t.textContent === title) return;
   const h = t.offsetHeight;
   t.textContent = title;
@@ -1215,7 +1259,7 @@ function draw() {
     const px = top ? 12.5 : 11, wt = top ? 600 : 500, mid = (x.a0 + x.a1) / 2, bottom = mid > Math.PI / 2 && mid < 1.5 * Math.PI;
     const room = (x.a1 - x.a0) * (top ? R + 22 / s : R + 6 / s) * s * 0.9;
     const fit = t => [1, 0.88, 0.78].map(f => px * f).find(q => textWidth(t, q, wt) <= room) || 0;
-    let label = F.get(id).label, size = textWidth(label, px, wt) <= room ? px : 0;
+    let label = fname(id), size = textWidth(label, px, wt) <= room ? px : 0;
     if (!size) { label = shortOf(id); size = fit(label); }
     const fs = (size || px) / s, rl = (top ? R + 22 / s : R + 6 / s) + (bottom ? fs * 0.8 : 0);
     const show = size > 0 && x.op > 0.05;
@@ -1367,7 +1411,7 @@ function hoverCard(id) {
   const p = P.get(id), out = (citesOut.get(id) || []).length, inn = (citesIn.get(id) || []).length, cs = (claimsOf.get(id) || []).length;
   return `<div class="hc-h"><span class="sw" style="--c:${colour(p.field)}"></span><b>${esc(plabel(id))}</b> · ${esc(pdate(p))}</div>
     <div class="hc-t">${esc(p.title)}</div>
-    <div class="hc-m"><i>${esc(p.venue)}</i> · ${esc(F.get(p.field).label)}</div>
+    <div class="hc-m"><i>${esc(p.venue)}</i> · ${esc(fname(p.field))}</div>
     <div class="hc-m">cites ${out} · cited by ${inn} in the atlas${cs ? ` · ${cs} claim${cs === 1 ? "" : "s"}` : ""}</div>
     <div class="hc-k">${hint}</div>`;
 }
@@ -1602,6 +1646,7 @@ function go(view, o = {}) {
   S.term = !S.ext && o.term && TERM.has(o.term) ? o.term : null;     // a glossary term in the panel, the same way
   S.cmp = !!o.cmp && !S.ext && !S.term && S.tf.length > 0;            // and the comparison of the term filter
   S.layout = L;
+  if (SMALL.matches && S.rim !== rimNames()) fit();      // a phone sizes the disc by whether the rim carries names
   S.hover = null;
   $("hovercard").hidden = true;
   computeHighlights();
@@ -1623,7 +1668,7 @@ function focus(id) {
 }
 function drill(fid) {
   if (!F.has(fid)) return;
-  go({ root: fid, focus: null, sel: S.sel }, { push: true, say: `Showing ${F.get(fid).label}.` });
+  go({ root: fid, focus: null, sel: S.sel }, { push: true, say: `Showing ${fname(fid)}.` });
 }
 // up: from a claim to its paper, from a paper to its field, from a field to its parent
 function up(o = {}) {
@@ -1632,7 +1677,7 @@ function up(o = {}) {
   if (f) return drill(P.get(f).field);
   if (!S.view.root) return;
   const parent = F.get(S.view.root).parent;
-  go({ root: parent, focus: null, sel: S.sel }, { push: true, say: parent ? `Up to ${F.get(parent).label}.` : "The whole atlas." });
+  go({ root: parent, focus: null, sel: S.sel }, { push: true, say: parent ? `Up to ${fname(parent)}.` : "The whole atlas." });
 }
 function fullAtlas() { go({ root: null, focus: null, sel: S.sel }, { push: true, say: "The whole atlas." }); }
 function setMode(m) {
@@ -2408,17 +2453,17 @@ function overviewPanel() {
   const withClaims = inView.filter(k => claimsOf.has(k));
   const nClaims = withClaims.reduce((s, k) => s + claimsOf.get(k).length, 0);
   const oldest = inView[0];
-  const where = root ? `<b>${esc(F.get(root).label)}</b>` : "the whole atlas";
+  const where = root ? `<b>${esc(fname(root))}</b>` : "the whole atlas";
   return `<div class="ph"><span class="fpath">${root ? fieldCrumb(root) : "All fields"}</span><button type="button" class="ib xclose ov" data-act="close" aria-label="Close">×</button></div>
     <div class="peekline"><div class="pt"><b>${inView.length} papers</b>${nClaims ? `, ${nClaims} claims` : ""} · ${root ? esc(shortOf(root)) : "the whole atlas"}. Tap a paper to select it, tap it again to centre it.</div>
       <div class="pa"><button type="button" class="btn" data-act="expand">About this view ▴</button></div></div>
-    <h2>${root ? esc(F.get(root).label) : "The atlas"}</h2>
+    <h2>${root ? esc(fname(root)) : "The atlas"}</h2>
     <p class="lead">This view shows ${where}: ${inView.length} paper${inView.length === 1 ? "" : "s"} by date, the oldest
       (<button type="button" class="cid" data-act="select" data-id="${esc(oldest)}">${esc(plabel(oldest))}</button>) nearest the centre.
       Click a paper to select it (its details and lines), click it again to centre it: the map then shows it with all later work that builds on it, in every field. Click the background inside the disc to unselect; click outside the disc to go back one level, keeping the selection. A field opens by its name on the rim.
       <a class="hl" href="#help/start/what" data-help="start/what">ⓘ</a></p>
     ${legend.length ? `<h3>${root ? "Sub-fields" : "Fields"} <a class="hl" href="#help/map/sectors" data-help="map/sectors">ⓘ</a></h3>
-      <ul class="legend">${legend.map(([f, n]) => `<li><button type="button" data-act="drill" data-field="${esc(f)}"><span class="sw" style="--c:${colour(f)}"></span><span class="t">${esc(F.get(f).label)}</span><span class="n">${n}</span></button></li>`).join("")}</ul>` : ""}
+      <ul class="legend">${legend.map(([f, n]) => `<li><button type="button" data-act="drill" data-field="${esc(f)}"><span class="sw" style="--c:${colour(f)}"></span><span class="t">${esc(fname(f))}</span><span class="n">${n}</span></button></li>`).join("")}</ul>` : ""}
     <h3>Claims <a class="hl" href="#help/claims/checking" data-help="claims/checking">ⓘ</a></h3>
     ${withClaims.length ? `<p class="lead">${nClaims} claims on ${withClaims.length === inView.length ? `all ${inView.length}` : `${withClaims.length} of the ${inView.length}`} paper${inView.length > 1 ? "s" : ""} of this view. Switch to <button type="button" class="cid" data-act="mode" data-mode="claims">Claims</button> to see them on the map.</p>
       <ul class="plist">${[...withClaims].sort(newestFirst).map(k => `<li><button type="button" data-act="select" data-id="${esc(k)}"><span class="sw" style="--c:${colour(P.get(k).field)}"></span><span class="t">${esc(plabel(k))} · ${esc(P.get(k).title)}</span><span class="n">${claimsOf.get(k).length}</span></button></li>`).join("")}</ul>`
@@ -2533,7 +2578,6 @@ function renderCrumbs() {
   }
   if (S.sel && S.sel !== f) parts.push(`<span class="sep">·</span><button type="button" class="selc" data-focus="${esc(S.sel)}" title="Selected; click here to centre it">${esc(isClaim(S.sel) ? clabel(S.sel) : plabel(S.sel))}</button>${unsel}`);
   $("path").innerHTML = parts.join("");
-  $("upbtn").disabled = !f && !S.view.root;
   updateBack();
   $("lvslot").innerHTML = S.level ? `<span class="lvchip">Level: ${esc(LEVEL.get(S.level).label.split(" (")[0])}<button type="button" data-act="nolevel" aria-label="Clear the level">×</button></span>` : "";
 }
@@ -2545,7 +2589,6 @@ $("crumbs").addEventListener("click", e => {
   else if (b.getAttribute("data-act") === "nolevel") setLevel(null);
   else if (b.getAttribute("data-act") === "unselect") unselect();
 });
-$("upbtn").addEventListener("click", () => up());
 // The logo and the title are a real link to the start (its address is the page's own, bare: a new tab or window
 // opens the start). A plain click does the same in place, as if the page were opened fresh: nothing selected, no
 // outside entry, the start field (D.start; none: the whole atlas) with the papers view, the map, link depth 1, the
@@ -2579,7 +2622,7 @@ $("home").addEventListener("click", e => {
 });
 $("dminus").addEventListener("click", () => setDepth(S.depth - 1));
 $("dplus").addEventListener("click", () => setDepth(S.depth + 1));
-// Back, at the left of the header: closes the figure when one is open, else a step back in this tab's history of
+// Back, at the left of the header (on a phone held upright at the top left of the map): closes the figure when one is open, else a step back in this tab's history of
 // views (the previous selection, view or entry: the browser's back within the atlas); disabled at the first step
 function updateBack() {
   const lb = $("lightbox").open, b = $("backbtn");
@@ -2755,10 +2798,10 @@ function renderList() {
     rows = `<table><thead><tr><th>Date</th><th>Author</th><th>Title</th><th>Field</th><th>Claims</th></tr></thead><tbody>${keys.map(k => { const p = P.get(k); return `<tr class="${k === S.sel ? "sel" : ""}">
       <td class="n">${esc(pdate(p))}</td><td><span class="sw" style="--c:${colour(p.field)}"></span>${esc(p.first)}${p.authors.length > 1 ? " et al." : ""}${favMark(k)}</td>
       <td class="c-title"><button type="button" class="rowbtn" data-id="${esc(k)}">${esc(p.title)}</button></td>
-      <td class="c-field">${esc(F.get(p.field).label)}</td><td class="n">${(n => n ? `${n} claim${n > 1 ? "s" : ""}` : "")((claimsOf.get(k) || []).length)}</td></tr>`; }).join("")}</tbody></table>`;
+      <td class="c-field">${esc(fname(p.field))}</td><td class="n">${(n => n ? `${n} claim${n > 1 ? "s" : ""}` : "")((claimsOf.get(k) || []).length)}</td></tr>`; }).join("")}</tbody></table>`;
   }
   $("list").innerHTML = head + rows;
-  $("lcount").textContent = n + (q ? ` matching “${q}”` : "") + (S.view.root ? ` in ${F.get(S.view.root).label}` : "");
+  $("lcount").textContent = n + (q ? ` matching “${q}”` : "") + (S.view.root ? ` in ${fname(S.view.root)}` : "");
 }
 $("list").addEventListener("click", e => {
   const s = e.target.closest("[data-sort]");
@@ -2993,12 +3036,12 @@ const HELP = [
       <tr><td>a click on a field's name on the rim</td><td>show that field (a click in its sector only unselects)</td></tr></table>
       <p>There are no double clicks: on a touch screen the same taps do the same.</p>
       <p>On a phone the sheet stays a single line until you open it with <b>Details ▴</b> (${hl("views/screens", "on a phone")}).</p>`],
-    ["home", "Back to the start", () => `<p>The logo and the title <b>Mechano-Genomics Atlas</b> at the top left are a link to the start. A plain click puts the page back as if you had just opened it: nothing selected, no entry outside the atlas open, the start view (${START ? `the field <b>${esc(F.get(START).label)}</b>` : "the whole atlas"}) as papers on the map, the link depth at 1, no level and no search, and the settings this browser kept (papers or claims, map or list, the list's order, the link depth, light or dark) cleared, so light or dark follows your system again. A step is added to the browser's history, so back returns to where you were.</p>
+    ["home", "Back to the start", () => `<p>The logo and the title <b>Mechano-Genomics Atlas</b> at the top left are a link to the start. On a short screen the title reads <b>Atlas</b>. A plain click puts the page back as if you had just opened it: nothing selected, no entry outside the atlas open, the start view (${START ? `the field <b>${esc(F.get(START).label)}</b>` : "the whole atlas"}) as papers on the map, the link depth at 1, no level and no search, and the settings this browser kept (papers or claims, map or list, the list's order, the link depth, light or dark) cleared, so light or dark follows your system again. A step is added to the browser's history, so back returns to where you were.</p>
       <p>It is an ordinary link to the page's own address, so a middle click, a right click (open in a new tab) or a click with Ctrl or ⌘ opens the start in a new tab or window without changing this one. <b>Atlas</b> in the path goes to the view of every top-level field and keeps your selection and settings.</p>`],
-    ["recentre", "Fields and papers, back and up", () => `<p>The map shows either a <b>field</b> or a <b>paper</b>.</p>
+    ["recentre", "Fields and papers, the path and back", () => `<p>The map shows either a <b>field</b> or a <b>paper</b>.</p>
       <p>A <b>field</b> (or the whole atlas${START ? "" : ", which is where the atlas opens"}) shows all its papers by date, its oldest nearest the centre, with nothing at the centre itself. Open a field by its name on the rim (a click in its sector does not open it), in the path at the top or in the panel.</p>
       <p>A <b>paper</b> is centred when you click it a second time, once selected (or use <b>⊙ Centre it</b> in the panel): it moves to the centre, and the map shows all later work that builds on it, directly or through other papers, in every field, each in its own field's sector; older than it only what it depends on directly, the papers it cites, in the band marked <i>earlier</i> (${hl("map/across", "building on it")}, ${hl("map/earlier", "earlier")}). The movement is smooth, not a cut. In the claims view a claim is centred the same way. The centred paper is selected at first; click the background inside the disc (or the path's ×) to unselect it, and it stays at the centre without its lines.</p>
-      <p>The path at the top says where you are: <b>Atlas</b> › field › sub-field, then the centred paper (and claim). <b>Atlas</b> shows every top-level field side by side; the logo and the title at the top left are a link back to the start (${hl("start/home", "back to the start")}). Click a field in it to see that field: the paper stays selected there, on its rings if it belongs to the field, otherwise in the band near the centre marked <i>outside the field</i>; a click on it again (or its name in the path) centres it again, the × beside it unselects it. A click outside the disc does the same as the arrow ↑ and keeps the selection. The arrow <b>↑</b> (key <kbd>U</kbd>) goes up one step (claim → paper → field → parent field), <b>‹</b> at the left of the header (or the browser's back, or <kbd>Backspace</kbd>) returns to the view before; with a figure open, it closes the figure.</p>
+      <p>The path at the top says where you are: <b>Atlas</b> › field › sub-field, then the centred paper (and claim). <b>Atlas</b> shows every top-level field side by side; the logo and the title at the top left are a link back to the start (${hl("start/home", "back to the start")}). Click a field in it to see that field: the paper stays selected there, on its rings if it belongs to the field, otherwise in the band near the centre marked <i>outside the field</i>; a click on it again (or its name in the path) centres it again, the × beside it unselects it. A click outside the disc goes up one step and keeps the selection. Click a field (or <b>Atlas</b>) in the path to go there, or press <kbd>U</kbd> for one step up (claim → paper → field → parent field). <b>‹</b> at the left of the header (or the browser's back, or <kbd>Backspace</kbd>) returns to the view before; with a figure open, it closes the figure.</p>
       <p>The <b>☆</b> in the header of a paper's or a claim's details stars it (and unstars it again), kept in this browser. On the map a starred paper or claim keeps its dot or diamond and gets a thin golden ring and a ★ after its name; <b>★ Starred only</b>, in the lower left of the map, shows only the starred, with the paper of each starred claim.</p>`],
     ["search", "Search", () => `<p>The search box finds papers by author (any author's family name), words of the title, the journal, the year or the key, claims by their text, and the terms of the glossary by their names (${hl("glossary/search", "terms in the search")}).
       <kbd>/</kbd> puts the cursor there; arrow keys and <kbd>Enter</kbd> pick a result, which is then selected (and comes into view: in a field in the band near the centre, from a centred paper in the whole atlas). In the list, the search filters the rows.</p>
@@ -3029,7 +3072,7 @@ const HELP = [
       <tr><td><kbd>/</kbd></td><td>search</td></tr><tr><td><kbd>?</kbd></td><td>help</td></tr>
       <tr><td><kbd>←</kbd> <kbd>→</kbd> <kbd>↑</kbd> <kbd>↓</kbd></td><td>move the cursor to the previous or next paper (or claim) by date, on the map</td></tr>
       <tr><td><kbd>Enter</kbd></td><td>select the paper under the cursor</td></tr><tr><td><kbd>C</kbd></td><td>centre it (or the selected paper)</td></tr>
-      <tr><td><kbd>U</kbd></td><td>up one step: claim → paper → field → parent field</td></tr><tr><td><kbd>Backspace</kbd></td><td>back</td></tr>
+      <tr><td><kbd>U</kbd></td><td>up one step in the path: claim → paper → field → parent field</td></tr><tr><td><kbd>Backspace</kbd></td><td>back</td></tr>
       <tr><td><kbd>+</kbd> <kbd>−</kbd> <kbd>0</kbd></td><td>zoom in, out, reset the view</td></tr>
       <tr><td><kbd>V</kbd></td><td>papers or claims</td></tr><tr><td><kbd>L</kbd></td><td>map or list</td></tr>
       <tr><td><kbd>G</kbd></td><td>the glossary</td></tr>
@@ -3047,7 +3090,7 @@ const HELP = [
       Where a paper lies across its sector means nothing; only its distance (date) and its sector (field) do.</p>`],
     ["labels", "Names and labels", () => `<p>A name is shown only where it fits without covering another. The centre and the selected paper come first, then the papers of a highlighted chain, then those cited most often by other papers of the atlas: the larger the dot, the likelier its name shows, also above or below it where the side is taken. Names stay inside the disc, clear of the field names on its rim: one that does not fit on one side of its dot goes to the other. Where dots overlap, the larger lies on top.
       Zoom in and more names appear; from a closer zoom each name carries its year (with <i>a</i>, <i>b</i> where one author has several papers in a year), and every year ring is labelled.</p>
-      <p>Every field and sub-field is named along the rim: in full where it fits, else by its short name, a little smaller if need be. Where even that does not fit, zoom in. Above the disc, the name of what it shows: <i>Mechano-Genomics</i> for the whole atlas, else the field in full (for a centred paper, the field that holds all it shows). On a short screen, such as a phone on its side, that name is left out to give the map its height; the path at the top still says where you are.</p>`],
+      <p>Every field and sub-field is named along the rim: in full where it fits, else by its short name, a little smaller if need be. Where even that does not fit, zoom in. Above the disc, the name of what it shows: <i>Mechano-Genomics</i> for the whole atlas, else the field in full (for a centred paper, the field that holds all it shows). On a phone the field's short name is used, and on a phone on its side the name stands under the path, so the path can use the full width.</p>`],
     ["earlier", "The band marked earlier", () => `<p>With a paper at the centre, the rings start at its date. Older than it, the map shows only what it depends on directly: the papers of the atlas it cites (in the claims view, the claims it builds on). They lie in a thin band around the centre marked <i>earlier</i>, by date within the band, and the panel lists them. Older papers that it does not cite are not shown.</p>
       <p>In a field, the same band holds a paper still selected from before that does not belong to the field, marked <i>outside the field</i>, placed toward the papers of the field it is linked with.</p>
       <p>They are papers like any other: click to select, click again to centre them. A click on the band itself, beside its papers, unselects, as anywhere inside the disc; the field of the centred paper is one click outside the disc (or ↑) away.</p>`],
@@ -3835,6 +3878,13 @@ document.addEventListener("keydown", e => {
 function applyScreen() {
   document.body.classList.toggle("desk", DESK.matches);
   document.body.classList.toggle("phone", PHONE.matches);
+  // the header title: the short form Atlas where the full name would not fit (a phone held upright, very narrow)
+  {
+    const full = document.querySelector(".brand h1 .tfull"), h1 = full && full.closest && full.closest("h1");
+    document.body.classList.remove("tightbrand");
+    if (h1 && !mq("(max-height: 500px)").matches && (full.scrollWidth || 0) > (h1.clientWidth || 0) + 1)
+      document.body.classList.add("tightbrand");
+  }
   if (PHONE.matches) setSheet(document.body.dataset.sheet || "peek");
   else $("panel").style.removeProperty("--sheet");
   fit();
@@ -3845,6 +3895,7 @@ let resizeT = null;
 window.addEventListener("resize", () => { clearTimeout(resizeT); resizeT = setTimeout(applyScreen, 120); });
 DESK.addEventListener && DESK.addEventListener("change", applyScreen);
 PHONE.addEventListener && PHONE.addEventListener("change", applyScreen);
+SMALL.addEventListener && SMALL.addEventListener("change", () => { applyScreen(); refreshUi(); });     // the field titles change between long and short
 DARK.addEventListener && DARK.addEventListener("change", applyTheme);     // followed only until the reader picks one
 
 // ---------- start ----------

@@ -123,6 +123,7 @@ function run(screen, opts = {}) {
     matchMedia: q => ({
       matches: /prefers-reduced-motion/.test(q) ? false
         : /min-width: 1100px/.test(q) ? desk
+        : /max-height: 500px/.test(q) ? !phone && !desk && W < 700 || phone       // a phone, upright or on its side
         : /max-width: 700px/.test(q) ? phone : false,
       addEventListener() {},
     }),
@@ -193,7 +194,8 @@ function run(screen, opts = {}) {
 
     // the logo and the title are one real link to the page's own bare address
     {
-      if (!/<a class="home" id="home" href="[^"]*"[^>]*>\s*<svg[\s\S]*?<\/svg>\s*<h1>Mechano-Genomics Atlas<\/h1>\s*<\/a>/.test(html)) fail(`${screen}: the logo and the title are not one link with id home`);
+      if (!/<a class="home" id="home" href="[^"]*"[^>]*>\s*<svg[\s\S]*?<\/svg>\s*<h1><span class="tfull">Mechano-Genomics Atlas<\/span><span class="tshort">Atlas<\/span><\/h1>\s*<\/a>/.test(html)) fail(`${screen}: the logo and the title are not one link with id home`);
+      if (/id="upbtn"/.test(html)) fail(`${screen}: the up-arrow button is still on the page; the path goes up`);
       if (byId.get("home").attrs.get("href") !== location.pathname) fail(`${screen}: the home link does not lead to the page's own address (${byId.get("home").attrs.get("href")})`);
     }
     if (opts.start) return startScenario(opts.start, { M, D, st, byId, drain, ctx, store, location, screen, hist, setUrl });
@@ -201,10 +203,10 @@ function run(screen, opts = {}) {
     // the atlas opens as a field view: every paper, nothing at the centre, the oldest nearest it
     if (st().view.focus || st().view.root || M.frame().centre) fail(`${screen}: the atlas opens with ${JSON.stringify(st().view)}`);
     if (M.frame().nodes.size !== D.papers.length || M.frame().earlier) fail(`${screen}: the whole atlas does not show every paper on rings`);
-    // the title above the disc: Mechano-Genomics for the whole atlas; left out where height is short (on its side)
+    // the title above the disc: Mechano-Genomics for the whole atlas; shown on a phone on its side too, under the path
     const vt = byId.get("vtitle");
     if (vt.textContent !== "Mechano-Genomics") fail(`${screen}: the title of the whole atlas is ${vt.textContent}`);
-    if (!!vt.hidden !== (screen === "sideways")) fail(`${screen}: the title is ${vt.hidden ? "hidden" : "shown"}`);
+    if (vt.hidden) fail(`${screen}: the title is ${vt.hidden ? "hidden" : "shown"}`);
     // a paper's dot grows with the papers citing it: the most cited is larger than an uncited one
     {
       const n = k => D.cites.filter(([, b]) => b === k).length;
@@ -380,7 +382,10 @@ function run(screen, opts = {}) {
     if (M.frame().nodes.get(key)?.outside) fail(`${screen}: a paper of the field is put outside it`);
     // a field it does not belong to: it stays selected, in the band marked outside the field
     M.drill("mechanotransduction"); await drain();
-    if (byId.get("vtitle").textContent !== D.fields.find(f => f.id === "mechanotransduction").label) fail(`${screen}: the title of a field is not its full name (${byId.get("vtitle").textContent})`);
+    {   // the long name on a desktop, the short one (fields.yaml) on a phone, upright or on its side
+      const fd = D.fields.find(f => f.id === "mechanotransduction"), want = screen === "desktop" ? fd.label : fd.short;
+      if (byId.get("vtitle").textContent !== want) fail(`${screen}: the title of a field is not its ${screen === "desktop" ? "full" : "short"} name (${byId.get("vtitle").textContent})`);
+    }
     if (st().sel !== key || !M.frame().nodes.get(key)?.outside || !M.frame().earlier) fail(`${screen}: a selected paper of another field is not in the band: ${JSON.stringify(st())}`);
     // a second click on it there centres it again
     now += 1000;
@@ -1315,7 +1320,7 @@ async function starScenario(opts, { M, D, st, byId, drain, store, screen }) {
 async function startScenario(start, { M, D, st, byId, drain, ctx, store, location, screen, hist }) {
   const title = () => byId.get("vtitle").textContent, path = () => byId.get("path").innerHTML;
   if (st().view.root !== start || st().view.focus || st().sel) fail(`${screen}+start: a bare address does not open on ${start} (${JSON.stringify(st().view)})`);
-  if (!path().includes("Atlas") || title() !== D.fields.find(f => f.id === start).label) fail(`${screen}+start: the path or title of the start field (${title()})`);
+  if (!path().includes("Atlas") || title() !== (screen === "desktop" ? D.fields.find(f => f.id === start).label : D.fields.find(f => f.id === start).short)) fail(`${screen}+start: the path or title of the start field (${title()})`);
   location.search = "";
   if (M.readUrl().view.root !== start) fail(`${screen}+start: readUrl of a bare address is not the start`);
   location.search = "?v=papers&m=map&d=1";

@@ -230,13 +230,29 @@ Paul Scherrer Institute).
   so the map stays usable; `full`, up to the header), switched by the handle
   (*▴ Details* / *▾ Back to the map*), **Details ▴** or `Esc`. Centring a paper
   never expands it. Over the map: `#crumbs` holds the path row (`.crow`:
-  back, up, the path on one line, its steps shrinking with an ellipsis, ☰)
-  and **Links** (`#depthbar`): on a desktop, where there is no ☰, one row
-  with **Links** at its right end; elsewhere two rows, **Links** under ☰.
+  the path on one line, its steps shrinking with an ellipsis, ☰; on a phone,
+  Back at the top left of the map) and **Links** (`#depthbar`): on a
+  desktop, where there is no ☰, one row with **Links** at its right end; elsewhere
+  two rows, **Links** under ☰. A click on a field or *Atlas* in the path goes
+  there; there is no up-arrow button; the key `U` still goes up one step.
   Under them, centred over the disc, the title (`#vtitle`, `renderTitle`, a
-  serif face): *Mechano-Genomics* for the whole atlas, else the full label of
-  the open field (for a centred paper the layout's `base`); `fit()` places it
-  and moves the disc down by its height; left out below 420 px of map height.
+  serif face): *Mechano-Genomics* for the whole atlas, else the label of
+  the open field (for a centred paper the layout's `base`); on a phone (`SMALL`,
+  `fname()`: under 700 px wide or 500 px high) the field's short name, here and in the
+  panel, list and legend; `fit()` places it and moves the disc down by its height;
+  left out below 420 px of map height, or on a phone below 300 px; with under
+  420 px it stands on a second row under the path, so the path can use the full width,
+  and the disc is placed just below that row (Links shares the title's row).
+  On a phone, upright or on its side (and any other short window: `max-width: 700px` or
+  `max-height: 500px`), Back (`#backbtn`, still in the header's markup) is placed over
+  the top left of the map, and the crumbs row makes room for it. A tablet or a desktop
+  keeps Back in the header.
+  On a phone (`SMALL`) `fit()` sizes the disc from the height left under the title:
+  bands for the rim names (`RIMBAND`: 26 px top, 36 bottom, 34 sides) only when the
+  view has more than one sector (`rimNames()`), else 3 px margins; the title sits
+  right under the path row. The header title is
+  *Mechano-Genomics Atlas*, or the short form *Atlas* on a short screen (`max-height: 500px`)
+  and wherever the full name would not fit (`body.tightbrand`).
   The zoom buttons at the lower right (+ and − only on large screens: below
   700 px wide or 500 px high, pinch), the hover card at the lower left.
   Dot sizes (px): a paper `dotSize` = 3.5 + 1.15·√(papers citing it), a claim
