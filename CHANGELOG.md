@@ -2,6 +2,17 @@
 
 Newest version first. Each entry says what you can do or see differently.
 
+## 0.14.1 — 2026-12-04
+
+What you see:
+
+- **Starred papers keep their name near the edge of the map.** A paper you star now always gets its name label, also at the rim of the disc, on a phone and in a sparse field, where the label used to be dropped for lack of room. Papers without a star are unchanged.
+
+Data:
+
+- **A new field, *SUMO and protein modification*,** with four sub-fields: SUMO enzymes, E3 ligases and chain assembly; SUMO substrates and E3-specific proteomes; SUMO in nuclear bodies and nuclear organisation; ubiquitin and other protein modification. It holds 16 papers (506 in the atlas, up from 489), among them Pichler 2004 (RanBP2 as a SUMO E3 ligase), Eisenhardt 2015 and Cappadocia 2015 (ZNF451) and Salas-Lloret 2023 (E3-specific SUMO targets). Rawat 2021 (NELF condensation under stress) joins *The prestressed nucleus and chromatin structure*.
+- **Figures for all 17 new papers** (779 in all, up from 753; 475 of 506 papers show one). 7 are shown as images: Altas 2024 (CC BY), Böckelmann, Salas-Lloret and Urrutia (CC BY-NC), Tortola 2016 (two figures) and Rawat 2021 (CC BY-NC-ND, unmodified). The rest are cards that open the publisher, because those papers are not open access or are author manuscripts; one chapter has no figure yet.
+
 ## 0.14.0 — 2026-12-04
 
 What you see:

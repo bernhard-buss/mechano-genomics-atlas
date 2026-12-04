@@ -673,7 +673,7 @@ body.tfon #hovercard{bottom:calc(54px + var(--tbh,60px))}
 <script src="data/atlas.js"></script>
 <script>
 "use strict";
-const VERSION = "0.14.0";
+const VERSION = "0.14.1";
 
 // >>> layout
 // Pure functions: the same data and view give the same picture (tests/layout.mjs runs this block).
@@ -1475,7 +1475,7 @@ function placeLabels() {
   const fits = b => b.x >= 2 && b.y >= 2 && b.x + b.w <= S.W - 2 && b.y + b.h <= S.H - 2 &&
     !boxes.some(o => b.x < o.x + o.w && o.x < b.x + b.w && b.y < o.y + o.h && o.y < b.y + b.h);
   // names stay inside the disc, clear of the field names on the rim; a name that does not fit on one side
-  // tries the other, above and below; only the selection, the cursor and the centre may go outside it
+  // tries the other, above and below; only the selection, the cursor, the centre and the starred may go outside it
   const ox = S.cx + S.z.px, oy = S.cy + S.z.py, rim = R * s - 3;
   const inside = b => [[b.x, b.y], [b.x + b.w, b.y], [b.x, b.y + b.h], [b.x + b.w, b.y + b.h]].every(([x, y]) => Math.hypot(x - ox, y - oy) <= rim);
   const cited = key => (citesIn.get(key) || []).length;
@@ -1511,14 +1511,15 @@ function placeLabels() {
     const fav = STARS.has(it.id), sw = fav ? textWidth("★", 10, 600) + 3 : 0;   // the star after the name takes its room
     // the name sits clear of its dot; a larger dot (more cited) also tries above and below, so its name shows more often
     const rpx = claimsMode ? claimSize(it.id) * 0.75 : isClaim(it.id) ? 4 : dotSize(it.id) * (it.id === S.sel ? 1.35 : 1);
-    const gap = rpx + 3, ys = rpx >= 6 ? [0, -(rpx + 10), rpx + 10] : [0];
+    // a starred name (or the selection's) that finds its place taken also tries further above and below, so it is not lost
+    const gap = rpx + 3, ys = rpx >= 6 ? [0, -(rpx + 10), rpx + 10] : it.pri <= 1.5 ? [0, -(rpx + 10), rpx + 10, -(rpx + 30), rpx + 30] : [0];
     const tries = [];
     for (const yy of withYear || it.pri <= 1 ? [true, false] : [false])
       for (const dy of ys) for (const side of [1, -1]) {
         const w = nw + 12 + (yy ? yw + 5 : 0) + sw;
         tries.push({ x: dy ? sx - (side > 0 ? 6 : w - 6) : side > 0 ? sx + gap : sx - gap - w, y: sy - 9.5 + dy, w, h: 19, yy });
       }
-    const b = tries.find(t => fits(t) && inside(t)) || (it.pri <= 1 ? tries.find(fits) : null);
+    const b = tries.find(t => fits(t) && inside(t)) || (it.pri <= 1.5 ? tries.find(fits) : null);      // the selection, cursor, centre and the starred may go outside the disc
     if (!b) continue;
     boxes.push(b);
     used.add(it.id);

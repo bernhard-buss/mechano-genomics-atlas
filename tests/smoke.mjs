@@ -890,6 +890,20 @@ function run(screen, opts = {}) {
       fv = M.fav(p0);
       if (screen !== "sideways" && (!fv.chip || !fv.star || !/\bfav\b/.test(fv.chip))) fail(`${screen}: the starred ${p0} has no name with ★ on the whole map (${JSON.stringify(fv)})`);
       if (fv.chip && fv.width < fv.name.length * 7 + 12 + 10) fail(`${screen}: the name's box of ${p0} leaves no room for the ★ (${fv.width})`);
+      // a starred paper always gets its name on the whole map, also near the rim of the disc (where no name fits inside
+      // it) and in a sparse field: the starred may go outside the disc (the six papers nearest the rim and every paper of the
+      // sparse SUMO field; a name too long to fit the screen at all, such as an institution taken for an author, is data)
+      if (screen !== "sideways") {
+        const sparse = D.papers.filter(pp => /^sumo(\/|$)/.test(pp.field)).map(pp => pp.key);       // the sparse SUMO field
+        const rimKeys = [...new Set([...[...M.frame().nodes].filter(([, n]) => n.op > 0.5).sort((a, b) => b[1].r - a[1].r).slice(0, 6).map(([k]) => k), ...sparse])];
+        for (const k of rimKeys) {
+          M.toggleStar(k, true); await drain();
+          const v = M.fav(k);
+          if (!v.chip || !v.star) fail(`${screen}: the starred ${k} at the rim of the disc has no name (${JSON.stringify(v)})`);
+          M.toggleStar(k, false);
+        }
+        await drain();
+      }
       // the starred win: an unlabelled paper gets its name once starred
       const off = [...M.frame().nodes.keys()].filter(k => !M.labels().includes(k) && M.frame().nodes.get(k).op > 0.5).slice(0, 6);
       for (const k of off) M.toggleStar(k, true);

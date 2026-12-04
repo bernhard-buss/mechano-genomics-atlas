@@ -385,6 +385,46 @@
    "parent": null,
    "colour": "#DFAD49",
    "order": 47
+  },
+  {
+   "id": "sumo",
+   "label": "SUMO and protein modification",
+   "short": "SUMO",
+   "parent": null,
+   "colour": "#1B9E77",
+   "order": 48
+  },
+  {
+   "id": "sumo/enzymes",
+   "label": "SUMO enzymes, E3 ligases and chain assembly",
+   "short": "Enzymes and chains",
+   "parent": "sumo",
+   "colour": "#1B9E77",
+   "order": 49
+  },
+  {
+   "id": "sumo/substrates",
+   "label": "SUMO substrates and E3-specific proteomes",
+   "short": "Substrates",
+   "parent": "sumo",
+   "colour": "#1B9E77",
+   "order": 50
+  },
+  {
+   "id": "sumo/nuclear",
+   "label": "SUMO in nuclear bodies and nuclear organisation",
+   "short": "Nuclear bodies",
+   "parent": "sumo",
+   "colour": "#1B9E77",
+   "order": 51
+  },
+  {
+   "id": "sumo/ubiquitin",
+   "label": "Ubiquitin and other protein modification, E3 ligases and substrates",
+   "short": "Ubiquitin",
+   "parent": "sumo",
+   "colour": "#1B9E77",
+   "order": 52
   }
  ],
  "papers": [
@@ -9318,6 +9358,62 @@
    }
   },
   {
+   "key": "pichler2002traffic",
+   "first": "Pichler",
+   "authors": [
+    [
+     "Pichler",
+     "Andrea"
+    ],
+    [
+     "Melchior",
+     "Frauke"
+    ]
+   ],
+   "year": 2002,
+   "month": 6,
+   "title": "Ubiquitin‐Related Modifier SUMO1 and Nucleocytoplasmic Transport",
+   "venue": "Traffic",
+   "doi": "10.1034/j.1600-0854.2002.30601.x",
+   "pmid": "12010456",
+   "openalex": "W2094741094",
+   "field": "sumo/nuclear",
+   "role": "other",
+   "gap_aim": {
+    "gap": "SUMO1 had been connected to many aspects of nucleocytoplasmic trafficking, but these links needed to be drawn together.",
+    "aim": "To summarise established and putative links between SUMO1 and nucleocytoplasmic transport.",
+    "basis": "stated"
+   },
+   "figures": [
+    {
+     "id": "pichler2002traffic.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "pichler2002traffic.1"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1034/j.1600-0854.2002.30601.x",
+     "link_level": "paper",
+     "caption": "SUMOylation as a regulatory modification: enzymes and isopeptidases attach and remove SUMO, changing interactions, localization or stability of the target.",
+     "caption_source": "own"
+    },
+    {
+     "id": "pichler2002traffic.f3",
+     "label": "Fig. 3",
+     "role": "claim",
+     "claims": [
+      "pichler2002traffic.3"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1034/j.1600-0854.2002.30601.x",
+     "link_level": "paper",
+     "caption": "SUMOylation in different cellular compartments: RanGAP1 at the nuclear pore, septins and Lef1/p53 in yeast, and Sp100 in the nucleus.",
+     "caption_source": "own"
+    }
+   ]
+  },
+  {
    "key": "soma2002catagen",
    "first": "Soma",
    "authors": [
@@ -10112,6 +10208,62 @@
    }
   },
   {
+   "key": "melchior2003ligases",
+   "first": "Melchior",
+   "authors": [
+    [
+     "Melchior",
+     "F"
+    ]
+   ],
+   "year": 2003,
+   "month": 11,
+   "title": "SUMO: ligases, isopeptidases and nuclear pores",
+   "venue": "Trends in Biochemical Sciences",
+   "doi": "10.1016/j.tibs.2003.09.002",
+   "pmid": "14607092",
+   "openalex": "W2094423062",
+   "field": "sumo/enzymes",
+   "role": "other",
+   "gap_aim": {
+    "gap": "The first SUMO E3 ligases and a growing set of isopeptidases had only just been described and needed a synthesis.",
+    "aim": "To review SUMO ligases, isopeptidases and the connection between SUMO and the nuclear pore.",
+    "basis": "inferred"
+   },
+   "figures": [
+    {
+     "id": "melchior2003ligases.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "melchior2003ligases.2"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1016/j.tibs.2003.09.002",
+     "link_level": "paper",
+     "caption": "Enzyme classes of the SUMO pathway: conjugation by E1, E2 and E3 enzymes, and deconjugation by SUMO proteases.",
+     "caption_source": "own"
+    },
+    {
+     "id": "melchior2003ligases.f2",
+     "label": "Fig. 2",
+     "role": "claim",
+     "claims": [
+      "melchior2003ligases.3"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1016/j.tibs.2003.09.002",
+     "link_level": "paper",
+     "caption": "Intracellular localization of SUMO-modifying enzymes at the nuclear pore complex and in the nucleus.",
+     "caption_source": "own"
+    }
+   ],
+   "marks": {
+    "title": "33,40,15",
+    "aim": "78,85,15"
+   }
+  },
+  {
    "key": "sandbymoller2003epidermis",
    "first": "Sandby-Møller",
    "authors": [
@@ -10814,6 +10966,74 @@
    }
   },
   {
+   "key": "pichler2004ranbp2",
+   "first": "Pichler",
+   "authors": [
+    [
+     "Pichler",
+     "Andrea"
+    ],
+    [
+     "Knipscheer",
+     "Puck"
+    ],
+    [
+     "Saitoh",
+     "Hisato"
+    ],
+    [
+     "Sixma",
+     "Titia K"
+    ],
+    [
+     "Melchior",
+     "Frauke"
+    ]
+   ],
+   "year": 2004,
+   "month": 10,
+   "title": "The RanBP2 SUMO E3 ligase is neither HECT- nor RING-type",
+   "venue": "Nature Structural & Molecular Biology",
+   "doi": "10.1038/nsmb834",
+   "pmid": "15378033",
+   "openalex": "W2058489202",
+   "field": "sumo/enzymes",
+   "role": "other",
+   "gap_aim": {
+    "gap": "RanBP2 strongly stimulates SUMOylation of certain targets but looks nothing like the known ligase classes, leaving its catalytic mechanism unexplained.",
+    "aim": "To define the structure of RanBP2's catalytic fragment and its mode of action as a SUMO E3 ligase.",
+    "basis": "stated"
+   },
+   "figures": [
+    {
+     "id": "pichler2004ranbp2.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "pichler2004ranbp2.2"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://www.nature.com/articles/nsmb834#Fig1",
+     "link_level": "figure",
+     "caption": "Automodification and E3 ligase activity mapped across RanBP2 deletion fragments.",
+     "caption_source": "own"
+    },
+    {
+     "id": "pichler2004ranbp2.f7",
+     "label": "Fig. 7",
+     "role": "claim",
+     "claims": [
+      "pichler2004ranbp2.3"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://www.nature.com/articles/nsmb834#Fig7",
+     "link_level": "figure",
+     "caption": "Ubc9 side chains whose mutation disrupts RanBP2-dependent modification.",
+     "caption_source": "own"
+    }
+   ]
+  },
+  {
    "key": "williams2004postbake",
    "first": "Williams",
    "authors": [
@@ -11156,6 +11376,90 @@
     "title": "100,106,50",
     "gap": "25,31,50"
    }
+  },
+  {
+   "key": "pichler2005e225k",
+   "first": "Pichler",
+   "authors": [
+    [
+     "Pichler",
+     "Andrea"
+    ],
+    [
+     "Knipscheer",
+     "Puck"
+    ],
+    [
+     "Oberhofer",
+     "Edith"
+    ],
+    [
+     "van Dijk",
+     "Willem J"
+    ],
+    [
+     "Körner",
+     "Roman"
+    ],
+    [
+     "Olsen",
+     "Jesper Velgaard"
+    ],
+    [
+     "Jentsch",
+     "Stefan"
+    ],
+    [
+     "Melchior",
+     "Frauke"
+    ],
+    [
+     "Sixma",
+     "Titia K"
+    ]
+   ],
+   "year": 2005,
+   "month": 3,
+   "title": "SUMO modification of the ubiquitin-conjugating enzyme E2-25K",
+   "venue": "Nature Structural & Molecular Biology",
+   "doi": "10.1038/nsmb903",
+   "pmid": "15723079",
+   "openalex": "W2009128158",
+   "field": "sumo/substrates",
+   "role": "other",
+   "gap_aim": {
+    "gap": "Few SUMO targets can be modified efficiently in quantity, so the mechanisms of target selection and the consequences of modification were poorly understood, with only RanGAP1 analysed structurally.",
+    "aim": "To identify a new SUMO target and analyse it biochemically and structurally to learn how SUMO changes its function and what defines its attachment site.",
+    "basis": "stated"
+   },
+   "figures": [
+    {
+     "id": "pichler2005e225k.f3",
+     "label": "Fig. 3",
+     "role": "top",
+     "claims": [
+      "pichler2005e225k.3"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://www.nature.com/articles/nsmb903#Fig3",
+     "link_level": "figure",
+     "caption": "Crystal structure of the SUMO-modified E2-25K conjugate, with SUMO on the N-terminal helix.",
+     "caption_source": "own"
+    },
+    {
+     "id": "pichler2005e225k.f2",
+     "label": "Fig. 2",
+     "role": "claim",
+     "claims": [
+      "pichler2005e225k.2"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://www.nature.com/articles/nsmb903#Fig2",
+     "link_level": "figure",
+     "caption": "SUMO modification blocks ubiquitin thioester formation on E2-25K.",
+     "caption_source": "own"
+    }
+   ]
   },
   {
    "key": "ha2005facial",
@@ -14797,6 +15101,28 @@
     "gap": "17,27,82;178,186,75",
     "aim": "12,22,82;153,157,63"
    }
+  },
+  {
+   "key": "maderbock2010control",
+   "first": "Maderböck",
+   "authors": [
+    [
+     "Maderböck",
+     "Katharina"
+    ],
+    [
+     "Pichler",
+     "Andrea"
+    ]
+   ],
+   "year": 2010,
+   "title": "Sumo Control",
+   "venue": "Subcellular Biochemistry",
+   "doi": "10.1007/978-1-4419-6676-6_13",
+   "pmid": "21222281",
+   "openalex": "W4248938880",
+   "field": "sumo/enzymes",
+   "role": "other"
   },
   {
    "key": "mazumder2010organization",
@@ -19063,6 +19389,66 @@
    }
   },
   {
+   "key": "droescher2013rules",
+   "first": "Droescher",
+   "authors": [
+    [
+     "Droescher",
+     "Mathias"
+    ],
+    [
+     "Chaugule",
+     "Viduth K."
+    ],
+    [
+     "Pichler",
+     "Andrea"
+    ]
+   ],
+   "year": 2013,
+   "month": 12,
+   "title": "SUMO Rules: Regulatory Concepts and Their Implication in Neurologic Functions",
+   "venue": "NeuroMolecular Medicine",
+   "doi": "10.1007/s12017-013-8258-6",
+   "pmid": "23990202",
+   "openalex": "W2033605213",
+   "field": "sumo/enzymes",
+   "role": "other",
+   "gap_aim": {
+    "gap": "How SUMO modification contributes to disease development was still poorly understood.",
+    "aim": "To critically discuss current concepts of the SUMO pathway and their implication in neurologic functions, in health and in disease.",
+    "basis": "stated"
+   },
+   "figures": [
+    {
+     "id": "droescher2013rules.f2",
+     "label": "Fig. 2",
+     "role": "top",
+     "claims": [
+      "droescher2013rules.3"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1007/s12017-013-8258-6",
+     "link_level": "paper",
+     "caption": "The SUMO pathway cycle: maturation, activation by E1, conjugation by E2 and ligation by E3, and deconjugation by SUMO proteases.",
+     "caption_source": "own"
+    },
+    {
+     "id": "droescher2013rules.f1",
+     "label": "Fig. 1",
+     "role": "claim",
+     "claims": [
+      "droescher2013rules.2"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1007/s12017-013-8258-6",
+     "link_level": "paper",
+     "caption": "Neurological functions and diseases associated with the SUMO pathway.",
+     "caption_source": "own"
+    }
+   ]
+  },
+  {
    "key": "mcnairn2013sebocytes",
    "first": "McNairn",
    "authors": [
@@ -21968,6 +22354,217 @@
    }
   },
   {
+   "key": "cappadocia2015znf451",
+   "first": "Cappadocia",
+   "authors": [
+    [
+     "Cappadocia",
+     "Laurent"
+    ],
+    [
+     "Pichler",
+     "Andrea"
+    ],
+    [
+     "Lima",
+     "Christopher D"
+    ]
+   ],
+   "year": 2015,
+   "month": 12,
+   "title": "Structural basis for catalytic activation by the human ZNF451 SUMO E3 ligase",
+   "venue": "Nature Structural & Molecular Biology",
+   "doi": "10.1038/nsmb.3116",
+   "pmid": "26524494",
+   "openalex": "W2245906427",
+   "field": "sumo/enzymes",
+   "role": "other",
+   "gap_aim": {
+    "gap": "Several SIM-containing proteins raise SUMO conjugation, but whether ZNF451 is a true SUMO E3 ligase and how its tandem SIMs and PLRP motif would work mechanistically was unsettled.",
+    "aim": "To define, by biochemistry and crystallography, the N-terminal module of human ZNF451 as the catalytic unit and to show how it engages a charged, backside-bound E2 to drive SUMO transfer.",
+    "basis": "stated"
+   },
+   "figures": [
+    {
+     "id": "cappadocia2015znf451.f3",
+     "label": "Fig. 3",
+     "role": "top",
+     "claims": [
+      "cappadocia2015znf451.3"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://www.nature.com/articles/nsmb.3116#Fig3",
+     "link_level": "figure",
+     "caption": "Crystal structure of the active ZNF451 complex with a charged UBC9 carrying both a donor and a backside SUMO2.",
+     "caption_source": "own"
+    },
+    {
+     "id": "cappadocia2015znf451.f4",
+     "label": "Fig. 4",
+     "role": "claim",
+     "claims": [
+      "cappadocia2015znf451.4"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://www.nature.com/articles/nsmb.3116#Fig4",
+     "link_level": "figure",
+     "caption": "Why the PLRP loop is essential: its contacts with the charged E2 underlie ligase activity.",
+     "caption_source": "own"
+    }
+   ]
+  },
+  {
+   "key": "eisenhardt2015znf451",
+   "first": "Eisenhardt",
+   "authors": [
+    [
+     "Eisenhardt",
+     "Nathalie"
+    ],
+    [
+     "Chaugule",
+     "Viduth K"
+    ],
+    [
+     "Koidl",
+     "Stefanie"
+    ],
+    [
+     "Droescher",
+     "Mathias"
+    ],
+    [
+     "Dogan",
+     "Esen"
+    ],
+    [
+     "Rettich",
+     "Jan"
+    ],
+    [
+     "Sutinen",
+     "Päivi"
+    ],
+    [
+     "Imanishi",
+     "Susumu Y"
+    ],
+    [
+     "Hofmann",
+     "Kay"
+    ],
+    [
+     "Palvimo",
+     "Jorma J"
+    ],
+    [
+     "Pichler",
+     "Andrea"
+    ]
+   ],
+   "year": 2015,
+   "month": 12,
+   "title": "A new vertebrate SUMO enzyme family reveals insights into SUMO-chain assembly",
+   "venue": "Nature Structural & Molecular Biology",
+   "doi": "10.1038/nsmb.3114",
+   "pmid": "26524493",
+   "openalex": "W1922898745",
+   "field": "sumo/enzymes",
+   "role": "other",
+   "gap_aim": {
+    "gap": "SUMO chains are typical products of E3 ligases, but how they are elongated, whether elongation differs from substrate conjugation, and whether E4-type elongases exist for SUMO were not understood.",
+    "aim": "To characterise ZNF451 as a SUMO2/3 chain-assembling enzyme and to define how its tandem-SIM and zinc-finger regions drive initiation and elongation.",
+    "basis": "stated"
+   },
+   "figures": [
+    {
+     "id": "eisenhardt2015znf451.f4",
+     "label": "Fig. 4",
+     "role": "top",
+     "claims": [
+      "eisenhardt2015znf451.2"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://www.nature.com/articles/nsmb.3114#Fig4",
+     "link_level": "figure",
+     "caption": "The tandem-SIM region acts as the catalytic unit that engages a back-side-SUMO-bound Ubc9.",
+     "caption_source": "own"
+    },
+    {
+     "id": "eisenhardt2015znf451.f5",
+     "label": "Fig. 5",
+     "role": "claim",
+     "claims": [
+      "eisenhardt2015znf451.2"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://www.nature.com/articles/nsmb.3114#Fig5",
+     "link_level": "figure",
+     "caption": "The inter-SIM region is needed for enzymatic activity.",
+     "caption_source": "own"
+    }
+   ]
+  },
+  {
+   "key": "eisenhardt2016paralog",
+   "first": "Eisenhardt",
+   "authors": [
+    [
+     "Eisenhardt",
+     "Nathalie"
+    ],
+    [
+     "Chaugule",
+     "Viduth K."
+    ],
+    [
+     "Pichler",
+     "Andrea"
+    ]
+   ],
+   "year": 2016,
+   "title": "A Fluorescent In Vitro Assay to Investigate Paralog-Specific SUMO Conjugation",
+   "venue": "Methods in Molecular Biology",
+   "doi": "10.1007/978-1-4939-6358-4_5",
+   "pmid": "27631798",
+   "openalex": "W2510133805",
+   "field": "sumo/enzymes",
+   "role": "other",
+   "gap_aim": {
+    "gap": "Characterising SUMO E3 ligases needs assays that resolve activity for individual SUMO paralogs.",
+    "aim": "To provide a fluorescent in vitro assay for paralog-specific SUMO conjugation and chain formation.",
+    "basis": "stated"
+   },
+   "figures": [
+    {
+     "id": "eisenhardt2016paralog.f2",
+     "label": "Fig. 2",
+     "role": "top",
+     "claims": [
+      "eisenhardt2016paralog.1"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1007/978-1-4939-6358-4_5",
+     "link_level": "paper",
+     "caption": "Fluorescently labelled SUMO1 and SUMO2 compared with unlabelled SUMO on Coomassie-stained gels and fluorescence scans.",
+     "caption_source": "own"
+    },
+    {
+     "id": "eisenhardt2016paralog.f3",
+     "label": "Fig. 3",
+     "role": "claim",
+     "claims": [
+      "eisenhardt2016paralog.1"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1007/978-1-4939-6358-4_5",
+     "link_level": "paper",
+     "caption": "Paralog-specific SUMO chain formation by E3 ligases assayed with fluorescent SUMO1 and SUMO2.",
+     "caption_source": "own"
+    }
+   ]
+  },
+  {
    "key": "wang2016geometry",
    "first": "Wang",
    "authors": [
@@ -22765,6 +23362,183 @@
    }
   },
   {
+   "key": "tortola2016hace1",
+   "first": "Tortola",
+   "authors": [
+    [
+     "Tortola",
+     "Luigi"
+    ],
+    [
+     "Nitsch",
+     "Roberto"
+    ],
+    [
+     "Bertrand",
+     "Mathieu J.M."
+    ],
+    [
+     "Kogler",
+     "Melanie"
+    ],
+    [
+     "Redouane",
+     "Younes"
+    ],
+    [
+     "Kozieradzki",
+     "Ivona"
+    ],
+    [
+     "Uribesalgo",
+     "Iris"
+    ],
+    [
+     "Fennell",
+     "Lilian M."
+    ],
+    [
+     "Daugaard",
+     "Mads"
+    ],
+    [
+     "Klug",
+     "Helene"
+    ],
+    [
+     "Wirnsberger",
+     "Gerald"
+    ],
+    [
+     "Wimmer",
+     "Reiner"
+    ],
+    [
+     "Perlot",
+     "Thomas"
+    ],
+    [
+     "Sarao",
+     "Renu"
+    ],
+    [
+     "Rao",
+     "Shuan"
+    ],
+    [
+     "Hanada",
+     "Toshikatsu"
+    ],
+    [
+     "Takahashi",
+     "Nozomi"
+    ],
+    [
+     "Kernbauer",
+     "Elisabeth"
+    ],
+    [
+     "Demiröz",
+     "Duygu"
+    ],
+    [
+     "Lang",
+     "Michaela"
+    ],
+    [
+     "Superti-Furga",
+     "Giulio"
+    ],
+    [
+     "Decker",
+     "Thomas"
+    ],
+    [
+     "Pichler",
+     "Andrea"
+    ],
+    [
+     "Ikeda",
+     "Fumiyo"
+    ],
+    [
+     "Kroemer",
+     "Guido"
+    ],
+    [
+     "Vandenabeele",
+     "Peter"
+    ],
+    [
+     "Sorensen",
+     "Poul H."
+    ],
+    [
+     "Penninger",
+     "Josef M."
+    ]
+   ],
+   "year": 2016,
+   "month": 5,
+   "title": "The Tumor Suppressor Hace1 Is a Critical Regulator of TNFR1-Mediated Cell Fate",
+   "venue": "Cell Reports",
+   "doi": "10.1016/j.celrep.2016.04.032",
+   "pmid": "27160902",
+   "openalex": "W2346262847",
+   "field": "sumo/ubiquitin",
+   "role": "other",
+   "gap_aim": {
+    "gap": "HACE1 is a tumour suppressor, but its role in deciding between TNFR1-driven apoptosis and necroptosis was unclear.",
+    "aim": "To define HACE1 as a regulator of TNFR1-mediated cell fate and its consequences for inflammation and cancer.",
+    "basis": "inferred"
+   },
+   "figures": [
+    {
+     "id": "tortola2016hace1.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "tortola2016hace1.1"
+     ],
+     "licence": "cc-by-nc-nd",
+     "link": "https://doi.org/10.1016/j.celrep.2016.04.032",
+     "link_level": "paper",
+     "caption": "HACE1 is needed for the NF-κB response to TNF: signalling blots, NF-κB reporter and IL-6 in knockout cells, and Listeria infection in knockout mice.",
+     "caption_source": "own",
+     "img": "data/figures/tortola2016hace1.f1.jpg",
+     "thumb": "data/figures/tortola2016hace1.f1.jpg",
+     "w": 744,
+     "h": 851,
+     "attribution": "Tortola et al., Cell Reports (2016), Fig. 1, doi:10.1016/j.celrep.2016.04.032, CC BY-NC-ND 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+    },
+    {
+     "id": "tortola2016hace1.f4",
+     "label": "Fig. 4",
+     "role": "claim",
+     "claims": [
+      "tortola2016hace1.2"
+     ],
+     "licence": "cc-by-nc-nd",
+     "link": "https://doi.org/10.1016/j.celrep.2016.04.032",
+     "link_level": "paper",
+     "caption": "Hace1-deficient cells die by necroptosis when apoptosis is blocked, and deleting Ripk3 prevents it.",
+     "caption_source": "own",
+     "img": "data/figures/tortola2016hace1.f4.jpg",
+     "thumb": "data/figures/tortola2016hace1.f4.jpg",
+     "w": 728,
+     "h": 338,
+     "attribution": "Tortola et al., Cell Reports (2016), Fig. 4, doi:10.1016/j.celrep.2016.04.032, CC BY-NC-ND 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+    }
+   ],
+   "marks": {
+    "title": "4,9,50",
+    "gap": "11,17,50;76,85,39",
+    "aim": "101,107,50"
+   }
+  },
+  {
    "key": "maharana2016intermingling",
    "first": "Maharana",
    "authors": [
@@ -23103,6 +23877,65 @@
     "gap": "0,10,85;23,30,46;85,89,63",
     "aim": "36,44,46"
    }
+  },
+  {
+   "key": "koidl2016pml",
+   "first": "Koidl",
+   "authors": [
+    [
+     "Koidl",
+     "Stefanie"
+    ],
+    [
+     "Eisenhardt",
+     "Nathalie"
+    ],
+    [
+     "Fatouros",
+     "Chronis"
+    ],
+    [
+     "Droescher",
+     "Mathias"
+    ],
+    [
+     "Chaugule",
+     "Viduth K"
+    ],
+    [
+     "Pichler",
+     "Andrea"
+    ]
+   ],
+   "year": 2016,
+   "month": 10,
+   "title": "The SUMO2/3 specific E3 ligase ZNF451-1 regulates PML stability",
+   "venue": "The International Journal of Biochemistry & Cell Biology",
+   "doi": "10.1016/j.biocel.2016.06.011",
+   "pmid": "27343429",
+   "openalex": "W2467368345",
+   "field": "sumo/enzymes",
+   "role": "other",
+   "gap_aim": {
+    "gap": "The ZNF451 family had been defined as SUMO2/3 chain-forming E3 ligases and ZNF451-1 resides in PML bodies, but whether it sumoylates PML and its components, and what that means for PML homeostasis, was unknown.",
+    "aim": "To test ZNF451-1 as a SUMO2/3 E3 ligase for PML and to define its role, with RNF4, in controlling PML levels.",
+    "basis": "stated"
+   },
+   "figures": [
+    {
+     "id": "koidl2016pml.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "koidl2016pml.1"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1016/j.biocel.2016.06.011",
+     "link_level": "paper",
+     "caption": "ZNF451-1 adds SUMO2/3 to PML and to several PML-body proteins in vitro.",
+     "caption_source": "own"
+    }
+   ]
   },
   {
    "key": "takahashi2016exposure",
@@ -26419,6 +27252,61 @@
    }
   },
   {
+   "key": "breucker2019analysis",
+   "first": "Breucker",
+   "authors": [
+    [
+     "Breucker",
+     "Jan"
+    ],
+    [
+     "Pichler",
+     "Andrea"
+    ]
+   ],
+   "year": 2019,
+   "title": "Analysis of Sumoylation",
+   "venue": "Methods in Molecular Biology",
+   "doi": "10.1007/978-1-4939-9055-9_14",
+   "pmid": "31256382",
+   "openalex": "W4242138570",
+   "field": "sumo/enzymes",
+   "role": "other",
+   "gap_aim": {
+    "gap": "Only tiny amounts of any protein carry SUMO at a given time, and the mark is stripped off fast, which makes it very hard to study the modification inside cells.",
+    "aim": "To provide methods for detecting endogenous sumoylation and for producing modified protein in vitro for functional and site-mapping studies.",
+    "basis": "stated"
+   },
+   "figures": [
+    {
+     "id": "breucker2019analysis.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "breucker2019analysis.1"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1007/978-1-4939-9055-9_14",
+     "link_level": "paper",
+     "caption": "Immunoprecipitation workflow for enriching endogenous SUMOylated proteins from HeLa cell lysates with SUMO antibodies and eluting them with SUMO peptides.",
+     "caption_source": "own"
+    },
+    {
+     "id": "breucker2019analysis.f3",
+     "label": "Fig. 3",
+     "role": "claim",
+     "claims": [
+      "breucker2019analysis.2"
+     ],
+     "licence": "all rights reserved",
+     "link": "https://doi.org/10.1007/978-1-4939-9055-9_14",
+     "link_level": "paper",
+     "caption": "In vitro SUMOylation assays of the substrate GST-MBD1 with SUMO1 or SUMO2 and the E3 ligases RanBP2 IR1+M and PIAS1.",
+     "caption_source": "own"
+    }
+   ]
+  },
+  {
    "key": "czekalla2019epidermis",
    "first": "Czekalla",
    "authors": [
@@ -27796,6 +28684,79 @@
    }
   },
   {
+   "key": "bockelmann2021lnk",
+   "first": "Lukas Clemens Böckelmann",
+   "authors": [
+    [
+     "Lukas Clemens Böckelmann",
+     ""
+    ],
+    [
+     "Titiksha Basu",
+     ""
+    ],
+    [
+     "Albert Gründer",
+     ""
+    ],
+    [
+     "Wei Wang",
+     ""
+    ],
+    [
+     "Jan Breucker",
+     ""
+    ],
+    [
+     "Sandra Kaiser",
+     ""
+    ],
+    [
+     "Andrea Pichler",
+     ""
+    ],
+    [
+     "Heike Luise Pahl",
+     ""
+    ]
+   ],
+   "year": 2020,
+   "month": 6,
+   "title": "Concomitant constitutive LNK and NFE2 mutation with loss of sumoylation in a case of hereditary thrombocythemia",
+   "venue": "Haematologica",
+   "doi": "10.3324/haematol.2020.246587",
+   "pmid": "32554556",
+   "openalex": "W3036254484",
+   "field": "sumo/substrates",
+   "role": "other",
+   "gap_aim": {
+    "gap": "How NFE2 mutants drive myeloproliferative neoplasms is unclear, and the functional role of NFE2 post-translational modifications such as sumoylation was elusive.",
+    "aim": "To characterise a hereditary thrombocythemia case with combined LNK and NFE2 mutations and test whether loss of NFE2 sumoylation explains the gain of function.",
+    "basis": "stated"
+   },
+   "figures": [
+    {
+     "id": "bockelmann2021lnk.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "bockelmann2021lnk.2"
+     ],
+     "licence": "cc-by-nc",
+     "link": "https://doi.org/10.3324/haematol.2020.246587",
+     "link_level": "paper",
+     "caption": "The NFE2 K368X truncation removes the sumoylation site and raises transcriptional activity.",
+     "caption_source": "own",
+     "img": "data/figures/bockelmann2021lnk.f1.jpg",
+     "thumb": "data/figures/bockelmann2021lnk.f1.thumb.webp",
+     "w": 772,
+     "h": 657,
+     "attribution": "Böckelmann et al., Haematologica (2020), Fig. 1, doi:10.3324/haematol.2020.246587, CC BY-NC 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/"
+    }
+   ]
+  },
+  {
    "key": "tsuboi2020dsc",
    "first": "Tsuboi",
    "authors": [
@@ -28691,6 +29652,110 @@
    }
   },
   {
+   "key": "rawat2021nelf",
+   "first": "Rawat",
+   "authors": [
+    [
+     "Rawat",
+     "Prashant"
+    ],
+    [
+     "Boehning",
+     "Marc"
+    ],
+    [
+     "Hummel",
+     "Barbara"
+    ],
+    [
+     "Aprile-Garcia",
+     "Fernando"
+    ],
+    [
+     "Pandit",
+     "Anwit S."
+    ],
+    [
+     "Eisenhardt",
+     "Nathalie"
+    ],
+    [
+     "Khavaran",
+     "Ashkan"
+    ],
+    [
+     "Niskanen",
+     "Einari"
+    ],
+    [
+     "Vos",
+     "Seychelle M."
+    ],
+    [
+     "Palvimo",
+     "Jorma J."
+    ],
+    [
+     "Pichler",
+     "Andrea"
+    ],
+    [
+     "Cramer",
+     "Patrick"
+    ],
+    [
+     "Sawarkar",
+     "Ritwick"
+    ]
+   ],
+   "year": 2021,
+   "month": 3,
+   "title": "Stress-induced nuclear condensation of NELF drives transcriptional downregulation",
+   "venue": "Molecular Cell",
+   "doi": "10.1016/j.molcel.2021.01.016",
+   "pmid": "33548202",
+   "openalex": "W3127787514",
+   "field": "nucleus/structure",
+   "role": "other",
+   "background": [
+    {
+     "id": "damodaran2018condensation",
+     "why": "a conceptual neighbour in the atlas on reversible nuclear condensation, there driven by compressive mechanical force rather than by heat-shock stress; not cited by this paper."
+    }
+   ],
+   "gap_aim": {
+    "gap": "Under stress, NELF binding at promoters of housekeeping genes rises as elongating Pol II falls, but how stress raises the residence of NELF at promoters, and whether paused Pol II is linked to condensation, was not understood.",
+    "aim": "To test whether stress triggers nuclear condensation of NELF and whether that condensation drives transcriptional downregulation and supports cell survival.",
+    "basis": "stated"
+   },
+   "figures": [
+    {
+     "id": "rawat2021nelf.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "rawat2021nelf.1"
+     ],
+     "licence": "cc-by-nc-nd",
+     "link": "https://doi.org/10.1016/j.molcel.2021.01.016",
+     "link_level": "paper",
+     "caption": "Stress drives the NELF complex into reversible, liquid-like condensates in the nucleus of human cells.",
+     "caption_source": "own",
+     "img": "data/figures/rawat2021nelf.f1.jpg",
+     "thumb": "data/figures/rawat2021nelf.f1.jpg",
+     "w": 753,
+     "h": 860,
+     "attribution": "Rawat et al., Molecular Cell (2021), Fig. 1, doi:10.1016/j.molcel.2021.01.016, CC BY-NC-ND 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+    }
+   ],
+   "marks": {
+    "title": "15,22,15;23,35,24;51,66,34;67,81,36",
+    "gap": "82,88,33;193,205,24",
+    "aim": "32,39,15;40,52,24;98,113,34;114,128,36"
+   }
+  },
+  {
    "key": "mosetzupan2021elastin",
    "first": "Moset Zupan",
    "authors": [
@@ -28899,6 +29964,105 @@
     "title": "28,39,96;82,94,71",
     "gap": "0,12,71",
     "aim": "54,65,96;71,83,71;206,222,103"
+   }
+  },
+  {
+   "key": "urrutia2021satb2",
+   "first": "Antonio Urrutia",
+   "authors": [
+    [
+     "Antonio Urrutia",
+     "Gustavo"
+    ],
+    [
+     "Ramachandran",
+     "Haribaskar"
+    ],
+    [
+     "Cauchy",
+     "Pierre"
+    ],
+    [
+     "Boo",
+     "Kyungjin"
+    ],
+    [
+     "Ramamoorthy",
+     "Senthilkumar"
+    ],
+    [
+     "Boller",
+     "Soeren"
+    ],
+    [
+     "Dogan",
+     "Esen"
+    ],
+    [
+     "Clapes",
+     "Thomas"
+    ],
+    [
+     "Trompouki",
+     "Eirini"
+    ],
+    [
+     "Torres-Padilla",
+     "Maria-Elena"
+    ],
+    [
+     "Palvimo",
+     "Jorma J."
+    ],
+    [
+     "Pichler",
+     "Andrea"
+    ],
+    [
+     "Grosschedl",
+     "Rudolf"
+    ]
+   ],
+   "year": 2021,
+   "month": 8,
+   "title": "ZFP451-mediated SUMOylation of SATB2 drives embryonic stem cell differentiation",
+   "venue": "Genes & Development",
+   "doi": "10.1101/gad.345843.120",
+   "pmid": "34244292",
+   "openalex": "W3182762866",
+   "field": "sumo/substrates",
+   "role": "other",
+   "gap_aim": {
+    "gap": "Transcription factors are repurposed during differentiation, and the chromatin organisers SATB1 and SATB2 balance pluripotency antagonistically, but how SATB2 is switched between these roles was not understood.",
+    "aim": "To test whether the E3 ligase ZFP451, by attaching SUMO2 to SATB2, drives the switch of embryonic stem cells out of pluripotency and into differentiation.",
+    "basis": "stated"
+   },
+   "figures": [
+    {
+     "id": "urrutia2021satb2.f1",
+     "label": "Fig. 1",
+     "role": "top",
+     "claims": [
+      "urrutia2021satb2.1",
+      "urrutia2021satb2.2"
+     ],
+     "licence": "cc-by-nc",
+     "link": "https://doi.org/10.1101/gad.345843.120",
+     "link_level": "paper",
+     "caption": "SATB2 inactivation weakens pluripotency, and SATB2 gains a SUMO2 modification during retinoic-acid differentiation.",
+     "caption_source": "own",
+     "img": "data/figures/urrutia2021satb2.f1.jpg",
+     "thumb": "data/figures/urrutia2021satb2.f1.thumb.webp",
+     "w": 662,
+     "h": 800,
+     "attribution": "Antonio Urrutia et al., Genes & Development (2021), Fig. 1, doi:10.1101/gad.345843.120, CC BY-NC 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/"
+    }
+   ],
+   "marks": {
+    "title": "54,63,44;64,79,40",
+    "gap": "0,21,35;44,59,40;69,78,21;114,126,43",
+    "aim": "98,108,44;116,128,43;138,153,40"
    }
   },
   {
@@ -31269,6 +32433,95 @@
    }
   },
   {
+   "key": "salaslloret2023satts",
+   "first": "Salas-Lloret",
+   "authors": [
+    [
+     "Salas-Lloret",
+     "Daniel"
+    ],
+    [
+     "Jansen",
+     "Nicolette S."
+    ],
+    [
+     "Nagamalleswari",
+     "Easa"
+    ],
+    [
+     "van der Meulen",
+     "Coen"
+    ],
+    [
+     "Gracheva",
+     "Ekaterina"
+    ],
+    [
+     "de Ru",
+     "Arnoud H."
+    ],
+    [
+     "Otte",
+     "H. Anne Marie"
+    ],
+    [
+     "van Veelen",
+     "Peter A."
+    ],
+    [
+     "Pichler",
+     "Andrea"
+    ],
+    [
+     "Goedhart",
+     "Joachim"
+    ],
+    [
+     "Vertegaal",
+     "Alfred C.O."
+    ],
+    [
+     "González-Prieto",
+     "Román"
+    ]
+   ],
+   "year": 2023,
+   "month": 8,
+   "title": "SUMO-activated target traps (SATTs) enable the identification of a comprehensive E3-specific SUMO proteome",
+   "venue": "Science Advances",
+   "doi": "10.1126/sciadv.adh2073",
+   "pmid": "37531430",
+   "openalex": "W4385489066",
+   "field": "sumo/substrates",
+   "role": "other",
+   "gap_aim": {
+    "gap": "Thousands of SUMO targets are known, but which of the few SUMO E3 ligases modifies which substrate, the E3-to-target wiring, was largely unresolved, and overexpression screens are an indirect, confounded readout.",
+    "aim": "To develop a trap that links each SUMO E3 to the substrates it modifies and to use it to build an E3-specific SUMO proteome across eight ligases.",
+    "basis": "stated"
+   },
+   "figures": [
+    {
+     "id": "salaslloret2023satts.f2",
+     "label": "Fig. 2",
+     "role": "top",
+     "claims": [
+      "salaslloret2023satts.1"
+     ],
+     "licence": "cc-by-nc",
+     "link": "https://doi.org/10.1126/sciadv.adh2073",
+     "link_level": "paper",
+     "caption": "The SATT strategy: a SUMO E3 fused to activated SUMO traps its substrates for mass spectrometry, with two controls.",
+     "caption_source": "own",
+     "img": "data/figures/salaslloret2023satts.f2.jpg",
+     "thumb": "data/figures/salaslloret2023satts.f2.thumb.webp",
+     "w": 756,
+     "h": 780,
+     "attribution": "Salas-Lloret et al., Science Advances (2023), Fig. 2, doi:10.1126/sciadv.adh2073, CC BY-NC 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/"
+    }
+   ]
+  },
+  {
    "key": "delriosancho2023children",
    "first": "del Río‐Sancho",
    "authors": [
@@ -31852,6 +33105,167 @@
     "gap": "28,36,48;49,55,50;85,90,49;153,164,82;170,184,47",
     "aim": "15,21,52;39,52,47;53,68,40;113,119,65;121,127,50;143,147,48;156,167,82"
    }
+  },
+  {
+   "key": "altas2024nedd42",
+   "first": "Altas",
+   "authors": [
+    [
+     "Altas",
+     "Bekir"
+    ],
+    [
+     "Rhee",
+     "Hong-Jun"
+    ],
+    [
+     "Ju",
+     "Anes"
+    ],
+    [
+     "Solís",
+     "Hugo Cruces"
+    ],
+    [
+     "Karaca",
+     "Samir"
+    ],
+    [
+     "Winchenbach",
+     "Jan"
+    ],
+    [
+     "Kaplan-Arabaci",
+     "Oykum"
+    ],
+    [
+     "Schwark",
+     "Manuela"
+    ],
+    [
+     "Ambrozkiewicz",
+     "Mateusz C."
+    ],
+    [
+     "Lee",
+     "ChungKu"
+    ],
+    [
+     "Spieth",
+     "Lena"
+    ],
+    [
+     "Wieser",
+     "Georg L."
+    ],
+    [
+     "Chaugule",
+     "Viduth K."
+    ],
+    [
+     "Majoul",
+     "Irina"
+    ],
+    [
+     "Hassan",
+     "Mohamed A."
+    ],
+    [
+     "Goel",
+     "Rashi"
+    ],
+    [
+     "Wojcik",
+     "Sonja M."
+    ],
+    [
+     "Koganezawa",
+     "Noriko"
+    ],
+    [
+     "Hanamura",
+     "Kenji"
+    ],
+    [
+     "Rotin",
+     "Daniela"
+    ],
+    [
+     "Pichler",
+     "Andrea"
+    ],
+    [
+     "Mitkovski",
+     "Miso"
+    ],
+    [
+     "de Hoz",
+     "Livia"
+    ],
+    [
+     "Poulopoulos",
+     "Alexandros"
+    ],
+    [
+     "Urlaub",
+     "Henning"
+    ],
+    [
+     "Jahn",
+     "Olaf"
+    ],
+    [
+     "Saher",
+     "Gesine"
+    ],
+    [
+     "Brose",
+     "Nils"
+    ],
+    [
+     "Rhee",
+     "JeongSeop"
+    ],
+    [
+     "Kawabe",
+     "Hiroshi"
+    ]
+   ],
+   "year": 2024,
+   "month": 1,
+   "title": "Nedd4-2-dependent regulation of astrocytic Kir4.1 and Connexin43 controls neuronal network activity",
+   "venue": "Journal of Cell Biology",
+   "doi": "10.1083/jcb.201902050",
+   "pmid": "38032389",
+   "openalex": "W4389180497",
+   "field": "sumo/ubiquitin",
+   "role": "other",
+   "gap_aim": {
+    "gap": "Nedd4-2 missense mutation is linked to familial epilepsy, but the Nedd4-2 substrates involved in neuronal network function had not been identified.",
+    "aim": "To identify Nedd4-2 substrates in astrocytes and define how they control astrocyte and neuronal network activity.",
+    "basis": "stated"
+   },
+   "figures": [
+    {
+     "id": "altas2024nedd42.f8",
+     "label": "Fig. 8",
+     "role": "claim",
+     "claims": [
+      "altas2024nedd42.2"
+     ],
+     "licence": "cc-by",
+     "link": "https://doi.org/10.1083/jcb.201902050",
+     "link_level": "paper",
+     "caption": "Pharmacological inhibition of Kir4.1 or gap junctions rescues the reduced gamma-oscillation in astrocytic Nedd4-2 knockouts.",
+     "caption_source": "own",
+     "img": "data/figures/altas2024nedd42.f8.jpg",
+     "thumb": "data/figures/altas2024nedd42.f8.thumb.webp",
+     "w": 751,
+     "h": 510,
+     "attribution": "Altas et al., Journal of Cell Biology (2024), Fig. 8, doi:10.1083/jcb.201902050, CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+   ]
   },
   {
    "key": "das2024linkandpass",
@@ -35841,6 +37255,14 @@
    "rao2007trichostatin"
   ],
   [
+   "bockelmann2021lnk",
+   "koidl2016pml"
+  ],
+  [
+   "bockelmann2021lnk",
+   "pichler2004ranbp2"
+  ],
+  [
    "bonnier2023lcoct",
    "firooz2017echodensity"
   ],
@@ -35973,6 +37395,18 @@
    "yuan2022lef1"
   ],
   [
+   "breucker2019analysis",
+   "droescher2013rules"
+  ],
+  [
+   "breucker2019analysis",
+   "pichler2004ranbp2"
+  ],
+  [
+   "breucker2019analysis",
+   "pichler2005e225k"
+  ],
+  [
    "brincat1983hormones",
    "shuster1975collagen"
   ],
@@ -36035,6 +37469,14 @@
   [
    "cao2026photoaging",
    "stamatas2010infant"
+  ],
+  [
+   "cappadocia2015znf451",
+   "eisenhardt2015znf451"
+  ],
+  [
+   "cappadocia2015znf451",
+   "pichler2004ranbp2"
   ],
   [
    "castelobranco1992hrt",
@@ -36519,6 +37961,38 @@
   [
    "donnelly2010geometry",
    "verbaan2007arrays"
+  ],
+  [
+   "droescher2013rules",
+   "pichler2004ranbp2"
+  ],
+  [
+   "droescher2013rules",
+   "pichler2005e225k"
+  ],
+  [
+   "eisenhardt2015znf451",
+   "cappadocia2015znf451"
+  ],
+  [
+   "eisenhardt2015znf451",
+   "droescher2013rules"
+  ],
+  [
+   "eisenhardt2015znf451",
+   "pichler2004ranbp2"
+  ],
+  [
+   "eisenhardt2016paralog",
+   "droescher2013rules"
+  ],
+  [
+   "eisenhardt2016paralog",
+   "eisenhardt2015znf451"
+  ],
+  [
+   "eisenhardt2016paralog",
+   "pichler2004ranbp2"
   ],
   [
    "eldomyati2002photoaging",
@@ -37481,6 +38955,22 @@
    "takema1994facial"
   ],
   [
+   "koidl2016pml",
+   "cappadocia2015znf451"
+  ],
+  [
+   "koidl2016pml",
+   "droescher2013rules"
+  ],
+  [
+   "koidl2016pml",
+   "eisenhardt2015znf451"
+  ],
+  [
+   "koidl2016pml",
+   "pichler2004ranbp2"
+  ],
+  [
    "koli1997processing",
    "wrana1994receptor"
   ],
@@ -38181,6 +39671,14 @@
    "tucker1984binding"
   ],
   [
+   "maderbock2010control",
+   "pichler2002traffic"
+  ],
+  [
+   "maderbock2010control",
+   "pichler2005e225k"
+  ],
+  [
    "maharana2012compartments",
    "banerjee2006heterogeneity"
   ],
@@ -38487,6 +39985,10 @@
   [
    "meghana2011polarization",
    "mazumder2008decondensation"
+  ],
+  [
+   "melchior2003ligases",
+   "pichler2002traffic"
   ],
   [
    "meng2022facial",
@@ -39021,6 +40523,10 @@
    "czajkowska2023ultrasound"
   ],
   [
+   "pichler2004ranbp2",
+   "melchior2003ligases"
+  ],
+  [
    "ploin2011children",
    "gibney2010insulin"
   ],
@@ -39289,6 +40795,14 @@
    "sandbymoller2003epidermis"
   ],
   [
+   "rawat2021nelf",
+   "eisenhardt2015znf451"
+  ],
+  [
+   "rawat2021nelf",
+   "pichler2004ranbp2"
+  ],
+  [
    "rawlings2006ethnic",
    "corcuff1991racial"
   ],
@@ -39543,6 +41057,14 @@
   [
    "saitoh2015infants",
    "seidenari2000children"
+  ],
+  [
+   "salaslloret2023satts",
+   "cappadocia2015znf451"
+  ],
+  [
+   "salaslloret2023satts",
+   "eisenhardt2015znf451"
   ],
   [
    "salminen2023race",
@@ -40651,6 +42173,18 @@
   [
    "urban2023isoforms",
    "shah1995scarring"
+  ],
+  [
+   "urrutia2021satb2",
+   "cappadocia2015znf451"
+  ],
+  [
+   "urrutia2021satb2",
+   "eisenhardt2015znf451"
+  ],
+  [
+   "urrutia2021satb2",
+   "koidl2016pml"
   ],
   [
    "vanmulder2017ultrasound",
@@ -44784,6 +46318,40 @@
    "pre": []
   },
   {
+   "id": "pichler2002traffic.1",
+   "paper": "pichler2002traffic",
+   "n": 1,
+   "text": "Review: SUMO1 and its homologs are conjugated to many cellular proteins by a ubiquitin-like cascade and removed by isopeptidases; rather than targeting proteins for degradation, the modification regulates protein interactions and localization and can protect some targets from ubiquitin-dependent degradation.",
+   "where": "Abstract; Introduction",
+   "status": "full text",
+   "checked": "2026-12-04",
+   "kind": "review",
+   "pre": []
+  },
+  {
+   "id": "pichler2002traffic.2",
+   "paper": "pichler2002traffic",
+   "n": 2,
+   "text": "Data for more than 30 target proteins point to two cellular processes, nucleocytoplasmic transport and intranuclear targeting, in which SUMO plays an active role.",
+   "where": "Abstract",
+   "status": "full text",
+   "checked": "2026-12-04",
+   "kind": "review",
+   "pre": []
+  },
+  {
+   "id": "pichler2002traffic.3",
+   "paper": "pichler2002traffic",
+   "n": 3,
+   "text": "The review focuses on the links between SUMO1 and nuclear transport, built around components such as RanGAP1, RanBP2 and Ubc9 at the nuclear pore.",
+   "where": "Abstract; Keywords",
+   "status": "full text",
+   "checked": "2026-12-04",
+   "kind": "review",
+   "marks": "50,57,15",
+   "pre": []
+  },
+  {
    "id": "soma2002catagen.1",
    "paper": "soma2002catagen",
    "n": 1,
@@ -45102,6 +46670,40 @@
    "pre": []
   },
   {
+   "id": "melchior2003ligases.1",
+   "paper": "melchior2003ligases",
+   "n": 1,
+   "text": "Review: SUMO proteins are reversibly coupled to numerous intracellular targets and modulate their interactions, localization, activity or stability; humans express three SUMO family members and Arabidopsis expresses eight.",
+   "where": "Abstract; Introduction",
+   "status": "full text",
+   "checked": "2026-12-04",
+   "kind": "review",
+   "pre": []
+  },
+  {
+   "id": "melchior2003ligases.2",
+   "paper": "melchior2003ligases",
+   "n": 2,
+   "text": "At the time of writing the first SUMO E3 ligases had just been uncovered and the SUMO isopeptidases were emerging as a complex family, which the review draws together.",
+   "where": "Abstract",
+   "status": "full text",
+   "checked": "2026-12-04",
+   "kind": "review",
+   "pre": []
+  },
+  {
+   "id": "melchior2003ligases.3",
+   "paper": "melchior2003ligases",
+   "n": 3,
+   "text": "SUMO modifying enzymes and an isopeptidase are found at nuclear pore complexes, and yeast studies suggest SUMO conjugation is required for nuclear protein import, linking SUMO to nucleocytoplasmic transport.",
+   "where": "Abstract",
+   "status": "full text",
+   "checked": "2026-12-04",
+   "kind": "review",
+   "marks": "56,63,15",
+   "pre": []
+  },
+  {
    "id": "sandbymoller2003epidermis.1",
    "paper": "sandbymoller2003epidermis",
    "n": 1,
@@ -45325,6 +46927,50 @@
    "terms": [
     "optical-tweezers"
    ],
+   "pre": []
+  },
+  {
+   "id": "pichler2004ranbp2.1",
+   "paper": "pichler2004ranbp2",
+   "n": 1,
+   "text": "The 30-kDa catalytic fragment of the SUMO E3 ligase RanBP2 (Nup358) is a largely unstructured protein, unlike the folded RING- and HECT-type ubiquitin E3 ligases.",
+   "where": "Abstract; Results",
+   "status": "full text",
+   "checked": "2026-12-04",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "pichler2004ranbp2.2",
+   "paper": "pichler2004ranbp2",
+   "n": 2,
+   "text": "The fragment holds two distinct but partially overlapping 79-residue catalytic domains, one of which (IR1+M) is sufficient for maximal ligase activity, and it binds the E2 enzyme Ubc9 in a 1:1 stoichiometry.",
+   "where": "Abstract; Results; Fig. 1, Fig. 2",
+   "status": "full text",
+   "checked": "2026-12-04",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "pichler2004ranbp2.3",
+   "paper": "pichler2004ranbp2",
+   "n": 3,
+   "text": "Nine RanBP2 and three Ubc9 side chains are important for RanBP2-dependent SUMOylation, indicating a largely hydrophobic interaction surface between ligase and E2.",
+   "where": "Abstract; Results; Fig. 6, Fig. 7",
+   "status": "full text",
+   "checked": "2026-12-04",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "pichler2004ranbp2.4",
+   "paper": "pichler2004ranbp2",
+   "n": 4,
+   "text": "RanBP2 is neither HECT- nor RING-type; the authors propose it enhances SUMOylation by altering Ubc9's catalytic properties rather than by bridging the E2 to specific targets.",
+   "where": "Title; Abstract; Discussion",
+   "status": "full text",
+   "checked": "2026-12-04",
+   "kind": "interpretation",
    "pre": []
   },
   {
@@ -45648,6 +47294,50 @@
    "checked": "2026-12-02",
    "kind": "finding",
    "marks": "21,27,50;49,61,71",
+   "pre": []
+  },
+  {
+   "id": "pichler2005e225k.1",
+   "paper": "pichler2005e225k",
+   "n": 1,
+   "text": "A screen for novel SUMO1 targets in HeLa cells identified the ubiquitin-conjugating enzyme E2-25K (Hip2) as a SUMO substrate.",
+   "where": "Abstract; Results, Identification of E2-25K as a novel SUMO target; Fig. 1",
+   "status": "full text",
+   "checked": "2026-12-04",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "pichler2005e225k.2",
+   "paper": "pichler2005e225k",
+   "n": 2,
+   "text": "SUMO attachment severely impairs E2-25K's ubiquitin thioester formation, with densitometry indicating a 5-12-fold inhibition, while it has at best a minimal effect on the isopeptide chain-transfer step.",
+   "where": "Results, SUMO inhibits ubiquitin-E2-25K thioester formation; Fig. 2",
+   "status": "full text",
+   "checked": "2026-12-04",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "pichler2005e225k.3",
+   "paper": "pichler2005e225k",
+   "n": 3,
+   "text": "Crystal structures of E2-25K(1-155) and of the E2-25K-SUMO conjugate show SUMO attached at Lys14 on the N-terminal helix, where it interferes with the E1 interaction.",
+   "where": "Abstract; Results, Crystal structure of the E2-25K*SUMO conjugate; Fig. 3",
+   "status": "full text",
+   "checked": "2026-12-04",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "pichler2005e225k.4",
+   "paper": "pichler2005e225k",
+   "n": 4,
+   "text": "Lys14 does not match the Psi-K-x-E consensus and is modified only within its alpha-helix, whereas adjacent consensus sites are modified only when in unstructured peptides, so secondary structure is part of the SUMO attachment signal.",
+   "where": "Abstract; Fig. 4",
+   "status": "full text",
+   "checked": "2026-12-04",
+   "kind": "finding",
    "pre": []
   },
   {
@@ -49292,6 +50982,41 @@
    "pre": []
   },
   {
+   "id": "droescher2013rules.1",
+   "paper": "droescher2013rules",
+   "n": 1,
+   "text": "Review: SUMO modification regulates hundreds of substrates across transcription, signal transduction, protein degradation, cell-cycle control, DNA repair, chromatin organization and nuclear transport.",
+   "where": "Abstract",
+   "status": "full text",
+   "checked": "2026-12-04",
+   "kind": "review",
+   "marks": "66,79,34;155,164,21;182,189,15",
+   "pre": []
+  },
+  {
+   "id": "droescher2013rules.2",
+   "paper": "droescher2013rules",
+   "n": 2,
+   "text": "SUMO deregulation has been linked to heart failure, cancer and neurodegeneration, but the mechanisms by which SUMO contributes to disease remain scarce.",
+   "where": "Abstract",
+   "status": "full text",
+   "checked": "2026-12-04",
+   "kind": "review",
+   "marks": "52,58,50;145,151,48",
+   "pre": []
+  },
+  {
+   "id": "droescher2013rules.3",
+   "paper": "droescher2013rules",
+   "n": 3,
+   "text": "The review sets out the regulatory concepts of the SUMO pathway (E1, E2 and E3 enzymes, SUMO proteases, SIMs, consensus sites and paralogs) and contrasts regulation in the healthy versus diseased organism, with a focus on neurologic functions.",
+   "where": "Abstract; Keywords",
+   "status": "full text",
+   "checked": "2026-12-04",
+   "kind": "review",
+   "pre": []
+  },
+  {
    "id": "mcnairn2013sebocytes.1",
    "paper": "mcnairn2013sebocytes",
    "n": 1,
@@ -51030,6 +52755,127 @@
    "pre": []
   },
   {
+   "id": "cappadocia2015znf451.1",
+   "paper": "cappadocia2015znf451",
+   "n": 1,
+   "text": "The N-terminal fragment of human ZNF451 (residues 2-56), which holds two SUMO-interacting motifs joined by a Pro-Leu-Arg-Pro (PLRP) motif, is the catalytic module that acts as a SUMO E3 ligase: in single-turnover assays it raised conjugation of SUMO2 and SUMO1 to a p53 substrate by factors of 22 and 10.",
+   "where": "Abstract; Results, ZNF451 N-terminal domain catalyzes SUMO2 E3 ligase activity, Fig. 1",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "cappadocia2015znf451.2",
+   "paper": "cappadocia2015znf451",
+   "n": 2,
+   "text": "ZNF451 prefers SUMO2 over SUMO1: adding free SUMO2 raised its activity by a factor of 215 while free SUMO1 raised it only about sixfold, and fluorescence-polarisation binding shows ZNF451 engages the thioester-charged SUMO2~UBC9 that also carries a backside SUMO2 more tightly than the charged E2 alone.",
+   "where": "Results, ZNF451 N-terminal domain catalyzes SUMO2 E3 ligase activity; ZNF451 preferentially binds SUMO2D~UBC9-SUMO2B, Fig. 1, Fig. 2",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "cappadocia2015znf451.3",
+   "paper": "cappadocia2015znf451",
+   "n": 3,
+   "text": "A crystal structure of ZNF451 bound to SUMO2~RANGAP1-UBC9 (2.4 Å) shows the first SIM holding the donor SUMO, the second SIM holding the backside SUMO, and the intervening PLRP loop wedged into the donor-E2-backside interface, where ZNF451 Arg40 makes a network of direct and water-mediated hydrogen bonds to UBC9.",
+   "where": "Results, Structure of a ZNF451-RANGAP1~SUMO2D-E2-SUMO2B complex; The PLRP motif in ZNF451 directly contacts the E2, Fig. 3, Fig. 4",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "cappadocia2015znf451.4",
+   "paper": "cappadocia2015znf451",
+   "n": 4,
+   "text": "The PLRP motif is needed for catalysis: alanine substitution of the two prolines (Pro38 and Pro41) or of Arg40 cut activity to about 2.7% and 3.9% of the wild-type fragment, so the two SIMs alone do not make a catalyst without the E2 contacts the PLRP loop provides.",
+   "where": "Results, The PLRP motif in ZNF451 directly contacts the E2, Fig. 4",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "cappadocia2015znf451.5",
+   "paper": "cappadocia2015znf451",
+   "n": 5,
+   "text": "SUMO modification of ZNF451, or fusing SUMO2 to the catalytic module, lets it bypass the need for free backside SUMO and raises its activity by orders of magnitude, consistent with the enzyme supplying the second SUMO in cis.",
+   "where": "Results, SUMO modification of ZNF451 increases activity, Fig. 5",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "eisenhardt2015znf451.1",
+   "paper": "eisenhardt2015znf451",
+   "n": 1,
+   "text": "ZNF451 is highly automodified and assembles unanchored SUMO2/3 chains in vitro, promoting discharge of the donor SUMO2 from Ubc9 in a manner characteristic of a SUMO E3 ligase.",
+   "where": "Abstract; Results",
+   "status": "full text",
+   "checked": "2026-12-04",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "eisenhardt2015znf451.2",
+   "paper": "eisenhardt2015znf451",
+   "n": 2,
+   "text": "The tandem-SIM region is the catalytic unit by an unprecedented mechanism: one SIM positions the donor SUMO for discharge to the substrate while the second SIM binds a scaffold SUMO on the back side of Ubc9 to stabilise the catalytic intermediate; the tandem-SIM alone extends chains (elongase activity) but efficient chain initiation also needs the C2H2 zinc-finger region to recruit the acceptor SUMO.",
+   "where": "Abstract; Results; Fig. 4, Fig. 5",
+   "status": "full text",
+   "checked": "2026-12-04",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "eisenhardt2015znf451.3",
+   "paper": "eisenhardt2015znf451",
+   "n": 3,
+   "text": "The N-terminal ZNF-N fragment preferentially modifies Lys11 of SUMO2, the consensus site through which SUMO2/3 chains are mainly linked.",
+   "where": "Results, ZNF-N preferentially modifies Lys11 of SUMO2; Fig. 1",
+   "status": "full text",
+   "checked": "2026-12-04",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "eisenhardt2015znf451.4",
+   "paper": "eisenhardt2015znf451",
+   "n": 4,
+   "text": "Four human proteins share ZNF451's catalytic unit and elongase activity, and ZNF451 contributes to stress-induced global SUMO2/3 conjugation, which is reduced in ZNF451-knockout cells.",
+   "where": "Abstract; Results; Fig. 6, Fig. 7",
+   "status": "full text",
+   "checked": "2026-12-04",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "eisenhardt2016paralog.1",
+   "paper": "eisenhardt2016paralog",
+   "n": 1,
+   "text": "Method: protocols to purify and fluorescently label mammalian SUMO paralogs for in vitro sumoylation assays that give a fast readout of paralog-specific SUMO-chain-formation activity of E3 ligases such as RanBP2, PIAS1 and ZNF451.",
+   "where": "Abstract; Introduction",
+   "status": "full text",
+   "checked": "2026-12-04",
+   "kind": "method",
+   "pre": []
+  },
+  {
+   "id": "eisenhardt2016paralog.2",
+   "paper": "eisenhardt2016paralog",
+   "n": 2,
+   "text": "The chapter critically analyses the use of fluorescent SUMO proteins to study substrate modification in vitro, including the drawbacks of the system.",
+   "where": "Abstract",
+   "status": "full text",
+   "checked": "2026-12-04",
+   "kind": "method",
+   "pre": []
+  },
+  {
    "id": "wang2016geometry.1",
    "paper": "wang2016geometry",
    "n": 1,
@@ -51607,6 +53453,42 @@
    "pre": []
   },
   {
+   "id": "tortola2016hace1.1",
+   "paper": "tortola2016hace1",
+   "n": 1,
+   "text": "The HECT-family E3 ubiquitin ligase and tumour suppressor HACE1 is a gatekeeper of TNFR1-mediated cell fate: HACE1 deficiency impairs TNF-driven NF-kB activation and apoptosis and predisposes cells to necroptosis.",
+   "where": "In Brief; Highlights; Summary",
+   "status": "full text",
+   "checked": "2026-12-04",
+   "kind": "finding",
+   "marks": "40,46,50;145,150,59;166,175,39",
+   "pre": []
+  },
+  {
+   "id": "tortola2016hace1.2",
+   "paper": "tortola2016hace1",
+   "n": 2,
+   "text": "Necroptosis via RIP1, RIP3 and MLKL remains functional in the absence of HACE1, so loss of HACE1 shifts TNFR1 signalling away from apoptosis and toward necroptotic cell death.",
+   "where": "Highlights; Results",
+   "status": "full text",
+   "checked": "2026-12-04",
+   "kind": "finding",
+   "marks": "131,140,39",
+   "pre": []
+  },
+  {
+   "id": "tortola2016hace1.3",
+   "paper": "tortola2016hace1",
+   "n": 3,
+   "text": "HACE1-deficient mice show enhanced severity of colitis and colon cancer, which is reverted by genetic inactivation of the pro-necroptotic kinase RIP3 and of TNFR1.",
+   "where": "In Brief; Highlights",
+   "status": "full text",
+   "checked": "2026-12-04",
+   "kind": "finding",
+   "marks": "65,71,50",
+   "pre": []
+  },
+  {
    "id": "maharana2016intermingling.1",
    "paper": "maharana2016intermingling",
    "n": 1,
@@ -51828,6 +53710,51 @@
    "checked": "2026-11-18",
    "kind": "finding",
    "marks": "27,31,63;32,38,46;711,721,85",
+   "pre": []
+  },
+  {
+   "id": "koidl2016pml.1",
+   "paper": "koidl2016pml",
+   "n": 1,
+   "text": "ZNF451-1, the founding member of the ZNF451 family, acts in vitro as a SUMO2/3-specific E3 ligase for PML and selected PML components, using the same tandem-SIM and zinc-finger mechanism described for its SUMO-chain formation.",
+   "where": "Abstract; Highlights; Fig. 1, Fig. 2, Fig. 3",
+   "status": "full text",
+   "checked": "2026-12-04",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "koidl2016pml.2",
+   "paper": "koidl2016pml",
+   "n": 2,
+   "text": "In mouse N2a neuroblastoma cells, RNAi depletion of ZNF451-1 stabilises PML and raises the number of PML nuclear bodies under physiological conditions.",
+   "where": "Abstract; Highlights; Fig. 5",
+   "status": "full text",
+   "checked": "2026-12-04",
+   "kind": "finding",
+   "marks": "105,112,15",
+   "pre": []
+  },
+  {
+   "id": "koidl2016pml.3",
+   "paper": "koidl2016pml",
+   "n": 3,
+   "text": "PML degradation induced by arsenic trioxide treatment is not dependent on ZNF451-1.",
+   "where": "Abstract; Highlights",
+   "status": "full text",
+   "checked": "2026-12-04",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "koidl2016pml.4",
+   "paper": "koidl2016pml",
+   "n": 4,
+   "text": "ZNF451-1 cooperates with the SUMO-targeted ubiquitin ligase RNF4 to fine-tune physiological PML levels.",
+   "where": "Abstract; Highlights; Fig. 6",
+   "status": "full text",
+   "checked": "2026-12-04",
+   "kind": "finding",
    "pre": []
   },
   {
@@ -54377,6 +56304,28 @@
    "pre": []
   },
   {
+   "id": "breucker2019analysis.1",
+   "paper": "breucker2019analysis",
+   "n": 1,
+   "text": "Method: because sumoylated proteins are of marginal abundance and rapidly de-modified, a procedure is described to detect endogenous sumoylated proteins from vertebrate cells and tissues by immunoprecipitation enrichment followed by peptide elution.",
+   "where": "Abstract",
+   "status": "full text",
+   "checked": "2026-12-04",
+   "kind": "method",
+   "pre": []
+  },
+  {
+   "id": "breucker2019analysis.2",
+   "paper": "breucker2019analysis",
+   "n": 2,
+   "text": "Method: strategies for efficient in vitro sumoylation of many substrates, to produce the larger quantities of modified protein needed for SUMO site mapping once an endogenous substrate is verified.",
+   "where": "Abstract",
+   "status": "full text",
+   "checked": "2026-12-04",
+   "kind": "method",
+   "pre": []
+  },
+  {
    "id": "czekalla2019epidermis.1",
    "paper": "czekalla2019epidermis",
    "n": 1,
@@ -55665,6 +57614,42 @@
    ]
   },
   {
+   "id": "bockelmann2021lnk.1",
+   "paper": "bockelmann2021lnk",
+   "n": 1,
+   "text": "In a case of hereditary thrombocythemia the authors found a constitutive LNK (SH2B3) alteration together with a novel NFE2 mutation (c.1102A>T) that prematurely truncates the transcription factor at lysine 368 (p.K368X).",
+   "where": "Letter; Fig. 1A",
+   "status": "full text",
+   "checked": "2026-12-04",
+   "kind": "finding",
+   "marks": "175,195,35",
+   "pre": []
+  },
+  {
+   "id": "bockelmann2021lnk.2",
+   "paper": "bockelmann2021lnk",
+   "n": 2,
+   "text": "The K368X truncation removes a SUMOylation consensus site at lysine 368 at which NFE2 is normally SUMO1-modified; the mutant still binds DNA but is more than twice as transcriptionally active as wild-type NFE2.",
+   "where": "Results; Fig. 1",
+   "status": "full text",
+   "checked": "2026-12-04",
+   "kind": "finding",
+   "marks": "167,184,34",
+   "pre": []
+  },
+  {
+   "id": "bockelmann2021lnk.3",
+   "paper": "bockelmann2021lnk",
+   "n": 3,
+   "text": "Loss of NFE2 sumoylation therefore yields a gain-of-function transcription factor, a candidate molecular mechanism for the hereditary thrombocythemia phenotype.",
+   "where": "Results",
+   "status": "full text",
+   "checked": "2026-12-04",
+   "kind": "interpretation",
+   "marks": "61,81,35",
+   "pre": []
+  },
+  {
    "id": "tsuboi2020dsc.1",
    "paper": "tsuboi2020dsc",
    "n": 1,
@@ -56087,6 +58072,80 @@
    "pre": []
   },
   {
+   "id": "rawat2021nelf.1",
+   "paper": "rawat2021nelf",
+   "n": 1,
+   "text": "On heat-shock or arsenic stress the negative elongation factor (NELF) rapidly reorganises from a homogeneous nuclear signal into bright, liquid-like nuclear condensates that are reversible and dissolved by aliphatic alcohol, and purified recombinant NELF undergoes liquid-liquid phase separation in vitro.",
+   "where": "Results, Human NELF forms nuclear condensates upon stress; Recombinant NELF undergoes phase separation in vitro, Fig. 1, Fig. 2",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "finding",
+   "model": {
+    "from": {
+     "level": "environment",
+     "what": "heat-shock or arsenic stress"
+    },
+    "to": {
+     "level": "nucleus",
+     "what": "liquid-like nuclear condensates of the NELF complex"
+    },
+    "effect": "induces",
+    "system": "human HeLa and HEK293 cells, and recombinant NELF in vitro",
+    "readout": "fluorescence microscopy, biochemical fractionation, in vitro phase separation and FRAP"
+   },
+   "marks": "109,116,15",
+   "pre": []
+  },
+  {
+   "id": "rawat2021nelf.2",
+   "paper": "rawat2021nelf",
+   "n": 2,
+   "text": "Condensation needs two stress-induced changes together: dephosphorylation of NELF, as CDK9/P-TEFb is sequestered, and conjugation of SUMO2/3 to more than 30 NELF residues; the SUMO-activating-enzyme inhibitor ML-792 blocks the stress-induced rise in SUMOylation.",
+   "where": "Results, NELF dephosphorylation is required for condensation; Stress-induced SUMOylation is required for NELF condensation, Fig. 3, Fig. 4",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "finding",
+   "marks": "0,12,24",
+   "pre": []
+  },
+  {
+   "id": "rawat2021nelf.3",
+   "paper": "rawat2021nelf",
+   "n": 3,
+   "text": "The intrinsically disordered region of the NELFA subunit is needed to drive nuclear condensation and can be functionally replaced by the disordered region of the FUS or EWSR1 protein.",
+   "where": "Results, The intrinsically disordered region of NELFA drives condensation",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "finding",
+   "marks": "76,83,15;84,96,24",
+   "pre": []
+  },
+  {
+   "id": "rawat2021nelf.4",
+   "paper": "rawat2021nelf",
+   "n": 4,
+   "text": "Biomolecular condensation enhances recruitment of NELF to gene promoters under stress and drives the transcriptional downregulation of housekeeping genes, and NELF condensation is required for cell survival under stressful conditions.",
+   "where": "Abstract; Results, NELF condensation drives transcriptional downregulation and supports survival",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "finding",
+   "model": {
+    "from": {
+     "level": "nucleus",
+     "what": "NELF nuclear condensates"
+    },
+    "to": {
+     "level": "transcription",
+     "what": "downregulation of housekeeping genes"
+    },
+    "effect": "decreases",
+    "system": "human cells under heat-shock stress",
+    "readout": "NELF ChIP at promoters, nascent transcription, cell viability"
+   },
+   "marks": "13,25,24;101,116,34;117,131,36",
+   "pre": []
+  },
+  {
    "id": "mosetzupan2021elastin.1",
    "paper": "mosetzupan2021elastin",
    "n": 1,
@@ -56108,6 +58167,54 @@
    "checked": "2026-12-02",
    "kind": "finding",
    "marks": "121,132,96;157,169,71;215,219,103",
+   "pre": []
+  },
+  {
+   "id": "urrutia2021satb2.1",
+   "paper": "urrutia2021satb2",
+   "n": 1,
+   "text": "Conditional inactivation of the chromatin organiser Satb2 in mouse embryonic stem cells weakens pluripotency and lowers NANOG at both protein and mRNA level, with more cells taking on a differentiated morphology.",
+   "where": "Results, Satb2 inactivation results in impaired ESC pluripotency and decreased NANOG expression, Fig. 1",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "finding",
+   "marks": "32,41,21;77,87,44;96,108,43;146,150,36;186,200,40",
+   "pre": []
+  },
+  {
+   "id": "urrutia2021satb2.2",
+   "paper": "urrutia2021satb2",
+   "n": 2,
+   "text": "During retinoic-acid-induced differentiation SATB2 gains a higher-molecular-weight form, which the authors identify as SUMO2 modification at lysines K233 and K350, and they name ZFP451 as the SUMO E3 ligase that carries it out.",
+   "where": "Results, SUMO2 modification of SATB2 during ESC differentiation; ZFP451 is the SUMO E3 ligase for SATB2, Fig. 1",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "finding",
+   "marks": "29,44,40",
+   "pre": []
+  },
+  {
+   "id": "urrutia2021satb2.3",
+   "paper": "urrutia2021satb2",
+   "n": 3,
+   "text": "Blocking this modification, by mutating both acceptor lysines (Satb2 K to R) or by knocking out Zfp451, leaves ES cells unable to properly silence pluripotency genes and switch on differentiation genes under retinoic acid, and a forced SUMO2-SATB2 fusion partly rescues the defect and the down-regulation of Nanog.",
+   "where": "Results, Mutations of SATB2 SUMO-acceptor sites impair differentiation; a SUMO2-SATB2 fusion rescues, Fig. 2, Fig. 3",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "finding",
+   "marks": "147,159,43;180,195,40;289,304,36",
+   "pre": []
+  },
+  {
+   "id": "urrutia2021satb2.4",
+   "paper": "urrutia2021satb2",
+   "n": 4,
+   "text": "SUMOylation repurposes SATB2: it reshapes higher-order chromatin interactions, and in differentiating cells SATB2 gains binding at differentiation genes and interacts with ZFP451 and the LSD1/CoREST corepressor complex, a gain not seen when the acceptor lysines are mutated.",
+   "where": "Results, SATB2 SUMOylation alters chromatin interactions and recruits LSD1/CoREST; Discussion",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "finding",
+   "marks": "55,64,21;86,101,40",
    "pre": []
   },
   {
@@ -57442,6 +59549,51 @@
    "pre": []
   },
   {
+   "id": "salaslloret2023satts.1",
+   "paper": "salaslloret2023satts",
+   "n": 1,
+   "text": "The authors built SUMO-activated target traps (SATTs): a SUMO E3 ligase fused to an activated SUMO, so the E3 tends to use the attached SUMO to modify its own substrates and co-purify with them for mass spectrometry, with a di-glycine-less SUMO and a catalytic-dead E3 as the two negative controls.",
+   "where": "Results, SATTs enable to identify an E3-specific SUMO proteome, Fig. 2",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "method",
+   "pre": []
+  },
+  {
+   "id": "salaslloret2023satts.2",
+   "paper": "salaslloret2023satts",
+   "n": 2,
+   "text": "Applied to eight SUMO E3 ligases (PIAS1, PIAS2, PIAS3, PIAS4, NSMCE2, ZNF451, the LAZSUL isoform of ZNF451, and ZMIZ2), SATTs assigned 427 SUMO1 and 961 SUMO2/3 targets in an E3-specific way, mapping E3-to-target wiring for 1388 SUMO substrates with pronounced, and partly overlapping, E3 substrate preferences.",
+   "where": "Abstract; Results; Discussion",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "salaslloret2023satts.3",
+   "paper": "salaslloret2023satts",
+   "n": 3,
+   "text": "Overexpressing SUMO E3 ligases depleted nuclear SUMO2/3 through the SUMO-targeted ubiquitin ligase RNF4, so overexpression-based substrate screens can mislead; the SATT index, built from the wild-type signal over the two controls, quantifies how specific a substrate is for a given E3.",
+   "where": "Results, SUMO E3 overexpression causes SUMO2/3 depletion in an RNF4-dependent manner; The SATT index measures substrate specificity, Fig. 1",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "finding",
+   "marks": "40,47,15",
+   "pre": []
+  },
+  {
+   "id": "salaslloret2023satts.4",
+   "paper": "salaslloret2023satts",
+   "n": 4,
+   "text": "Immunoblot validation in knockout or knockdown cells confirmed E3-specific substrates, including ERCC4 and PAF1 for NSMCE2, Ki-67 for LAZSUL, and EHMT1 and jun-B for PIAS4, and the dataset is browsable through a web tool.",
+   "where": "Results, E3 identified substrates can be confirmed by orthogonal validation; Polar SATTs, Fig. 7",
+   "status": "full text",
+   "checked": "2026-12-03",
+   "kind": "finding",
+   "pre": []
+  },
+  {
    "id": "delriosancho2023children.1",
    "paper": "delriosancho2023children",
    "n": 1,
@@ -58065,6 +60217,39 @@
    "checked": "2026-12-02",
    "kind": "finding",
    "marks": "11,17,50;33,37,48;46,57,82;59,65,52",
+   "pre": []
+  },
+  {
+   "id": "altas2024nedd42.1",
+   "paper": "altas2024nedd42",
+   "n": 1,
+   "text": "Using mouse lines lacking Nedd4-1 and Nedd4-2, the astrocytic channel proteins Kir4.1 (inwardly rectifying potassium channel 4.1) and Connexin43 were identified as substrates of the E3 ubiquitin ligase Nedd4-2.",
+   "where": "Abstract",
+   "status": "full text",
+   "checked": "2026-12-04",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "altas2024nedd42.2",
+   "paper": "altas2024nedd42",
+   "n": 2,
+   "text": "Conditional deletion of Nedd4-2 in astrocytes raises Kir4.1 and Connexin43 levels, elevating astrocytic membrane ion permeability and gap-junction activity and reducing gamma-oscillatory neuronal network activity.",
+   "where": "Abstract; Fig. 8",
+   "status": "full text",
+   "checked": "2026-12-04",
+   "kind": "finding",
+   "pre": []
+  },
+  {
+   "id": "altas2024nedd42.3",
+   "paper": "altas2024nedd42",
+   "n": 3,
+   "text": "Missense mutations found in familial epilepsy patients are gain-of-function in the Nedd4-2 gene product, linking aberrant Nedd4-2 activity to epilepsy through dysregulated astrocytic ion-channel proteostasis.",
+   "where": "Abstract",
+   "status": "full text",
+   "checked": "2026-12-04",
+   "kind": "finding",
    "pre": []
   },
   {
