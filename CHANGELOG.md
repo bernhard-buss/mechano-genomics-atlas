@@ -2,6 +2,16 @@
 
 Newest version first. Each entry says what you can do or see differently.
 
+## 0.15.0 — 2026-12-04
+
+Features:
+
+- **Figures drawn as vector art can be shown as SVG**, cut from the published page with their lines and lettering unchanged, so they stay sharp at any zoom.
+
+Data:
+
+- **Figs 1 and 5 of the Pichler 2017 review** (the SUMO cycle, and the domain maps of the three classes of SUMO E3 ligases) are now shown as images, the first two SVG figures, with their credit and the CC BY-NC-ND 3.0 licence (270 of the 811 figures are images now).
+
 ## 0.14.10 — 2026-12-04
 
 Data:

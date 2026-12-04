@@ -25352,7 +25352,13 @@ window.MGA = {
      "link": "https://doi.org/10.1515/bmc-2016-0030",
      "link_level": "paper",
      "caption": "Overview of the SUMO conjugation and deconjugation cycle.",
-     "caption_source": "own"
+     "caption_source": "own",
+     "img": "data/figures/pichler2017mechanistic.f1.svg",
+     "thumb": "data/figures/pichler2017mechanistic.f1.svg",
+     "w": 484,
+     "h": 252,
+     "attribution": "Pichler et al., Biomolecular Concepts (2017), Fig. 1, doi:10.1515/bmc-2016-0030, CC BY-NC-ND 3.0",
+     "licence_url": "https://creativecommons.org/licenses/by-nc-nd/3.0/"
     },
     {
      "id": "pichler2017mechanistic.f5",
@@ -25364,8 +25370,14 @@ window.MGA = {
      "licence": "cc-by-nc-nd",
      "link": "https://doi.org/10.1515/bmc-2016-0030",
      "link_level": "paper",
-     "caption": "The three classes of bona fide SUMO E3 ligases and how they engage the E2.",
-     "caption_source": "own"
+     "caption": "Domain maps of the three classes of bona fide SUMO E3 ligases: the SP-RING family, RanBP2 and the ZNF451 family.",
+     "caption_source": "own",
+     "img": "data/figures/pichler2017mechanistic.f5.svg",
+     "thumb": "data/figures/pichler2017mechanistic.f5.svg",
+     "w": 490,
+     "h": 567,
+     "attribution": "Pichler et al., Biomolecular Concepts (2017), Fig. 5, doi:10.1515/bmc-2016-0030, CC BY-NC-ND 3.0",
+     "licence_url": "https://creativecommons.org/licenses/by-nc-nd/3.0/"
     }
    ]
   },
