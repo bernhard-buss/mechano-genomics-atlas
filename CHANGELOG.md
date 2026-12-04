@@ -2,6 +2,12 @@
 
 Newest version first. Each entry says what you can do or see differently.
 
+## 0.14.8 — 2026-12-04
+
+Data:
+
+- **The licence of the Pichler 2017 review** (*SUMO conjugation – a mechanistic view*) now reads CC BY-NC-ND 3.0, as printed in the published article, not CC BY. Its two figures stay cards that open the publisher: the figures are drawn as vector art, so there is no original image file that may be shown unchanged.
+
 ## 0.14.7 — 2026-12-04
 
 Data:

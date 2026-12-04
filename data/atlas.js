@@ -25340,7 +25340,7 @@ window.MGA = {
      "claims": [
       "pichler2017mechanistic.1"
      ],
-     "licence": "cc-by",
+     "licence": "cc-by-nc-nd",
      "link": "https://doi.org/10.1515/bmc-2016-0030",
      "link_level": "paper",
      "caption": "Overview of the SUMO conjugation and deconjugation cycle.",
@@ -25353,7 +25353,7 @@ window.MGA = {
      "claims": [
       "pichler2017mechanistic.2"
      ],
-     "licence": "cc-by",
+     "licence": "cc-by-nc-nd",
      "link": "https://doi.org/10.1515/bmc-2016-0030",
      "link_level": "paper",
      "caption": "The three classes of bona fide SUMO E3 ligases and how they engage the E2.",
