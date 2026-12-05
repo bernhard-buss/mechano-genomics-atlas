@@ -2,6 +2,10 @@
 
 Newest version first. Each entry says what you can do or see differently.
 
+## 0.15.5 — 2026-12-05
+
+- Rim labels of fields no longer overlap.
+
 ## 0.15.4 — 2026-12-04
 
 - Back and Up button placement: Back at the far left of the header, Up at the top left of the map, on every screen.

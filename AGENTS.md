@@ -106,9 +106,11 @@ Paul Scherrer Institute).
   scale). Names (`placeLabels()`) are placed in screen space, greedily by
   priority (centre, selection, chain, then most cited inside the atlas), only
   where they fit; the year chip from zoom 1.6, every ring label from about
-  2.2–2.6. Field names on the rim: the full label where it fits, else the
-  field's `short` name (`shortOf`, from `fields.yaml`), down to 0.78 of its
-  size, else left out; sub-fields too, at any zoom.
+  2.2–2.6. Field names on the rim (`LAYOUT.rimLabels`): the full label where it fits
+  in its sector, else the field's `short` name (`shortOf`, from `fields.yaml`),
+  down to 0.78 of its size, then a second radius so a sub-field does not cover
+  its parent or a neighbour; last, a shortened form or left out, the full name
+  in the tooltip; sub-fields too, at any zoom.
 - **Lines** (`drawEdges`, `edgePath`): every entry of `EDGES` reads "a depends
   on b". A line leaves b (the earlier work, the cause) outward along b's radius
   and enters a (the later work, the dependent) from the inside along a's

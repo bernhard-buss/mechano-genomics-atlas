@@ -238,4 +238,29 @@ for (const v of views) {
     checked += pairs;
   }
 }
+// rim labels: no two visible names cover each other, in every field view, at several scales
+{
+  const { rimLabels, rimOverlap } = LAYOUT;
+  if (typeof rimLabels !== "function") fail("LAYOUT.rimLabels is missing");
+  const tw = (s, px) => String(s).length * px * 0.58;     // a little wide, so the test is strict
+  const views = [{ name: "the whole atlas", root: null }, ...D.fields.map(f => ({ name: f.id, root: f.id }))];
+  let pairs = 0;
+  for (const v of views) {
+    const L = layout(D, { root: v.root, focus: null }, "papers");
+    if (!L.sectors.length) continue;
+    for (const s of [0.35, 0.7, 1, 1.6, 2.5]) {
+      const P = rimLabels(L.sectors, D.fields, s, tw).filter(p => p.show);
+      for (let i = 0; i < P.length; i++) for (let j = i + 1; j < P.length; j++) {
+        if (rimOverlap(P[i], P[j], s)) fail(`rim labels overlap in ${v.name} at scale ${s}: ${P[i].id} ("${P[i].label}") and ${P[j].id} ("${P[j].label}")`);
+        pairs++;
+      }
+      for (const p of P) {
+        const room = (p.a1 - p.a0) * p.rl * s;
+        if (tw(p.label, p.size) > room + 0.5) fail(`rim label longer than its arc in ${v.name} at scale ${s}: ${p.id} ("${p.label}")`);
+      }
+    }
+  }
+  checked += pairs;
+}
+
 if (!process.exitCode) console.log(`layout OK: ${checked} views (papers and claims), ${D.papers.length} papers, ${D.claims.length} claims`);

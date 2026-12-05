@@ -686,7 +686,7 @@ body.tfon #hovercard{bottom:calc(54px + var(--tbh,60px))}
 <script src="data/atlas.js"></script>
 <script>
 "use strict";
-const VERSION = "0.15.4";
+const VERSION = "0.15.5";
 
 // >>> layout
 // Pure functions: the same data and view give the same picture (tests/layout.mjs runs this block).
@@ -857,7 +857,73 @@ const LAYOUT = (() => {
              t0, tEnd, earlier: earlier ? [E0, E1] : null,
              rings, sectors, nodes, claims, leaves: leaves.map(L => ({ a0: L.a0, a1: L.a1, field: L.field, n: L.papers.length })) };
   }
-  return { layout, time, inside, tree, TAU, R };
+  // placements of field names on the rim: each stays in its sector and does not cover a neighbour
+  // or its parent. textWidth(str, px, weight) is in pixels; s is pixels per world unit.
+  function rimBand(depth) { return depth === 0 ? 24 : depth === 1 ? 6 : 6 - 18 * (depth - 1); }   // px outside the rim; depth 2 sits inside
+  function rimOverlap(a, b, s) {
+    const padR = 3 / s, padA = 0.02;
+    if (Math.abs(a.rl - b.rl) >= (a.size + b.size) / (2 * s) + padR) return false;
+    let d = (a.mid - b.mid) % TAU; if (d > Math.PI) d -= TAU; if (d < -Math.PI) d += TAU;
+    return Math.abs(d) < a.half + b.half + padA;
+  }
+  function rimLabels(sectors, fields, s, textWidth) {
+    const F = new Map(fields.map(f => [f.id, f]));
+    const placed = [];
+    const order = [...sectors].sort((a, b) => a.depth - b.depth || (b.a1 - b.a0) - (a.a1 - a.a0));
+    const halfAng = (w, rl) => (w / 2) / Math.max(24, rl * s);
+    const tryPlace = (x, label, size, wt, bandPx) => {
+      const mid = (x.a0 + x.a1) / 2, span = x.a1 - x.a0;
+      const bottom = mid > Math.PI / 2 && mid < 1.5 * Math.PI;
+      const rl = R + bandPx / s + (bottom ? (size * 0.8) / s : 0);
+      const w = textWidth(label, size, wt);
+      if (w > span * rl * s * 0.9) return null;
+      const half = halfAng(w, rl);
+      if (2 * half > span * 0.98) return null;
+      const cand = { id: x.id, label, size, wt, rl, mid, half, depth: x.depth, a0: x.a0, a1: x.a1, show: true, title: F.get(x.id).label };
+      if (placed.some(p => p.show && rimOverlap(cand, p, s))) return null;
+      return cand;
+    };
+    const ellipsize = (text, size, wt, maxPx) => {
+      if (textWidth(text, size, wt) <= maxPx) return text;
+      const ell = "…";
+      let lo = 0, hi = text.length;
+      while (lo < hi) {
+        const m = Math.ceil((lo + hi) / 2);
+        if (textWidth(text.slice(0, m).trimEnd() + ell, size, wt) <= maxPx) lo = m; else hi = m - 1;
+      }
+      if (lo < 2) return null;
+      const t = text.slice(0, lo).trimEnd() + ell;
+      return textWidth(t, size, wt) <= maxPx ? t : null;
+    };
+    for (const x of order) {
+      const f = F.get(x.id), full = f.label, short = f.short || full;
+      const px = x.depth === 0 ? 12.5 : 11, wt = x.depth === 0 ? 600 : 500;
+      const bands = [rimBand(x.depth)];
+      if (x.depth > 0) { bands.push(rimBand(x.depth) - 18); bands.push(rimBand(x.depth) + 18); }
+      let best = null;
+      outer: for (const bandPx of bands) {
+        for (const text of [full, short]) {
+          for (const sc of [1, 0.88, 0.78]) {
+            const got = tryPlace(x, text, px * sc, wt, bandPx);
+            if (got) { best = got; break outer; }
+          }
+        }
+        const mid = (x.a0 + x.a1) / 2, bottom = mid > Math.PI / 2 && mid < 1.5 * Math.PI;
+        const size = px * 0.78;
+        const rl = R + bandPx / s + (bottom ? (size * 0.8) / s : 0);
+        const room = (x.a1 - x.a0) * rl * s * 0.9;
+        for (const text of [short, full]) {
+          const t = ellipsize(text, size, wt, room);
+          if (!t) continue;
+          const got = tryPlace(x, t, size, wt, bandPx);
+          if (got) { best = got; break outer; }
+        }
+      }
+      placed.push(best || { id: x.id, label: "", size: px, rl: R, mid: (x.a0 + x.a1) / 2, half: 0, depth: x.depth, a0: x.a0, a1: x.a1, show: false, title: full });
+    }
+    return placed;
+  }
+  return { layout, time, inside, tree, TAU, R, rimLabels, rimOverlap, rimBand };
 })();
 // <<< layout
 
@@ -1133,6 +1199,7 @@ function sectorEl(id) {
     path: svgEl("path", { id: "arc-" + id.replace(/\//g, "_"), fill: "none" }, G.flabels),
     text: svgEl("text", { class: "flab", "data-flabel": id }, G.flabels),
   };
+  el.tip = svgEl("title", {}, el.text);
   el.tp = svgEl("textPath", { href: "#arc-" + id.replace(/\//g, "_"), startOffset: "50%", "text-anchor": "middle" }, el.text);
   pool.sector.set(id, el);
   return el;
@@ -1246,20 +1313,20 @@ function draw() {
       ln.setAttribute("x1", f2(x0)); ln.setAttribute("y1", f2(y0)); ln.setAttribute("x2", f2(x1)); ln.setAttribute("y2", f2(y1));
       ln.setAttribute("class", "sline" + (top ? "" : " sub"));
     }
-    // the field's name along the rim: its label where it fits, else its short name, a little smaller if need
-    // be; only where even that does not fit is it left out (zooming in makes room)
-    const px = top ? 12.5 : 11, wt = top ? 600 : 500, mid = (x.a0 + x.a1) / 2, bottom = mid > Math.PI / 2 && mid < 1.5 * Math.PI;
-    const room = (x.a1 - x.a0) * (top ? R + 22 / s : R + 6 / s) * s * 0.9;
-    const fit = t => [1, 0.88, 0.78].map(f => px * f).find(q => textWidth(t, q, wt) <= room) || 0;
-    let label = fname(id), size = textWidth(label, px, wt) <= room ? px : 0;
-    if (!size) { label = shortOf(id); size = fit(label); }
-    const fs = (size || px) / s, rl = (top ? R + 22 / s : R + 6 / s) + (bottom ? fs * 0.8 : 0);
-    const show = size > 0 && x.op > 0.05;
-    el.path.setAttribute("d", arc(rl, x.a0, x.a1, bottom));
-    el.text.setAttribute("class", "flab" + (top ? "" : " sub"));
-    el.text.setAttribute("font-size", f2(fs));
+  }
+  // the field's name along the rim (LAYOUT.rimLabels): in its sector, not covering a neighbour or its parent
+  const rimPlaced = LAYOUT.rimLabels([...Fr.sectors.values()], D.fields, s, textWidth);
+  S.rimPlaced = rimPlaced;
+  for (const p of rimPlaced) {
+    const el = sectorEl(p.id), x = Fr.sectors.get(p.id);
+    const mid = (x.a0 + x.a1) / 2, bottom = mid > Math.PI / 2 && mid < 1.5 * Math.PI;
+    const show = p.show && x.op > 0.05;
+    el.path.setAttribute("d", arc(p.rl, x.a0, x.a1, bottom));
+    el.text.setAttribute("class", "flab" + (x.depth === 0 ? "" : " sub"));
+    el.text.setAttribute("font-size", f2(p.size / s));
     el.text.setAttribute("opacity", f2(x.op));
-    if (show) { el.text.removeAttribute("display"); el.tp.textContent = label; } else el.text.setAttribute("display", "none");
+    el.tip.textContent = p.title;
+    if (show) { el.text.removeAttribute("display"); el.tp.textContent = p.label; } else { el.text.setAttribute("display", "none"); el.tp.textContent = ""; }
   }
   // rings
   for (const [y, el] of pool.ring) if (!Fr.rings.has(y)) el.setAttribute("display", "none");
@@ -1512,7 +1579,9 @@ function placeLabels() {
     !boxes.some(o => b.x < o.x + o.w && o.x < b.x + b.w && b.y < o.y + o.h && o.y < b.y + b.h);
   // names stay inside the disc, clear of the field names on the rim; a name that does not fit on one side
   // tries the other, above and below; only the selection, the cursor, the centre and the starred may go outside it
-  const ox = S.cx + S.z.px, oy = S.cy + S.z.py, rim = R * s - 3;
+  const ox = S.cx + S.z.px, oy = S.cy + S.z.py;
+  const inward = (S.rimPlaced || []).filter(p => p.show && p.rl < R);
+  const rim = (inward.length ? Math.min(...inward.map(p => p.rl - p.size / (2 * s))) : R) * s - 3;
   const inside = b => [[b.x, b.y], [b.x + b.w, b.y], [b.x, b.y + b.h], [b.x + b.w, b.y + b.h]].every(([x, y]) => Math.hypot(x - ox, y - oy) <= rim);
   const cited = key => (citesIn.get(key) || []).length;
   const items = [];
@@ -3084,7 +3153,7 @@ const HELP = [
       Where a paper lies across its sector means nothing; only its distance (date) and its sector (field) do.</p>`],
     ["labels", "Names and labels", () => `<p>A name is shown only where it fits without covering another. The centre and the selected paper come first, then the papers of a highlighted chain, then those cited most often by other papers of the atlas: the larger the dot, the likelier its name shows, also above or below it where the side is taken. Names stay inside the disc, clear of the field names on its rim: one that does not fit on one side of its dot goes to the other. Where dots overlap, the larger lies on top.
       Zoom in and more names appear; from a closer zoom each name carries its year (with <i>a</i>, <i>b</i> where one author has several papers in a year), and every year ring is labelled.</p>
-      <p>Every field and sub-field is named along the rim: in full where it fits, else by its short name, a little smaller if need be. Where even that does not fit, zoom in. Above the disc, the name of what it shows: <i>Mechano-Genomics</i> for the whole atlas, else the field in full (for a centred paper, the field that holds all it shows). On a phone the field's short name is used, and on a phone on its side the name stands under the path, so the path can use the full width.</p>`],
+      <p>Every field and sub-field is named along the rim: in full where it fits, else by its short name, a little smaller if need be, then on a second radius so a sub-field does not cover its parent or a neighbour. Where even that does not fit, the name is shortened or left out (the full name is in the tooltip). Zooming in makes more room along the arc. Above the disc, the name of what it shows: <i>Mechano-Genomics</i> for the whole atlas, else the field in full (for a centred paper, the field that holds all it shows). On a phone the field's short name is used, and on a phone on its side the name stands under the path, so the path can use the full width.</p>`],
     ["earlier", "The band marked earlier", () => `<p>With a paper at the centre, the rings start at its date. Older than it, the map shows only what it depends on directly: the papers of the atlas it cites (in the claims view, the claims it builds on). They lie in a thin band around the centre marked <i>earlier</i>, by date within the band, and the panel lists them. Older papers that it does not cite are not shown.</p>
       <p>In a field, the same band holds a paper still selected from before that does not belong to the field, marked <i>outside the field</i>, placed toward the papers of the field it is linked with.</p>
       <p>They are papers like any other: click to select, click again to centre them. A click on the band itself, beside its papers, unselects, as anywhere inside the disc; the field of the centred paper is one click outside the disc (or ↑) away.</p>`],
