@@ -2593,8 +2593,8 @@ window.MGA = {
       "rabilloud1988albumin.1"
      ],
      "licence": "all rights reserved",
-     "link": "https://doi.org/10.1007/bf00788173",
-     "link_level": "paper",
+     "link": "https://link.springer.com/article/10.1007/bf00788173#Fig5",
+     "link_level": "figure",
      "caption": "Immunofluorescence of albumin in normal human skin compared with a control section.",
      "caption_source": "own"
     }
@@ -3280,8 +3280,8 @@ window.MGA = {
       "cua1990elastic.1"
      ],
      "licence": "all rights reserved",
-     "link": "https://doi.org/10.1007/bf00375720",
-     "link_level": "paper",
+     "link": "https://link.springer.com/article/10.1007/bf00375720#Fig1",
+     "link_level": "figure",
      "caption": "Diagram of the suction unit used for the elasticity measurements.",
      "caption_source": "own"
     },
@@ -3293,8 +3293,8 @@ window.MGA = {
       "cua1990elastic.1"
      ],
      "licence": "all rights reserved",
-     "link": "https://doi.org/10.1007/bf00375720",
-     "link_level": "paper",
+     "link": "https://link.springer.com/article/10.1007/bf00375720#Fig2",
+     "link_level": "figure",
      "caption": "Skin deformation against time under suction and after release, with the parameters read from the curve.",
      "caption_source": "own"
     }
@@ -3601,8 +3601,8 @@ window.MGA = {
       "shivashankar1990coulomb.3"
      ],
      "licence": "all rights reserved",
-     "link": "https://doi.org/10.1007/bf02846907",
-     "link_level": "paper",
+     "link": "https://link.springer.com/article/10.1007/bf02846907#Fig2",
+     "link_level": "figure",
      "caption": "Measured current–voltage curve of the tip–substrate junction with the current calculated for Coulomb blockade.",
      "caption_source": "own"
     },
@@ -3614,8 +3614,8 @@ window.MGA = {
       "shivashankar1990coulomb.4"
      ],
      "licence": "all rights reserved",
-     "link": "https://doi.org/10.1007/bf02846907",
-     "link_level": "paper",
+     "link": "https://link.springer.com/article/10.1007/bf02846907#Fig3",
+     "link_level": "figure",
      "caption": "Tunnel current against tip displacement, with the point where the tip touches the surface.",
      "caption_source": "own"
     }
@@ -5940,8 +5940,8 @@ window.MGA = {
       "koli1997processing.1"
      ],
      "licence": "cc-by",
-     "link": "https://doi.org/10.1074/jbc.272.10.6423",
-     "link_level": "paper",
+     "link": "https://www.jbc.org/lookup/doi/10.1074/jbc.272.10.6423#fig3",
+     "link_level": "figure",
      "caption": "Pulse-chase blots of the TGF-β type II receptor with and without TGF-β, and the decay curves of the labelled receptor.",
      "caption_source": "own",
      "img": "data/figures/koli1997processing.f3.png",
@@ -6088,8 +6088,8 @@ window.MGA = {
       "lyon1997heparan.1"
      ],
      "licence": "cc-by",
-     "link": "https://doi.org/10.1074/jbc.272.29.18000",
-     "link_level": "paper",
+     "link": "https://www.jbc.org/lookup/doi/10.1074/jbc.272.29.18000#fig1",
+     "link_level": "figure",
      "caption": "Elution of the three TGF-β isoforms from a heparin column by a salt gradient: the first and second bind, the third does not.",
      "caption_source": "own",
      "img": "data/figures/lyon1997heparan.f1.png",
@@ -6107,8 +6107,8 @@ window.MGA = {
       "lyon1997heparan.1"
      ],
      "licence": "cc-by",
-     "link": "https://doi.org/10.1074/jbc.272.29.18000",
-     "link_level": "paper",
+     "link": "https://www.jbc.org/lookup/doi/10.1074/jbc.272.29.18000#fig3",
+     "link_level": "figure",
      "caption": "Colony assay of TGF-β activity with heparin and heparan sulfate added, which potentiate the first isoform.",
      "caption_source": "own",
      "img": "data/figures/lyon1997heparan.f3.png",
@@ -6126,8 +6126,8 @@ window.MGA = {
       "lyon1997heparan.1"
      ],
      "licence": "cc-by",
-     "link": "https://doi.org/10.1074/jbc.272.29.18000",
-     "link_level": "paper",
+     "link": "https://www.jbc.org/lookup/doi/10.1074/jbc.272.29.18000#fig6",
+     "link_level": "figure",
      "caption": "Schematic of a TGF-β dimer bound along a heparan sulfate chain.",
      "caption_source": "own",
      "img": "data/figures/lyon1997heparan.f6.png",
@@ -8277,8 +8277,8 @@ window.MGA = {
       "verrecchia2000tnf.1"
      ],
      "licence": "all rights reserved",
-     "link": "https://doi.org/10.1074/jbc.m005310200",
-     "link_level": "paper",
+     "link": "https://www.jbc.org/lookup/doi/10.1074/jbc.m005310200#fig1",
+     "link_level": "figure",
      "caption": "TNF-α reduces the TGF-β-induced activity of a Smad-binding reporter gene in dermal fibroblasts.",
      "caption_source": "own"
     }
@@ -8645,8 +8645,8 @@ window.MGA = {
       "frippiat2001senescence.1"
      ],
      "licence": "cc-by",
-     "link": "https://doi.org/10.1074/jbc.m006809200",
-     "link_level": "paper",
+     "link": "https://www.jbc.org/lookup/doi/10.1074/jbc.m006809200#fig4",
+     "link_level": "figure",
      "caption": "Active TGF-β1 released into the culture medium of IMR-90 fibroblasts after H2O2 stress, compared with controls.",
      "caption_source": "own",
      "img": "data/figures/frippiat2001senescence.f4.jpg",
@@ -9094,8 +9094,8 @@ window.MGA = {
       "lee2002korean.2"
      ],
      "licence": "all rights reserved",
-     "link": "https://doi.org/10.1007/s00276-002-0034-5",
-     "link_level": "paper",
+     "link": "https://link.springer.com/article/10.1007/s00276-002-0034-5#Fig1",
+     "link_level": "figure",
      "caption": "The regions of the body from which the skin specimens were taken, marked on a drawing.",
      "caption_source": "own"
     }
@@ -10367,8 +10367,8 @@ window.MGA = {
       "thannickal2003fak.1"
      ],
      "licence": "cc-by",
-     "link": "https://doi.org/10.1074/jbc.m208544200",
-     "link_level": "paper",
+     "link": "https://www.jbc.org/lookup/doi/10.1074/jbc.m208544200#fig1",
+     "link_level": "figure",
      "caption": "Human lung fibroblasts raise α-smooth muscle actin in response to TGF-β1 over a time course, and do so when adherent but not when held in suspension.",
      "caption_source": "own",
      "img": "data/figures/thannickal2003fak.f1.png",
@@ -11161,8 +11161,8 @@ window.MGA = {
       "omahony2004igg.1"
      ],
      "licence": "all rights reserved",
-     "link": "https://doi.org/10.1007/s00259-003-1399-3",
-     "link_level": "paper",
+     "link": "https://link.springer.com/article/10.1007/s00259-003-1399-3#Fig1",
+     "link_level": "figure",
      "caption": "Scintigraphic images after intradermal injection of technetium-labelled immunoglobulin and of nanocolloid, showing the lymph vessels draining the site.",
      "caption_source": "own"
     }
@@ -11745,8 +11745,8 @@ window.MGA = {
       "debacqchainiaux2005uvb.1"
      ],
      "licence": "all rights reserved",
-     "link": "https://doi.org/10.1242/jcs.01651",
-     "link_level": "paper",
+     "link": "https://journals.biologists.com/jcs/article/doi/10.1242/jcs.01651#JCS01651F6",
+     "link_level": "figure",
      "caption": "Role of TGF-β1 in the premature senescence that repeated subcytotoxic UVB doses cause in skin fibroblasts, from its mRNA level and from blocking experiments.",
      "caption_source": "own"
     }
@@ -12310,8 +12310,8 @@ window.MGA = {
       "martanto2006microinfusion.1"
      ],
      "licence": "all rights reserved",
-     "link": "https://doi.org/10.1007/s11095-005-8498-8",
-     "link_level": "paper",
+     "link": "https://link.springer.com/article/10.1007/s11095-005-8498-8#Fig4",
+     "link_level": "figure",
      "caption": "Flow rate into human cadaver skin for three insertion depths of the hollow microneedle and different distances of retraction.",
      "caption_source": "own"
     }
@@ -15953,8 +15953,8 @@ window.MGA = {
       "maderbock2010control.2"
      ],
      "licence": "all rights reserved",
-     "link": "https://doi.org/10.1007/978-1-4419-6676-6_13",
-     "link_level": "paper",
+     "link": "https://link.springer.com/article/10.1007/978-1-4419-6676-6_13#Fig1",
+     "link_level": "figure",
      "caption": "The SUMO cycle: processing of the precursor, activation, transfer to the E2, attachment to a substrate, and later cleavage.",
      "caption_source": "own"
     }
@@ -16804,8 +16804,8 @@ window.MGA = {
       "burton2011hmts.1"
      ],
      "licence": "cc-by-nc",
-     "link": "https://doi.org/10.1007/s11095-010-0177-8",
-     "link_level": "paper",
+     "link": "https://link.springer.com/article/10.1007/s11095-010-0177-8#Fig1",
+     "link_level": "figure",
      "caption": "The hollow microneedle array and one of its single microstructures.",
      "caption_source": "own",
      "img": "data/figures/burton2011hmts.f1.jpg",
@@ -16823,8 +16823,8 @@ window.MGA = {
       "burton2011hmts.1"
      ],
      "licence": "cc-by-nc",
-     "link": "https://doi.org/10.1007/s11095-010-0177-8",
-     "link_level": "paper",
+     "link": "https://link.springer.com/article/10.1007/s11095-010-0177-8#Fig2",
+     "link_level": "figure",
      "caption": "The integrated device with its actuator, glass cartridge and delivery spring.",
      "caption_source": "own",
      "img": "data/figures/burton2011hmts.f2.jpg",
@@ -19093,8 +19093,8 @@ window.MGA = {
       "waaijer2012morphometric.1"
      ],
      "licence": "cc-by-nc",
-     "link": "https://doi.org/10.1007/s11357-011-9314-5",
-     "link_level": "paper",
+     "link": "https://link.springer.com/article/10.1007/s11357-011-9314-5#Fig1",
+     "link_level": "figure",
      "caption": "The epidermal and dermal measurements, with thickness taken relative to the epidermal-dermal junction.",
      "caption_source": "own",
      "img": "data/figures/waaijer2012morphometric.f1.jpg",
@@ -19977,8 +19977,8 @@ window.MGA = {
       "munavalli2013azficel.1"
      ],
      "licence": "cc-by",
-     "link": "https://doi.org/10.1111/dsu.12204",
-     "link_level": "paper",
+     "link": "https://onlinelibrary.wiley.com/doi/10.1111/dsu.12204#dsu12204-fig-0002",
+     "link_level": "figure",
      "caption": "Efficacy ratings over time by subjects and physician evaluators for acne scars.",
      "caption_source": "own",
      "img": "data/figures/munavalli2013azficel.f2.jpg",
@@ -20039,8 +20039,8 @@ window.MGA = {
       "tsugita2013japanese.1"
      ],
      "licence": "all rights reserved",
-     "link": "https://doi.org/10.1111/srt.12021",
-     "link_level": "paper",
+     "link": "https://onlinelibrary.wiley.com/doi/10.1111/srt.12021#srt12021-fig-0005",
+     "link_level": "figure",
      "caption": "Epidermal thickness from OCT images, compared across body sites.",
      "caption_source": "own"
     },
@@ -20052,8 +20052,8 @@ window.MGA = {
       "tsugita2013japanese.1"
      ],
      "licence": "all rights reserved",
-     "link": "https://doi.org/10.1111/srt.12021",
-     "link_level": "paper",
+     "link": "https://onlinelibrary.wiley.com/doi/10.1111/srt.12021#srt12021-fig-0006",
+     "link_level": "figure",
      "caption": "Epidermal thickness and its regional difference across the decades of age.",
      "caption_source": "own"
     }
@@ -20321,8 +20321,8 @@ window.MGA = {
       "petrof2013erosions.1"
      ],
      "licence": "all rights reserved",
-     "link": "https://doi.org/10.1111/bjd.12599",
-     "link_level": "paper",
+     "link": "https://onlinelibrary.wiley.com/doi/10.1111/bjd.12599#bjd12599-fig-0003",
+     "link_level": "figure",
      "caption": "Erosions shrink more under fibroblast therapy than under vehicle over the course of the trial.",
      "caption_source": "own"
     }
@@ -20373,8 +20373,8 @@ window.MGA = {
       "droescher2013rules.3"
      ],
      "licence": "all rights reserved",
-     "link": "https://doi.org/10.1007/s12017-013-8258-6",
-     "link_level": "paper",
+     "link": "https://link.springer.com/article/10.1007/s12017-013-8258-6#Fig2",
+     "link_level": "figure",
      "caption": "The SUMO pathway cycle: maturation, activation by E1, conjugation by E2 and ligation by E3, and deconjugation by SUMO proteases.",
      "caption_source": "own"
     },
@@ -20386,8 +20386,8 @@ window.MGA = {
       "droescher2013rules.2"
      ],
      "licence": "all rights reserved",
-     "link": "https://doi.org/10.1007/s12017-013-8258-6",
-     "link_level": "paper",
+     "link": "https://link.springer.com/article/10.1007/s12017-013-8258-6#Fig1",
+     "link_level": "figure",
      "caption": "Neurological functions and diseases associated with the SUMO pathway.",
      "caption_source": "own"
     }
@@ -21248,8 +21248,8 @@ window.MGA = {
       "he2014oxidative.1"
      ],
      "licence": "all rights reserved",
-     "link": "https://doi.org/10.1007/s11357-014-9623-6",
-     "link_level": "paper",
+     "link": "https://link.springer.com/article/10.1007/s11357-014-9623-6#Fig1",
+     "link_level": "figure",
      "caption": "Brief oxidative exposure raises reactive oxygen species and oxidation in skin fibroblasts.",
      "caption_source": "own"
     },
@@ -21261,8 +21261,8 @@ window.MGA = {
       "he2014oxidative.1"
      ],
      "licence": "all rights reserved",
-     "link": "https://doi.org/10.1007/s11357-014-9623-6",
-     "link_level": "paper",
+     "link": "https://link.springer.com/article/10.1007/s11357-014-9623-6#Fig4",
+     "link_level": "figure",
      "caption": "Oxidative exposure impairs TGF-beta signalling by repressing the type II receptor and SMAD3.",
      "caption_source": "own"
     }
@@ -21443,8 +21443,8 @@ window.MGA = {
       "marcosgarces2014collagen.3"
      ],
      "licence": "all rights reserved",
-     "link": "https://doi.org/10.1111/joa.12186",
-     "link_level": "paper",
+     "link": "https://onlinelibrary.wiley.com/doi/10.1111/joa.12186#joa12186-fig-0001",
+     "link_level": "figure",
      "caption": "Morphometric parameters of the papillary dermis plotted against age, from scatter plots.",
      "caption_source": "own"
     },
@@ -21457,8 +21457,8 @@ window.MGA = {
       "marcosgarces2014collagen.4"
      ],
      "licence": "all rights reserved",
-     "link": "https://doi.org/10.1111/joa.12186",
-     "link_level": "paper",
+     "link": "https://onlinelibrary.wiley.com/doi/10.1111/joa.12186#joa12186-fig-0002",
+     "link_level": "figure",
      "caption": "Morphometric parameters of the reticular dermis plotted against age, from scatter plots.",
      "caption_source": "own"
     }
@@ -21589,8 +21589,8 @@ window.MGA = {
       "driskell2014dwat.2"
      ],
      "licence": "all rights reserved",
-     "link": "https://doi.org/10.1111/exd.12450",
-     "link_level": "paper",
+     "link": "https://onlinelibrary.wiley.com/doi/10.1111/exd.12450#exd12450-fig-0001",
+     "link_level": "figure",
      "caption": "Where dermal white adipose tissue sits beneath the reticular dermis and how it develops.",
      "caption_source": "own"
     }
@@ -22420,8 +22420,8 @@ window.MGA = {
       "kawasaki2015rcm.1"
      ],
      "licence": "all rights reserved",
-     "link": "https://doi.org/10.1111/ijd.12220",
-     "link_level": "paper",
+     "link": "https://onlinelibrary.wiley.com/doi/10.1111/ijd.12220#ijd12220-fig-0001",
+     "link_level": "figure",
      "caption": "Horizontal reflectance confocal images of the flexor forearm skin of a 21-year-old man at successive depths.",
      "caption_source": "own"
     },
@@ -22433,8 +22433,8 @@ window.MGA = {
       "kawasaki2015rcm.1"
      ],
      "licence": "all rights reserved",
-     "link": "https://doi.org/10.1111/ijd.12220",
-     "link_level": "paper",
+     "link": "https://onlinelibrary.wiley.com/doi/10.1111/ijd.12220#ijd12220-fig-0004",
+     "link_level": "figure",
      "caption": "Number and size of dermal papillae in the upper dermis, by age, on arm and face.",
      "caption_source": "own"
     }
@@ -22724,8 +22724,8 @@ window.MGA = {
       "ince2015dermal.1"
      ],
      "licence": "all rights reserved",
-     "link": "https://doi.org/10.1007/s00266-015-0466-z",
-     "link_level": "paper",
+     "link": "https://link.springer.com/article/10.1007/s00266-015-0466-z#Fig1",
+     "link_level": "figure",
      "caption": "How scar width was measured at three regions along the scar.",
      "caption_source": "own"
     }
@@ -23015,8 +23015,8 @@ window.MGA = {
       "boone2015hdoct.1"
      ],
      "licence": "cc-by",
-     "link": "https://doi.org/10.1007/s00403-015-1575-x",
-     "link_level": "paper",
+     "link": "https://link.springer.com/article/10.1007/s00403-015-1575-x#Fig1",
+     "link_level": "figure",
      "caption": "Intrinsic age-related morphology imaged by HD-OCT, en face and in cross-section, in women of different age groups.",
      "caption_source": "own",
      "img": "data/figures/boone2015hdoct.f1.jpg",
@@ -23034,8 +23034,8 @@ window.MGA = {
       "boone2015hdoct.1"
      ],
      "licence": "cc-by",
-     "link": "https://doi.org/10.1007/s00403-015-1575-x",
-     "link_level": "paper",
+     "link": "https://link.springer.com/article/10.1007/s00403-015-1575-x#Fig2",
+     "link_level": "figure",
      "caption": "Dermal ultrastructure and microvasculature seen by HD-OCT in women of three age groups.",
      "caption_source": "own",
      "img": "data/figures/boone2015hdoct.f2.jpg",
@@ -23266,8 +23266,8 @@ window.MGA = {
       "shao2015mdia2.1"
      ],
      "licence": "cc-by",
-     "link": "https://doi.org/10.1242/bio.013649",
-     "link_level": "paper",
+     "link": "https://journals.biologists.com/bio/article/doi/10.1242/bio.013649#BIO013649F1",
+     "link_level": "figure",
      "caption": "mDia2 gathers at the rim of the nucleus, seen in fluorescence images of HeLa cells.",
      "caption_source": "own",
      "img": "data/figures/shao2015mdia2.f1.jpg",
@@ -23285,8 +23285,8 @@ window.MGA = {
       "shao2015mdia2.2"
      ],
      "licence": "cc-by",
-     "link": "https://doi.org/10.1242/bio.013649",
-     "link_level": "paper",
+     "link": "https://journals.biologists.com/bio/article/doi/10.1242/bio.013649#BIO013649F4",
+     "link_level": "figure",
      "caption": "Knocking down importin beta alters where mDia2 sits at the nuclear rim.",
      "caption_source": "own",
      "img": "data/figures/shao2015mdia2.f4.jpg",
@@ -23504,8 +23504,8 @@ window.MGA = {
       "eisenhardt2016paralog.1"
      ],
      "licence": "all rights reserved",
-     "link": "https://doi.org/10.1007/978-1-4939-6358-4_5",
-     "link_level": "paper",
+     "link": "https://link.springer.com/article/10.1007/978-1-4939-6358-4_5#Fig2",
+     "link_level": "figure",
      "caption": "Fluorescently labelled SUMO1 and SUMO2 compared with unlabelled SUMO on Coomassie-stained gels and fluorescence scans.",
      "caption_source": "own"
     },
@@ -23517,8 +23517,8 @@ window.MGA = {
       "eisenhardt2016paralog.1"
      ],
      "licence": "all rights reserved",
-     "link": "https://doi.org/10.1007/978-1-4939-6358-4_5",
-     "link_level": "paper",
+     "link": "https://link.springer.com/article/10.1007/978-1-4939-6358-4_5#Fig3",
+     "link_level": "figure",
      "caption": "Paralog-specific SUMO chain formation by E3 ligases assayed with fluorescent SUMO1 and SUMO2.",
      "caption_source": "own"
     }
@@ -23907,8 +23907,8 @@ window.MGA = {
       "ruprecht2016substrates.1"
      ],
      "licence": "all rights reserved",
-     "link": "https://doi.org/10.1242/jcs.196162",
-     "link_level": "paper",
+     "link": "https://journals.biologists.com/jcs/article/doi/10.1242/jcs.196162#JCS196162F1",
+     "link_level": "figure",
      "caption": "Schematic of the biophysical parameters that make up the local cell microenvironment.",
      "caption_source": "own"
     },
@@ -23920,8 +23920,8 @@ window.MGA = {
       "ruprecht2016substrates.2"
      ],
      "licence": "all rights reserved",
-     "link": "https://doi.org/10.1242/jcs.196162",
-     "link_level": "paper",
+     "link": "https://journals.biologists.com/jcs/article/doi/10.1242/jcs.196162#JCS196162F2",
+     "link_level": "figure",
      "caption": "Technological solutions that control the environment around cells.",
      "caption_source": "own"
     }
@@ -23986,8 +23986,8 @@ window.MGA = {
       "fisher2016size.1"
      ],
      "licence": "cc-by",
-     "link": "https://doi.org/10.1111/acel.12410",
-     "link_level": "paper",
+     "link": "https://onlinelibrary.wiley.com/doi/10.1111/acel.12410#acel12410-fig-0003",
+     "link_level": "figure",
      "caption": "Smaller fibroblasts under less mechanical force have specifically lower levels of the TGF-beta type II receptor.",
      "caption_source": "own",
      "img": "data/figures/fisher2016size.f3.jpg",
@@ -24005,8 +24005,8 @@ window.MGA = {
       "fisher2016size.1"
      ],
      "licence": "cc-by",
-     "link": "https://doi.org/10.1111/acel.12410",
-     "link_level": "paper",
+     "link": "https://onlinelibrary.wiley.com/doi/10.1111/acel.12410#acel12410-fig-0006",
+     "link_level": "figure",
      "caption": "Gene expression of the type II receptor and of matrix components is lower in aged human skin.",
      "caption_source": "own",
      "img": "data/figures/fisher2016size.f6.jpg",
@@ -24108,8 +24108,8 @@ window.MGA = {
       "mercurio2016brazilian.1"
      ],
      "licence": "all rights reserved",
-     "link": "https://doi.org/10.1111/bjd.14280",
-     "link_level": "paper",
+     "link": "https://onlinelibrary.wiley.com/doi/10.1111/bjd.14280#bjd14280-fig-0003",
+     "link_level": "figure",
      "caption": "Dermal thickness and share of low-echogenic pixels in the upper dermis of the French and Brazilian women.",
      "caption_source": "own"
     },
@@ -24121,8 +24121,8 @@ window.MGA = {
       "mercurio2016brazilian.1"
      ],
      "licence": "all rights reserved",
-     "link": "https://doi.org/10.1111/bjd.14280",
-     "link_level": "paper",
+     "link": "https://onlinelibrary.wiley.com/doi/10.1111/bjd.14280#bjd14280-fig-0004",
+     "link_level": "figure",
      "caption": "Typical 20-MHz ultrasound scans of volar forearm and face for the two groups.",
      "caption_source": "own"
     }
@@ -24289,8 +24289,8 @@ window.MGA = {
       "sathe2016paxillin.2"
      ],
      "licence": "cc-by",
-     "link": "https://doi.org/10.1242/jcs.172643",
-     "link_level": "paper",
+     "link": "https://journals.biologists.com/jcs/article/doi/10.1242/jcs.172643#JCS172643F1",
+     "link_level": "figure",
      "caption": "Paxillin builds up in the nucleus depending on cell geometry, not on the composition of the matrix.",
      "caption_source": "own",
      "img": "data/figures/sathe2016paxillin.f1.jpg",
@@ -24308,8 +24308,8 @@ window.MGA = {
       "sathe2016paxillin.4"
      ],
      "licence": "cc-by",
-     "link": "https://doi.org/10.1242/jcs.172643",
-     "link_level": "paper",
+     "link": "https://journals.biologists.com/jcs/article/doi/10.1242/jcs.172643#JCS172643F4",
+     "link_level": "figure",
      "caption": "Recovery dynamics of paxillin are controlled by its FAT domain.",
      "caption_source": "own",
      "img": "data/figures/sathe2016paxillin.f4.jpg",
@@ -25295,8 +25295,8 @@ window.MGA = {
       "firooz2017echodensity.1"
      ],
      "licence": "all rights reserved",
-     "link": "https://doi.org/10.1111/srt.12294",
-     "link_level": "paper",
+     "link": "https://onlinelibrary.wiley.com/doi/10.1111/srt.12294#srt12294-fig-0003",
+     "link_level": "figure",
      "caption": "Measuring epidermal and dermal thickness and dermal density on an ultrasound image of the right cheek.",
      "caption_source": "own"
     }
@@ -26181,8 +26181,8 @@ window.MGA = {
       "mizukoshi2016fibers.1"
      ],
      "licence": "all rights reserved",
-     "link": "https://doi.org/10.1111/srt.12337",
-     "link_level": "paper",
+     "link": "https://onlinelibrary.wiley.com/doi/10.1111/srt.12337#srt12337-fig-0002",
+     "link_level": "figure",
      "caption": "Dermal fibrous structure in confocal laser microscopy images changes with age.",
      "caption_source": "own"
     },
@@ -26194,8 +26194,8 @@ window.MGA = {
       "mizukoshi2016fibers.1"
      ],
      "licence": "all rights reserved",
-     "link": "https://doi.org/10.1111/srt.12337",
-     "link_level": "paper",
+     "link": "https://onlinelibrary.wiley.com/doi/10.1111/srt.12337#srt12337-fig-0006",
+     "link_level": "figure",
      "caption": "Scores for the characteristics of the fibrous structures plotted against age.",
      "caption_source": "own"
     }
@@ -26346,8 +26346,8 @@ window.MGA = {
       "langton2017dermal.1"
      ],
      "licence": "cc-by-nc-nd",
-     "link": "https://doi.org/10.1111/bjd.15353",
-     "link_level": "paper",
+     "link": "https://onlinelibrary.wiley.com/doi/10.1111/bjd.15353#bjd15353-fig-0002",
+     "link_level": "figure",
      "caption": "Biomechanical properties of young buttock skin, shown graphically.",
      "caption_source": "own",
      "img": "data/figures/langton2017dermal.f2.jpg",
@@ -26365,8 +26365,8 @@ window.MGA = {
       "langton2017dermal.1"
      ],
      "licence": "cc-by-nc-nd",
-     "link": "https://doi.org/10.1111/bjd.15353",
-     "link_level": "paper",
+     "link": "https://onlinelibrary.wiley.com/doi/10.1111/bjd.15353#bjd15353-fig-0004",
+     "link_level": "figure",
      "caption": "Fibrillar collagens in buttock and forearm skin, by immunohistochemistry.",
      "caption_source": "own",
      "img": "data/figures/langton2017dermal.f4.jpg",
@@ -27353,8 +27353,8 @@ window.MGA = {
       "strasen2018variability.1"
      ],
      "licence": "cc-by",
-     "link": "https://doi.org/10.15252/msb.20177733",
-     "link_level": "paper",
+     "link": "https://link.springer.com/article/10.15252/msb.20177733#Fig1",
+     "link_level": "figure",
      "caption": "Dynamics and cell-to-cell variability of SMAD2 signalling, followed in single cells with a fluorescent reporter.",
      "caption_source": "own",
      "img": "data/figures/strasen2018variability.f1.jpg",
@@ -27372,8 +27372,8 @@ window.MGA = {
       "strasen2018variability.1"
      ],
      "licence": "cc-by",
-     "link": "https://doi.org/10.15252/msb.20177733",
-     "link_level": "paper",
+     "link": "https://link.springer.com/article/10.15252/msb.20177733#Fig5",
+     "link_level": "figure",
      "caption": "The model of TGF-beta signalling used to explain the heterogeneous dynamics of single cells.",
      "caption_source": "own",
      "img": "data/figures/strasen2018variability.f5.jpg",
@@ -27995,8 +27995,8 @@ window.MGA = {
       "pichler2018dna.1"
      ],
      "licence": "all rights reserved",
-     "link": "https://doi.org/10.15252/embj.201899705",
-     "link_level": "paper",
+     "link": "https://link.springer.com/article/10.15252/embj.201899705#Fig1",
+     "link_level": "figure",
      "caption": "Diagram of DNA-dependent activation of the Nse2 SUMO E3 ligase in the SMC5-6 complex.",
      "caption_source": "own"
     }
@@ -28380,8 +28380,8 @@ window.MGA = {
       "breucker2019analysis.1"
      ],
      "licence": "all rights reserved",
-     "link": "https://doi.org/10.1007/978-1-4939-9055-9_14",
-     "link_level": "paper",
+     "link": "https://link.springer.com/article/10.1007/978-1-4939-9055-9_14#Fig1",
+     "link_level": "figure",
      "caption": "Immunoprecipitation workflow for enriching endogenous SUMOylated proteins from HeLa cell lysates with SUMO antibodies and eluting them with SUMO peptides.",
      "caption_source": "own"
     },
@@ -28393,8 +28393,8 @@ window.MGA = {
       "breucker2019analysis.2"
      ],
      "licence": "all rights reserved",
-     "link": "https://doi.org/10.1007/978-1-4939-9055-9_14",
-     "link_level": "paper",
+     "link": "https://link.springer.com/article/10.1007/978-1-4939-9055-9_14#Fig3",
+     "link_level": "figure",
      "caption": "In vitro SUMOylation assays of the substrate GST-MBD1 with SUMO1 or SUMO2 and the E3 ligases RanBP2 IR1+M and PIAS1.",
      "caption_source": "own"
     }
@@ -29070,8 +29070,8 @@ window.MGA = {
       "souza2019fetal.1"
      ],
      "licence": "cc-by",
-     "link": "https://doi.org/10.1111/srt.12719",
-     "link_level": "paper",
+     "link": "https://onlinelibrary.wiley.com/doi/10.1111/srt.12719#srt12719-fig-0001",
+     "link_level": "figure",
      "caption": "Flow diagram of how studies were found and selected for the systematic review.",
      "caption_source": "own",
      "img": "data/figures/souza2019fetal.f1.jpg",
@@ -29295,8 +29295,8 @@ window.MGA = {
       "lin2019aging.1"
      ],
      "licence": "cc-by",
-     "link": "https://doi.org/10.1002/jbio.201960063",
-     "link_level": "paper",
+     "link": "https://onlinelibrary.wiley.com/doi/10.1002/jbio.201960063#jbio201960063-fig-0003",
+     "link_level": "figure",
      "caption": "Part of a representative XYZ image stack that combines second and third harmonic generation signals of forearm skin.",
      "caption_source": "own",
      "img": "data/figures/lin2019aging.f3.jpg",
@@ -29314,8 +29314,8 @@ window.MGA = {
       "lin2019aging.2"
      ],
      "licence": "cc-by",
-     "link": "https://doi.org/10.1002/jbio.201960063",
-     "link_level": "paper",
+     "link": "https://onlinelibrary.wiley.com/doi/10.1002/jbio.201960063#jbio201960063-fig-0005",
+     "link_level": "figure",
      "caption": "Maximum thickness of the viable epidermis against age on the ventral forearm of Caucasian subjects.",
      "caption_source": "own",
      "img": "data/figures/lin2019aging.f5.jpg",
@@ -29741,8 +29741,8 @@ window.MGA = {
       "pedrazzani2020lcoct.2"
      ],
      "licence": "all rights reserved",
-     "link": "https://doi.org/10.1111/srt.12815",
-     "link_level": "paper",
+     "link": "https://onlinelibrary.wiley.com/doi/10.1111/srt.12815#srt12815-fig-0001",
+     "link_level": "figure",
      "caption": "Example of a line-field confocal OCT image obtained in vivo and on a skin sample.",
      "caption_source": "own"
     }
@@ -30102,8 +30102,8 @@ window.MGA = {
       "cordeiro2020templates.1"
      ],
      "licence": "cc-by",
-     "link": "https://doi.org/10.1007/s11095-020-02887-9",
-     "link_level": "paper",
+     "link": "https://link.springer.com/article/10.1007/s11095-020-02887-9#Fig4",
+     "link_level": "figure",
      "caption": "Light microscope and scanning electron microscope images of the seven designs of microneedle arrays.",
      "caption_source": "own",
      "img": "data/figures/cordeiro2020templates.f4.png",
@@ -30340,8 +30340,8 @@ window.MGA = {
       "monnier2020lcoct.1"
      ],
      "licence": "all rights reserved",
-     "link": "https://doi.org/10.1111/jdv.16857",
-     "link_level": "paper",
+     "link": "https://onlinelibrary.wiley.com/doi/10.1111/jdv.16857#jdv16857-fig-0003",
+     "link_level": "figure",
      "caption": "Qualitative and quantitative variability of line-field confocal OCT findings across body sites.",
      "caption_source": "own"
     }
@@ -30824,8 +30824,8 @@ window.MGA = {
       "ghanbarzadehnodehi2021membrane.1"
      ],
      "licence": "all rights reserved",
-     "link": "https://doi.org/10.1098/rsif.2020.1010",
-     "link_level": "paper",
+     "link": "https://royalsocietypublishing.org/doi/10.1098/rsif.2020.1010#RSIF20201010F1",
+     "link_level": "figure",
      "caption": "Image sequence of the cross-section of the nuclear membrane of an embryonic stem cell nucleus.",
      "caption_source": "own"
     },
@@ -30837,8 +30837,8 @@ window.MGA = {
       "ghanbarzadehnodehi2021membrane.2"
      ],
      "licence": "all rights reserved",
-     "link": "https://doi.org/10.1098/rsif.2020.1010",
-     "link_level": "paper",
+     "link": "https://royalsocietypublishing.org/doi/10.1098/rsif.2020.1010#RSIF20201010F9",
+     "link_level": "figure",
      "caption": "Correlations of the nuclear shape fluctuations from the experiments, compared with those derived from the model.",
      "caption_source": "own"
     }
@@ -31146,8 +31146,8 @@ window.MGA = {
       "jacobse2021adalimumab.1"
      ],
      "licence": "cc-by-nc",
-     "link": "https://doi.org/10.1111/bcp.14729",
-     "link_level": "paper",
+     "link": "https://onlinelibrary.wiley.com/doi/10.1111/bcp.14729#bcp14729-fig-0003",
+     "link_level": "figure",
      "caption": "Adalimumab after intradermal and subcutaneous injection: its concentration over time and the effect of anti-adalimumab antibodies.",
      "caption_source": "own",
      "img": "data/figures/jacobse2021adalimumab.f3.jpg",
@@ -31712,8 +31712,8 @@ window.MGA = {
       "kilbreath2021breast.1"
      ],
      "licence": "cc-by-nc",
-     "link": "https://doi.org/10.1111/srt.13100",
-     "link_level": "paper",
+     "link": "https://onlinelibrary.wiley.com/doi/10.1111/srt.13100#srt13100-fig-0001",
+     "link_level": "figure",
      "caption": "Bland-Altman plots of the repeated ultrasound measurements of dermal thickness at four breast locations, unaffected and affected side.",
      "caption_source": "own",
      "img": "data/figures/kilbreath2021breast.f1.jpg",
@@ -31863,8 +31863,8 @@ window.MGA = {
       "ezure2022adipose.1"
      ],
      "licence": "cc-by-nc-nd",
-     "link": "https://doi.org/10.1111/srt.13133",
-     "link_level": "paper",
+     "link": "https://onlinelibrary.wiley.com/doi/10.1111/srt.13133#srt13133-fig-0001",
+     "link_level": "figure",
      "caption": "Histology of young and aged abdominal skin: ectopic fat deposits in the lower and middle dermis of the aged skin.",
      "caption_source": "own",
      "img": "data/figures/ezure2022adipose.f1.jpg",
@@ -32017,8 +32017,8 @@ window.MGA = {
       "mellody2022menopause.1"
      ],
      "licence": "cc-by-nc",
-     "link": "https://doi.org/10.1111/jdv.18071",
-     "link_level": "paper",
+     "link": "https://onlinelibrary.wiley.com/doi/10.1111/jdv.18071#jdv18071-fig-0001",
+     "link_level": "figure",
      "caption": "After the menopause the dermal elastic fibre network is largely unchanged, while epidermal morphology and CD44 expression differ.",
      "caption_source": "own",
      "img": "data/figures/mellody2022menopause.f1.jpg",
@@ -32036,8 +32036,8 @@ window.MGA = {
       "mellody2022menopause.2"
      ],
      "licence": "cc-by-nc",
-     "link": "https://doi.org/10.1111/jdv.18071",
-     "link_level": "paper",
+     "link": "https://onlinelibrary.wiley.com/doi/10.1111/jdv.18071#jdv18071-fig-0002",
+     "link_level": "figure",
      "caption": "Skin viscoelasticity measured with a Cutometer, in relation to age and oestrogen level after the menopause.",
      "caption_source": "own",
      "img": "data/figures/mellody2022menopause.f2.jpg",
@@ -32098,8 +32098,8 @@ window.MGA = {
       "lintzeri2022epidermis.1"
      ],
      "licence": "cc-by-nc-nd",
-     "link": "https://doi.org/10.1111/jdv.18123",
-     "link_level": "paper",
+     "link": "https://onlinelibrary.wiley.com/doi/10.1111/jdv.18123#jdv18123-fig-0002",
+     "link_level": "figure",
      "caption": "Summary of all estimates of epidermal thickness by measurement method in twelve skin areas.",
      "caption_source": "own",
      "img": "data/figures/lintzeri2022epidermis.f2.jpg",
@@ -32712,8 +32712,8 @@ window.MGA = {
       "roh2022heights.1"
      ],
      "licence": "cc-by",
-     "link": "https://doi.org/10.1007/s40820-021-00778-1",
-     "link_level": "paper",
+     "link": "https://link.springer.com/article/10.1007/s40820-021-00778-1#Fig1",
+     "link_level": "figure",
      "caption": "Process flow for fabricating microneedle arrays with one photolithography step and two deep-reactive-ion-etch steps.",
      "caption_source": "own",
      "img": "data/figures/roh2022heights.f1.png",
@@ -32980,8 +32980,8 @@ window.MGA = {
       "wang2023density.1"
      ],
      "licence": "cc-by-nc-nd",
-     "link": "https://doi.org/10.1111/srt.13219",
-     "link_level": "paper",
+     "link": "https://onlinelibrary.wiley.com/doi/10.1111/srt.13219#srt13219-fig-0001",
+     "link_level": "figure",
      "caption": "Epidermal and dermal thickness and density at the different body sites, measured by high-frequency ultrasound.",
      "caption_source": "own",
      "img": "data/figures/wang2023density.f1.jpg",
@@ -33119,8 +33119,8 @@ window.MGA = {
       "chen2023multiphoton.1"
      ],
      "licence": "cc-by-nc-nd",
-     "link": "https://doi.org/10.1111/srt.13340",
-     "link_level": "paper",
+     "link": "https://onlinelibrary.wiley.com/doi/10.1111/srt.13340#srt13340-fig-0001",
+     "link_level": "figure",
      "caption": "Reflectance confocal microscopy (upper row) and multiphoton microscopy (lower row) features of each skin layer.",
      "caption_source": "own",
      "img": "data/figures/chen2023multiphoton.f1.jpg",
@@ -33225,8 +33225,8 @@ window.MGA = {
       "costello2023morphometric.1"
      ],
      "licence": "cc-by",
-     "link": "https://doi.org/10.1111/exd.14754",
-     "link_level": "paper",
+     "link": "https://onlinelibrary.wiley.com/doi/10.1111/exd.14754#exd14754-fig-0001",
+     "link_level": "figure",
      "caption": "Epidermal thickness at its thinnest and thickest points depends on age and photoexposure, with representative histology of skin.",
      "caption_source": "own",
      "img": "data/figures/costello2023morphometric.f1.jpg",
@@ -33502,8 +33502,8 @@ window.MGA = {
       "jeong2023facial.1"
      ],
      "licence": "cc-by-nc-nd",
-     "link": "https://doi.org/10.1111/srt.13426",
-     "link_level": "paper",
+     "link": "https://onlinelibrary.wiley.com/doi/10.1111/srt.13426#srt13426-fig-0001",
+     "link_level": "figure",
      "caption": "Ultrasound image that separates the epidermis, dermis and subcutaneous fat layer of facial skin.",
      "caption_source": "own",
      "img": "data/figures/jeong2023facial.f1.jpg",
@@ -33593,8 +33593,8 @@ window.MGA = {
       "jiang2023mechanoresilient.2"
      ],
      "licence": "cc-by",
-     "link": "https://doi.org/10.1002/advs.202201663",
-     "link_level": "paper",
+     "link": "https://onlinelibrary.wiley.com/doi/10.1002/advs.202201663#advs202201663-fig-0001",
+     "link_level": "figure",
      "caption": "Mechanical deformation in a microfluidic assay selects mechanoresilient cancer cells.",
      "caption_source": "own",
      "img": "data/figures/jiang2023mechanoresilient.f1.jpg",
@@ -33612,8 +33612,8 @@ window.MGA = {
       "jiang2023mechanoresilient.4"
      ],
      "licence": "cc-by",
-     "link": "https://doi.org/10.1002/advs.202201663",
-     "link_level": "paper",
+     "link": "https://onlinelibrary.wiley.com/doi/10.1002/advs.202201663#advs202201663-fig-0003",
+     "link_level": "figure",
      "caption": "Levels of lamin proteins in the cells and how they affect survival after the deformation assay.",
      "caption_source": "own",
      "img": "data/figures/jiang2023mechanoresilient.f3.jpg",
@@ -33768,8 +33768,8 @@ window.MGA = {
       "delriosancho2023children.1"
      ],
      "licence": "cc-by-nc-nd",
-     "link": "https://doi.org/10.1111/jdv.19163",
-     "link_level": "paper",
+     "link": "https://onlinelibrary.wiley.com/doi/10.1111/jdv.19163#jdv19163-fig-0008",
+     "link_level": "figure",
      "caption": "Epidermal thickness of children's skin by body area and age group, measured by line-field confocal OCT.",
      "caption_source": "own"
     }
@@ -34291,8 +34291,8 @@ window.MGA = {
       "urban2023isoforms.1"
      ],
      "licence": "cc-by",
-     "link": "https://doi.org/10.1007/s00418-023-02221-5",
-     "link_level": "paper",
+     "link": "https://link.springer.com/article/10.1007/s00418-023-02221-5#Fig2",
+     "link_level": "figure",
      "caption": "Immunofluorescence of fibronectin and α-smooth muscle actin in fibroblasts derived from skin and scars.",
      "caption_source": "own",
      "img": "data/figures/urban2023isoforms.f2.png",
@@ -34607,8 +34607,8 @@ window.MGA = {
       "roy2024implanting.1"
      ],
      "licence": "cc-by",
-     "link": "https://doi.org/10.1111/acel.14032",
-     "link_level": "paper",
+     "link": "https://onlinelibrary.wiley.com/doi/10.1111/acel.14032#acel14032-fig-0001",
+     "link_level": "figure",
      "caption": "Partially reprogrammed fibroblasts implanted in an aged skin model show rejuvenation properties.",
      "caption_source": "own",
      "img": "data/figures/roy2024implanting.f1.jpg",
@@ -34626,8 +34626,8 @@ window.MGA = {
       "roy2024implanting.4"
      ],
      "licence": "cc-by",
-     "link": "https://doi.org/10.1111/acel.14032",
-     "link_level": "paper",
+     "link": "https://onlinelibrary.wiley.com/doi/10.1111/acel.14032#acel14032-fig-0004",
+     "link_level": "figure",
      "caption": "Nuclear and chromatin features of the implanted partially reprogrammed cells, compared with old cells, in skin rejuvenation and wound healing.",
      "caption_source": "own",
      "img": "data/figures/roy2024implanting.f4.jpg",
@@ -34726,8 +34726,8 @@ window.MGA = {
       "braunger2024aging.2"
      ],
      "licence": "cc-by",
-     "link": "https://doi.org/10.1111/acel.14056",
-     "link_level": "paper",
+     "link": "https://onlinelibrary.wiley.com/doi/10.1111/acel.14056#acel14056-fig-0001",
+     "link_level": "figure",
      "caption": "Age-associated gene signatures from differential expression analysis of fibroblasts across the age groups.",
      "caption_source": "own",
      "img": "data/figures/braunger2024aging.f1.jpg",
@@ -34745,8 +34745,8 @@ window.MGA = {
       "braunger2024aging.5"
      ],
      "licence": "cc-by",
-     "link": "https://doi.org/10.1111/acel.14056",
-     "link_level": "paper",
+     "link": "https://onlinelibrary.wiley.com/doi/10.1111/acel.14056#acel14056-fig-0003",
+     "link_level": "figure",
      "caption": "Hi-C analysis of interchromosomal intermingling in young and old fibroblasts.",
      "caption_source": "own",
      "img": "data/figures/braunger2024aging.f3.jpg",
@@ -35018,8 +35018,8 @@ window.MGA = {
       "halai2024retinoids.1"
      ],
      "licence": "cc-by",
-     "link": "https://doi.org/10.1111/jdv.20043",
-     "link_level": "paper",
+     "link": "https://onlinelibrary.wiley.com/doi/10.1111/jdv.20043#jdv20043-fig-0001",
+     "link_level": "figure",
      "caption": "Retinoid-treated skin has a thicker epidermis than occluded control skin, with representative histology.",
      "caption_source": "own",
      "img": "data/figures/halai2024retinoids.f1.png",
@@ -35037,8 +35037,8 @@ window.MGA = {
       "halai2024retinoids.1"
      ],
      "licence": "cc-by",
-     "link": "https://doi.org/10.1111/jdv.20043",
-     "link_level": "paper",
+     "link": "https://onlinelibrary.wiley.com/doi/10.1111/jdv.20043#jdv20043-fig-0002",
+     "link_level": "figure",
      "caption": "Retinoids raise keratinocyte proliferation, shown by staining and counts of the proliferating cells.",
      "caption_source": "own",
      "img": "data/figures/halai2024retinoids.f2.png",
@@ -35123,8 +35123,8 @@ window.MGA = {
       "assi2024asian.1"
      ],
      "licence": "cc-by-nc-nd",
-     "link": "https://doi.org/10.1111/srt.13643",
-     "link_level": "paper",
+     "link": "https://onlinelibrary.wiley.com/doi/10.1111/srt.13643#srt13643-fig-0001",
+     "link_level": "figure",
      "caption": "Example line-field confocal OCT images of healthy skin: a three-dimensional stack and two-dimensional horizontal and vertical views.",
      "caption_source": "own",
      "img": "data/figures/assi2024asian.f1.jpg",
@@ -35211,8 +35211,8 @@ window.MGA = {
       "arnalforne2024dermis.5"
      ],
      "licence": "cc-by",
-     "link": "https://doi.org/10.1007/s00418-024-02305-w",
-     "link_level": "paper",
+     "link": "https://link.springer.com/article/10.1007/s00418-024-02305-w#Fig6",
+     "link_level": "figure",
      "caption": "Schematic of how the histological structure of photoprotected skin changes with intrinsic ageing.",
      "caption_source": "own",
      "img": "data/figures/arnalforne2024dermis.f6.png",
@@ -35747,8 +35747,8 @@ window.MGA = {
       "tuna2025sarcopenia.1"
      ],
      "licence": "unknown",
-     "link": "https://doi.org/10.1007/s00403-025-03923-7",
-     "link_level": "paper",
+     "link": "https://link.springer.com/article/10.1007/s00403-025-03923-7#Fig2",
+     "link_level": "figure",
      "caption": "ROC curves of skin thickness for telling people with sarcopenia from those without.",
      "caption_source": "own"
     }
@@ -36158,8 +36158,8 @@ window.MGA = {
       "liu2025compressive.2"
      ],
      "licence": "cc-by",
-     "link": "https://doi.org/10.1111/acel.70035",
-     "link_level": "paper",
+     "link": "https://onlinelibrary.wiley.com/doi/10.1111/acel.70035#acel70035-fig-0001",
+     "link_level": "figure",
      "caption": "A three-dimensional collagen hydrogel model of compressive force on aged fibroblasts, with markers of activation, rejuvenation and memory.",
      "caption_source": "own",
      "img": "data/figures/liu2025compressive.f1.jpg",
@@ -36177,8 +36177,8 @@ window.MGA = {
       "liu2025compressive.7"
      ],
      "licence": "cc-by",
-     "link": "https://doi.org/10.1111/acel.70035",
-     "link_level": "paper",
+     "link": "https://onlinelibrary.wiley.com/doi/10.1111/acel.70035#acel70035-fig-0006",
+     "link_level": "figure",
      "caption": "Reprogrammed single cells and spheroids implanted in an aged reconstructed skin model and kept under compressive force.",
      "caption_source": "own",
      "third_party": true
@@ -36557,8 +36557,8 @@ window.MGA = {
       "viscomi2025menopause.1"
      ],
      "licence": "cc-by",
-     "link": "https://doi.org/10.1111/jocd.70393",
-     "link_level": "paper",
+     "link": "https://onlinelibrary.wiley.com/doi/10.1111/jocd.70393#jocd70393-fig-0001",
+     "link_level": "figure",
      "caption": "Effects of oestrogen deficiency on the structure of the skin.",
      "caption_source": "own",
      "third_party": true
@@ -38005,8 +38005,8 @@ window.MGA = {
       "vipulaguna2026aging.1"
      ],
      "licence": "cc-by-nc",
-     "link": "https://doi.org/10.1007/s40257-026-01064-9",
-     "link_level": "paper",
+     "link": "https://link.springer.com/article/10.1007/s40257-026-01064-9#Fig1",
+     "link_level": "figure",
      "caption": "Examples of skin ageing in people with skin of colour compared with people without.",
      "caption_source": "own",
      "img": "data/figures/vipulaguna2026aging.f1.png",

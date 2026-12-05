@@ -766,8 +766,8 @@ function run(screen, opts = {}) {
       M.fullAtlas(); await drain();
     }
     // figures: an image only under an allowed licence (CC BY, CC BY-SA, CC0, not third-party), any other figure a
-    // link card to the publisher in a new tab with its caption; one figure once per panel; the lightbox closes by Esc,
-    // a click outside the image, its close button and the browser's back
+    // link card: the heading opens the publisher in a new tab (no preview); help explains why; one figure once per panel;
+    // the lightbox (images only) closes by Esc, a click outside the image, its close button and the browser's back
     {
       const ALLOWED = ["cc-by", "cc-by-sa", "cc0", "public-domain", "cc-by-nc", "cc-by-nc-sa", "cc-by-nc-nd", "cc-by-nd"];
       const figs = D.papers.flatMap(pp => (pp.figures || []).map(f => ({ ...f, paper: pp.key, year: pp.year })));
@@ -779,11 +779,14 @@ function run(screen, opts = {}) {
       for (const key of new Set(figs.map(f => f.paper))) {
         for (const html_ of [M.paperPanel(key), ...D.claims.filter(c => c.paper === key).map(c => M.claimPanel(c.id))]) {
           for (const f of figs.filter(x => x.paper === key)) {
-            const shown = (html_.match(new RegExp(`class="(?:fimg|fph)" data-act="fig" data-id="${esc_(f.id)}"`, "g")) || []).length;
+            const shown = (html_.match(new RegExp(`class="(?:fimg|fph)"[^>]*data-id="${esc_(f.id)}"`, "g")) || []).length;
             if (shown > 1) fail(`${screen}: ${f.id} is shown ${shown} times in one panel`);
             if (!f.img && html_.includes(`src="data/figures/${f.id}`)) fail(`${screen}: ${f.id} (${f.licence}) is shown as an image`);
           }
-          for (const a_ of [...html_.matchAll(/<figure class="fig[\s\S]*?<\/figure>/g)].flatMap(m => [...m[0].matchAll(/<a [^>]*>/g)])) if (!/target="_blank" rel="noopener noreferrer"/.test(a_[0])) fail(`${screen}: a publisher link of ${key} does not open in a new tab: ${a_[0]}`);
+          for (const a_ of [...html_.matchAll(/<figure class="fig[\s\S]*?<\/figure>/g)].flatMap(m => [...m[0].matchAll(/<a [^>]*>/g)])) {
+            if (/data-help=/.test(a_[0])) continue;          // the card's help icon opens help, not the publisher
+            if (!/target="_blank" rel="noopener noreferrer"/.test(a_[0])) fail(`${screen}: a publisher link of ${key} does not open in a new tab: ${a_[0]}`);
+          }
         }
         const ph = M.paperPanel(key);
         for (const f of figs.filter(x => x.paper === key && !x.img && x.caption)) if (!ph.includes(f.caption.replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/'/g, "&#39;").replace(/</g, "&lt;"))) fail(`${screen}: the caption of the link figure ${f.id} is not under its card`);
@@ -796,7 +799,9 @@ function run(screen, opts = {}) {
         const f = figs.find(x => x.licence === lic);
         if (!f) continue;
         const h_ = M.paperPanel(f.paper);
-        if (f.img || !h_.includes(`class="fph" data-act="fig" data-id="${f.id}"`) || h_.includes(`src="data/figures/${f.id}`)) fail(`${screen}: ${f.id} (${lic}) is not a link card`);
+        if (f.img || !h_.includes(`class="fph" href="${f.link}"`) || h_.includes(`src="data/figures/${f.id}`)) fail(`${screen}: ${f.id} (${lic}) is not a link card`);
+        if (/Not shown here|does not allow it/.test(h_.slice(h_.indexOf(`data-id="${f.id}"`), h_.indexOf("</figure>", h_.indexOf(`data-id="${f.id}"`))))) fail(`${screen}: ${f.id} still explains the licence on the card`);
+        if (!h_.includes(`data-help="papers/publisher"`)) fail(`${screen}: ${f.id} has no help link for why it is only a link`);
       }
       for (const lic of ["cc-by-nc", "cc-by-nc-sa", "cc-by-nc-nd"]) {
         const f = figs.find(x => x.licence === lic && x.img && x.role === "top");
@@ -849,6 +854,10 @@ function run(screen, opts = {}) {
           M.select(f.paper); await drain();
           if (!M.paperPanel(f.paper).includes(f.label)) fail(`${screen}: ${f.id} (${f.label}) is not labelled in its panel`);
           M.openFig(f.id); await drain();
+          if (!f.img) {
+            if (byId.get("lightbox").open) fail(`${screen}: a link figure ${f.id} (${f.label}) opened a preview`);
+            continue;
+          }
           if (!byId.get("lightbox").open || location.hash !== "#fig/" + encodeURIComponent(f.id) || !byId.get("lbtitle").textContent.includes(f.label) || !byId.get("lbcap").innerHTML.includes("<b>" + f.label + "</b>")) fail(`${screen}: the large view of ${f.id} does not show ${f.label}`);
           document.fire("keydown", { key: "Escape" }); await drain();
           if (byId.get("lightbox").open) fail(`${screen}: Esc does not close the large view of ${f.id}`);
@@ -875,10 +884,17 @@ function run(screen, opts = {}) {
       ctx.history.back(); await drain();
       if (lb.open || location.hash || st().sel !== img.paper) fail(`${screen}: the browser's back does not close the lightbox (or moves the view: ${st().sel})`);
       M.openFig(link.id); await drain();
-      if (!lb.open || !byId.get("lbimg").hidden || byId.get("lbph").hidden || !/target="_blank" rel="noopener noreferrer"/.test(byId.get("lbph").innerHTML) || !byId.get("lbfit").hidden) fail(`${screen}: the large view of the link figure ${link.id} is not a placeholder with a publisher link`);
-      if (link.caption && !byId.get("lbcap").innerHTML.includes("<b>" + link.label + "</b>")) fail(`${screen}: the large view of ${link.id} has no caption line`);
-      document.fire("keydown", { key: "Escape" }); await drain();
-      if (lb.open) fail(`${screen}: Esc does not close the large view of a link figure`);
+      if (lb.open || location.hash === "#fig/" + encodeURIComponent(link.id)) fail(`${screen}: openFig of the link figure ${link.id} opened a preview`);
+      {
+        const card = M.paperPanel(link.paper);
+        const i_ = card.indexOf(`data-id="${link.id}"`);
+        const start = i_ >= 0 ? card.lastIndexOf("<figure", i_) : -1;
+        const fig_ = start >= 0 ? card.slice(start, card.indexOf("</figure>", i_)) : "";
+        if (!fig_.includes(`class="fph" href="${link.link}"`) || !/target="_blank" rel="noopener noreferrer"/.test(fig_)) fail(`${screen}: the card of ${link.id} is not a publisher link`);
+        if (/Not shown here|does not allow it/.test(fig_)) fail(`${screen}: the card of ${link.id} still explains the licence`);
+        if (!fig_.includes(`data-help="papers/publisher"`)) fail(`${screen}: the card of ${link.id} has no help link`);
+        if (!M.helpTargets().includes("papers/publisher")) fail(`${screen}: help has no papers/publisher entry`);
+      }
       if (hist.length < n0) fail(`${screen}: the history shrank`);
       M.select(null); await drain();
     }

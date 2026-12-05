@@ -154,6 +154,22 @@ const LIC_NAME = { "cc-by": "CC BY", "cc-by-sa": "CC BY-SA", "cc-by-nc": "CC BY-
 const nByLicence = {};
 const figIds = new Set(), figFiles = new Set();
 let nImg = 0, nLink = 0;
+// a per-figure address only where the publisher's figure id is known; otherwise the paper (doi.org)
+function expectedFigLink(doi, label) {
+  const m = /^Fig\. (\d+)$/.exec(label || "");
+  const fig = m && m[1], low = String(doi).toLowerCase();
+  let w;
+  if (fig && low.startsWith("10.1038/")) return [`https://www.nature.com/articles/${doi.split("/").slice(1).join("/")}#Fig${fig}`, "figure"];
+  if (fig && (low.startsWith("10.1007/") || low.startsWith("10.15252/"))) return [`https://link.springer.com/article/${doi}#Fig${fig}`, "figure"];
+  if (fig && (w = /^10\.1111\/([a-z][a-z0-9]+)\.(\d{4,6})$/.exec(low) || /^10\.1002\/([a-z][a-z0-9]+)\.(20\d{6,})$/.exec(low)))
+    return [`https://onlinelibrary.wiley.com/doi/${doi}#${w[1]}${w[2]}-fig-${String(Number(fig)).padStart(4, "0")}`, "figure"];
+  if (fig && low.startsWith("10.1074/")) return [`https://www.jbc.org/lookup/doi/${doi}#fig${fig}`, "figure"];
+  if (fig && (w = /^10\.1098\/([a-z]+)\.(\d{4})\.(\d+)$/.exec(low)))
+    return [`https://royalsocietypublishing.org/doi/${doi}#${w[1].toUpperCase()}${w[2]}${w[3]}F${fig}`, "figure"];
+  if (fig && (w = /^10\.1242\/([a-z]+)\.(\d+)$/.exec(low)))
+    return [`https://journals.biologists.com/${w[1]}/article/doi/${doi}#${w[1].toUpperCase()}${w[2]}F${fig}`, "figure"];
+  return [`https://doi.org/${doi}`, "paper"];
+}
 for (const p of D.papers) {
   if (!("figures" in p)) continue;
   if (!Array.isArray(p.figures) || !p.figures.length) fail(`paper ${p.key}: figures is an empty or no list`);
@@ -165,7 +181,7 @@ for (const p of D.papers) {
     for (const c of f.claims || []) if (!claims.has(c) || claims.get(c).paper !== p.key) fail(`figure ${f.id}: claim ${c} is no claim of ${p.key}`);
     if (!/^https:\/\//.test(f.link || "") || !["figure", "paper"].includes(f.link_level)) fail(`figure ${f.id}: link ${f.link}`);
     if (!p.doi) { if (!/^https:\/\/(doi\.org\/10\.|pubmed\.ncbi\.nlm\.nih\.gov\/\d+\/$)/.test(f.link || "")) fail(`figure ${f.id}: a paper without DOI links to a DOI or its PubMed page, not ${f.link}`); }
-    else if (p.doi.toLowerCase().startsWith("10.1038/") && /^Fig\. \d+$/.test(f.label) ? f.link !== `https://www.nature.com/articles/${p.doi.split("/").slice(1).join("/")}#Fig${f.label.slice(5)}` : f.link !== `https://doi.org/${p.doi}`) fail(`figure ${f.id}: link ${f.link} is not the figure (nature.com) or DOI address`);
+    else { const want = expectedFigLink(p.doi, f.label); if (f.link !== want[0] || f.link_level !== want[1]) fail(`figure ${f.id}: link ${f.link} (${f.link_level}) is not ${want[0]} (${want[1]})`); }
     if ("caption" in f ? !(typeof f.caption === "string" && f.caption.trim() && ["own", "verbatim"].includes(f.caption_source)) : "caption_source" in f) fail(`figure ${f.id}: caption and caption_source`);
     if (f.caption_source === "verbatim" && !f.img) fail(`figure ${f.id}: a verbatim caption without an image`);
     if ("img" in f) {

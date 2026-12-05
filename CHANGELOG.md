@@ -2,6 +2,10 @@
 
 Newest version first. Each entry says what you can do or see differently.
 
+## 0.15.6 — 2026-12-05
+
+A blocked figure card jumps to the figure at the publisher, and the licence explanation lives in help.
+
 ## 0.15.5 — 2026-12-05
 
 - Rim labels of fields no longer overlap.

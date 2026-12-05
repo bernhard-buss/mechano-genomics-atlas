@@ -255,7 +255,8 @@ body.tightbrand .brand h1 .tshort{display:inline}
 .fatt{display:block;color:var(--soft);font-size:11.5px;margin-top:3px}
 .fatt .fnc{font-style:italic}
 .fig.flink{border-style:dashed}
-.fig .fph{display:flex;width:100%;gap:10px;align-items:center;padding:10px;border:0;background:var(--bg);color:inherit;text-align:left;cursor:zoom-in;font-size:12.5px}
+.fig .fph{display:flex;width:100%;gap:10px;align-items:center;padding:10px;border:0;background:var(--bg);color:inherit;text-align:left;cursor:pointer;font-size:12.5px;text-decoration:none;box-sizing:border-box}
+.fig.flink figcaption .hl{margin-left:6px}
 .fig .fph:hover b{color:var(--accent)}
 .ficon{flex:none;width:46px;height:38px;border-radius:6px;background:var(--card);border:1px solid var(--rule);display:grid;place-items:center;color:var(--soft)}
 .fcap{font-style:normal}
@@ -686,7 +687,7 @@ body.tfon #hovercard{bottom:calc(54px + var(--tbh,60px))}
 <script src="data/atlas.js"></script>
 <script>
 "use strict";
-const VERSION = "0.15.5";
+const VERSION = "0.15.6";
 
 // >>> layout
 // Pure functions: the same data and view give the same picture (tests/layout.mjs runs this block).
@@ -2309,7 +2310,10 @@ const figCaption = f => !f.caption ? "" : f.caption_source === "verbatim" ? ` ·
 function figureHtml(id, seen) {
   const f = FIG.get(id);
   if (!f) return "";
-  if (seen.has(id)) return `<p class="fseen"><button type="button" data-act="fig" data-id="${esc(id)}">${esc(f.label)}</button>, shown above</p>`;
+  if (seen.has(id)) {
+    if (!f.img) return `<p class="fseen">${extA(f.link, esc(f.label))}, shown above</p>`;
+    return `<p class="fseen"><button type="button" data-act="fig" data-id="${esc(id)}">${esc(f.label)}</button>, shown above</p>`;
+  }
   seen.add(id);
   if (f.img) {
     const tw = Math.min(800, f.w), th = Math.round(f.h * tw / f.w);
@@ -2317,9 +2321,9 @@ function figureHtml(id, seen) {
       `<img src="${esc(f.thumb)}" width="${tw}" height="${th}" loading="lazy" decoding="async" alt="${esc(f.label + (f.caption ? ": " + f.caption : ""))}"></button>` +
       `<figcaption><b>${esc(f.label)}</b>${figCaption(f)}<span class="fatt">${figCredit(f)}</span></figcaption></figure>`;
   }
-  return `<figure class="fig flink"><button type="button" class="fph" data-act="fig" data-id="${esc(id)}" aria-label="${esc(f.label)}: not shown here, open the large view" title="Large view, with the link to the publisher">` +
-    `${ficon}<b>${esc(f.label)} — open at publisher</b></button>` +
-    `<figcaption><b>${esc(f.label)}</b>${figCaption(f)}<span class="fatt">${esc(figWhy(f) + figWhere(f))} ${extA(f.link, "Open " + esc(f.label) + " at the publisher ↗")}</span></figcaption></figure>`;
+  return `<figure class="fig flink"><a class="fph" href="${esc(f.link)}" target="_blank" rel="noopener noreferrer" data-id="${esc(id)}" aria-label="${esc(f.label)}: open at the publisher" title="Open at the publisher">` +
+    `${ficon}<b>${esc(f.label)} — open at publisher</b></a>` +
+    `<figcaption><b>${esc(f.label)}</b>${figCaption(f)} <a class="hl" href="#help/papers/publisher" data-help="papers/publisher" title="Why this figure is only a link">ⓘ</a></figcaption></figure>`;
 }
 const topFigure = (key, seen) => (P.get(key).figures || []).filter(f => f.role === "top").map(f => figureHtml(f.id, seen)).join("");
 const claimFigures = (cid, seen) => (claimFigs.get(cid) || []).map(id => figureHtml(id, seen)).join("");
@@ -2338,7 +2342,7 @@ function setFit(on) {
 }
 function openFig(id, o = {}) {
   const f = FIG.get(id);
-  if (!f) return;
+  if (!f || !f.img) return;                 // a card without an image opens the publisher itself, not a preview
   const dlg = $("lightbox");
   LB.id = id;
   if (o.list) LB.list = o.list;
@@ -3173,8 +3177,11 @@ const HELP = [
       <p>Most papers state their gap and aim themselves (${n("gapStated")}), typically at the end of the introduction. Where a paper does not, it is read from the paper as a whole and marked <span class="inf">inferred</span> (${n("gapInferred")}).</p>`],
     ["figures", "Figures", () => `<p>Almost every paper shows a figure in the details: the main one sits under <b>Gap and aim</b>, always in view; any further figures have their own section (${hl("papers/groups", "sections of the details")}).</p>
       <p>Where the licence allows it on this site, a preview is shown: CC BY, CC BY-SA, CC0, public domain and, since the atlas is a non-commercial site, CC BY-NC, CC BY-NC-SA and CC BY-NC-ND, and CC BY-ND, as long as the figure is not borrowed from a third party. A figure under CC BY-NC-ND or CC BY-ND is the original image, unmodified and uncropped, only scaled by the page; one under CC BY-NC-SA keeps that licence. A click opens it at full size: <kbd>Esc</kbd>, a click outside, the close button or Back closes it; <kbd>←</kbd> <kbd>→</kbd> step through the figures of the panel; <kbd>F</kbd> (or a click on the image) switches between fitting the window and 100%.</p>
-      <p>Otherwise the figure is a card with a link to the publisher (or to the paper, when the publisher has no direct link to the figure). The card says why it is not shown here: the licence does not allow it, it holds third-party material, or it is not stored here yet.</p>
+      <p>Otherwise the figure is a card: a click on it opens the publisher in a new tab, at the figure when the journal has a direct address for it, otherwise at the paper (${hl("papers/publisher", "figures only as a link")}).</p>
       <p>Each figure carries a short caption (ours, or the published wording in quotation marks) and a credit: the authors, journal, year and figure, the licence linked to its terms, a link to the paper, for a non-commercial licence the note that the image is for non-commercial use only, and for a no-derivatives licence the note that it is shown unmodified. All rights reserved and an unknown licence always stay a card. Its label is as printed in the paper (for example <i>Fig. 3</i>, <i>Fig. 31.1</i> in a book chapter, <i>Fig. II</i> in a box, or <i>unnumbered figure</i> where the paper prints no number). A copied address can open a figure with <code>#fig/…</code> (${hl("start/share", "share a view")}).</p>`],
+    ["publisher", "Figures only as a link", () => `<p>When a figure cannot be shown here, it is a card that opens the publisher in a new tab. A click on the heading of the card goes there directly: to the figure itself where the journal’s page has a stable address for it, otherwise to the paper, in which the figure appears.</p>
+      <p>The image is not shown here when its licence does not allow it on this site (all rights reserved, or a licence that is unknown or not one of the Creative Commons licences and public-domain marks the atlas uses), when it holds third-party material (for example a figure reproduced from another work), or when it is allowed but not stored here yet.</p>
+      <p>The card itself does not repeat that reason; this help entry is the place for it. A small ⓘ on the card opens this page. Shown figures, and how a licence is credited, are under ${hl("papers/figures", "figures")}.</p>`],
     ["groups", "Sections of the details", () => `<p>Below the title, authors, links, <b>Gap and aim</b> and the top figure (always in view; ${hl("papers/figures", "figures")}), the details of a paper or claim come in <b>sections</b>: the claims, what builds on it, what it builds on, background, more figures. Each section is a heading with its count; it starts closed (a paper with one or two claims starts with them open). A click on the heading opens or closes it.</p>
       <p>The row of links above the sections jumps to one and opens it. It scrolls up with the page and then stays at the top of the panel, so it is always at hand; <b>Expand all</b> and <b>Collapse all</b> sit at its end. The row works the same on a wide screen, on a narrow one and on a phone.</p>
       <p>A section you open or close with its heading stays so for the next paper (or claim) too, in this browser; the links and <b>Expand all</b> do not change that. With the keyboard: Tab to a heading, Enter or Space opens it, ↑ ↓ Home End move between headings, Esc inside a section goes back to its heading. A section with nothing in it is left out. A link to a figure or a claim opens the section it is in.</p>`],
